@@ -1,0 +1,3641 @@
+fileFormatVersion: 2
+guid: 2005541ab58a50cfa5ae0f4db6f5b24d
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Left
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 304
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e60c61ed4c85af09594c2daadfee49f
+      internalID: 460020000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Straight
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 304
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f92f8319e1a15f15ab730dbbb285d21f
+      internalID: 460020001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Right
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 304
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65e142f0c6165e8ebfb7c73bb515df80
+      internalID: 460020002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Lit
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 304
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b04c18b512cf57839ed7ce17d60dfd59
+      internalID: 460020003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_RoofTrim_Left
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 304
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6209e4aedbe5f7281fd9e23554ce0b2
+      internalID: 460020004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_RoofTrim_Middle
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 304
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e3b9a4c806e533f865b3cfe9703cdc1
+      internalID: 460020005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_RoofTrim_Right
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 304
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95d9843115de5d569a50ae0b095fa181
+      internalID: 460020006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_RoofTrim_Single
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 304
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1530a42838835331a326ef52fdeb49c2
+      internalID: 460020007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Left
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c106045e69c543b83dedff98654fbf6
+      internalID: 460020008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Plain
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 288
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 488690b324dc5a8e985bd6d688433f32
+      internalID: 460020009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Right
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 288
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81c8615c58ad56f5994cb800473d028a
+      internalID: 460020010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Weathered
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 288
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 780af7678e755f7f883e35b46836517c
+      internalID: 460020011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Lattice
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 288
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e02b96e4366b5ee29b1b88ef733ebd75
+      internalID: 460020012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Vent
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 288
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 448c70caec725ddfbf5a07006a64cd1a
+      internalID: 460020013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Valve
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 288
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d842454a3725c42a31f2b6df600fcb5
+      internalID: 460020014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Panel
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 288
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e31a7c74f755fd79cc52e9d09c89b8e
+      internalID: 460020015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Base_Left
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1ea7052fdf05e35b34e5510eaabc3cc
+      internalID: 460020016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Base_Middle
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e81d5c77d5d583b8f6ba3f97140ba1b
+      internalID: 460020017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Base_Right
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a26a2dd3426456ff949c353ef71e66ca
+      internalID: 460020018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Base_Single
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c27ad3f1c40586c89ed32f01bbc68e9
+      internalID: 460020019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Brace_Left
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e8034851a905574914239008b6b66ef
+      internalID: 460020020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Brace_Right
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 412ae548f4735bd9992df405d6fd3263
+      internalID: 460020021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Brace_Double
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52571334e2ad5bcd90b1812d13422b79
+      internalID: 460020022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Brace_Lit
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 272
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c9912ae5c1058dfbd4fc2a6d1f25573
+      internalID: 460020023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Pipe_Horizontal
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c369e475cac45e5f98087737fd16430b
+      internalID: 460020024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Pipe_Vertical
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9cec59d8f1c5f1a8777996b6ddc7227
+      internalID: 460020025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Pipe_Elbow_Down_Right
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d77c34541335856840133c6d3e2bc1b
+      internalID: 460020026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Pipe_Elbow_Down_Left
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae1a1583a5c457169819950ba9c9d66a
+      internalID: 460020027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Lantern
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 266a5a147dce54f29aa93f32471bc385
+      internalID: 460020028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Railing
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 776f333f74425b19924ac8f837b0aabc
+      internalID: 460020029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Cable
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7f0f26e69615ec6817b0e2c18f0d5c3
+      internalID: 460020030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Sign
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 718f2576d29a51248436ac9e0c816c05
+      internalID: 460020031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Courtyard_Left
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a0111b374f45ec4855c69f62ed06328
+      internalID: 460020032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Courtyard_Middle
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d2e4948345f54d28a358f8effcbe064
+      internalID: 460020033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Courtyard_Right
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f97d791de04a5367b9b027a859641cea
+      internalID: 460020034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Courtyard_Marked
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da7d9a64b0cb5a3798796b0424cc2758
+      internalID: 460020035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Courtyard_Plain
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7c5549a76b55fa397e283698ac1d95a
+      internalID: 460020036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Courtyard_Feature
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cbeeefdf47551bd87cb6fc0d555337d
+      internalID: 460020037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Base_Courtyard_Left
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c6f0f85d5e25b65b64c333fd4ed6d51
+      internalID: 460020038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Base_Courtyard_Right
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1edcdb08d3b059f0ba5330113e25e8a0
+      internalID: 460020039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Courtyard_Gate
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25644eabbbfd5cf1b94a33a94b50626c
+      internalID: 460020040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Courtyard_Balustrade
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36fbf0bd46275883978b1008c83912cc
+      internalID: 460020041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Courtyard_PostLamp
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea15ba72680f51c9a0da05390f75ba1d
+      internalID: 460020042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Courtyard_Bamboo
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e27f687ef5fa5afc90835d2201c73869
+      internalID: 460020043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Courtyard_StoneLantern
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a9763c94e7b57548541c6e0566b5ebc
+      internalID: 460020044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Courtyard_Planter
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ef890c113aa5822b0351f20d3864092
+      internalID: 460020045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Courtyard_Plaque
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a96de79d35c057b8a5860f40ea89cdd6
+      internalID: 460020046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Courtyard_Moss
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a08730f7dc285ec99024acf979bbb959
+      internalID: 460020047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Workshop_Left
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b668a4326135ae28d09addbc2f7a4ba
+      internalID: 460020048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Workshop_Middle
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d12fdf3592c554ca24fd41fa1f2ffd9
+      internalID: 460020049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Workshop_Right
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6a20b7f84ca571b86f26ff94b07a820
+      internalID: 460020050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Workshop_Marked
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 130faeec7c1659ac910d6e8fca0f8530
+      internalID: 460020051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Workshop_Plain
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 040508ddc5b55156b830936c8a3b76fd
+      internalID: 460020052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Workshop_Feature
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59fae6dbd909502c800c676835e205fb
+      internalID: 460020053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Base_Workshop_Left
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a767d609d113501a91ded644f1559db6
+      internalID: 460020054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Base_Workshop_Right
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 208
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5354967ce9c55c69b09dd56b0edd14bd
+      internalID: 460020055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Workshop_Furnace
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b739f5d11bb57f9aaf39a7491157df7
+      internalID: 460020056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Workshop_Boiler
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53a164eec52951a49f523d857795ec4c
+      internalID: 460020057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Workshop_Gear
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8fe0b5d59415641a588e63586786dae
+      internalID: 460020058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Workshop_Chimney
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8f40be0ddb05c18a9517d4825d106f2
+      internalID: 460020059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Workshop_ToolCrate
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6846e7c169735ee3883a9d5b8dd12db7
+      internalID: 460020060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Workshop_Chain
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ece3a602b02b5b65b69cedf0634108ce
+      internalID: 460020061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Workshop_WorkLamp
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31d77745c88d5e7cb00b7b5c46f9a390
+      internalID: 460020062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Workshop_Ember
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 192
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d72d13b9d9af52149ccc32308da8b7f4
+      internalID: 460020063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Cliff_Left
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1de3065de7c155758e09a29db22d5b42
+      internalID: 460020064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Cliff_Middle
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69db1092e5575bcbb32408efb8eb7f80
+      internalID: 460020065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Cliff_Right
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97e19fff6dcb59e19d571447468e0e40
+      internalID: 460020066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Cliff_Marked
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cae32497769c5f4a9e372a24b7cdb98d
+      internalID: 460020067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Cliff_Plain
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e89199bb4705390b014ad1431338dd6
+      internalID: 460020068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Cliff_Feature
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d8d6874c6c7595288a98dc3a16a77e2
+      internalID: 460020069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Base_Cliff_Left
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f7246144c045564925c822146aab282
+      internalID: 460020070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Base_Cliff_Right
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 176
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0e3346bdfdb501f8de55ced9370a5c1
+      internalID: 460020071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Cliff_Planks
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19a82387dfa05f1dacd69e0f99e023ff
+      internalID: 460020072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Cliff_Suspension
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4291953b62855819ae70e52d43b397e
+      internalID: 460020073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Cliff_Pine
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3bfe1c21769551990bfaa0e878e32d1
+      internalID: 460020074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Cliff_Moss
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fdad9bece8657f49c7bd3778d3bfcbd
+      internalID: 460020075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Cliff_Rope
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5da31d3e7145854a22852fd0b8cb69c
+      internalID: 460020076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Cliff_Ladder
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbf5684899ce5c63bf205c649a0485cd
+      internalID: 460020077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Cliff_Marker
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec713e85c758574dad26c712aca19118
+      internalID: 460020078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Cliff_Rock
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 160
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e305f50f3e355618b02dff39d600379
+      internalID: 460020079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Canal_Left
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93284bb450eb5b77890f42708757fd9a
+      internalID: 460020080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Canal_Middle
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2493270fa555501bb721d9500048442c
+      internalID: 460020081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Canal_Right
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52501b6a3c7b550abd3eb4b469478994
+      internalID: 460020082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Canal_Marked
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eedc46bc1b3a5ca6b291fa8a15cb4be0
+      internalID: 460020083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Canal_Plain
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c2fbc2458385680b13a67e7f267f356
+      internalID: 460020084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Canal_Feature
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae06c3e60d6e5e72babd1ee213fe64f1
+      internalID: 460020085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Base_Canal_Left
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e03c2ce41f0251499e65e24d0ef0e2b2
+      internalID: 460020086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Base_Canal_Right
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 144
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 790a8e53b417553da1d08a41f53df2af
+      internalID: 460020087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Canal_Surface
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6380e7e2184e5882ad13e6e3e728d7da
+      internalID: 460020088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Canal_Current
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 833250d1aa2d546793f40f672d4d028f
+      internalID: 460020089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Canal_DeepWater
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16d875e0c2545ccf929cb917af22db44
+      internalID: 460020090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Canal_SluiceGrate
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79401de36538576e873be77a57cd9a8f
+      internalID: 460020091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Canal_Gauge
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7c342f878cb54528a95e07124697e4e
+      internalID: 460020092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Canal_Mooring
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55ba99da4611505f8ec01557b8d07c72
+      internalID: 460020093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Canal_Reeds
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f65298c245e52afa1fac107720d0f72
+      internalID: 460020094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Canal_Bubbles
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 128
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95c8de9d54165b3cbf08a32aad3c8f22
+      internalID: 460020095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Reactor_Left
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5463064c3a1f525d9b27de47d813160e
+      internalID: 460020096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Reactor_Middle
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f280eb4a71025000ae16ddd6578b31e1
+      internalID: 460020097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Reactor_Right
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29634c48c45357a4a1f9e9e539606a13
+      internalID: 460020098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Reactor_Marked
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f792e431e5b58e2b8d48744fffa7d1b
+      internalID: 460020099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Reactor_Plain
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 076eddda6c43584d8c13677d7df609ba
+      internalID: 460020100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Reactor_Feature
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 738430b8fd5a57788c2c57655f9555f3
+      internalID: 460020101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Base_Reactor_Left
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 079360613dac5950b277a0f459792a7c
+      internalID: 460020102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Base_Reactor_Right
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fc3030c19525b17a3386efface54fa3
+      internalID: 460020103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Reactor_Core
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce0a53d1cb9850b9bae95b8f57e6b402
+      internalID: 460020104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Reactor_Conduit
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94273a03bd015ed68bd8b4d069c4cd45
+      internalID: 460020105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Reactor_ConduitElbow
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 283c095ec81a5d34a9f80bedd575c69a
+      internalID: 460020106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Reactor_Console
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 381cc788101f59eba5bbab543c6a0826
+      internalID: 460020107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Reactor_Airlock
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a94835bf4295661b683f5a41220abcd
+      internalID: 460020108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Reactor_Crystal
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 870f27cedb61524dac0c5b7e46b7544f
+      internalID: 460020109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Reactor_Vapor
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4d847b7996d59aa9ce5c1d52347381c
+      internalID: 460020110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Reactor_Warning
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d33a49f023d5da0bf13919073a0cfc4
+      internalID: 460020111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Transition_01_Forward
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 417eebaf0b845b13aa2e19838f200f27
+      internalID: 460020112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Transition_01_Reverse
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dedc853fcc1450d991909c4cbc71bbd8
+      internalID: 460020113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Transition_02_Forward
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 024f74f240ec5d488f9e340572972797
+      internalID: 460020114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Transition_02_Reverse
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15c9f511c40d59488098f544beedacba
+      internalID: 460020115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Transition_03_Forward
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d93218fb8513549f88ebd75b9236d10a
+      internalID: 460020116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Transition_03_Reverse
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f0e8fa4a7cd5e3ba9f35bb4c48ed941
+      internalID: 460020117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Transition_04_Forward
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe4877058c4952a3a54c944b684e3799
+      internalID: 460020118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Transition_04_Reverse
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6aada1ac75025080872275bda2f7ebb7
+      internalID: 460020119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Transition_05_Forward
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef391f9283ac57099eb4a716285b033e
+      internalID: 460020120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Transition_05_Reverse
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb354f4b90bd59aea4021d0e5ac0599b
+      internalID: 460020121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Transition_06_Forward
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5a398e12432546f8cd2a1efd33ff8bc
+      internalID: 460020122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Transition_06_Reverse
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7705f021928055b5975180644dcc27ff
+      internalID: 460020123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Transition_07_Forward
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0a70b36da8250c6853d77dd811b0bc8
+      internalID: 460020124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Transition_07_Reverse
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0cdb9a9382358f7b9019e99272b1217
+      internalID: 460020125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Transition_08_Forward
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 528772bb867555689085499e2edfe013
+      internalID: 460020126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Transition_08_Reverse
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 64
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c662307ca90d5bdc944e7fac15141d80
+      internalID: 460020127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Natural_Grass_Left
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 196a567113d0514ea76e80df4e09d7fc
+      internalID: 460020128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Natural_Grass_Middle
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b6ab9fa036355fd8868dc6c009789ac
+      internalID: 460020129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Natural_Grass_Right
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 157774f449c65b5da772c115f046bec1
+      internalID: 460020130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Natural_Grass_Flower
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adeaffe850b4562d81146ec238facb79
+      internalID: 460020131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Natural_Rock_Plain
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 249659e4f9ce55a6b40a685d10251415
+      internalID: 460020132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Natural_Rock_Layered
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dea31c4218954edbac6bb28f090b823
+      internalID: 460020133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Natural_Rock_Moss
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42afad08920056dab452d668bf9abcaa
+      internalID: 460020134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Natural_Rock_Fractured
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2d018ac744f5eae840b14e5e3dc1253
+      internalID: 460020135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Natural_Soil_Left
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 288eb81d00355ffd9eec3c3443511a5a
+      internalID: 460020136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Natural_Soil_Middle
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d499f279643750f7b425329b864ea795
+      internalID: 460020137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Natural_Soil_Right
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a963c204cd645999b780e10c207d83c3
+      internalID: 460020138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Natural_Soil_Rooted
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ce700a3181d581784382274576974bf
+      internalID: 460020139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Natural_Soil_Plain
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47ae64c3ef5357d195af9960aadc4a29
+      internalID: 460020140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Natural_Soil_Pebbled
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a91ea6700d0f527a94018459afb55422
+      internalID: 460020141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Natural_Soil_Roots
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94be6dd36c9356e6a8c265031fc04207
+      internalID: 460020142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Wall_Natural_Soil_Loam
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c589d7e2725657e3b0a18678be293276
+      internalID: 460020143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Slope_Natural_Grass_RiseRight
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -8, y: -8}
+        - {x: 8, y: -8}
+        - {x: 8, y: 8}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ad09c6e07055ba98dc45b036bc004f9
+      internalID: 460020144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Slope_Natural_Grass_RiseLeft
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -8, y: -8}
+        - {x: 8, y: -8}
+        - {x: -8, y: 8}
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf130a84030b53e4945162c204074a5b
+      internalID: 460020145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Slope_Natural_Rock_RiseRight
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -8, y: -8}
+        - {x: 8, y: -8}
+        - {x: 8, y: 8}
+      tessellationDetail: 0
+      bones: []
+      spriteID: a86763af674950b195effe3a12c3f364
+      internalID: 460020146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Slope_Natural_Rock_RiseLeft
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape:
+      - - {x: -8, y: -8}
+        - {x: 8, y: -8}
+        - {x: -8, y: 8}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 083cab14c4105e759ed0c197b393e5cc
+      internalID: 460020147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Base_Natural_Left
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 912be5ec61605280af85fd20177d5631
+      internalID: 460020148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Base_Natural_Point
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f430d38042a5645bac9a4aa85921282
+      internalID: 460020149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Base_Natural_Right
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c171d93f5a9f523bb3e27aacdb3dabf6
+      internalID: 460020150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Base_Natural_Ivy
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 724a9f3337ed5b74ad8c99bf25cf8428
+      internalID: 460020151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Natural_GrassTuft
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70207a41c0415802afc48ecf4948606b
+      internalID: 460020152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Natural_Wildflowers
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dceedfeff1c5a05b39f62f9bd34947a
+      internalID: 460020153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Natural_RoundRocks
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7adc2e2e47db5a3f982455280f4abd8e
+      internalID: 460020154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Natural_HangingIvy
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8efe26a178e5fae99f735c1342969bb
+      internalID: 460020155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Natural_Roots
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfc7882fbcb65a669b53dffa031df810
+      internalID: 460020156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deco_Natural_MossPatch
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb9dfbfe60475008a72c210fbe2ad8f5
+      internalID: 460020157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Natural_GrassToDeck
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aa4e37376db5d619f7f6ea80137ae85
+      internalID: 460020158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_ChinesePunk_Platform_16px_Deck_Natural_DeckToGrass
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 923baf0cd3f05e07b5ef2935b42618e7
+      internalID: 460020159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      ENV_ChinesePunk_Platform_16px_Deck_Left: 460020000
+      ENV_ChinesePunk_Platform_16px_Deck_Straight: 460020001
+      ENV_ChinesePunk_Platform_16px_Deck_Right: 460020002
+      ENV_ChinesePunk_Platform_16px_Deck_Lit: 460020003
+      ENV_ChinesePunk_Platform_16px_RoofTrim_Left: 460020004
+      ENV_ChinesePunk_Platform_16px_RoofTrim_Middle: 460020005
+      ENV_ChinesePunk_Platform_16px_RoofTrim_Right: 460020006
+      ENV_ChinesePunk_Platform_16px_RoofTrim_Single: 460020007
+      ENV_ChinesePunk_Platform_16px_Wall_Left: 460020008
+      ENV_ChinesePunk_Platform_16px_Wall_Plain: 460020009
+      ENV_ChinesePunk_Platform_16px_Wall_Right: 460020010
+      ENV_ChinesePunk_Platform_16px_Wall_Weathered: 460020011
+      ENV_ChinesePunk_Platform_16px_Wall_Lattice: 460020012
+      ENV_ChinesePunk_Platform_16px_Wall_Vent: 460020013
+      ENV_ChinesePunk_Platform_16px_Wall_Valve: 460020014
+      ENV_ChinesePunk_Platform_16px_Wall_Panel: 460020015
+      ENV_ChinesePunk_Platform_16px_Base_Left: 460020016
+      ENV_ChinesePunk_Platform_16px_Base_Middle: 460020017
+      ENV_ChinesePunk_Platform_16px_Base_Right: 460020018
+      ENV_ChinesePunk_Platform_16px_Base_Single: 460020019
+      ENV_ChinesePunk_Platform_16px_Brace_Left: 460020020
+      ENV_ChinesePunk_Platform_16px_Brace_Right: 460020021
+      ENV_ChinesePunk_Platform_16px_Brace_Double: 460020022
+      ENV_ChinesePunk_Platform_16px_Brace_Lit: 460020023
+      ENV_ChinesePunk_Platform_16px_Pipe_Horizontal: 460020024
+      ENV_ChinesePunk_Platform_16px_Pipe_Vertical: 460020025
+      ENV_ChinesePunk_Platform_16px_Pipe_Elbow_Down_Right: 460020026
+      ENV_ChinesePunk_Platform_16px_Pipe_Elbow_Down_Left: 460020027
+      ENV_ChinesePunk_Platform_16px_Deco_Lantern: 460020028
+      ENV_ChinesePunk_Platform_16px_Deco_Railing: 460020029
+      ENV_ChinesePunk_Platform_16px_Deco_Cable: 460020030
+      ENV_ChinesePunk_Platform_16px_Deco_Sign: 460020031
+      ENV_ChinesePunk_Platform_16px_Deck_Courtyard_Left: 460020032
+      ENV_ChinesePunk_Platform_16px_Deck_Courtyard_Middle: 460020033
+      ENV_ChinesePunk_Platform_16px_Deck_Courtyard_Right: 460020034
+      ENV_ChinesePunk_Platform_16px_Deck_Courtyard_Marked: 460020035
+      ENV_ChinesePunk_Platform_16px_Wall_Courtyard_Plain: 460020036
+      ENV_ChinesePunk_Platform_16px_Wall_Courtyard_Feature: 460020037
+      ENV_ChinesePunk_Platform_16px_Base_Courtyard_Left: 460020038
+      ENV_ChinesePunk_Platform_16px_Base_Courtyard_Right: 460020039
+      ENV_ChinesePunk_Platform_16px_Deco_Courtyard_Gate: 460020040
+      ENV_ChinesePunk_Platform_16px_Deco_Courtyard_Balustrade: 460020041
+      ENV_ChinesePunk_Platform_16px_Deco_Courtyard_PostLamp: 460020042
+      ENV_ChinesePunk_Platform_16px_Deco_Courtyard_Bamboo: 460020043
+      ENV_ChinesePunk_Platform_16px_Deco_Courtyard_StoneLantern: 460020044
+      ENV_ChinesePunk_Platform_16px_Deco_Courtyard_Planter: 460020045
+      ENV_ChinesePunk_Platform_16px_Deco_Courtyard_Plaque: 460020046
+      ENV_ChinesePunk_Platform_16px_Deco_Courtyard_Moss: 460020047
+      ENV_ChinesePunk_Platform_16px_Deck_Workshop_Left: 460020048
+      ENV_ChinesePunk_Platform_16px_Deck_Workshop_Middle: 460020049
+      ENV_ChinesePunk_Platform_16px_Deck_Workshop_Right: 460020050
+      ENV_ChinesePunk_Platform_16px_Deck_Workshop_Marked: 460020051
+      ENV_ChinesePunk_Platform_16px_Wall_Workshop_Plain: 460020052
+      ENV_ChinesePunk_Platform_16px_Wall_Workshop_Feature: 460020053
+      ENV_ChinesePunk_Platform_16px_Base_Workshop_Left: 460020054
+      ENV_ChinesePunk_Platform_16px_Base_Workshop_Right: 460020055
+      ENV_ChinesePunk_Platform_16px_Deco_Workshop_Furnace: 460020056
+      ENV_ChinesePunk_Platform_16px_Deco_Workshop_Boiler: 460020057
+      ENV_ChinesePunk_Platform_16px_Deco_Workshop_Gear: 460020058
+      ENV_ChinesePunk_Platform_16px_Deco_Workshop_Chimney: 460020059
+      ENV_ChinesePunk_Platform_16px_Deco_Workshop_ToolCrate: 460020060
+      ENV_ChinesePunk_Platform_16px_Deco_Workshop_Chain: 460020061
+      ENV_ChinesePunk_Platform_16px_Deco_Workshop_WorkLamp: 460020062
+      ENV_ChinesePunk_Platform_16px_Deco_Workshop_Ember: 460020063
+      ENV_ChinesePunk_Platform_16px_Deck_Cliff_Left: 460020064
+      ENV_ChinesePunk_Platform_16px_Deck_Cliff_Middle: 460020065
+      ENV_ChinesePunk_Platform_16px_Deck_Cliff_Right: 460020066
+      ENV_ChinesePunk_Platform_16px_Deck_Cliff_Marked: 460020067
+      ENV_ChinesePunk_Platform_16px_Wall_Cliff_Plain: 460020068
+      ENV_ChinesePunk_Platform_16px_Wall_Cliff_Feature: 460020069
+      ENV_ChinesePunk_Platform_16px_Base_Cliff_Left: 460020070
+      ENV_ChinesePunk_Platform_16px_Base_Cliff_Right: 460020071
+      ENV_ChinesePunk_Platform_16px_Deco_Cliff_Planks: 460020072
+      ENV_ChinesePunk_Platform_16px_Deco_Cliff_Suspension: 460020073
+      ENV_ChinesePunk_Platform_16px_Deco_Cliff_Pine: 460020074
+      ENV_ChinesePunk_Platform_16px_Deco_Cliff_Moss: 460020075
+      ENV_ChinesePunk_Platform_16px_Deco_Cliff_Rope: 460020076
+      ENV_ChinesePunk_Platform_16px_Deco_Cliff_Ladder: 460020077
+      ENV_ChinesePunk_Platform_16px_Deco_Cliff_Marker: 460020078
+      ENV_ChinesePunk_Platform_16px_Deco_Cliff_Rock: 460020079
+      ENV_ChinesePunk_Platform_16px_Deck_Canal_Left: 460020080
+      ENV_ChinesePunk_Platform_16px_Deck_Canal_Middle: 460020081
+      ENV_ChinesePunk_Platform_16px_Deck_Canal_Right: 460020082
+      ENV_ChinesePunk_Platform_16px_Deck_Canal_Marked: 460020083
+      ENV_ChinesePunk_Platform_16px_Wall_Canal_Plain: 460020084
+      ENV_ChinesePunk_Platform_16px_Wall_Canal_Feature: 460020085
+      ENV_ChinesePunk_Platform_16px_Base_Canal_Left: 460020086
+      ENV_ChinesePunk_Platform_16px_Base_Canal_Right: 460020087
+      ENV_ChinesePunk_Platform_16px_Deco_Canal_Surface: 460020088
+      ENV_ChinesePunk_Platform_16px_Deco_Canal_Current: 460020089
+      ENV_ChinesePunk_Platform_16px_Deco_Canal_DeepWater: 460020090
+      ENV_ChinesePunk_Platform_16px_Deco_Canal_SluiceGrate: 460020091
+      ENV_ChinesePunk_Platform_16px_Deco_Canal_Gauge: 460020092
+      ENV_ChinesePunk_Platform_16px_Deco_Canal_Mooring: 460020093
+      ENV_ChinesePunk_Platform_16px_Deco_Canal_Reeds: 460020094
+      ENV_ChinesePunk_Platform_16px_Deco_Canal_Bubbles: 460020095
+      ENV_ChinesePunk_Platform_16px_Deck_Reactor_Left: 460020096
+      ENV_ChinesePunk_Platform_16px_Deck_Reactor_Middle: 460020097
+      ENV_ChinesePunk_Platform_16px_Deck_Reactor_Right: 460020098
+      ENV_ChinesePunk_Platform_16px_Deck_Reactor_Marked: 460020099
+      ENV_ChinesePunk_Platform_16px_Wall_Reactor_Plain: 460020100
+      ENV_ChinesePunk_Platform_16px_Wall_Reactor_Feature: 460020101
+      ENV_ChinesePunk_Platform_16px_Base_Reactor_Left: 460020102
+      ENV_ChinesePunk_Platform_16px_Base_Reactor_Right: 460020103
+      ENV_ChinesePunk_Platform_16px_Deco_Reactor_Core: 460020104
+      ENV_ChinesePunk_Platform_16px_Deco_Reactor_Conduit: 460020105
+      ENV_ChinesePunk_Platform_16px_Deco_Reactor_ConduitElbow: 460020106
+      ENV_ChinesePunk_Platform_16px_Deco_Reactor_Console: 460020107
+      ENV_ChinesePunk_Platform_16px_Deco_Reactor_Airlock: 460020108
+      ENV_ChinesePunk_Platform_16px_Deco_Reactor_Crystal: 460020109
+      ENV_ChinesePunk_Platform_16px_Deco_Reactor_Vapor: 460020110
+      ENV_ChinesePunk_Platform_16px_Deco_Reactor_Warning: 460020111
+      ENV_ChinesePunk_Platform_16px_Deck_Transition_01_Forward: 460020112
+      ENV_ChinesePunk_Platform_16px_Deck_Transition_01_Reverse: 460020113
+      ENV_ChinesePunk_Platform_16px_Deck_Transition_02_Forward: 460020114
+      ENV_ChinesePunk_Platform_16px_Deck_Transition_02_Reverse: 460020115
+      ENV_ChinesePunk_Platform_16px_Deck_Transition_03_Forward: 460020116
+      ENV_ChinesePunk_Platform_16px_Deck_Transition_03_Reverse: 460020117
+      ENV_ChinesePunk_Platform_16px_Deck_Transition_04_Forward: 460020118
+      ENV_ChinesePunk_Platform_16px_Deck_Transition_04_Reverse: 460020119
+      ENV_ChinesePunk_Platform_16px_Deck_Transition_05_Forward: 460020120
+      ENV_ChinesePunk_Platform_16px_Deck_Transition_05_Reverse: 460020121
+      ENV_ChinesePunk_Platform_16px_Deck_Transition_06_Forward: 460020122
+      ENV_ChinesePunk_Platform_16px_Deck_Transition_06_Reverse: 460020123
+      ENV_ChinesePunk_Platform_16px_Deck_Transition_07_Forward: 460020124
+      ENV_ChinesePunk_Platform_16px_Deck_Transition_07_Reverse: 460020125
+      ENV_ChinesePunk_Platform_16px_Deck_Transition_08_Forward: 460020126
+      ENV_ChinesePunk_Platform_16px_Deck_Transition_08_Reverse: 460020127
+      ENV_ChinesePunk_Platform_16px_Deck_Natural_Grass_Left: 460020128
+      ENV_ChinesePunk_Platform_16px_Deck_Natural_Grass_Middle: 460020129
+      ENV_ChinesePunk_Platform_16px_Deck_Natural_Grass_Right: 460020130
+      ENV_ChinesePunk_Platform_16px_Deck_Natural_Grass_Flower: 460020131
+      ENV_ChinesePunk_Platform_16px_Wall_Natural_Rock_Plain: 460020132
+      ENV_ChinesePunk_Platform_16px_Wall_Natural_Rock_Layered: 460020133
+      ENV_ChinesePunk_Platform_16px_Wall_Natural_Rock_Moss: 460020134
+      ENV_ChinesePunk_Platform_16px_Wall_Natural_Rock_Fractured: 460020135
+      ENV_ChinesePunk_Platform_16px_Deck_Natural_Soil_Left: 460020136
+      ENV_ChinesePunk_Platform_16px_Deck_Natural_Soil_Middle: 460020137
+      ENV_ChinesePunk_Platform_16px_Deck_Natural_Soil_Right: 460020138
+      ENV_ChinesePunk_Platform_16px_Deck_Natural_Soil_Rooted: 460020139
+      ENV_ChinesePunk_Platform_16px_Wall_Natural_Soil_Plain: 460020140
+      ENV_ChinesePunk_Platform_16px_Wall_Natural_Soil_Pebbled: 460020141
+      ENV_ChinesePunk_Platform_16px_Wall_Natural_Soil_Roots: 460020142
+      ENV_ChinesePunk_Platform_16px_Wall_Natural_Soil_Loam: 460020143
+      ENV_ChinesePunk_Platform_16px_Slope_Natural_Grass_RiseRight: 460020144
+      ENV_ChinesePunk_Platform_16px_Slope_Natural_Grass_RiseLeft: 460020145
+      ENV_ChinesePunk_Platform_16px_Slope_Natural_Rock_RiseRight: 460020146
+      ENV_ChinesePunk_Platform_16px_Slope_Natural_Rock_RiseLeft: 460020147
+      ENV_ChinesePunk_Platform_16px_Base_Natural_Left: 460020148
+      ENV_ChinesePunk_Platform_16px_Base_Natural_Point: 460020149
+      ENV_ChinesePunk_Platform_16px_Base_Natural_Right: 460020150
+      ENV_ChinesePunk_Platform_16px_Base_Natural_Ivy: 460020151
+      ENV_ChinesePunk_Platform_16px_Deco_Natural_GrassTuft: 460020152
+      ENV_ChinesePunk_Platform_16px_Deco_Natural_Wildflowers: 460020153
+      ENV_ChinesePunk_Platform_16px_Deco_Natural_RoundRocks: 460020154
+      ENV_ChinesePunk_Platform_16px_Deco_Natural_HangingIvy: 460020155
+      ENV_ChinesePunk_Platform_16px_Deco_Natural_Roots: 460020156
+      ENV_ChinesePunk_Platform_16px_Deco_Natural_MossPatch: 460020157
+      ENV_ChinesePunk_Platform_16px_Deck_Natural_GrassToDeck: 460020158
+      ENV_ChinesePunk_Platform_16px_Deck_Natural_DeckToGrass: 460020159

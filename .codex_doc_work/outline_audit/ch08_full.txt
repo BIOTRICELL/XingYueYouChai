@@ -1,0 +1,169 @@
+000 [项目] PART02 核心技能篇
+001 [项目] 项目八 AI辅助游戏声音设计与Unity音频实现
+002 [Normal] 【项目导读】
+003 [Normal] 前面的项目已经完成《星跃邮差》的角色移动、滑翔、收集、NPC对话、邮箱投递、敌人、机关和界面系统。本项目为这些已能运行的功能补充声音，使玩家能够通过听觉判断按钮是否生效、角色是否离地、能量碎片是否收集、机械鸟是否发现玩家，以及场景机关当前是否处于有效阶段。
+004 [Normal] 本章先从声音传递的信息出发，围绕风、纸张、晶体、木质结构和轻金属建立统一的幻想蒸汽朋克听觉语言，再说明如何筛选音频、规划循环和空间层级。设计重点是让每个声音承担明确职责，避免用数量和响度掩盖重要反馈。
+005 [Normal] 当前工程只实装两首背景音乐：主菜单使用BGM_Menu_StarlitDeparture_Loop，游戏场景使用BGM_Level_CloudwayCourier_Loop。每类交互功能只选择一首代表音效，同类的其他编号文件保留为备用，不进行随机播放。音频统一为48 kHz、16-bit PCM、Stereo WAV。
+006 [Normal] Unity端使用GameAudioController集中管理背景音乐、一次性音效与循环音效。角色、NPC、机械鸟和机关在状态改变时广播事件，声音控制器负责订阅和播放。当前设置界面通过AudioListener.volume调整全局音量，尚未创建Audio Mixer分组与快照；本章会说明这一实现边界，并把Mixer作为后续扩展。
+007 [Normal] AI可以辅助整理听觉意象、生成提示词、制作候选素材和检查文件规格，但声音是否符合玩法、是否与动画同步、是否会遮蔽警觉提示，仍须在Unity场景中人工试听。本章配套素材为原创合成音频，不使用现有游戏的旋律、录音或品牌提示音。
+008 [Normal] 【学习目标】
+009 [Normal] 知识目标
+010 [Normal] 1. 理解背景音乐、动作音效、交互音效、界面音效与环境机关声音的不同职责。
+011 [Normal] 2. 理解声音母题、信息优先级、循环边界、空间衰减和动态范围的基本原则。
+012 [Normal] 3. 理解AudioClip、Audio Source、Audio Listener、事件订阅与集中式声音控制器之间的关系。
+013 [Normal] 技能目标
+014 [Normal] 1. 能根据玩法事件制作声音需求表，并写出包含声源、时长、结构和禁止项的AI提示词。
+015 [Normal] 2. 能按项目规范整理、命名、导入和检查背景音乐与音效资源。
+016 [Normal] 3. 能在StartMenu与SampleScene中配置GameAudioController，完成2D、空间、一次性和循环声音的播放。
+017 [Normal] 素养目标
+018 [Normal] 1. 形成先确定声音功能、再选择音色和素材的设计习惯。
+019 [Normal] 2. 形成记录来源、保留原始副本、核查版权和避免模仿具体作品的规范意识。
+020 [Normal] 3. 形成在低音量、静音、多声源重叠和不同播放设备下复测的质量意识。
+021 [Normal] 【课时建议】
+022 [Normal] 本项目的教学环节、建议课时和主要内容如表8-1所示。
+023 [图样式] 表8-1  课时建议
+025 [任务] 任务一 设计《星跃邮差》的声音体系
+026 [Normal] 游戏声音设计不是给每个对象简单配一段声音，而是决定玩家在什么时刻需要听到什么信息。对于《星跃邮差》，最重要的听觉反馈来自操作确认、危险预警和交互结果；配乐负责维持轻快、温暖的探索气氛，但不能遮住机械鸟警觉、角色受伤和机关启动。
+027 [三级一、] 一、从玩法事件建立声音优先级
+028 [Normal] 先把场景中的功能按“玩家必须立刻知道”“有助于理解状态”“只负责氛围”分级。优先级越高，起音越清楚、持续越短、频率轮廓越容易辨认；优先级较低的循环声音则应更平稳，并给关键提示留下响度和频段空间。
+029 [图样式] 表8-2  当前工程的声音信息优先级
+031 [Normal] 声音不是关键状态的唯一线索。玩家关闭声音后，警觉图标、爱心、滑翔能量条和对象动画仍能传递结果；声音的作用是缩短识别时间，并让玩家不必始终盯住界面。
+032 [三级一、] 二、建立幻想蒸汽朋克声音母题
+033 [Normal] 本项目的美术是清新的2D像素幻想风，并加入机械装置、铜件、邮包和飞行机关。声音不采用厚重工业噪声，而是把自然气流与轻巧机械结合：风提供空间与飞行感，纸张对应邮差身份，晶体提供魔法感，木质和轻金属说明装置结构。
+034 [图样式] 表8-3  声音母题与对象对应关系
+037 [三级一、] 三、设计两首背景音乐的功能差异
+038 [Normal] 主菜单与游戏场景需要不同的注意力密度。主菜单音乐负责建立第一印象，旋律可以更完整，但按钮确认声仍须清楚；游戏内音乐需要长时间循环，旋律密度和高频打击应更克制，给脚步、警觉与机关留出空间。
+039 [图样式] 表8-4  两首背景音乐的设计方案
+041 [Normal] 两首BGM都使用Audio Source循环播放，进入新场景时由新的GameAudioController接管。当前工程没有跨场景保留音乐对象，也没有战斗音乐，因此不会出现DontDestroyOnLoad对象重复播放或多个状态配乐相互切换的问题。
+042 [Normal] 试听时不要只判断旋律是否好听。应在角色移动、连续收集、机械鸟警觉和vent喷气同时发生时复听，确认音乐仍能提供节奏感，但不会掩盖高优先级提示。
+043 [三级一、] 四、为每种功能选择一首代表音效
+044 [Normal] 素材库中保留了同类变体和未实装候选，但当前教学工程采取“一类功能一首”的方案。这样便于学生理解事件与声音的对应关系，也减少随机播放、并发限制和状态复位带来的额外代码。后续需要降低重复感时，再引入音高扰动或多变体随机。
+045 [图样式] 表8-5  玩家与交互功能的实装音效
+047 [图样式] 表8-6  敌人与机关的实装音效
+049 [三级一、] 五、控制时机、循环与空间层级
+050 [Normal] 一次性音效对应动作边沿或结算结果，适合PlayOneShot；持续状态音效对应“仍在发生”的信息，必须在进入状态时Play，在离开、耗尽、落地或对象禁用时Stop。循环声若只启动而不停止，会在场景中留下与画面不一致的声音。
+051 [图样式] 表8-7  播放方式与停止条件
+053 [Normal] GameAudioController把UI、BGM和玩家关键反馈设为2D声音；敌人和机关使用0.75至0.85的Spatial Blend，并设置Min Distance为2、Max Distance为18、Linear Rolloff。近处机关清楚，远处逐渐减弱，但不会因为摄像机移动而突然完全消失。
+055 [Normal] 图8-1  动作事件与声音时间对齐
+056 [三级一、] 六、编写AI声音提示词并进行人工筛选
+057 [Normal] 提示词应先说明游戏事件，再描述声源与时间结构。只写“生成一个好听的蒸汽朋克音效”无法控制长度、起音、循环和混音位置，也容易得到过度戏剧化的结果。对短音效，可按“事件—材质—动作—时长—情绪—空间—禁止项”组织。
+058 [图样式] 表8-8  AI声音提示词字段
+060 [图样式] 提示词示例8-1  机械鸟警觉音效需求
+062 [Normal] 生成后至少检查四项：是否一听就能理解用途，是否与画面关键帧同步，是否与已有作品具有明显相似性，是否在与BGM叠加时仍能辨认。若候选只在单独试听时好听，但进入游戏后听不清或过分突出，应继续修改。
+063 [三级一、] 七、记录原创、来源与发布边界
+064 [Normal] 每个声音应记录文件名、用途、生成或录制方式、日期、工具版本、提示词、人工处理和许可条件。当前配套音频是程序化原创合成素材，工程内使用副本位于Assets/Art/Audio，原始副本保存在E盘codex cache目录，便于工程损坏或误覆盖后恢复。
+065 [图样式] 表8-9  声音资源审核记录
+067 [任务] 任务二 制作并导入声音资源
+068 [Normal] 完成设计后，需要把候选素材整理成可维护的项目资源。文件名要让学生在Inspector中直接判断用途；目录要区分BGM、玩家、交互、敌人与机关；音频规格和循环属性要在导入后再次核对。
+069 [三级一、] 一、规划音频目录与命名规则
+070 [Normal] 当前工程把声音放在Assets/Art/Audio下。BGM单独存放，音效按功能拆分为UI、Player、Collectible、Interaction、Enemy、Hazards和Environment。Hazards再按Spike、Vent、BlowMachine和Fan分目录，避免同一文件夹出现大量难以定位的资源。
+071 [图样式] 表8-10  当前音频目录结构
+073 [Normal] 命名前缀说明资源类别：BGM表示循环背景音乐，SFX表示交互或状态音效，AMB表示环境循环；文件名中的Loop说明播放端必须勾选循环；末尾01、02表示同类变体，不表示固定播放顺序。
+074 [三级一、] 二、统一导出规格并检查文件时长
+075 [Normal] 配套音频统一导出为48 kHz、16-bit PCM、Stereo WAV。统一规格便于检查和替换，也避免同一类别因采样率与声道差异造成明显音质变化。短音效保留自然尾音，循环素材则优先保证首尾相位、节拍和噪声底连续。
+076 [图样式] 表8-11  代表资源的规格与时长
+078 [三级一、] 三、把工作副本放入Unity工程
+079 [Normal] 步骤1  在Project窗口中展开Assets/Art。如果Audio目录不存在，创建Audio，再创建BGM与SFX。
+080 [Normal] 步骤2  在SFX下建立UI、Player、Collectible、Interaction、Enemy、Hazards和Environment目录；在Hazards下继续建立Spike、Vent、BlowMachine与Fan。
+081 [Normal] 步骤3  把需要使用的WAV工作副本拖入对应目录。不要直接把外部原始文件作为Unity工程唯一副本，避免重新导入、版本控制或误删时无法恢复。
+082 [Normal] 步骤4  等待Unity生成.meta文件。移动资源时应在Unity的Project窗口中操作，使音频文件与.meta一起移动并保持GUID不变。
+083 [Normal] 步骤5  打开Assets/Art/Audio/Audio_Catalog.csv，核对文件类别、是否循环、推荐音量、Spatial Blend与触发事件。README_AudioNaming.md记录命名规则和当前实装清单。
+085 [Normal] 图8-2  Unity中的音频目录与资源清单
+086 [三级一、] 四、检查Unity音频导入设置
+087 [Normal] 选择一个WAV后，Inspector显示AudioClip导入设置。当前工程保留Unity生成的导入配置，循环由运行时Audio Source控制，而不是写入音频文件。学生需要理解导入设置会影响内存与解码，但不要为了追求统一而一次性修改全部素材。
+088 [图样式] 表8-12  AudioClip导入检查项目
+090 [Normal] 在小型教学工程中，先保证触发正确与音质稳定，再做平台性能优化。若后续BGM时长显著增加，可把长音乐改为Streaming，并在目标平台检查场景切换、暂停和循环边界。
+091 [三级一、] 五、试听循环边界与相对响度
+092 [Normal] 步骤1  在Project窗口选中BGM，使用Inspector预览反复播放，重点听首尾是否出现节拍断裂、瞬时爆音或噪声底变化。
+093 [Normal] 步骤2  分别预览SFX_Player_Glide_Loop、SFX_Vent_Active_Loop、SFX_BlowMachine_HeavyWind_Loop与SFX_Fan_Active_Loop，确认连续播放时无法轻易指出循环点。
+094 [Normal] 步骤3  进入SampleScene，让BGM、风机和角色滑翔同时播放，再触发机械鸟警觉。警觉音应能被听清，但不需要通过极高音量压过全部声音。
+095 [Normal] 步骤4  降低系统或设置滑块音量，确认跳跃、受伤和UI确认在低音量下仍可分辨。随后静音测试，确认视觉UI与动画能够替代关键信息。
+096 [图样式] 表8-13  导入后试听记录
+098 [三级一、] 六、保留原始副本与工程工作副本
+099 [Normal] 工程内音频位于E:\unitywork\XingYueYouChai\Assets\Art\Audio，便于Unity导入和引用；原始副本位于E:\codex cache\XingYueYouChai\Audio。两处文件的职责不同：Assets是随工程工作的版本，codex cache保存可恢复的原始输出。
+100 [Normal] 后续重新生成或编辑声音时，不要直接覆盖已被场景引用的文件并删除.meta。可以先在缓存目录生成新候选，完成听测后再替换Assets中的WAV；若希望保留旧版，则使用新的变体编号并在资源清单中记录替换关系。
+101 [任务] 任务三 在Unity中实现音乐与交互音效
+102 [Normal] 当前工程不在每个对象上手工配置不同播放脚本，而是在StartMenuCanvas和GameCanvas上各挂载一个GameAudioController。功能脚本只广播“发生了什么”，声音控制器决定“播放哪一段声音、用2D还是空间方式、是否循环以及何时停止”。
+103 [三级一、] 一、理解集中式声音控制结构
+104 [图样式] 表8-14  GameAudioController的职责划分
+107 [三级一、] 二、创建GameAudioController并配置声源
+108 [Normal] 步骤1  在Assets/Scripts下创建Audio文件夹，新建GameAudioController.cs，并使用XingYueYouChai.Audio命名空间。脚本集中保存18个AudioClip字段，按背景音乐、界面、玩家、交互、敌人与机关分组。
+109 [Normal] 步骤2  在Awake中创建musicSource、oneShotSource与glideSource。三个声源都关闭Play On Awake；musicSource与glideSource勾选循环，oneShotSource保持非循环。
+110 [Normal] 步骤3  把musicSource音量设为0.45，把glideSource音量设为0.4。不要在Inspector中再手工添加重复Audio Source，运行时由脚本创建。
+111 [Normal] 步骤4  使用CreateSource统一设置playOnAwake、loop、spatialBlend、Min Distance、Max Distance与Linear Rolloff，避免每个机关使用不同的默认参数。
+112 [图样式] 代码8-1  创建统一Audio Source并播放BGM
+114 [Normal] Start先调用PlayBackgroundMusic，再绑定UI与玩法事件。背景音乐字段为空时直接返回，因此同一个控制器脚本可以同时用于StartMenu和SampleScene，而不必为两个场景写两份代码。
+115 [三级一、] 三、在两个场景中指定背景音乐与音效
+116 [Normal] 步骤1  打开Assets/Scenes/StartMenu.unity，选择StartMenuCanvas，添加GameAudioController。Background Music指定BGM_Menu_StarlitDeparture_Loop，UI Confirm指定SFX_UI_Confirm_01，其余玩法字段保持为空。
+117 [Normal] 步骤2  打开Assets/Scenes/SampleScene.unity，选择GameCanvas，添加GameAudioController。Background Music指定BGM_Level_CloudwayCourier_Loop。
+118 [Normal] 步骤3  依次指定Player Footstep、Player Jump、Player Land、Player Glide Loop、Player Hurt和Player Death，文件均取自Audio/SFX/Player。
+119 [Normal] 步骤4  指定Energy Shard Collect、Interact Available、Guide Speak与Mailbox Complete，再指定Enemy Alert、Enemy Attack、Spike Activate、Vent Active Loop、Blow Machine Wind Loop与Fan Active Loop。
+120 [Normal] 步骤5  确认StartMenu和SampleScene已经加入Build Settings，StartMenu索引为0，SampleScene索引为1。进入游戏时菜单控制器随场景卸载，关卡控制器重新创建并播放关卡BGM。
+121 [图样式] 表8-15  两个场景的Inspector赋值
+123 [Normal] 图8-3  两个场景中的声音控制器配置
+124 [三级一、] 四、通过事件播放玩家与UI声音
+125 [Normal] PlayerMotor新增Jumped与Landed事件，原有GlideStateChanged继续表示滑翔开始和结束；PlayerHealth提供HealthChanged与Died；PlayerCollectibles在收集后广播EnergyShardCountChanged。声音控制器只订阅这些结果，不重新计算游戏规则。
+126 [图样式] 代码8-2  订阅玩家声音事件
+128 [Normal] 跳跃和落地使用PlayOneShot，滑翔使用独立循环声源。角色死亡时先停止滑翔声，再播放死亡音效，防止Game Over画面仍残留持续风声。受伤事件只有在当前生命值低于上一次且仍大于0时播放Hurt，生命归零单独播放Death。
+129 [图样式] 代码8-3  按移动状态控制脚步间隔
+131 [Normal] 当前脚步不使用Animation Event，而是检查接地状态和水平速度。优点是实现直观且不需要修改已有Animation Clip；限制是声音节奏不一定精确对应左右脚。若以后角色步态更复杂，可改用动画事件，但应保证事件只负责通知，不在Clip中写入完整音频逻辑。
+132 [Normal] BindUIControls会查找场景中的Button和Dropdown，为它们添加统一确认声。ResumeButton不在通用按钮列表中重复绑定，因为ResumeGame还会触发PauseChanged；这样可以避免点击“返回游戏”时播放两次确认音。
+133 [三级一、] 五、为交互对象广播声音事件
+134 [Normal] Guide、Mailbox与机械鸟原本已经有明确的状态切换点，因此只需增加简短事件。Guide在第一次进入范围时广播Greeted，每句对话广播DialogueLineChanged；Mailbox完成投递后广播Delivered；机械鸟进入Attack时广播AttackStarted。
+135 [图样式] 代码8-4  功能脚本只广播已发生的状态
+137 [Normal] 事件中传回当前对象this，使声音控制器能够读取transform并在正确位置播放。功能脚本不引用AudioClip，也不决定音量；更换声音只需修改GameCanvas上的字段，不会影响邮箱或敌人的玩法逻辑。
+138 [三级一、] 六、播放一次性空间音效
+139 [Normal] Guide、Mailbox、机械鸟与Spike使用空间一次性声音。GameAudioController在事件发生位置创建临时对象，添加Audio Source并播放；等待AudioClip时长后再销毁临时对象。等待使用WaitForSecondsRealtime，所以暂停菜单把Time.timeScale设为0时，临时声音对象仍能正常清理。
+140 [图样式] 代码8-5  在事件对象位置播放空间音效
+142 [Normal] 这种写法适合数量较少、时长很短的教学项目。若以后关卡中大量对象高频触发声音，应改为Audio Source对象池，避免频繁创建和销毁GameObject。
+143 [三级一、] 七、控制vent、BlowMachine与Fan循环声
+144 [Normal] 循环机关必须有稳定的开始和结束信号。VentTrap在进入Active并开启DamageArea时广播ActiveChanged(true)，关闭伤害区时广播false；BlowMachineController每次切换风级时广播WindStateChanged；Fan没有独立脚本事件，因此GameAudioController读取Animator当前是否处于Active。
+145 [图样式] 代码8-6  根据vent状态播放或停止循环
+147 [Normal] 每个vent与BlowMachine都拥有独立Audio Source，并通过Dictionary按组件找到对应声源。多个机关同时存在时，一个机关停止不会误停另一个机关的循环声。
+148 [图样式] 代码8-7  用同一风声表现弱风和强风
+150 [Normal] 当前只实装一首BlowMachine循环音。弱风降低音高与音量，大风恢复正常音高并提高音量，使玩家无需增加第二个AudioClip也能听出风级变化。需要注意，音高变化过大会让同一材质听起来像完全不同的装置，因此这里只做小幅调整。
+151 [Normal] Fan通过Animator状态名Active控制声音。该方法适合当前只有一个Fan的场景；若后续增加多个风扇或需要精确同步启停帧，应为Fan增加独立控制脚本与ActiveChanged事件，而不是继续用GameObject.Find查找名称。
+152 [三级一、] 八、理解2D声音与空间声音的参数
+153 [图样式] 表8-16  当前Audio Source播放参数
+155 [Normal] 空间声源统一使用Linear Rolloff，Min Distance为2，Max Distance为18。这些数值是当前关卡的起始配置，不是固定标准。若镜头拉远、场景尺度改变或机关密集，应重新根据可见范围和移动速度试听。
+156 [三级一、] 九、连接设置界面的全局音量
+157 [Normal] 第九章的SettingsMenu把MusicVolumeSlider的0至1数值写入AudioListener.volume，并保存到PlayerPrefs的MusicVolume。虽然字段名和界面文字称为音乐音量，但当前实现实际控制所有声音，包括BGM、UI、玩家和机关。教材必须明确这一点，避免把它误写成只控制Music分组。
+158 [图样式] 代码8-8  当前工程的全局音量保存
+160 [Normal] 如果后续需要分别调节Music、SFX和UI，应创建Audio Mixer与对应Mixer Group，把各Audio Source输出到正确分组，再把滑块映射到公开的分贝参数。这个方案属于后续扩展，不是当前工程已经完成的内容。
+161 [三级一、] 十、取消订阅并完成运行测试
+162 [Normal] GameAudioController在OnDestroy中移除Button、Dropdown和所有玩法事件监听。场景切换时旧控制器销毁，如果不取消订阅，静态事件或长期存在对象可能保留失效引用，导致重复播放或MissingReferenceException。
+163 [图样式] 表8-17  声音系统核心测试用例
+165 [三级一、] 十一、排查常见声音问题
+166 [图样式] 表8-18  常见问题与排查顺序
+168 [任务] 【项目实训】
+169 [任务] 《星跃邮差》声音设计与Unity实装复现
+170 [Normal] 以当前StartMenu和SampleScene为基础，完整复现两首BGM、玩家动作、交互、机械鸟和机关声音。实训成果既要说明声音为何这样设计，也要证明事件触发、空间层级、循环停止和音量保存能够正常运行。
+171 [图样式] 表8-19  项目实训任务书
+173 [Normal] 步骤1  根据表8-2和表8-3写出当前关卡的声音需求表，标记最高优先级、循环声音与静音时的视觉替代。
+174 [Normal] 步骤2  整理Assets/Art/Audio目录，核对48 kHz、16-bit、Stereo WAV规格，并在Audio_Catalog.csv中记录用途与播放方式。
+175 [Normal] 步骤3  在StartMenuCanvas与GameCanvas上配置GameAudioController，按表8-15完成全部AudioClip字段。
+176 [Normal] 步骤4  检查PlayerMotor、PlayerHealth、PlayerCollectibles、GuideInteraction、Mailbox、AutomatonBirdController和机关脚本的事件是否在正确状态广播。
+177 [Normal] 步骤5  完成表8-17的13条运行路径，至少录制一次BGM、一次滑翔循环、一次机械鸟警觉与攻击、一次vent周期和一次邮箱投递。
+178 [Normal] 步骤6  分别用正常音量、低音量和静音测试。记录被BGM遮蔽、循环未停止、重复播放、距离衰减不合适等问题，并完成复测。
+179 [Normal] 步骤7  整理提示词、原始副本位置、Unity工作副本、事件映射、Inspector配置和测试证据，形成可追溯的声音成果包。
+181 [Normal] 图8-4  项目实训成果包结构
+183 [图样式] 表8-20  项目实训提交材料清单
+189 [图样式] 表8-21  项目实训评价建议
+191 [Normal] 【拓展练习】
+192 [Normal] 交互音效的优先级与停播验证
+193 [Normal] 在《星跃邮差》的一段连续玩法中，让BGM、滑翔、风区、机械鸟和投递音效按事件正确播放，并检查声音之间的遮蔽与重复。
+194 [Normal] 练习要求：
+195 [Normal] 1.从Audio_Catalog选取本练习所需音源，记录文件路径、用途、循环方式和AudioSource归属。
+196 [Normal] 2.设计一条“菜单进入—滑翔—经过风区—机械鸟警觉—邮箱投递—暂停返回”的固定测试路径。
+197 [Normal] 3.逐节点记录声音的开始、停止、音量和空间位置；特别检查离开风区、停止滑翔和退出场景后的循环音。
+198 [Normal] 4.在正常音量、低音量和静音三种设置下复测，记录被BGM遮蔽或重复播放的事件。
+199 [Normal] 5.选择一处问题调整音量、衰减或事件绑定，再沿同一路径复测，说明为何采纳该修改。
+200 [Normal] 成果要求：
+201 [Normal] 提交声音事件清单、固定路径录屏或录音、问题与复测表，以及最终的AudioSource配置截图。
+202 [Normal] 【课后思考】
+203 [Normal] 1. 为什么主菜单BGM和游戏内BGM不能只通过改变音量来区分？
+204 [Normal] 2. 当前工程为何让同类功能只使用一首音效？以后增加随机变体时要防止哪些问题？
+205 [Normal] 3. 为什么滑翔、vent与Fan必须同时设计开始条件和停止条件？
+206 [Normal] 4. 事件驱动播放声音相比在GameAudioController中重复判断玩法状态有什么优势？
+207 [Normal] 5. 当前音量滑块为什么会同时影响音乐和音效？若要分别控制，应修改哪些资源和代码？
+208 [Normal] 6. 当BGM、机械鸟警觉和机关循环同时出现时，应优先通过哪些方式解决遮蔽，而不是简单提高所有音量？

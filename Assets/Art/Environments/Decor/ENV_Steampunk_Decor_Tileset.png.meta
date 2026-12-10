@@ -1,0 +1,906 @@
+fileFormatVersion: 2
+guid: 3e4745769d8a74e478253da36e4fc0eb
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1018.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9eee054faabaeab4cbeaa341e52a8e21
+      internalID: -385708963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_1
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1018.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84615197a22b9a942be8d84b4524a911
+      internalID: -1740191140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_2
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 1018.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa383d0f787356342adedeea1b1a1889
+      internalID: 780272854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_3
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 1018.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a361f8c9fcc67245bc28f4b0dd85b33
+      internalID: -815484307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_4
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 1018.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b0d499e666878b4fb78c75dec5e0e09
+      internalID: -1917175383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_5
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 1018.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f3f4af7efa3df34aa806927c95a7613
+      internalID: -760784467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 815.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 512f47544191dbd40a9c2b3c1353bb6c
+      internalID: -987927076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_7
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 815.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5348e3f184bf5c469079bb1e6e4f9ef
+      internalID: 2024682883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_8
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 815.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaa316c83117f0d44824f28e2b6b40ad
+      internalID: 1096801907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_9
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 815.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c443c152b3692a048bb07584763e6d88
+      internalID: 2092983872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_10
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 815.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d34067effe66c941bc6fe713139e620
+      internalID: -864107812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_11
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 809
+        width: 202
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c36057f4359928d49859a1854204a795
+      internalID: -975537610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 612.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b4709a6ec1fb1d41925a6580ec5b64c
+      internalID: 708101697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_13
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 612.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f47db35eb11657a46b2fa71175aaee21
+      internalID: -415255327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_14
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 612.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ab5021a29d099d40b3a17768c5c28c1
+      internalID: -1686668924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_15
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 612
+        width: 226
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17e4cb3130f1dd34b86f227cb50fcfe4
+      internalID: 1406537746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_16
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 612
+        width: 208
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92ef74a96b0f6124093510bb4a681a9a
+      internalID: 51091407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_17
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 612
+        width: 204
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cb1dd4073fceca4282fa37292eff91d
+      internalID: -582184231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 409.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90aa4065b8b49934896a1d1e082c82a8
+      internalID: 231244902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_19
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 409.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58f5ddb4f8a66064fa3c341775083f60
+      internalID: -1272956462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_20
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 409.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 013259ac24ce26d42904e59901103641
+      internalID: -1097997176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_21
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 409.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4cf22a771ecd3440a08d6df611b9e0f
+      internalID: -1968763777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_22
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 409.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06ce5b6c67a8b67408e657c22e0146b8
+      internalID: 1929273956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_23
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 409.3333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 574c0834959f2af4096f681829bfa7f2
+      internalID: 1795471402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 206.33333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b77d59c8fc6ca5149a3180af46d2c96f
+      internalID: 2078810273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_25
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 206.33333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a644065dd6bc9c4ca4333c75631a66b
+      internalID: 1047122757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_26
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 206.33333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8c99f4adfe3ce04ba0c985e4813eb36
+      internalID: -564180868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_27
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 206.33333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a1f19d94f5e0f44d8b3a81ff4c8d90f
+      internalID: -867818183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_28
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 206.33333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15b1d00b437dff441922a6bee39f19b9
+      internalID: 814968458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_29
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 206.33333
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aee9a231c85a75c45bce23b69f560684
+      internalID: 787907774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3.3333282
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31525c2b7b4c5404194c568981968010
+      internalID: -1403471483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_31
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 3.3333282
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 234d44bc02a98e049a3cf8add2b3b55d
+      internalID: -953493214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_32
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 3.3333282
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bcdc57a36783fc45b0522cc74360c4c
+      internalID: 937288027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_33
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 3.3333282
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28d871082ef85ca41b9ddf9c6102c787
+      internalID: 1637836803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_34
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 3.3333282
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a694f69af9bb68745ab485e1debc90bb
+      internalID: 64090145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ENV_Steampunk_Decor_Tileset_35
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 3.3333282
+        width: 214.5
+        height: 203.66667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31f935e961fed504bbd724d3667eb8d5
+      internalID: 259532984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      ENV_Steampunk_Decor_Tileset_0: -385708963
+      ENV_Steampunk_Decor_Tileset_1: -1740191140
+      ENV_Steampunk_Decor_Tileset_10: -864107812
+      ENV_Steampunk_Decor_Tileset_11: -975537610
+      ENV_Steampunk_Decor_Tileset_12: 708101697
+      ENV_Steampunk_Decor_Tileset_13: -415255327
+      ENV_Steampunk_Decor_Tileset_14: -1686668924
+      ENV_Steampunk_Decor_Tileset_15: 1406537746
+      ENV_Steampunk_Decor_Tileset_16: 51091407
+      ENV_Steampunk_Decor_Tileset_17: -582184231
+      ENV_Steampunk_Decor_Tileset_18: 231244902
+      ENV_Steampunk_Decor_Tileset_19: -1272956462
+      ENV_Steampunk_Decor_Tileset_2: 780272854
+      ENV_Steampunk_Decor_Tileset_20: -1097997176
+      ENV_Steampunk_Decor_Tileset_21: -1968763777
+      ENV_Steampunk_Decor_Tileset_22: 1929273956
+      ENV_Steampunk_Decor_Tileset_23: 1795471402
+      ENV_Steampunk_Decor_Tileset_24: 2078810273
+      ENV_Steampunk_Decor_Tileset_25: 1047122757
+      ENV_Steampunk_Decor_Tileset_26: -564180868
+      ENV_Steampunk_Decor_Tileset_27: -867818183
+      ENV_Steampunk_Decor_Tileset_28: 814968458
+      ENV_Steampunk_Decor_Tileset_29: 787907774
+      ENV_Steampunk_Decor_Tileset_3: -815484307
+      ENV_Steampunk_Decor_Tileset_30: -1403471483
+      ENV_Steampunk_Decor_Tileset_31: -953493214
+      ENV_Steampunk_Decor_Tileset_32: 937288027
+      ENV_Steampunk_Decor_Tileset_33: 1637836803
+      ENV_Steampunk_Decor_Tileset_34: 64090145
+      ENV_Steampunk_Decor_Tileset_35: 259532984
+      ENV_Steampunk_Decor_Tileset_4: -1917175383
+      ENV_Steampunk_Decor_Tileset_5: -760784467
+      ENV_Steampunk_Decor_Tileset_6: -987927076
+      ENV_Steampunk_Decor_Tileset_7: 2024682883
+      ENV_Steampunk_Decor_Tileset_8: 1096801907
+      ENV_Steampunk_Decor_Tileset_9: 2092983872
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

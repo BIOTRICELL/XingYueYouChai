@@ -1,0 +1,58 @@
+教学环节 | 建议课时 | 主要内容
+开发环境搭建与工程配置 | 4课时 | 完成账号、Hub、编辑器、2D项目和VSCode配置。
+编辑器操作与资源管理 | 2课时 | 熟悉核心面板、场景视图和资源管理。
+游戏对象与组件系统 | 1课时 | 理解GameObject、Transform和常用组件关系。
+场景基础元素与开发规范 | 1课时 | 完成场景整理、Prefab复用和项目记录。
+
+项目名称 | 太空垃圾回收Space Debris Collector | 项目类型 | 2D平台跳跃/收集解谜
+项目模板 | Unity 2D URP / Universal 2D | 目标平台 | Windows、Android、iOS
+Unity版本 | Unity 2022.3.62f3c1（以课堂统一版本为准） | 当前场景 | Assets/Scenes/Level01.unity
+项目路径 | D:\UnityProjects\SpaceDebrisCollector | 记录日期 | 按实际课堂日期填写
+
+目录 | 用途 | 命名示例
+Scenes | 保存Level01等关卡场景 | Level01
+Scripts | 保存飞船/角色移动、垃圾收集、计分、UI控制脚本 | PlayerMovement2D、DebrisCollector
+Sprites | 保存飞船、太空垃圾、星空背景、平台等2D图片 | spr_PlayerShip、spr_DebrisMetal、bg_Space
+Prefabs | 保存可复用对象模板 | pref_PlayerShip、pref_Debris、pref_Platform
+Materials | 仅在需要统一发光、描边或特殊颜色时使用 | mat_DebrisGlow
+
+Hierarchy分组 | 包含对象 | 用途说明
+Environment | BG_Space、StarLayer、PlanetDecoration | 太空背景与装饰，不参与核心交互
+Gameplay | PlayerShip、Platform、Debris_01、Debris_02 | 玩家、平台、可回收太空垃圾和后续机关
+UI | Canvas、ScoreText、DebrisCounter、MobileControls | 分数、回收数量、提示文字和移动端按钮
+Lighting | Global Light 2D | 2D URP模板下检查光照是否正常，不重复配置渲染管线
+
+对象 | 组件/结构 | 开发说明
+PlayerShip | Rigidbody2D、Collider2D、PlayerMovement2D | 玩家控制主体，负责移动、跳跃/推进、碰撞检测
+PlayerVisual | PlayerShip子对象；Sprite Renderer / Animator | 只负责飞船或宇航员外观，便于后续换图和动画
+Debris | Collider2D、DebrisItem脚本、Sprite Renderer | 太空垃圾收集物，后续触发计分与回收反馈
+Platform | Sprite Renderer、BoxCollider2D | 用于构建可站立或可跳跃的太空平台/漂浮残骸
+
+Prefab | 来源对象 | 复用说明
+pref_PlayerShip | Hierarchy中的PlayerShip根对象 | 后续关卡直接拖入使用，不重新手动搭建移动、碰撞和显示结构
+pref_Debris | 配置好Sprite与Collider2D的Debris对象 | 复制生成不同位置的太空垃圾实例，如Debris_01、Debris_02
+pref_Platform | 平台或漂浮残骸对象 | 只调整实例位置和大小；若统一改外观或碰撞尺寸，再Apply到模板
+
+检查/问题 | 记录结果 | 处理方式
+Sprite默认渲染 | 飞船、垃圾、背景、平台在默认Material下显示正常 | 保持模板默认配置，必要时只调Sprite Renderer Color
+2D光照 | Global Light 2D或等效全局光照可用 | 画面正常则只记录；偏暗时再检查2D Renderer和光源
+Prefab概念 | 初学者接触易混淆模板、实例、Overrides | 用pref_Debris与Debris_01/02说明模板和实例关系
+
+辅助工具 | 辅助内容 | 最终采用
+ChatGPT | 生成2D游戏素材资产 | 采用“检查默认配置+精简过程记录”的写法
+人工确认 | 检查Unity编辑器中Level01、资源目录、Prefab和组件是否与记录一致 | 最终以实际项目状态和教师课程要求为准
+
+项目要素 | 内容要求
+项目名称 | Unity 2D基础场景搭建与项目规范实践
+项目背景 | 学习者将进入Unity游戏项目开发阶段，需要完成基础工程配置、资源管理、对象组件、场景与Prefab搭建，形成可用于后续开发的Level01基础场景。
+应用软件 | Unity Hub、Unity 2022.3.62f3c1、Visual Studio Code
+格式要求 | docx格式；Unity项目文件夹；必要的PNG操作截图
+文档规格 | A4页面；记录软件版本、安装路径、项目路径和配置结果
+作品数量 | 创建Universal 2D项目；建立资源目录并导入Sprite；在Level01中组织对象，为Player与Ground配置基础物理和碰撞组件；完成背景、平台、摄像机、材质、2D灯光和Prefab搭建，并提交过程记录。
+设计内容 | 1．统一Unity版本、项目模板和英文工程路径。2．建立资源目录，完成Sprite导入、场景保存和Console检查。3．完成Player与Ground的层级、Transform、Rigidbody2D和Collider2D配置。4．完成基础场景、Prefab、材质、2D灯光和命名规范检查。5．提交配置、资源、组件、场景与问题排查记录。
+设计要求 | 安装配置记录表、资源目录检查表、组件配置记录表、场景与Prefab规范检查表、问题排查记录表。
+1．项目路径、编辑器路径和资源目录使用英文、数字及常见英文符号。
+2．完成项目创建后，能够说明核心编辑器面板的基本作用。
+3．完成VSCode安装、扩展配置和Unity外部脚本编辑器绑定测试。
+4．提交安装配置、项目路径、版本信息和问题排查记录。
+配套资源 | Unity安装与项目创建操作记录表、工程路径检查表、编辑器面板说明表、VS Code绑定测试记录表。

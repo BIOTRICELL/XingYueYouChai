@@ -1,0 +1,2849 @@
+{
+  "path": "E:\\写教材\\项目九_游戏UI交互与用户界面设计.docx",
+  "sha256": "1ab7586d0582362f8761dc663751b92c14bc40bcfce5e908bdf0cc8e1849caeb",
+  "paragraph_count": 120,
+  "table_count": 27,
+  "inline_shape_count": 0,
+  "sections": [
+    {
+      "index": 0,
+      "width_cm": 21.001,
+      "height_cm": 29.7,
+      "top_cm": 2.54,
+      "bottom_cm": 2.54,
+      "left_cm": 2.434,
+      "right_cm": 1.88,
+      "header_cm": 1.501,
+      "footer_cm": 1.75,
+      "start_type": "NEW_PAGE (2)"
+    }
+  ],
+  "styles": [
+    {
+      "name": "Normal",
+      "font": "Times New Roman",
+      "size_pt": 10.5,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.711
+    },
+    {
+      "name": "Heading 1",
+      "font": null,
+      "size_pt": 22.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "2.4",
+      "left_indent_cm": 0.75,
+      "first_line_indent_cm": -0.75
+    },
+    {
+      "name": "Heading 2",
+      "font": "Arial",
+      "size_pt": 16.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 13.0,
+      "space_after_pt": 13.0,
+      "line_spacing": "1.7291666666666667",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Heading 3",
+      "font": "Arial",
+      "size_pt": 14.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "LEFT (0)",
+      "space_before_pt": 6.0,
+      "space_after_pt": 6.0,
+      "line_spacing": "215900",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "Heading 4",
+      "font": "Arial",
+      "size_pt": 14.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "1.55",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Heading 6",
+      "font": "Arial",
+      "size_pt": 12.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 12.0,
+      "space_after_pt": 3.2,
+      "line_spacing": "1.3208333333333333",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Heading 7",
+      "font": null,
+      "size_pt": 12.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 12.0,
+      "space_after_pt": 3.2,
+      "line_spacing": "1.3208333333333333",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Heading 8",
+      "font": "Arial",
+      "size_pt": 12.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 12.0,
+      "space_after_pt": 3.2,
+      "line_spacing": "1.3208333333333333",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Heading 9",
+      "font": "Arial",
+      "size_pt": 10.5,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 12.0,
+      "space_after_pt": 3.2,
+      "line_spacing": "1.3208333333333333",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Caption",
+      "font": null,
+      "size_pt": 12.0,
+      "bold": null,
+      "italic": true,
+      "alignment": null,
+      "space_before_pt": 6.0,
+      "space_after_pt": 6.0,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Body Text",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 0.0,
+      "space_after_pt": 7.0,
+      "line_spacing": "1.15",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "toc 3",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "Footer",
+      "font": null,
+      "size_pt": 9.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "LEFT (0)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Header",
+      "font": null,
+      "size_pt": 9.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "toc 1",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "List",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "toc 2",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "Normal (Web)",
+      "font": null,
+      "size_pt": 12.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 0.0,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Title",
+      "font": "Calibri",
+      "size_pt": 15.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Heading",
+      "font": "Liberation Sans",
+      "size_pt": 14.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 12.0,
+      "space_after_pt": 6.0,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Index",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "文档结构图1",
+      "font": "宋体",
+      "size_pt": 9.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "批注文字1",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": "LEFT (0)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "批注框文本1",
+      "font": null,
+      "size_pt": 9.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Header and Footer",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "普通(网站)1",
+      "font": "宋体",
+      "size_pt": 12.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "LEFT (0)",
+      "space_before_pt": 5.0,
+      "space_after_pt": 5.0,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "批注主题1",
+      "font": null,
+      "size_pt": null,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "图注",
+      "font": null,
+      "size_pt": 11.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": 3.0,
+      "space_after_pt": 6.0,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "本章导读",
+      "font": "Arial",
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "152400",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "目录项目一",
+      "font": "方正兰亭黑简体;黑体",
+      "size_pt": 14.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 11.35,
+      "space_after_pt": 11.35,
+      "line_spacing": "228600",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "目录任务1.1",
+      "font": null,
+      "size_pt": 12.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 5.65,
+      "space_after_pt": 5.65,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.4
+    },
+    {
+      "name": "List Paragraph",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.741
+    },
+    {
+      "name": "扉页项目",
+      "font": "方正大黑简体;黑体",
+      "size_pt": 10.5,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式9",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 5.0,
+      "space_after_pt": 5.0,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "教材正文",
+      "font": "方正兰亭中黑简体;黑体",
+      "size_pt": 12.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 3.5,
+      "space_after_pt": 1.5,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式7",
+      "font": "方正博雅刊宋简体;宋体",
+      "size_pt": 9.5,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式12",
+      "font": "Arial",
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "1.5",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式17",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式8",
+      "font": "Arial",
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "101600",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "图题",
+      "font": null,
+      "size_pt": 9.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 6.0,
+      "line_spacing": "194310",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "图片",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式10",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 2.5,
+      "space_after_pt": 1.5,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式1",
+      "font": null,
+      "size_pt": 9.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "RIGHT (2)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "215900",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.75
+    },
+    {
+      "name": "样式11",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 0.0,
+      "space_after_pt": 5.0,
+      "line_spacing": "1.0",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式26",
+      "font": "方正黑体简体;微软雅黑",
+      "size_pt": 8.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 0.0,
+      "space_after_pt": 8.0,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "项目",
+      "font": "Times New Roman",
+      "size_pt": 16.0,
+      "bold": true,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "任务",
+      "font": "Arial",
+      "size_pt": 15.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.67
+    },
+    {
+      "name": "四级1.",
+      "font": "Arial",
+      "size_pt": 9.5,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "1.5",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "三级一、",
+      "font": "Times New Roman",
+      "size_pt": 12.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "2.0",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "WPSOffice手动目录 1",
+      "font": "Times New Roman",
+      "size_pt": 10.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "WPSOffice手动目录 2",
+      "font": "Times New Roman",
+      "size_pt": 10.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "WPSOffice手动目录 3",
+      "font": "Times New Roman",
+      "size_pt": 10.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "项目导入",
+      "font": "新宋体",
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "1.5",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "图样式",
+      "font": "Times New Roman",
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "五级内容",
+      "font": "Times New Roman",
+      "size_pt": 10.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": 0.711,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "步骤",
+      "font": "Times New Roman",
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Table Contents",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Table Heading",
+      "font": null,
+      "size_pt": null,
+      "bold": true,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Frame Contents",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    }
+  ],
+  "paragraphs": [
+    {
+      "index": 0,
+      "style": "项目",
+      "text": "PART02核心技能篇",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "PART02核心技能篇",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "style": "项目",
+      "text": "项目九 游戏UI交互与用户界面设计",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "项目九 游戏UI交互与用户界面设计",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "style": "Normal",
+      "text": "【项目导读】",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "【项目导读】",
+          "bold": true,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "style": "Normal",
+      "text": "项目八完成了声音反馈。本项目将任务、能量、信件完整度、暂停、设置和结算组织为可理解、可操作且能够适配不同屏幕的用户界面，使玩家始终知道当前目标、可用能力和下一步行动。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "项目八完成了声音反馈。本项目将任务、能量、信件完整度、暂停、设置和结算组织为可理解、可操作且能够适配不同屏幕的用户界面，使玩家始终知道当前目标、可用能力和下一步行动。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "style": "Normal",
+      "text": "学习者将使用Canvas、RectTransform、TextMeshPro、Image、Button、Slider、Layout Group和Canvas Scaler制作HUD、暂停菜单、音频设置与结算界面，并把UI绑定到项目六建立的状态事件，而不是通过每帧查找或复制状态。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "学习者将使用Canvas、RectTransform、TextMeshPro、Image、Button、Slider、Layout Group和Canvas Scaler制作HUD、暂停菜单、音频设置与结算界面，并把UI绑定到项目六建立的状态事件，而不是通过每帧查找或复制状态。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "style": "Normal",
+      "text": "AI可用于生成布局候选、简化文案、检查信息层级和归纳可用性问题。最终界面要由真实分辨率、键盘/手柄导航、文字长度和玩家测试共同验证，不能把AI生成的整张界面图直接当作可交互UI。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "AI可用于生成布局候选、简化文案、检查信息层级和归纳可用性问题。最终界面要由真实分辨率、键盘/手柄导航、文字长度和玩家测试共同验证，不能把AI生成的整张界面图直接当作可交互UI。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "style": "Normal",
+      "text": "【学习目标】",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "【学习目标】",
+          "bold": true,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "style": "Normal",
+      "text": "知识目标",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "知识目标",
+          "bold": true,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "style": "Normal",
+      "text": "1. 理解HUD、菜单、提示、设置和结算界面的信息职责。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "1. 理解HUD、菜单、提示、设置和结算界面的信息职责。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "style": "Normal",
+      "text": "2. 理解Canvas、RectTransform、锚点、布局组件和Canvas Scaler的工作关系。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "2. 理解Canvas、RectTransform、锚点、布局组件和Canvas Scaler的工作关系。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "style": "Normal",
+      "text": "3. 理解视觉、声音、动效和输入焦点构成的交互反馈链。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "3. 理解视觉、声音、动效和输入焦点构成的交互反馈链。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "style": "Normal",
+      "text": "技能目标",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "技能目标",
+          "bold": true,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "style": "Normal",
+      "text": "1. 能制作任务HUD、暂停菜单、设置面板和结算界面。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "1. 能制作任务HUD、暂停菜单、设置面板和结算界面。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "style": "Normal",
+      "text": "2. 能使用事件绑定更新能量、信件和任务状态，并管理界面开关与输入焦点。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "2. 能使用事件绑定更新能量、信件和任务状态，并管理界面开关与输入焦点。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "style": "Normal",
+      "text": "3. 能在多宽高比、不同文字长度和键盘/手柄条件下完成适配测试。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "3. 能在多宽高比、不同文字长度和键盘/手柄条件下完成适配测试。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "style": "Normal",
+      "text": "素养目标",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "素养目标",
+          "bold": true,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "style": "Normal",
+      "text": "1. 形成信息优先、可读可达和避免界面干扰玩法的设计意识。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "1. 形成信息优先、可读可达和避免界面干扰玩法的设计意识。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "style": "Normal",
+      "text": "2. 形成不依赖颜色或声音单一线索的包容性设计意识。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "2. 形成不依赖颜色或声音单一线索的包容性设计意识。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "style": "Normal",
+      "text": "3. 形成组件复用、文本外置、命名统一和测试留证的协作习惯。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "3. 形成组件复用、文本外置、命名统一和测试留证的协作习惯。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "style": "Normal",
+      "text": "【课时建议】",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "【课时建议】",
+          "bold": true,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "style": "Normal",
+      "text": "本项目的教学环节、建议课时和主要内容如表9-1所示。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "本项目的教学环节、建议课时和主要内容如表9-1所示。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "style": "图样式",
+      "text": "表9-1　课时建议",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表9-1　课时建议",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "style": "任务",
+      "text": "任务一 交互反馈与UI系统基础",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "任务一 交互反馈与UI系统基础",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "style": "Normal",
+      "text": "UI设计从玩家任务出发：需要看什么、何时出现、能否操作、操作后如何确认。视觉样式只有在信息结构和交互流程正确后才进入精修。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "UI设计从玩家任务出发：需要看什么、何时出现、能否操作、操作后如何确认。视觉样式只有在信息结构和交互流程正确后才进入精修。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "style": "三级一、",
+      "text": "一、游戏交互类型与反馈机制",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "一、游戏交互类型与反馈机制",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "style": "Normal",
+      "text": "游戏交互可分为持续操作、瞬时操作、菜单选择和系统状态变化。持续操作如移动和滑翔，主要在游戏画面中反馈；瞬时操作如投递与确认，需要明确的输入确认；菜单选择要显示焦点与结果；系统状态变化要说明原因和下一步。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "游戏交互可分为持续操作、瞬时操作、菜单选择和系统状态变化。持续操作如移动和滑翔，主要在游戏画面中反馈；瞬时操作如投递与确认，需要明确的输入确认；菜单选择要显示焦点与结果；系统状态变化要说明原因和下一步。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "style": "Normal",
+      "text": "反馈通常包括视觉、声音、动效和必要的震动。关键操作至少使用两种互补线索，例如能量不足同时改变图标形状、显示短文字并播放低能量提示音，避免只靠颜色。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "反馈通常包括视觉、声音、动效和必要的震动。关键操作至少使用两种互补线索，例如能量不足同时改变图标形状、显示短文字并播放低能量提示音，避免只靠颜色。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "style": "Normal",
+      "text": "反馈强度应与事件重要性匹配。普通拾取短而轻，任务完成可以更完整；持续HUD不应闪烁干扰落点；错误提示应说明如何修正，而不是只显示“失败”。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "反馈强度应与事件重要性匹配。普通拾取短而轻，任务完成可以更完整；持续HUD不应闪烁干扰落点；错误提示应说明如何修正，而不是只显示“失败”。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "style": "图样式",
+      "text": "表9-2　交互事件与反馈层级",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表9-2　交互事件与反馈层级",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "style": "三级一、",
+      "text": "二、Canvas与核心UI组件",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "二、Canvas与核心UI组件",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "style": "Normal",
+      "text": "Canvas决定UI的渲染空间。屏幕叠加适合多数HUD和菜单，屏幕空间摄像机便于与相机效果协调，世界空间用于场景内标牌与角色提示。一个项目可以有多个Canvas，但要控制排序和重建开销。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "Canvas决定UI的渲染空间。屏幕叠加适合多数HUD和菜单，屏幕空间摄像机便于与相机效果协调，世界空间用于场景内标牌与角色提示。一个项目可以有多个Canvas，但要控制排序和重建开销。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "style": "Normal",
+      "text": "RectTransform负责位置、尺寸、锚点和轴心；Image显示图形与填充；TextMeshPro显示文本；Button、Slider和Toggle承载输入；Layout Group与Content Size Fitter处理重复和动态内容。组件应按职责组合，不用大量手工坐标模拟布局系统。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "RectTransform负责位置、尺寸、锚点和轴心；Image显示图形与填充；TextMeshPro显示文本；Button、Slider和Toggle承载输入；Layout Group与Content Size Fitter处理重复和动态内容。组件应按职责组合，不用大量手工坐标模拟布局系统。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "style": "Normal",
+      "text": "可复用UI制作成Prefab，例如带图标、标题、状态和焦点效果的按钮。文字与图标保持独立，九宫格面板设置Border后再拉伸，避免圆角和边框变形。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "可复用UI制作成Prefab，例如带图标、标题、状态和焦点效果的按钮。文字与图标保持独立，九宫格面板设置Border后再拉伸，避免圆角和边框变形。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "style": "图样式",
+      "text": "表9-3　核心UI组件与用途",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表9-3　核心UI组件与用途",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "style": "三级一、",
+      "text": "三、UI锚点与自适应布局",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "三、UI锚点与自适应布局",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "style": "Normal",
+      "text": "锚点描述UI相对父容器的位置或拉伸范围。左上任务目标锚定左上，右上暂停按钮锚定右上，底部能量条可横向拉伸但保留边距，居中弹窗锚定中心。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "锚点描述UI相对父容器的位置或拉伸范围。左上任务目标锚定左上，右上暂停按钮锚定右上，底部能量条可横向拉伸但保留边距，居中弹窗锚定中心。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "style": "Normal",
+      "text": "Canvas Scaler的Scale With Screen Size常用于按参考分辨率适配。Match Width Or Height的取值要根据界面主要约束决定，并在16:9、16:10、4:3和超宽屏等尺寸测试。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "Canvas Scaler的Scale With Screen Size常用于按参考分辨率适配。Match Width Or Height的取值要根据界面主要约束决定，并在16:9、16:10、4:3和超宽屏等尺寸测试。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "style": "Normal",
+      "text": "安全区域、长文本和字体放大都会改变可用空间。动态列表使用布局组件，文本允许合理换行，按钮保持最小可操作尺寸；不要通过缩小到难以阅读来解决溢出。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "安全区域、长文本和字体放大都会改变可用空间。动态列表使用布局组件，文本允许合理换行，按钮保持最小可操作尺寸；不要通过缩小到难以阅读来解决溢出。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "style": "图样式",
+      "text": "表9-4　UI区域锚点策略",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表9-4　UI区域锚点策略",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "style": "任务",
+      "text": "任务二 核心功能界面实现",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "任务二 核心功能界面实现",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "style": "Normal",
+      "text": "本任务把界面拆成可复用面板和状态绑定。开发顺序为低保真布局、交互流程、数据绑定、状态反馈、视觉精修和适配测试。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "本任务把界面拆成可复用面板和状态绑定。开发顺序为低保真布局、交互流程、数据绑定、状态反馈、视觉精修和适配测试。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "style": "三级一、",
+      "text": "一、主菜单与系统界面设计",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "一、主菜单与系统界面设计",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "style": "Normal",
+      "text": "主菜单只保留开始、继续（如有存档）、设置、制作信息和退出等必要入口。按钮顺序应符合任务优先级，首次进入默认焦点明确，键盘和手柄可以完整操作。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "主菜单只保留开始、继续（如有存档）、设置、制作信息和退出等必要入口。按钮顺序应符合任务优先级，首次进入默认焦点明确，键盘和手柄可以完整操作。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "style": "Normal",
+      "text": "暂停界面要区分游戏暂停与界面覆盖。打开暂停后锁定角色输入、显示继续、重新开始、设置和返回主菜单；关闭时恢复正确时间状态和输入焦点，避免多次打开导致Time.timeScale或输入映射错误。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "暂停界面要区分游戏暂停与界面覆盖。打开暂停后锁定角色输入、显示继续、重新开始、设置和返回主菜单；关闭时恢复正确时间状态和输入焦点，避免多次打开导致Time.timeScale或输入映射错误。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "style": "Normal",
+      "text": "设置界面至少提供主音量、音乐、音效，以及必要的显示或控制选项。修改结果应即时预览或清楚提示何时生效，并保存有效范围内的值。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "设置界面至少提供主音量、音乐、音效，以及必要的显示或控制选项。修改结果应即时预览或清楚提示何时生效，并保存有效范围内的值。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "style": "图样式",
+      "text": "表9-5　系统界面流程",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表9-5　系统界面流程",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "style": "图样式",
+      "text": "代码9-1　暂停界面状态控制示例",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "代码9-1　暂停界面状态控制示例",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "style": "三级一、",
+      "text": "二、游戏状态与信息界面",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "二、游戏状态与信息界面",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "style": "Normal",
+      "text": "HUD持续显示当前任务、滑翔能量和信件完整度，短时提示用于晶体收集、检查点和失败原因。持续信息位置稳定，短时信息不遮挡角色前方和主要落点。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "HUD持续显示当前任务、滑翔能量和信件完整度，短时提示用于晶体收集、检查点和失败原因。持续信息位置稳定，短时信息不遮挡角色前方和主要落点。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "style": "Normal",
+      "text": "UI通过事件订阅状态组件。GlideEnergy.Changed触发能量条更新，MailState变化更新完整度，LevelFlow改变时打开失败或结算面板。界面不在Update中反复查找玩家或读取所有字段。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "UI通过事件订阅状态组件。GlideEnergy.Changed触发能量条更新，MailState变化更新完整度，LevelFlow改变时打开失败或结算面板。界面不在Update中反复查找玩家或读取所有字段。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "style": "Normal",
+      "text": "状态显示要同时处理初始同步、运行变化和对象销毁。界面启用时先读取当前值，再订阅事件；禁用时取消订阅。百分比、填充图、文字和动画的数值范围保持一致。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "状态显示要同时处理初始同步、运行变化和对象销毁。界面启用时先读取当前值，再订阅事件；禁用时取消订阅。百分比、填充图、文字和动画的数值范围保持一致。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "style": "图样式",
+      "text": "表9-6　HUD信息层级",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表9-6　HUD信息层级",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "style": "图样式",
+      "text": "代码9-2　事件驱动的能量条绑定",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "代码9-2　事件驱动的能量条绑定",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "style": "三级一、",
+      "text": "三、交互反馈、按钮音效与界面动效",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "三、交互反馈、按钮音效与界面动效",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "style": "Normal",
+      "text": "按钮至少具有Normal、Highlighted/Selected、Pressed和Disabled状态。键盘或手柄选择状态要与鼠标悬停同样清楚，禁用状态不仅变色，还应改变对比、图标或说明。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "按钮至少具有Normal、Highlighted/Selected、Pressed和Disabled状态。键盘或手柄选择状态要与鼠标悬停同样清楚，禁用状态不仅变色，还应改变对比、图标或说明。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "style": "Normal",
+      "text": "界面动效用于说明关系，例如面板淡入、数值变化、焦点移动和完成反馈。动效时长保持短，支持跳过或减少动态效果的需求；暂停状态下需要继续播放的UI动效应使用不受Time.timeScale影响的时间方案。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "界面动效用于说明关系，例如面板淡入、数值变化、焦点移动和完成反馈。动效时长保持短，支持跳过或减少动态效果的需求；暂停状态下需要继续播放的UI动效应使用不受Time.timeScale影响的时间方案。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "style": "Normal",
+      "text": "UI音效通过独立Audio Source路由到UI或SFX分组。焦点音轻、确认音明确、错误音不过度刺耳；快速导航时设置节流，避免音效重叠。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "UI音效通过独立Audio Source路由到UI或SFX分组。焦点音轻、确认音明确、错误音不过度刺耳；快速导航时设置节流，避免音效重叠。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "style": "图样式",
+      "text": "表9-7　UI控件状态规范",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表9-7　UI控件状态规范",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "style": "任务",
+      "text": "任务三 AI辅助优化与多平台适配",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "任务三 AI辅助优化与多平台适配",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "style": "Normal",
+      "text": "AI适合生成候选和检查清单，但UI优劣最终由任务完成率、错误、时间和玩家理解验证。本任务把AI建议转化为低保真原型和可测问题。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "AI适合生成候选和检查清单，但UI优劣最终由任务完成率、错误、时间和玩家理解验证。本任务把AI建议转化为低保真原型和可测问题。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "style": "三级一、",
+      "text": "一、AI辅助界面布局与文案生成",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "一、AI辅助界面布局与文案生成",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "style": "Normal",
+      "text": "布局提示词应提供屏幕比例、玩家任务、信息优先级、输入设备、必须保留与禁止元素。要求输出线框说明和布局理由，而不是生成一张不可编辑的美术成图。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "布局提示词应提供屏幕比例、玩家任务、信息优先级、输入设备、必须保留与禁止元素。要求输出线框说明和布局理由，而不是生成一张不可编辑的美术成图。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "style": "Normal",
+      "text": "界面文案要短、具体并说明动作或结果。“投递失败：信件完整度不足”比“操作失败”更有帮助；按钮使用动词；危险操作说明后果并提供取消。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "界面文案要短、具体并说明动作或结果。“投递失败：信件完整度不足”比“操作失败”更有帮助；按钮使用动词；危险操作说明后果并提供取消。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "style": "Normal",
+      "text": "AI文案必须经过术语表、长度、语气和状态真实性检查。它不能自行决定功能存在，也不能把待开发功能写成可用。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "AI文案必须经过术语表、长度、语气和状态真实性检查。它不能自行决定功能存在，也不能把待开发功能写成可用。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "style": "图样式",
+      "text": "表9-8　界面文案规范",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表9-8　界面文案规范",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "style": "三级一、",
+      "text": "二、AI辅助用户体验问题分析",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "二、AI辅助用户体验问题分析",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "style": "Normal",
+      "text": "可用性测试记录任务、完成与否、耗时、误操作、停顿和玩家原话。提交AI分析前去除姓名与个人信息，并把观察事实与研究者解释分开。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "可用性测试记录任务、完成与否、耗时、误操作、停顿和玩家原话。提交AI分析前去除姓名与个人信息，并把观察事实与研究者解释分开。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "style": "Normal",
+      "text": "AI可以聚类“找不到设置”“不知道当前焦点”“结算后仍在移动”等问题，并提出验证假设。优先处理阻断主流程、影响多人或造成数据丢失的问题，再处理偏好类意见。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "AI可以聚类“找不到设置”“不知道当前焦点”“结算后仍在移动”等问题，并提出验证假设。优先处理阻断主流程、影响多人或造成数据丢失的问题，再处理偏好类意见。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "style": "Normal",
+      "text": "修改后使用相同任务复测。若只根据AI建议改变布局而不复测，无法确认问题是否解决，也可能引入新的导航和适配错误。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "修改后使用相同任务复测。若只根据AI建议改变布局而不复测，无法确认问题是否解决，也可能引入新的导航和适配错误。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "style": "图样式",
+      "text": "表9-9　UI可用性问题优先级",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表9-9　UI可用性问题优先级",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "style": "三级一、",
+      "text": "三、多终端交互与界面适配",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "三、多终端交互与界面适配",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "style": "Normal",
+      "text": "适配包括分辨率、宽高比、安全区域、输入设备、字体和本地化长度。PC界面也要测试窗口模式与不同分辨率；若扩展到移动端，需考虑触控目标、缺口屏和手指遮挡。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "适配包括分辨率、宽高比、安全区域、输入设备、字体和本地化长度。PC界面也要测试窗口模式与不同分辨率；若扩展到移动端，需考虑触控目标、缺口屏和手指遮挡。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "style": "Normal",
+      "text": "键盘与手柄需要明确默认焦点、循环顺序、返回规则和设备切换提示。鼠标隐藏后仍要能看出当前选择，打开新面板时焦点进入合理控件，关闭后返回原控件。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "键盘与手柄需要明确默认焦点、循环顺序、返回规则和设备切换提示。鼠标隐藏后仍要能看出当前选择，打开新面板时焦点进入合理控件，关闭后返回原控件。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "style": "Normal",
+      "text": "建立自动与人工结合的测试矩阵。通过Game视图或设备模拟检查尺寸，使用短、中、长文本检查溢出，使用键盘、鼠标和手柄走完整菜单；截图只能证明画面，不能替代实际操作。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "建立自动与人工结合的测试矩阵。通过Game视图或设备模拟检查尺寸，使用短、中、长文本检查溢出，使用键盘、鼠标和手柄走完整菜单；截图只能证明画面，不能替代实际操作。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "style": "图样式",
+      "text": "表9-10　多终端UI测试矩阵",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表9-10　多终端UI测试矩阵",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "style": "任务",
+      "text": "【项目实训】",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "【项目实训】",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "style": "任务",
+      "text": "游戏UI系统设计与多平台交互适配",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "游戏UI系统设计与多平台交互适配",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "style": "Normal",
+      "text": "为《星跃邮差》完成主菜单、HUD、暂停、音频设置、失败和结算界面，并在至少四种宽高比、三种文本长度和两类输入方式下测试。UI必须由真实游戏状态驱动。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "为《星跃邮差》完成主菜单、HUD、暂停、音频设置、失败和结算界面，并在至少四种宽高比、三种文本长度和两类输入方式下测试。UI必须由真实游戏状态驱动。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "style": "图样式",
+      "text": "表9-11　项目实训任务书",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表9-11　项目实训任务书",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "style": "Normal",
+      "text": "步骤1. 绘制界面流程与HUD信息层级，确定默认焦点和返回规则。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤1. 绘制界面流程与HUD信息层级，确定默认焦点和返回规则。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "style": "Normal",
+      "text": "步骤2. 使用低保真UI完成主菜单、HUD、暂停、设置、失败和结算。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤2. 使用低保真UI完成主菜单、HUD、暂停、设置、失败和结算。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "style": "Normal",
+      "text": "步骤3. 连接真实状态事件，处理初始同步、订阅和取消订阅。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤3. 连接真实状态事件，处理初始同步、订阅和取消订阅。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "style": "Normal",
+      "text": "步骤4. 补充按钮状态、UI音效、短动效和错误说明。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤4. 补充按钮状态、UI音效、短动效和错误说明。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "style": "Normal",
+      "text": "步骤5. 使用AI审查布局或匿名测试记录，人工选择一项可验证修改。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤5. 使用AI审查布局或匿名测试记录，人工选择一项可验证修改。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "style": "Normal",
+      "text": "步骤6. 完成多宽高比、长文本、键盘/手柄测试并复测修改。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤6. 完成多宽高比、长文本、键盘/手柄测试并复测修改。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "style": "图样式",
+      "text": "表9-12　项目实训提交材料清单",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表9-12　项目实训提交材料清单",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "style": "图样式",
+      "text": "表9-13　项目实训评价建议",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表9-13　项目实训评价建议",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 114,
+      "style": "Normal",
+      "text": "【课后思考】",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "【课后思考】",
+          "bold": true,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 115,
+      "style": "Normal",
+      "text": "1. 为什么AI生成的完整界面图片不能直接替代Unity UI组件？",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "1. 为什么AI生成的完整界面图片不能直接替代Unity UI组件？",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 116,
+      "style": "Normal",
+      "text": "2. 锚点与Canvas Scaler分别解决什么问题？",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "2. 锚点与Canvas Scaler分别解决什么问题？",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 117,
+      "style": "Normal",
+      "text": "3. UI在OnEnable订阅事件、OnDisable取消订阅有什么意义？",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "3. UI在OnEnable订阅事件、OnDisable取消订阅有什么意义？",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 118,
+      "style": "Normal",
+      "text": "4. 手柄界面为什么必须设计默认焦点和返回焦点？",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "4. 手柄界面为什么必须设计默认焦点和返回焦点？",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 119,
+      "style": "Normal",
+      "text": "5. 怎样用测试证据区分真正的可用性问题和个人审美偏好？",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "5. 怎样用测试证据区分真正的可用性问题和个人审美偏好？",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "index": 0,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "教学环节",
+          "建议课时",
+          "主要内容"
+        ],
+        [
+          "任务一",
+          "4",
+          "交互反馈、Canvas组件与锚点布局"
+        ],
+        [
+          "任务二",
+          "6",
+          "主菜单、HUD、暂停、设置与动效"
+        ],
+        [
+          "任务三",
+          "4",
+          "AI辅助优化与多平台适配"
+        ],
+        [
+          "项目实训",
+          "4",
+          "完成UI系统与适配测试"
+        ],
+        [
+          "合计",
+          "18",
+          "讲解、设计、制作、绑定、测试与汇报"
+        ]
+      ]
+    },
+    {
+      "index": 1,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "事件",
+          "主要反馈",
+          "辅助反馈",
+          "避免"
+        ],
+        [
+          "拾取晶体",
+          "数值/图标变化",
+          "短音效、轻粒子",
+          "全屏弹窗"
+        ],
+        [
+          "能量不足",
+          "图标形状与文字",
+          "提示音",
+          "只变红色"
+        ],
+        [
+          "检查点激活",
+          "场景物体状态变化",
+          "短文字与音效",
+          "长时间遮挡"
+        ],
+        [
+          "投递成功",
+          "结算界面",
+          "动画与音乐收束",
+          "继续接受游戏输入"
+        ],
+        [
+          "设置修改",
+          "控件即时状态",
+          "UI音效",
+          "无保存结果提示"
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n以玩家输入为起点，连接系统状态、视觉、声音、动效和后续可操作项，展示完整反馈闭环。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图9-1　游戏交互反馈闭环"
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "组件",
+          "主要用途",
+          "关键设置",
+          "检查"
+        ],
+        [
+          "Canvas",
+          "UI渲染与排序",
+          "Render Mode、Sorting",
+          "是否遮挡或穿透"
+        ],
+        [
+          "Canvas Scaler",
+          "分辨率缩放",
+          "参考分辨率、Match",
+          "极端宽高比"
+        ],
+        [
+          "RectTransform",
+          "锚点与布局",
+          "Anchor、Pivot、Offsets",
+          "父尺寸变化"
+        ],
+        [
+          "Image/TMP",
+          "图形与文字",
+          "九宫格、字体资产",
+          "清晰度与缺字"
+        ],
+        [
+          "Button/Slider",
+          "交互控件",
+          "Navigation、事件、状态",
+          "键盘/手柄可达"
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n展示Canvas层级中HUD、Overlay、Pause和Result四组，标出核心组件与事件系统，并在旁边放置Inspector截图位置。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图9-2　Canvas结构与核心UI组件"
+        ]
+      ]
+    },
+    {
+      "index": 5,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "区域",
+          "锚点策略",
+          "变化规则",
+          "测试"
+        ],
+        [
+          "任务目标",
+          "左上固定",
+          "向下扩展，限制最大宽度",
+          "长任务文本"
+        ],
+        [
+          "状态HUD",
+          "顶部或边缘锚定",
+          "按组保持间距",
+          "窄屏重叠"
+        ],
+        [
+          "操作提示",
+          "底部居中",
+          "适应设备图标长度",
+          "键盘/手柄切换"
+        ],
+        [
+          "暂停/结算",
+          "中心拉伸遮罩＋中心面板",
+          "面板限制宽高",
+          "超宽和4:3"
+        ],
+        [
+          "移动安全区",
+          "根容器内缩",
+          "跟随设备安全区域",
+          "缺口屏/圆角屏"
+        ]
+      ]
+    },
+    {
+      "index": 6,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n绘制16:9参考画布，标出四角锚点、拉伸区域、安全区和各UI模块；右侧展示4:3与超宽屏变体。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图9-3　HUD锚点与多宽高比布局"
+        ]
+      ]
+    },
+    {
+      "index": 7,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "界面",
+          "入口",
+          "主要操作",
+          "返回目标"
+        ],
+        [
+          "主菜单",
+          "启动游戏",
+          "开始、设置、制作信息、退出",
+          "系统桌面或游戏"
+        ],
+        [
+          "暂停",
+          "游戏中暂停动作",
+          "继续、重开、设置、主菜单",
+          "原游戏状态"
+        ],
+        [
+          "设置",
+          "主菜单/暂停",
+          "音量、显示、控制",
+          "原入口"
+        ],
+        [
+          "确认对话框",
+          "破坏性操作前",
+          "确认/取消",
+          "调用界面"
+        ]
+      ]
+    },
+    {
+      "index": 8,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "using UnityEngine;\n\npublic class PauseController : MonoBehaviour\n{\n    [SerializeField] private GameObject pausePanel;\n    public bool IsPaused { get; private set; }\n\n    public void SetPaused(bool value)\n    {\n        IsPaused = value;\n        pausePanel.SetActive(value);\n        Time.timeScale = value ? 0f : 1f;\n        // 同时切换项目实际使用的输入Action Map或角色输入开关。\n    }\n\n    private void OnDisable()\n    {\n        if (IsPaused) SetPaused(false);\n    }\n}"
+        ]
+      ]
+    },
+    {
+      "index": 9,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n绘制主菜单、关卡、暂停、设置、确认和结算界面的跳转图，标出返回栈、默认焦点和需要确认的破坏性操作。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图9-4　主菜单与系统界面导航流程"
+        ]
+      ]
+    },
+    {
+      "index": 10,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "信息",
+          "持续时间",
+          "位置",
+          "更新来源"
+        ],
+        [
+          "当前投递目标",
+          "持续",
+          "左上",
+          "任务状态事件"
+        ],
+        [
+          "滑翔能量",
+          "持续",
+          "角色视线附近或上方",
+          "GlideEnergy.Changed"
+        ],
+        [
+          "信件完整度",
+          "持续",
+          "与能量分组",
+          "MailState事件"
+        ],
+        [
+          "检查点/收集",
+          "短时",
+          "中上，不遮落点",
+          "交互事件"
+        ],
+        [
+          "失败原因",
+          "短时或失败面板",
+          "中央",
+          "LevelFlow.Fail"
+        ]
+      ]
+    },
+    {
+      "index": 11,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "using UnityEngine;\nusing UnityEngine.UI;\n\npublic class EnergyBarView : MonoBehaviour\n{\n    [SerializeField] private GlideEnergy energy;\n    [SerializeField] private Slider slider;\n\n    private void OnEnable()\n    {\n        energy.Changed += Refresh;\n        Refresh(energy.Current, energy.MaxValue);\n    }\n\n    private void OnDisable() => energy.Changed -= Refresh;\n\n    private void Refresh(float current, float maximum)\n    {\n        slider.SetValueWithoutNotify(maximum <= 0f ? 0f : current / maximum);\n    }\n}"
+        ]
+      ]
+    },
+    {
+      "index": 12,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n绘制《星跃邮差》游戏画面线框，标出任务、能量、信件、方向、短时提示和暂停入口，并注明数据源与显示时机。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图9-5　《星跃邮差》HUD信息布局"
+        ]
+      ]
+    },
+    {
+      "index": 13,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "状态",
+          "视觉",
+          "声音",
+          "交互"
+        ],
+        [
+          "Normal",
+          "默认对比与边框",
+          "无",
+          "可操作"
+        ],
+        [
+          "Selected",
+          "焦点框/形状变化",
+          "轻提示",
+          "回车/确认可触发"
+        ],
+        [
+          "Pressed",
+          "短位移或压缩",
+          "确认音",
+          "只触发一次"
+        ],
+        [
+          "Disabled",
+          "降低对比并附原因",
+          "错误或无",
+          "不可获得无效焦点"
+        ],
+        [
+          "Loading",
+          "进度或等待标识",
+          "必要时无",
+          "防重复提交"
+        ]
+      ]
+    },
+    {
+      "index": 14,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n展示同一按钮的默认、焦点、按下、禁用和加载状态，并标出图形、文字、音效与输入响应。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图9-6　按钮状态与多通道反馈"
+        ]
+      ]
+    },
+    {
+      "index": 15,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "场景",
+          "不清楚表述",
+          "推荐表述",
+          "验证"
+        ],
+        [
+          "能量不足",
+          "无法使用",
+          "滑翔能量不足，收集晶体后再试",
+          "是否知道下一步"
+        ],
+        [
+          "投递失败",
+          "任务失败",
+          "信件完整度为0，已回到检查点",
+          "原因与结果是否明确"
+        ],
+        [
+          "重开关卡",
+          "确认吗",
+          "重新开始将清除本关进度",
+          "后果是否可理解"
+        ],
+        [
+          "设置保存",
+          "成功",
+          "音频设置已保存",
+          "对象是否明确"
+        ]
+      ]
+    },
+    {
+      "index": 16,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "提示词示例：生成低保真HUD布局候选\n请为16:9的《星跃邮差》HUD提出3种低保真布局。必须显示当前投递目标、滑翔能量、信件完整度、方向提示和暂停入口；玩家主要观察角色前方与下一落点；支持键盘和手柄；不能遮挡画面中央下半区域。每种方案说明信息优先级、锚点、极端长文本处理和4:3适配风险，不输出成品美术。"
+        ]
+      ]
+    },
+    {
+      "index": 17,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n展示需求输入、AI线框候选、信息层级审查、低保真Prefab、真实文本填充、适配测试和人工定稿。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图9-7　AI辅助UI布局与文案迭代"
+        ]
+      ]
+    },
+    {
+      "index": 18,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "证据",
+          "问题类型",
+          "优先级",
+          "复测指标"
+        ],
+        [
+          "多人无法找到继续按钮",
+          "主流程阻断",
+          "最高",
+          "完成率与查找时间"
+        ],
+        [
+          "手柄焦点跳到隐藏控件",
+          "输入可达性",
+          "高",
+          "导航序列错误数"
+        ],
+        [
+          "长任务文本遮挡能量条",
+          "布局适配",
+          "高",
+          "多文本样本是否溢出"
+        ],
+        [
+          "玩家偏好另一种颜色",
+          "主观偏好",
+          "低",
+          "与可读性数据共同评估"
+        ]
+      ]
+    },
+    {
+      "index": 19,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "提示词示例：归纳匿名UI测试记录\n请仅依据这些匿名任务测试记录，区分观察事实、玩家原话和研究者推测；按主流程阻断、输入可达性、信息理解、布局适配和偏好分类。每项给出证据、待验证假设、一次只改一个因素的方案与复测指标。不要推断玩家年龄、能力或动机。"
+        ]
+      ]
+    },
+    {
+      "index": 20,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n从测试任务、观察事实、AI聚类、人工优先级、单项修改到相同任务复测绘制闭环。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图9-8　UI可用性测试与改进闭环"
+        ]
+      ]
+    },
+    {
+      "index": 21,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "维度",
+          "测试样本",
+          "检查点",
+          "通过标准"
+        ],
+        [
+          "宽高比",
+          "16:9、16:10、4:3、超宽",
+          "重叠、裁切、空白",
+          "主信息完整且不遮玩法"
+        ],
+        [
+          "分辨率",
+          "窗口小尺寸与目标全屏",
+          "字体、图标、九宫格",
+          "无模糊和不可读"
+        ],
+        [
+          "文本",
+          "短/中/长及数字极值",
+          "换行、截断、布局",
+          "无溢出，含义完整"
+        ],
+        [
+          "输入",
+          "鼠标、键盘、手柄",
+          "焦点、返回、设备提示",
+          "全流程可完成"
+        ],
+        [
+          "可访问性",
+          "灰度、低音量、减少动效",
+          "单一线索依赖",
+          "关键信息有替代"
+        ]
+      ]
+    },
+    {
+      "index": 22,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n并列展示16:9、4:3、超宽和安全区界面，叠加键盘/手柄焦点路径与长文本测试。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图9-9　多宽高比与多输入适配测试"
+        ]
+      ]
+    },
+    {
+      "index": 23,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "任务模块",
+          "主要任务",
+          "必备成果"
+        ],
+        [
+          "信息架构",
+          "整理界面清单、跳转与优先级",
+          "界面流程图"
+        ],
+        [
+          "HUD与菜单",
+          "制作可复用Prefab和布局",
+          "完整UI场景/Prefab"
+        ],
+        [
+          "状态绑定",
+          "用事件更新能量、信件和流程",
+          "绑定脚本与测试"
+        ],
+        [
+          "反馈系统",
+          "完成控件状态、音效和动效",
+          "状态规范"
+        ],
+        [
+          "适配测试",
+          "多尺寸、多文本、多输入验证",
+          "矩阵与问题记录"
+        ]
+      ]
+    },
+    {
+      "index": 24,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n中心为UI Prefab与Canvas，周围连接流程图、状态事件、字体与图标、音频设置、适配截图、输入导航记录、AI建议和版本日志。\n制作建议：成果包结构图；使用统一文件夹名称和箭头表示依赖关系，保留审核与回退节点。"
+        ],
+        [
+          "图9-10　项目实训成果包结构"
+        ]
+      ]
+    },
+    {
+      "index": 25,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "材料",
+          "最低要求",
+          "自检"
+        ],
+        [
+          "界面流程",
+          "主菜单到游戏、暂停、设置、失败和结算完整",
+          "□"
+        ],
+        [
+          "HUD绑定",
+          "状态真实、初始同步正确、无重复订阅",
+          "□"
+        ],
+        [
+          "控件反馈",
+          "焦点、按下、禁用、声音与动效一致",
+          "□"
+        ],
+        [
+          "适配矩阵",
+          "尺寸、文本和输入测试均有证据",
+          "□"
+        ],
+        [
+          "AI协作记录",
+          "候选、问题、人工选择与复测完整",
+          "□"
+        ]
+      ]
+    },
+    {
+      "index": 26,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "评价维度",
+          "权重",
+          "优秀表现"
+        ],
+        [
+          "信息与流程",
+          "25%",
+          "层级清楚，任务和返回路径易理解"
+        ],
+        [
+          "技术实现",
+          "25%",
+          "布局、Prefab、事件绑定和焦点稳定"
+        ],
+        [
+          "交互反馈",
+          "20%",
+          "多通道反馈适度，错误说明具体"
+        ],
+        [
+          "适配与可达性",
+          "20%",
+          "多尺寸、多输入和长文本均可用"
+        ],
+        [
+          "AI与文档",
+          "10%",
+          "建议可追溯，修改有测试支持"
+        ]
+      ]
+    }
+  ]
+}

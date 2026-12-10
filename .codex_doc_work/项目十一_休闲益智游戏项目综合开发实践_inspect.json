@@ -1,0 +1,2471 @@
+{
+  "path": "E:\\写教材\\项目十一_休闲益智游戏项目综合开发实践.docx",
+  "sections": 1,
+  "page": {
+    "width": 21.00086111111111,
+    "height": 29.70036111111111,
+    "top": 2.54,
+    "bottom": 2.54,
+    "left": 2.4341666666666666,
+    "right": 1.8803055555555555
+  },
+  "styles": {
+    "Normal": {
+      "font": "Times New Roman",
+      "size": 10.5,
+      "bold": null
+    },
+    "Heading 1": {
+      "font": null,
+      "size": 22.0,
+      "bold": true
+    },
+    "Heading 2": {
+      "font": "Arial",
+      "size": 16.0,
+      "bold": true
+    },
+    "Heading 3": {
+      "font": "Arial",
+      "size": 14.0,
+      "bold": null
+    },
+    "Title": {
+      "font": "Calibri",
+      "size": 15.0,
+      "bold": true
+    }
+  },
+  "paragraphs": 116,
+  "tables": 25,
+  "images": 0,
+  "items": [
+    {
+      "kind": "p",
+      "i": 0,
+      "style": "项目",
+      "text": "PART03综合实战篇",
+      "align": "None",
+      "runs": [
+        {
+          "text": "PART03综合实战篇",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 1,
+      "style": "项目",
+      "text": "项目十一 休闲益智游戏项目综合开发实践",
+      "align": "None",
+      "runs": [
+        {
+          "text": "项目十一 休闲益智游戏项目综合开发实践",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 2,
+      "style": "Normal",
+      "text": "【项目导读】",
+      "align": "None",
+      "runs": [
+        {
+          "text": "【项目导读】",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 3,
+      "style": "Normal",
+      "text": "前十个项目以《星跃邮差》为主线，依次完成创意策划、美术资源、场景关卡、交互逻辑、角色与NPC、声音、UI、测试和发布。本项目把这些能力整合为一次小组综合开发：在完整样例基础上完成可交付版本，或经教师批准后改编为同等规模的休闲益智游戏。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "前十个项目以《星跃邮差》为主线，依次完成创意策划、美术资源、",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 4,
+      "style": "Normal",
+      "text": "综合项目强调范围控制、模块接口、版本节奏和证据交付。团队需要从项目简报出发，确定目标用户、核心循环、最小可玩版本、任务分工和里程碑；随后完成核心系统、资源整合、测试优化和最终展示。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "综合项目强调范围控制、模块接口、版本节奏和证据交付。团队需要",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 5,
+      "style": "Normal",
+      "text": "AI在综合项目中可辅助需求澄清、任务拆分、代码审查、资源候选、测试用例和文档整理，但每一项输出都必须标记来源、由负责人审核并通过项目证据验证。最终成绩以可运行成果、设计判断、协作过程和交付完整性为主。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "AI在综合项目中可辅助需求澄清、任务拆分、代码审查、资源候选",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 6,
+      "style": "Normal",
+      "text": "【学习目标】",
+      "align": "None",
+      "runs": [
+        {
+          "text": "【学习目标】",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 7,
+      "style": "Normal",
+      "text": "知识目标",
+      "align": "None",
+      "runs": [
+        {
+          "text": "知识目标",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 8,
+      "style": "Normal",
+      "text": "1. 理解小型游戏从需求、原型、制作、测试到交付的完整生命周期。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "1. 理解小型游戏从需求、原型、制作、测试到交付的完整生命周",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 9,
+      "style": "Normal",
+      "text": "2. 理解功能模块、数据接口、资源依赖和里程碑之间的关系。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "2. 理解功能模块、数据接口、资源依赖和里程碑之间的关系。",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 10,
+      "style": "Normal",
+      "text": "3. 理解AI协作记录、资源许可、测试证据和项目文档的交付价值。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "3. 理解AI协作记录、资源许可、测试证据和项目文档的交付价",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 11,
+      "style": "Normal",
+      "text": "技能目标",
+      "align": "None",
+      "runs": [
+        {
+          "text": "技能目标",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 12,
+      "style": "Normal",
+      "text": "1. 能编写项目简报、功能清单、任务分工、风险表和迭代计划。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "1. 能编写项目简报、功能清单、任务分工、风险表和迭代计划。",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 13,
+      "style": "Normal",
+      "text": "2. 能整合玩家、关卡、道具、UI、声音和胜负判定形成完整循环。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "2. 能整合玩家、关卡、道具、UI、声音和胜负判定形成完整循",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 14,
+      "style": "Normal",
+      "text": "3. 能完成候选构建、测试修复、项目文档、展示视频和现场答辩。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "3. 能完成候选构建、测试修复、项目文档、展示视频和现场答辩",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 15,
+      "style": "Normal",
+      "text": "素养目标",
+      "align": "None",
+      "runs": [
+        {
+          "text": "素养目标",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 16,
+      "style": "Normal",
+      "text": "1. 形成以可交付结果和真实证据为基础的项目责任意识。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "1. 形成以可交付结果和真实证据为基础的项目责任意识。",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 17,
+      "style": "Normal",
+      "text": "2. 形成尊重团队贡献、资源权利、玩家隐私和工具边界的职业意识。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "2. 形成尊重团队贡献、资源权利、玩家隐私和工具边界的职业意",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 18,
+      "style": "Normal",
+      "text": "3. 形成主动沟通、及时暴露风险、控制范围和持续复盘的协作意识。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "3. 形成主动沟通、及时暴露风险、控制范围和持续复盘的协作意",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 19,
+      "style": "Normal",
+      "text": "【课时建议】",
+      "align": "None",
+      "runs": [
+        {
+          "text": "【课时建议】",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 20,
+      "style": "Normal",
+      "text": "本项目的教学环节、建议课时和主要内容如表11-1所示。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "本项目的教学环节、建议课时和主要内容如表11-1所示。",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 21,
+      "style": "图样式",
+      "text": "表11-1　课时建议",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表11-1　课时建议",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 22,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "教学环节",
+          "建议课时",
+          "主要内容"
+        ],
+        [
+          "任务一",
+          "6",
+          "项目主题、需求、模块、分工与进度"
+        ],
+        [
+          "任务二",
+          "12",
+          "核心系统开发与美术音效整合"
+        ],
+        [
+          "任务三",
+          "6",
+          "AI辅助优化、文档、候选构建与展示"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 3,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 24,
+      "style": "任务",
+      "text": "任务一 项目规划与需求分析",
+      "align": "None",
+      "runs": [
+        {
+          "text": "任务一 项目规划与需求分析",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 25,
+      "style": "Normal",
+      "text": "综合项目最常见的失败不是技术不会，而是目标过大、接口不清和后期才发现关键依赖。本任务用一页项目简报和可验收清单把范围固定下来。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "综合项目最常见的失败不是技术不会，而是目标过大、接口不清和后",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 26,
+      "style": "三级一、",
+      "text": "一、项目主题与开发目标",
+      "align": "None",
+      "runs": [
+        {
+          "text": "一、项目主题与开发目标",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 27,
+      "style": "Normal",
+      "text": "项目主题必须与核心玩法相互支持。《星跃邮差》的漂浮群岛、风道与投递主题解释了跳跃、滑翔、收集和终点；若团队改编主题，也要保留同等规模的核心循环，而不是只替换美术。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "项目主题必须与核心玩法相互支持。《星跃邮差》的漂浮群岛、风道",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 28,
+      "style": "Normal",
+      "text": "开发目标用玩家可观察结果描述，例如“玩家可在5分钟内完成一关，从主菜单进入、操作角色、获得反馈、失败重生并完成结算”。不要用“完成程序”“做好美术”等岗位活动代替产品目标。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "开发目标用玩家可观察结果描述，例如“玩家可在5分钟内完成一关",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 29,
+      "style": "Normal",
+      "text": "最小可玩版本只保留验证核心体验所需内容。延伸功能进入愿望清单，只有所有必须项通过测试且仍有时间时才进入迭代。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "最小可玩版本只保留验证核心体验所需内容。延伸功能进入愿望清单",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 30,
+      "style": "图样式",
+      "text": "表11-2　综合项目一页简报",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表11-2　综合项目一页简报",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 31,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "字段",
+          "《星跃邮差》示例",
+          "验收方式",
+          "范围边界"
+        ],
+        [
+          "目标用户",
+          "12岁以上休闲玩家",
+          "5名目标近似玩家试玩",
+          "不做竞技排名"
+        ],
+        [
+          "核心循环",
+          "移动—跳跃—滑翔—投递",
+          "连续完成一关",
+          "不增加战斗"
+        ],
+        [
+          "单局时长",
+          "3～5分钟",
+          "首次试玩计时",
+          "不做开放地图"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 33,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 一页展示目标用户、体验关键词、核心循环、单关流程、平台、必须项、禁止项和成功指标。 / 制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图11-1　综合项目一页项目简报"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 35,
+      "style": "三级一、",
+      "text": "二、功能模块划分与任务分工",
+      "align": "None",
+      "runs": [
+        {
+          "text": "二、功能模块划分与任务分工",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 36,
+      "style": "Normal",
+      "text": "模块划分应围绕职责与接口。玩家模块输出位置、动作和状态事件；关卡模块管理目标、检查点和胜负；UI和声音订阅状态；资源模块提供符合规范的Sprite、动画与AudioClip。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "模块划分应围绕职责与接口。玩家模块输出位置、动作和状态事件；",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 37,
+      "style": "Normal",
+      "text": "分工既要明确负责人，也要明确协作者和验收人。负责人对结果负责，协作者提供输入，验收人依据标准检查。关键模块至少有一名成员能够接手，避免单点依赖。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "分工既要明确负责人，也要明确协作者和验收人。负责人对结果负责",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 38,
+      "style": "Normal",
+      "text": "模块接口在开发前先写成简表，包括输入、输出、依赖和错误处理。接口变化要通知相关成员并更新文档，不能只在聊天中临时说明。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "模块接口在开发前先写成简表，包括输入、输出、依赖和错误处理。",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 39,
+      "style": "图样式",
+      "text": "表11-3　模块职责与接口",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表11-3　模块职责与接口",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 40,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "模块",
+          "主要输入",
+          "主要输出",
+          "负责人/验收"
+        ],
+        [
+          "玩家",
+          "输入动作、地面、能量",
+          "位置、动作状态、事件",
+          "程序A/测试"
+        ],
+        [
+          "关卡",
+          "触发器、玩家状态",
+          "任务、检查点、完成/失败",
+          "策划程序B/负责人"
+        ],
+        [
+          "资源表现",
+          "状态与需求卡",
+          "Sprite、动画、特效",
+          "美术/策划"
+        ]
+      ],
+      "row_count": 7,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 42,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 把玩家、关卡、UI、声音、资源和构建测试画成模块图，箭头标出事件与数据接口，并在每个模块写负责人和验收人。 / 制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换"
+        ],
+        [
+          "图11-2　综合项目模块依赖与责任分工"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 44,
+      "style": "三级一、",
+      "text": "三、项目开发流程与进度管理",
+      "align": "None",
+      "runs": [
+        {
+          "text": "三、项目开发流程与进度管理",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 45,
+      "style": "Normal",
+      "text": "综合项目按里程碑推进：需求冻结、灰盒可玩、核心循环完成、内容完成、功能冻结、发布候选和最终交付。每个里程碑都要有可运行成果和退出条件。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "综合项目按里程碑推进：需求冻结、灰盒可玩、核心循环完成、内容",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 46,
+      "style": "Normal",
+      "text": "任务拆到1～2个工作日可验证的粒度，并标记依赖、风险和验收。每日短会只回答已完成、下一步和阻塞；阻塞超过约定时间应立即升级，不隐藏到截止日。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "任务拆到1～2个工作日可验证的粒度，并标记依赖、风险和验收。",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 47,
+      "style": "Normal",
+      "text": "风险表关注高影响且可能发生的问题，例如成员缺席、资源许可不清、核心脚本不稳定、范围持续增加和合并冲突。每项风险提前定义预防、触发条件和应对。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "风险表关注高影响且可能发生的问题，例如成员缺席、资源许可不清",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 48,
+      "style": "图样式",
+      "text": "表11-4　综合项目里程碑",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表11-4　综合项目里程碑",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 49,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "里程碑",
+          "关键成果",
+          "退出条件",
+          "主要风险"
+        ],
+        [
+          "M1需求冻结",
+          "简报、清单、接口、分工",
+          "必须项和禁止项确认",
+          "范围不清"
+        ],
+        [
+          "M2灰盒可玩",
+          "核心循环与一关灰盒",
+          "可从开始到结算",
+          "技术路径失败"
+        ],
+        [
+          "M3内容完成",
+          "资源、声音、UI接入",
+          "缺项清单可控",
+          "整合返工"
+        ]
+      ],
+      "row_count": 7,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 51,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 以四周或教师指定周期绘制里程碑、模块任务、评审、缓冲和交付时间，标出依赖与关键路径。 / 制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图11-3　综合项目进度与关键路径"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 53,
+      "style": "任务",
+      "text": "任务二 核心系统开发与资源整合",
+      "align": "None",
+      "runs": [
+        {
+          "text": "任务二 核心系统开发与资源整合",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 54,
+      "style": "Normal",
+      "text": "核心系统以可玩的垂直切片为中心：先让一小段关卡具备完整输入、状态、反馈和结算，再扩展内容。资源整合遵循接口与规范，不在最后一周集中替换。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "核心系统以可玩的垂直切片为中心：先让一小段关卡具备完整输入、",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 55,
+      "style": "三级一、",
+      "text": "一、玩家与关卡系统实现",
+      "align": "None",
+      "runs": [
+        {
+          "text": "一、玩家与关卡系统实现",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 56,
+      "style": "Normal",
+      "text": "玩家系统复用项目六、七的移动、跳跃、滑翔、能量和动画组件；关卡系统复用项目五的场景模块和项目六的状态机。综合阶段重点是接口稳定与异常恢复，不重复开发已验证功能。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "玩家系统复用项目六、七的移动、跳跃、滑翔、能量和动画组件；关",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 57,
+      "style": "Normal",
+      "text": "首先建立垂直切片：一个开始点、一段教学、一处检查点、一次挑战、一个投递终点和结算。切片通过后再复制模块扩展第二段，避免同时铺满整关后才发现核心规则不成立。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "首先建立垂直切片：一个开始点、一段教学、一处检查点、一次挑战",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 58,
+      "style": "Normal",
+      "text": "场景切换、暂停、重生和完成时要统一输入锁定、时间、音频快照和UI。系统之间通过事件或明确服务协调，避免每个脚本分别修改全局状态。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "场景切换、暂停、重生和完成时要统一输入锁定、时间、音频快照和",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 59,
+      "style": "图样式",
+      "text": "表11-5　垂直切片验收",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表11-5　垂直切片验收",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 60,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "环节",
+          "必须功能",
+          "异常路径",
+          "验收证据"
+        ],
+        [
+          "开始",
+          "菜单进入、状态初始化",
+          "重复进入",
+          "初始状态截图/日志"
+        ],
+        [
+          "操作",
+          "移动、跳跃、滑翔",
+          "能量0、边缘地面",
+          "操作测试"
+        ],
+        [
+          "进度",
+          "晶体、检查点、信件",
+          "重复触发、重生",
+          "状态序列"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 62,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 用一段完整关卡切片表示开始、教学、检查点、挑战、投递和结算，并连接玩家、关卡、UI、声音和存储/设置模块。 / 制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换"
+        ],
+        [
+          "图11-4　综合项目垂直切片结构"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 64,
+      "style": "三级一、",
+      "text": "二、道具与胜负判定系统",
+      "align": "None",
+      "runs": [
+        {
+          "text": "二、道具与胜负判定系统",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 65,
+      "style": "Normal",
+      "text": "道具按功能分类：资源补充、任务目标、环境开关、风险与可选奖励。每类道具有统一接口和状态，Prefab只通过参数表达变体，不复制多份近似脚本。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "道具按功能分类：资源补充、任务目标、环境开关、风险与可选奖励",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 66,
+      "style": "Normal",
+      "text": "胜负判定必须集中。成功条件包括到达投递点、任务有效和必要状态满足；失败条件包括信件完整度为0、越界或超出明确规则。多个条件同帧发生时要定义优先级并防止重复结算。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "胜负判定必须集中。成功条件包括到达投递点、任务有效和必要状态",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 67,
+      "style": "Normal",
+      "text": "结算数据只展示真实记录，例如用时、失败次数、收集数量和信件完整度。评价规则在测试前固定，不能因为结果不好临时改变。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "结算数据只展示真实记录，例如用时、失败次数、收集数量和信件完",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 68,
+      "style": "图样式",
+      "text": "表11-6　道具与判定接口",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表11-6　道具与判定接口",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 69,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "对象",
+          "状态/数据",
+          "事件",
+          "边界测试"
+        ],
+        [
+          "能量晶体",
+          "可用/已收集，补充值",
+          "OnCollected",
+          "重复进入、满能量"
+        ],
+        [
+          "检查点",
+          "未激活/激活，编号",
+          "OnActivated",
+          "乱序、重复触发"
+        ],
+        [
+          "危险区",
+          "激活状态、伤害",
+          "OnDamaged/Fail",
+          "无敌/完成后进入"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 71,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 绘制道具事件进入LevelFlow的判定中心，再输出成功、失败、重生、UI和声音；标出防重复和优先级。 / 制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实"
+        ],
+        [
+          "图11-5　道具事件与胜负判定中心"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 73,
+      "style": "三级一、",
+      "text": "三、美术音效资源整合",
+      "align": "None",
+      "runs": [
+        {
+          "text": "三、美术音效资源整合",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 74,
+      "style": "Normal",
+      "text": "资源整合从清单与占位符开始。每个占位资源有负责人、规格、截止和替换状态；正式资源导入后保持Prefab接口、Pivot、PPU、Animator参数和音频路由不变。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "资源整合从清单与占位符开始。每个占位资源有负责人、规格、截止",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 75,
+      "style": "Normal",
+      "text": "美术替换后重新检查碰撞、可读性、排序、透明边缘和性能；声音替换后检查触发、循环、Mixer分组和响度。资源“看起来/听起来正确”仍需在实际玩法中验证。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "美术替换后重新检查碰撞、可读性、排序、透明边缘和性能；声音替",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 76,
+      "style": "Normal",
+      "text": "第三方与AI生成资源的来源证据随资源一同进入项目。无法确认许可的内容只能存在于非发布占位目录，并在功能冻结前替换或删除。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "第三方与AI生成资源的来源证据随资源一同进入项目。无法确认许",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 77,
+      "style": "图样式",
+      "text": "表11-7　资源整合门槛",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表11-7　资源整合门槛",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 78,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "阶段",
+          "美术检查",
+          "声音检查",
+          "通过条件"
+        ],
+        [
+          "占位",
+          "尺寸、Pivot、状态齐全",
+          "时长与触发可测试",
+          "不阻塞功能"
+        ],
+        [
+          "候选",
+          "风格、结构、许可",
+          "音质、含义、许可",
+          "人工审核"
+        ],
+        [
+          "导入",
+          "参数、切片、Prefab",
+          "格式、路由、循环",
+          "场景内可用"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 80,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 展示占位资源经候选、审核、导入、Prefab/音频路由、场景验证和冻结进入发布分支，不通过则返回修正或替换。 / 制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替"
+        ],
+        [
+          "图11-6　美术音效资源整合流程"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 82,
+      "style": "任务",
+      "text": "任务三 AI辅助迭代与项目交付",
+      "align": "None",
+      "runs": [
+        {
+          "text": "任务三 AI辅助迭代与项目交付",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 83,
+      "style": "Normal",
+      "text": "综合阶段的AI使用以减少遗漏和整理证据为主，不在功能冻结后引入大规模自动重写。任何建议都进入问题单、评审和测试流程。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "综合阶段的AI使用以减少遗漏和整理证据为主，不在功能冻结后引",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 84,
+      "style": "三级一、",
+      "text": "一、AI辅助功能优化与Bug修复",
+      "align": "None",
+      "runs": [
+        {
+          "text": "一、AI辅助功能优化与Bug修复",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 85,
+      "style": "Normal",
+      "text": "AI输入应限定在可分享范围，并包含版本、复现、日志、相关代码或配置和近期变更。要求先解释现有行为、列原因假设和最小排查步骤，不直接接受整套重构。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "AI输入应限定在可分享范围，并包含版本、复现、日志、相关代码",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 86,
+      "style": "Normal",
+      "text": "优化建议按风险分级：参数调整可快速验证，小范围代码修改需回归，模块重构只在阻塞交付且有回退时间时进行。功能冻结后拒绝与交付无关的新功能建议。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "优化建议按风险分级：参数调整可快速验证，小范围代码修改需回归",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 87,
+      "style": "Normal",
+      "text": "AI可根据缺陷库补充受影响用例和回归范围。负责人必须记录采纳、修改或拒绝的原因，确保团队能解释最终实现。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "AI可根据缺陷库补充受影响用例和回归范围。负责人必须记录采纳",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 88,
+      "style": "图样式",
+      "text": "表11-8　综合阶段AI建议分级",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表11-8　综合阶段AI建议分级",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 89,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "建议类型",
+          "处理窗口",
+          "验证",
+          "是否可在冻结后进行"
+        ],
+        [
+          "文案/参数小修",
+          "短周期",
+          "目标用例",
+          "可，需评审"
+        ],
+        [
+          "局部Bug修复",
+          "可回归时",
+          "原用例＋相关回归",
+          "可，若高优先级"
+        ],
+        [
+          "性能调整",
+          "有基线时",
+          "同条件Profiler",
+          "谨慎"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 91,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "提示词示例：为缺陷生成最小排查计划 / 项目已进入功能冻结。以下为构建编号、稳定复现步骤、首个错误、相关脚本和近期变更。请不要新增功能或重构模块；先列3个以内原因假设，再给出按成本排序的最小排查步骤、每步"
+        ]
+      ],
+      "row_count": 1,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F7F7F7"
+          ]
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 93,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / AI建议进入问题单，经风险分级、负责人审查、分支修改、测试、评审和合并；不通过则撤销并记录。 / 制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unit"
+        ],
+        [
+          "图11-7　AI辅助优化的变更控制流程"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 95,
+      "style": "三级一、",
+      "text": "二、AI辅助项目文档整理",
+      "align": "None",
+      "runs": [
+        {
+          "text": "二、AI辅助项目文档整理",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 96,
+      "style": "Normal",
+      "text": "项目文档包括简报、需求清单、接口、资源来源、AI协作、测试、缺陷、构建、变更日志、操作说明和复盘。AI可以把结构化记录整理成草稿，但不能补造缺失事实。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "项目文档包括简报、需求清单、接口、资源来源、AI协作、测试、",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 97,
+      "style": "Normal",
+      "text": "整理时要求建立原始记录到文档表述的对应关系。版本、指标、负责人和完成状态必须从项目事实读取；不确定内容标记待确认，由相关负责人签字。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "整理时要求建立原始记录到文档表述的对应关系。版本、指标、负责",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 98,
+      "style": "Normal",
+      "text": "文档发布前进行一致性检查：名称与术语统一，截图对应最终构建，操作键位与实际一致，许可与署名无遗漏，个人信息和内部路径已清理。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "文档发布前进行一致性检查：名称与术语统一，截图对应最终构建，",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 99,
+      "style": "图样式",
+      "text": "表11-9　项目交付文档",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表11-9　项目交付文档",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 100,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "文档",
+          "事实来源",
+          "审核人",
+          "一致性检查"
+        ],
+        [
+          "操作说明",
+          "最终构建与输入配置",
+          "测试",
+          "按说明可完成主流程"
+        ],
+        [
+          "技术说明",
+          "模块接口与工程结构",
+          "程序",
+          "类名/路径与工程一致"
+        ],
+        [
+          "资源与许可",
+          "来源台账",
+          "美术/负责人",
+          "发布范围与署名完整"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 102,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "提示词示例：按事实清单整理交付说明 / 请仅依据以下项目事实清单整理一页交付说明，结构为：项目概览、运行环境、操作、已完成功能、已知限制、第三方与AI资源说明、测试摘要、文件结构。不得补造版本、性能、功能"
+        ]
+      ],
+      "row_count": 1,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F7F7F7"
+          ]
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 104,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 以最终构建为中心连接操作、技术、资源许可、测试、AI协作、变更日志和复盘，标出事实来源与审核责任。 / 制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际U"
+        ],
+        [
+          "图11-8　综合项目交付文档关系"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 106,
+      "style": "三级一、",
+      "text": "三、完整游戏案例开发与展示",
+      "align": "None",
+      "runs": [
+        {
+          "text": "三、完整游戏案例开发与展示",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 107,
+      "style": "Normal",
+      "text": "最终展示围绕玩家体验与开发证据展开。先用60～90秒演示核心循环，再说明一个关键设计问题、一个技术问题、一次AI协作和一次测试优化，最后展示构建与成果包。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "最终展示围绕玩家体验与开发证据展开。先用60～90秒演示核心",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 108,
+      "style": "Normal",
+      "text": "现场演示准备稳定路径、备用录屏和离线构建。不要依赖临时网络服务；若演示失败，能够根据日志或备用材料继续说明。每位成员说明本人职责和与其他模块的接口。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "现场演示准备稳定路径、备用录屏和离线构建。不要依赖临时网络服",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 109,
+      "style": "Normal",
+      "text": "答辩重点是选择依据与证据：为什么控制范围、为什么使用该状态机、如何确认优化有效、AI建议如何被审查。承认已知限制比虚构完成度更专业。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "答辩重点是选择依据与证据：为什么控制范围、为什么使用该状态机",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 110,
+      "style": "图样式",
+      "text": "表11-10　最终展示结构",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表11-10　最终展示结构",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 111,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "时间段",
+          "内容",
+          "证据",
+          "负责人"
+        ],
+        [
+          "0～2分钟",
+          "项目目标与核心循环演示",
+          "最终构建",
+          "主讲/操作"
+        ],
+        [
+          "2～5分钟",
+          "设计与系统结构",
+          "流程图、状态图",
+          "策划/程序"
+        ],
+        [
+          "5～7分钟",
+          "资源、声音、UI与整合",
+          "前后对照",
+          "美术/声音/UI"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 113,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 绘制最终展示台本：现场构建、备用录屏、关键图表、成果包、成员职责和问答证据之间的关系。 / 制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图"
+        ],
+        [
+          "图11-9　综合项目最终展示与答辩结构"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 115,
+      "style": "任务",
+      "text": "【项目实训】",
+      "align": "None",
+      "runs": [
+        {
+          "text": "【项目实训】",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 116,
+      "style": "任务",
+      "text": "小组综合休闲益智游戏开发",
+      "align": "None",
+      "runs": [
+        {
+          "text": "小组综合休闲益智游戏开发",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 117,
+      "style": "Normal",
+      "text": "以4～6人为一组，优先完成《星跃邮差》完整交付版；也可在教师批准后开发同等规模的休闲益智项目。必须包含明确核心循环、至少一个完整关卡、菜单与HUD、声音反馈、胜负判定、测试优化和PC候选构建。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "以4～6人为一组，优先完成《星跃邮差》完整交付版；也可在教师",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 118,
+      "style": "图样式",
+      "text": "表11-11　项目实训任务书",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表11-11　项目实训任务书",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 119,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "任务模块",
+          "主要任务",
+          "必备成果"
+        ],
+        [
+          "规划",
+          "完成简报、范围、模块、分工、里程碑和风险",
+          "M1评审包"
+        ],
+        [
+          "垂直切片",
+          "从开始到结算形成完整闭环",
+          "M2可玩构建"
+        ],
+        [
+          "内容整合",
+          "接入美术、动画、声音和UI",
+          "M3内容版本"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 3,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 121,
+      "style": "Normal",
+      "text": "步骤1. 召开启动会，确定主题、目标、必须项、禁止项、分工、里程碑和风险。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤1. 召开启动会，确定主题、目标、必须项、禁止项、分工、",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 122,
+      "style": "Normal",
+      "text": "步骤2. 制作垂直切片，先验证核心循环、状态、失败恢复和结算。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤2. 制作垂直切片，先验证核心循环、状态、失败恢复和结算",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 123,
+      "style": "Normal",
+      "text": "步骤3. 按接口并行制作关卡、资源、声音和UI，每次整合后运行冒烟测试。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤3. 按接口并行制作关卡、资源、声音和UI，每次整合后运",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 124,
+      "style": "Normal",
+      "text": "步骤4. 到达内容完成后停止扩张，清理缺项并进入功能冻结。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤4. 到达内容完成后停止扩张，清理缺项并进入功能冻结。",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 125,
+      "style": "Normal",
+      "text": "步骤5. 执行全流程、边界、性能、兼容和许可检查，形成发布候选。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤5. 执行全流程、边界、性能、兼容和许可检查，形成发布候",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 126,
+      "style": "Normal",
+      "text": "步骤6. 整理交付文档、AI协作记录、展示视频和个人贡献说明，完成答辩与复盘。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤6. 整理交付文档、AI协作记录、展示视频和个人贡献说明",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 127,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 中心为最终PC候选，周围连接工程、源资源、许可、测试、Profiler、AI协作、操作说明、展示视频、答辩和个人贡献。 / 制作建议：成果包结构图；使用统一文件夹名称和箭头表示依赖关系，保留"
+        ],
+        [
+          "图11-10　项目实训成果包结构"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 129,
+      "style": "图样式",
+      "text": "表11-12　项目实训提交材料清单",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表11-12　项目实训提交材料清单",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 130,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "材料",
+          "最低要求",
+          "自检"
+        ],
+        [
+          "最终构建",
+          "独立环境可运行，核心循环、胜负、设置和退出完整",
+          "□"
+        ],
+        [
+          "Unity工程",
+          "结构清楚、无未解释错误、版本与包记录完整",
+          "□"
+        ],
+        [
+          "资源与许可",
+          "源文件、导出、来源、署名和审核齐全",
+          "□"
+        ]
+      ],
+      "row_count": 8,
+      "col_count": 3,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 132,
+      "style": "图样式",
+      "text": "表11-13　项目实训评价建议",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表11-13　项目实训评价建议",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 133,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "评价维度",
+          "权重",
+          "优秀表现"
+        ],
+        [
+          "游戏完成度",
+          "25%",
+          "核心循环完整、运行稳定、目标与反馈清楚"
+        ],
+        [
+          "设计与体验",
+          "20%",
+          "关卡节奏、角色手感、声音和UI共同支持目标体验"
+        ],
+        [
+          "技术与整合",
+          "20%",
+          "模块接口清楚、资源整合稳定、异常可恢复"
+        ]
+      ],
+      "row_count": 7,
+      "col_count": 3,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 135,
+      "style": "Normal",
+      "text": "【课后思考】",
+      "align": "None",
+      "runs": [
+        {
+          "text": "【课后思考】",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 136,
+      "style": "Normal",
+      "text": "1. 为什么综合项目应先完成垂直切片，而不是先把所有关卡和资源铺开？",
+      "align": "None",
+      "runs": [
+        {
+          "text": "1. 为什么综合项目应先完成垂直切片，而不是先把所有关卡和资",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 137,
+      "style": "Normal",
+      "text": "2. 功能冻结后哪些修改仍可接受？如何评估风险？",
+      "align": "None",
+      "runs": [
+        {
+          "text": "2. 功能冻结后哪些修改仍可接受？如何评估风险？",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 138,
+      "style": "Normal",
+      "text": "3. 怎样避免模块负责人各自保存一份状态导致系统不一致？",
+      "align": "None",
+      "runs": [
+        {
+          "text": "3. 怎样避免模块负责人各自保存一份状态导致系统不一致？",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 139,
+      "style": "Normal",
+      "text": "4. AI整理项目文档时，怎样防止它补造未完成的功能和数据？",
+      "align": "None",
+      "runs": [
+        {
+          "text": "4. AI整理项目文档时，怎样防止它补造未完成的功能和数据？",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 140,
+      "style": "Normal",
+      "text": "5. 团队成果在个人作品集中应怎样准确标注贡献与授权？",
+      "align": "None",
+      "runs": [
+        {
+          "text": "5. 团队成果在个人作品集中应怎样准确标注贡献与授权？",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    }
+  ]
+}

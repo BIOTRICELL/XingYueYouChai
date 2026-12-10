@@ -1,0 +1,642 @@
+fileFormatVersion: 2
+guid: 2c1999801fe0ac84283d9b497592b28f
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PRP_UpdraftFan_Fresh_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 988
+        width: 219
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7444e573336ccd14d9fae7012f18ca0f
+      internalID: -774929949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRP_UpdraftFan_Fresh_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 988
+        width: 204
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79a8277d1b4e39c4084fe88f4a3d853a
+      internalID: -1597674866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRP_UpdraftFan_Fresh_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 988
+        width: 204
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 559cdea8378440f4f86ac52b976a0ca0
+      internalID: 1571612616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRP_UpdraftFan_Fresh_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 988
+        width: 204
+        height: 266
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 673c69a16191fa044a6a51de0212d535
+      internalID: -1036099236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRP_UpdraftFan_Fresh_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 987
+        width: 201
+        height: 267
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c326e2827c99e664fa4a6b7b055b18c3
+      internalID: -90427984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRP_UpdraftFan_Fresh_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 987
+        width: 206
+        height: 267
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78518a23dc4d5064c8f4ab7917508f79
+      internalID: 1783887259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRP_UpdraftFan_Fresh_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 728
+        width: 219
+        height: 213
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3ca4fb47ee337b4d9133be656261df0
+      internalID: -2008139985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRP_UpdraftFan_Fresh_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 728
+        width: 205
+        height: 213
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deab10aac00c17f4c9a1c364910346d7
+      internalID: 1664381856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRP_UpdraftFan_Fresh_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 728
+        width: 203
+        height: 213
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bacf05b149882c0409e5b08d79ab99b5
+      internalID: -247309644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRP_UpdraftFan_Fresh_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 728
+        width: 204
+        height: 213
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04dca03ee86a3694caefc8cbca58abcb
+      internalID: -46882626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRP_UpdraftFan_Fresh_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 728
+        width: 202
+        height: 213
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e4d462c11167c943ba92860bc0f7e98
+      internalID: 1519022077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PRP_UpdraftFan_Fresh_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 728
+        width: 207
+        height: 213
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f2a6842ba194e346906c289f7261c2b
+      internalID: -656888718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weak1
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 478
+        width: 172
+        height: 225
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27dba720c73cb4c4087e5fa465c947a9
+      internalID: 1816164848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weak2
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 478
+        width: 194
+        height: 226
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bc300dbbcea2474b94f733a655c11d1
+      internalID: -1321259990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weak3
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 479
+        width: 210
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a553c21983025a34b90953322458cdc9
+      internalID: -255763929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weak4
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 479
+        width: 207
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63e79499fbc4dcb4daa15b4cd74d263c
+      internalID: -1286722083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weak5
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 479
+        width: 186
+        height: 223
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70ae421c9b279864f9a87b09359313fc
+      internalID: 1537113842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: weak6
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 478
+        width: 171
+        height: 225
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a01ccf3624d2414a9f40e290afa7388
+      internalID: 2066114313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy1
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 59
+        width: 199
+        height: 398
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7fd882cab9557d439e8fb79a79ebf1f
+      internalID: 1680560766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy2
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 58
+        width: 200
+        height: 397
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbef3f870bc3da246b03a2a6352c3a37
+      internalID: -1229388767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy3
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 59
+        width: 173
+        height: 395
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1a5e4317144fb0418486320a736f5cc
+      internalID: -1748681258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy4
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 59
+        width: 196
+        height: 393
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d5dc19ea336bd8409584a623fffa940
+      internalID: -787306444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy5
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 59
+        width: 216
+        height: 397
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19c9a9d8f9658f04cb27c3f022613114
+      internalID: -2044972916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: heavy6
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 59
+        width: 194
+        height: 397
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa4aeb554aa544f47b82deb75c7f839a
+      internalID: 1752774393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      PRP_UpdraftFan_Fresh_SpriteSheet_0: -774929949
+      PRP_UpdraftFan_Fresh_SpriteSheet_1: -1597674866
+      PRP_UpdraftFan_Fresh_SpriteSheet_10: 1519022077
+      PRP_UpdraftFan_Fresh_SpriteSheet_11: -656888718
+      PRP_UpdraftFan_Fresh_SpriteSheet_2: 1571612616
+      PRP_UpdraftFan_Fresh_SpriteSheet_3: -1036099236
+      PRP_UpdraftFan_Fresh_SpriteSheet_4: -90427984
+      PRP_UpdraftFan_Fresh_SpriteSheet_5: 1783887259
+      PRP_UpdraftFan_Fresh_SpriteSheet_6: -2008139985
+      PRP_UpdraftFan_Fresh_SpriteSheet_7: 1664381856
+      PRP_UpdraftFan_Fresh_SpriteSheet_8: -247309644
+      PRP_UpdraftFan_Fresh_SpriteSheet_9: -46882626
+      heavy1: 1680560766
+      heavy2: -1229388767
+      heavy3: -1748681258
+      heavy4: -787306444
+      heavy5: -2044972916
+      heavy6: 1752774393
+      weak1: 1816164848
+      weak2: -1321259990
+      weak3: -255763929
+      weak4: -1286722083
+      weak5: 1537113842
+      weak6: 2066114313
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

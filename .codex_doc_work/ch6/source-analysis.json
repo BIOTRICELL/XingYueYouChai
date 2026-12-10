@@ -1,0 +1,3395 @@
+{
+  "source": "E:\\写教材\\样章06_AI辅助游戏交互逻辑开发.docx",
+  "paragraph_count": 122,
+  "table_count": 28,
+  "inline_shape_count": 0,
+  "sections": [
+    {
+      "width_in": 8.268055555555556,
+      "height_in": 11.693055555555556,
+      "top_margin_in": 1.0,
+      "bottom_margin_in": 1.0,
+      "left_margin_in": 0.9583333333333334,
+      "right_margin_in": 0.7402777777777778,
+      "header_distance_in": 0.5909722222222222,
+      "footer_distance_in": 0.6888888888888889
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "index": 0,
+      "style": "项目",
+      "text": "PART02核心技能篇",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "PART02核心技能篇",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 1,
+      "style": "项目",
+      "text": "项目六 AI辅助游戏交互逻辑开发",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "项目六 AI辅助游戏交互逻辑开发",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 2,
+      "style": "Normal",
+      "text": "【项目导读】",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "【项目导读】",
+          "bold": true,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 3,
+      "style": "Normal",
+      "text": "项目五已经搭建了《星跃邮差》的场景与关卡流程。本项目把角色输入、碰撞触发、能量收集、信件状态和投递判定连接起来，使静态关卡成为可以操作、可以反馈、可以完成和可以失败的游戏系统。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "项目五已经搭建了《星跃邮差》的场景与关卡流程。本项目把角色输入、碰撞触发、能量收集、信件状态和投递判定连接起来，使静态关卡成为可以操作、可以反馈、可以完成和可以失败的游戏系统。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 4,
+      "style": "Normal",
+      "text": "学习者将使用C#脚本和MonoBehaviour生命周期组织核心逻辑，建立职责清楚的组件，并通过Inspector公开参数完成调试。示例以课程统一的Unity 2022.3 LTS工程为基础；若项目改用其他版本或输入方案，应依据实际包版本核对API和配置。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "学习者将使用C#脚本和MonoBehaviour生命周期组织核心逻辑，建立职责清楚的组件，并通过Inspector公开参数完成调试。示例以课程统一的Unity 2022.3 LTS工程为基础；若项目改用其他版本或输入方案，应依据实际包版本核对API和配置。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 5,
+      "style": "Normal",
+      "text": "AI可用于解释报错、生成小规模代码草案、补充边界测试和检查命名，但生成代码必须经过逐行理解、编译、运行和场景验证。未经验证的代码不能直接替换工程中的稳定模块。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "AI可用于解释报错、生成小规模代码草案、补充边界测试和检查命名，但生成代码必须经过逐行理解、编译、运行和场景验证。未经验证的代码不能直接替换工程中的稳定模块。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 6,
+      "style": "Normal",
+      "text": "【学习目标】",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "【学习目标】",
+          "bold": true,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 7,
+      "style": "Normal",
+      "text": "知识目标",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "知识目标",
+          "bold": true,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 8,
+      "style": "Normal",
+      "text": "1. 理解C#变量、条件、方法、类与组件职责在Unity交互中的作用。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "1. 理解C#变量、条件、方法、类与组件职责在Unity交互中的作用。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 9,
+      "style": "Normal",
+      "text": "2. 理解MonoBehaviour生命周期、组件引用、碰撞与触发事件的基本机制。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "2. 理解MonoBehaviour生命周期、组件引用、碰撞与触发事件的基本机制。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 10,
+      "style": "Normal",
+      "text": "3. 理解AI辅助编程中上下文、约束、验证与隐私保护要求。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "3. 理解AI辅助编程中上下文、约束、验证与隐私保护要求。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 11,
+      "style": "Normal",
+      "text": "技能目标",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "技能目标",
+          "bold": true,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 12,
+      "style": "Normal",
+      "text": "1. 能编写并绑定基础角色输入、收集、投递和状态管理脚本。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "1. 能编写并绑定基础角色输入、收集、投递和状态管理脚本。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 13,
+      "style": "Normal",
+      "text": "2. 能使用Collider2D、Rigidbody2D、Tag或Layer完成可靠的交互判断。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "2. 能使用Collider2D、Rigidbody2D、Tag或Layer完成可靠的交互判断。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 14,
+      "style": "Normal",
+      "text": "3. 能根据Console信息和最小复现场景定位常见空引用、逻辑和配置问题。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "3. 能根据Console信息和最小复现场景定位常见空引用、逻辑和配置问题。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 15,
+      "style": "Normal",
+      "text": "素养目标",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "素养目标",
+          "bold": true,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 16,
+      "style": "Normal",
+      "text": "1. 形成先拆分职责、再编写代码的工程意识。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "1. 形成先拆分职责、再编写代码的工程意识。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 17,
+      "style": "Normal",
+      "text": "2. 形成不盲目复制AI代码、对运行结果负责的审慎意识。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "2. 形成不盲目复制AI代码、对运行结果负责的审慎意识。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 18,
+      "style": "Normal",
+      "text": "3. 形成注释清楚、命名统一、版本可回退和问题可复现的协作习惯。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "3. 形成注释清楚、命名统一、版本可回退和问题可复现的协作习惯。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 19,
+      "style": "Normal",
+      "text": "【课时建议】",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "【课时建议】",
+          "bold": true,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 20,
+      "style": "Normal",
+      "text": "本项目的教学环节、建议课时和主要内容如表6-1所示。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "本项目的教学环节、建议课时和主要内容如表6-1所示。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 21,
+      "style": "图样式",
+      "text": "表6-1　课时建议",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "表6-1　课时建议",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "index": 0,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "教学环节",
+          "建议课时",
+          "主要内容"
+        ],
+        [
+          "任务一",
+          "4",
+          "C#基础、MonoBehaviour与脚本绑定"
+        ],
+        [
+          "任务二",
+          "6",
+          "输入、碰撞、触发、物体交互与状态"
+        ],
+        [
+          "任务三",
+          "4",
+          "AI辅助代码生成、调试和规范"
+        ],
+        [
+          "项目实训",
+          "4",
+          "完成核心交互闭环并提交测试证据"
+        ],
+        [
+          "合计",
+          "18",
+          "讲解、编码、调试、测试与汇报"
+        ]
+      ],
+      "row_count": 6,
+      "column_count": 3
+    },
+    {
+      "type": "paragraph",
+      "index": 22,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "paragraph",
+      "index": 23,
+      "style": "任务",
+      "text": "任务一 C#与Unity脚本基础",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "任务一 C#与Unity脚本基础",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 24,
+      "style": "Normal",
+      "text": "交互逻辑的核心不是代码量，而是把规则转换为明确状态和可验证行为。本任务从最小脚本开始，认识数据、方法、生命周期和组件引用。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "交互逻辑的核心不是代码量，而是把规则转换为明确状态和可验证行为。本任务从最小脚本开始，认识数据、方法、生命周期和组件引用。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 25,
+      "style": "三级一、",
+      "text": "一、C#核心语法基础",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "一、C#核心语法基础",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 26,
+      "style": "Normal",
+      "text": "变量用于保存游戏状态，例如移动速度、滑翔能量和信件完整度；条件语句根据状态选择行为；方法把一段职责明确的操作封装起来；类则描述一个组件拥有的数据与能力。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "变量用于保存游戏状态，例如移动速度、滑翔能量和信件完整度；条件语句根据状态选择行为；方法把一段职责明确的操作封装起来；类则描述一个组件拥有的数据与能力。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 27,
+      "style": "Normal",
+      "text": "字段是否公开要基于用途决定。需要在Inspector中配置但不应被其他脚本随意修改的字段，可使用[SerializeField]保留封装；运行状态通常通过只读属性或方法暴露。常量和配置值尽量整齐统一声明，不要散落在多个脚本中。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "字段是否公开要基于用途决定。需要在Inspector中配置但不应被其他脚本随意修改的字段，可使用[SerializeField]保留封装；运行状态通常通过只读属性或方法暴露。常量和配置值",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        },
+        {
+          "text": "尽量整齐统一声明，",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        },
+        {
+          "text": "不要散落在多个脚本中。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 28,
+      "style": "Normal",
+      "text": "数值设计要明确单位与范围。移动速度表示每秒位移还是施加力，能量是0～1还是0～100，计时使用缩放时间还是不受暂停影响的时间，都应在命名、注释或配置说明中写清楚。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "数值设计要明确单位与范围。移动速度表示每秒位移还是施加力，能量是0～1还是0～100，计时使用缩放时间还是不受暂停影响的时间，都应在命名、注释或配置说明中写清楚。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 29,
+      "style": "图样式",
+      "text": "表6-2　交互逻辑中的C#语法映射",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "表6-2　交互逻辑中的C#语法映射",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "index": 1,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "语法元素",
+          "《星跃邮差》示例",
+          "常见问题",
+          "检查方式"
+        ],
+        [
+          "变量",
+          "moveSpeed、glideEnergy",
+          "单位不明、范围失控",
+          "Inspector边界值测试"
+        ],
+        [
+          "条件",
+          "能量大于0才能滑翔",
+          "遗漏等于或空状态",
+          "0、1、最大值测试"
+        ],
+        [
+          "方法",
+          "CollectEnergy、DeliverMail",
+          "方法承担过多职责",
+          "一次调用只产生预期变化"
+        ],
+        [
+          "类/组件",
+          "PlayerMotor、MailState",
+          "输入、UI、音效混在一起",
+          "检查单一职责"
+        ]
+      ],
+      "row_count": 5,
+      "column_count": 4
+    },
+    {
+      "type": "paragraph",
+      "index": 30,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "table",
+      "index": 2,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n将输入、移动、碰撞、任务状态、UI和音效画成独立组件，用箭头标出数据与事件的流向，避免所有逻辑集中在Player脚本。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图6-1　交互脚本的职责划分"
+        ]
+      ],
+      "row_count": 2,
+      "column_count": 1
+    },
+    {
+      "type": "paragraph",
+      "index": 31,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "paragraph",
+      "index": 32,
+      "style": "三级一、",
+      "text": "二、MonoBehaviour脚本结构",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "二、MonoBehaviour脚本结构",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 33,
+      "style": "Normal",
+      "text": "MonoBehaviour让脚本能够作为组件附加到GameObject，并使用Awake、Start、Update、FixedUpdate和碰撞回调等生命周期方法。Awake适合建立本组件引用，Start适合依赖其他对象已初始化后的设置，Update处理逐帧输入和非物理计时，FixedUpdate用于按物理步更新刚体。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "MonoBehaviour让脚本能够作为组件附加到GameObject，并使用Awake、Start、Update、FixedUpdate和碰撞回调等生命周期方法。Awake适合建立本组件引用，Start适合依赖其他对象已初始化后的设置，Update处理逐帧输入和非物理计时，FixedUpdate用于按物理步更新刚体。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 34,
+      "style": "Normal",
+      "text": "生命周期不是越多越好。每个回调只处理与其节奏相符的工作，避免在Update中反复查找对象、加载资源或创建大量临时对象。订阅事件时要在适当时机取消订阅，防止对象失效后仍被调用。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "生命周期不是越多越好。每个回调只处理与其节奏相符的工作，避免在Update中反复查找对象、加载资源或创建大量临时对象。订阅事件时要在适当时机取消订阅，防止对象失效后仍被调用。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 35,
+      "style": "Normal",
+      "text": "脚本必须对缺失引用给出清楚反馈。可在Awake或OnValidate中检查必要组件，并通过RequireComponent约束必须存在的组件；同时仍要在场景中验证禁用、销毁和切换关卡等边界情况。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "脚本必须对缺失引用给出清楚反馈。可在Awake或OnValidate中检查必要组件，并通过RequireComponent约束必须存在的组件；同时仍要在场景中验证禁用、销毁和切换关卡等边界情况。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 36,
+      "style": "图样式",
+      "text": "表6-3　Unity生命周期与用途",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "表6-3　Unity生命周期与用途",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "index": 3,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "回调",
+          "主要用途",
+          "不宜承担",
+          "验证问题"
+        ],
+        [
+          "Awake",
+          "本地引用、初始字段",
+          "依赖其他对象Start完成",
+          "禁用后重新启用是否正确"
+        ],
+        [
+          "Start",
+          "跨对象初始同步",
+          "每帧逻辑",
+          "场景加载顺序是否影响结果"
+        ],
+        [
+          "Update",
+          "读取输入、非物理状态",
+          "直接堆叠物理力",
+          "帧率变化时是否稳定"
+        ],
+        [
+          "FixedUpdate",
+          "Rigidbody2D运动",
+          "UI与一次性输入",
+          "固定步变化时是否稳定"
+        ],
+        [
+          "OnTriggerEnter2D",
+          "进入触发区的一次事件",
+          "持续占用效果",
+          "重复进入是否重复结算"
+        ]
+      ],
+      "row_count": 6,
+      "column_count": 4
+    },
+    {
+      "type": "paragraph",
+      "index": 37,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "table",
+      "index": 4,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n以时间轴表示Awake、OnEnable、Start、Update/FixedUpdate、碰撞回调、OnDisable和OnDestroy，并标出输入读取与物理写入的分工。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图6-2　MonoBehaviour生命周期与交互节奏"
+        ]
+      ],
+      "row_count": 2,
+      "column_count": 1
+    },
+    {
+      "type": "paragraph",
+      "index": 38,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "paragraph",
+      "index": 39,
+      "style": "三级一、",
+      "text": "三、脚本与游戏对象绑定",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "三、脚本与游戏对象绑定",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 40,
+      "style": "Normal",
+      "text": "脚本文件名、类名和组件职责应一致。将PlayerMotor绑定到玩家对象后，通过Inspector连接Rigidbody2D、地面检测点和配置字段；运行前检查引用是否为空、LayerMask是否正确以及Prefab实例是否继承了预期值。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "脚本文件名、类名和组件职责应一致。将PlayerMotor绑定到玩家对象后，通过Inspector连接Rigidbody2D、地面检测点和配置字段；运行前检查引用是否为空、LayerMask是否正确以及Prefab实例是否继承了预期值。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 41,
+      "style": "Normal",
+      "text": "引用可以通过Inspector、GetComponent或集中配置获得。Inspector直观但可能漏绑；GetComponent适合同一对象上的必需组件；场景管理器引用则应避免依赖不稳定的名称查找。选择方式后要建立统一规则。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "引用可以通过Inspector、GetComponent或集中配置获得。Inspector直观但可能漏绑；GetComponent适合同一对象上的必需组件；场景管理器引用则应避免依赖不稳定的名称查找。选择方式后要建立统一规则。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 42,
+      "style": "Normal",
+      "text": "Prefab修改必须区分源资源和实例覆盖。调试中若只修改场景实例，重新放置Prefab可能丢失参数；若直接应用全部覆盖，又可能把关卡特有位置写回资源。提交前应检查Overrides。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "Prefab修改必须区分源资源和实例覆盖。调试中若只修改场景实例，重新放置Prefab可能丢失参数；若直接应用全部覆盖，又可能把关卡特有位置写回资源。提交前应检查Overrides。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 43,
+      "style": "图样式",
+      "text": "表6-4　脚本绑定检查清单",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "表6-4　脚本绑定检查清单",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "index": 5,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "检查项",
+          "正确状态",
+          "常见故障",
+          "处理"
+        ],
+        [
+          "文件与类名",
+          "完全一致",
+          "脚本无法加载",
+          "统一重命名并等待重新编译"
+        ],
+        [
+          "组件引用",
+          "必要字段均已连接",
+          "NullReferenceException",
+          "定位空字段并补绑"
+        ],
+        [
+          "Tag/Layer",
+          "与项目术语表一致",
+          "触发器不响应",
+          "核对对象与Layer矩阵"
+        ],
+        [
+          "Prefab覆盖",
+          "仅保留合理差异",
+          "实例参数漂移",
+          "审查Overrides并逐项应用"
+        ]
+      ],
+      "row_count": 5,
+      "column_count": 4
+    },
+    {
+      "type": "paragraph",
+      "index": 44,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "table",
+      "index": 6,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n展示Player对象的Inspector：Transform、Rigidbody2D、Collider2D、PlayerMotor和引用字段，并在旁边标注每个字段对应的场景对象。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图6-3　脚本组件绑定与Inspector配置"
+        ]
+      ],
+      "row_count": 2,
+      "column_count": 1
+    },
+    {
+      "type": "paragraph",
+      "index": 45,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "paragraph",
+      "index": 46,
+      "style": "任务",
+      "text": "任务二 核心交互逻辑实现",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "任务二 核心交互逻辑实现",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 47,
+      "style": "Normal",
+      "text": "本任务按照输入—移动—碰撞—状态—反馈的顺序实现核心闭环。每完成一个组件都在最小场景中测试，再进入完整关卡，避免多个故障叠加。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "本任务按照输入—移动—碰撞—状态—反馈的顺序实现核心闭环。每完成一个组件都在最小场景中测试，再进入完整关卡，避免多个故障叠加。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 48,
+      "style": "三级一、",
+      "text": "一、输入系统与角色控制",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "一、输入系统与角色控制",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 49,
+      "style": "Normal",
+      "text": "输入层应把键盘、手柄或其他设备的具体按键转换为“移动、跳跃、滑翔、交互”等游戏动作。角色运动组件只读取动作值，不应直接依赖界面按钮或具体设备名称，这样更便于更换输入方案。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "输入层应把键盘、手柄或其他设备的具体按键转换为“移动、跳跃、滑翔、交互”等游戏动作。角色运动组件只读取动作值，不应直接依赖界面按钮或具体设备名称，这样更便于更换输入方案。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 50,
+      "style": "Normal",
+      "text": "课程最小示例可使用项目已启用的输入方案完成水平移动。若使用旧Input Manager，需要确认Active Input Handling设置；若使用Input System包，则应建立Action Map并通过回调或轮询读取动作。两种方案不要在同一示例中无计划混用。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "课程最小示例可使用项目已启用的输入方案完成水平移动。若使用旧Input Manager，需要确认Active Input Handling设置；若使用Input System包，则应建立Action Map并通过回调或轮询读取动作。两种方案不要在同一示例中无计划混用。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 51,
+      "style": "Normal",
+      "text": "移动代码要处理输入读取和物理写入的节奏差异。示例在Update读取轴值，在FixedUpdate写入Rigidbody2D速度，并保留垂直速度。后续动画、镜头和音效通过公开状态或事件订阅，不直接复制输入逻辑。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "移动代码要处理输入读取和物理写入的节奏差异。示例在Update读取轴值，在FixedUpdate写入Rigidbody2D速度，并保留垂直速度。后续动画、镜头和音效通过公开状态或事件订阅，不直接复制输入逻辑。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 52,
+      "style": "图样式",
+      "text": "表6-5　玩家动作输入表",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "表6-5　玩家动作输入表",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "index": 7,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "动作",
+          "输入值",
+          "触发方式",
+          "系统响应"
+        ],
+        [
+          "Move移动",
+          "-1～1",
+          "持续",
+          "水平速度与朝向"
+        ],
+        [
+          "Jump跳跃",
+          "按下",
+          "边沿触发",
+          "地面状态允许时起跳"
+        ],
+        [
+          "Glide滑翔",
+          "按住",
+          "持续",
+          "消耗能量并限制下降速度"
+        ],
+        [
+          "Interact互动",
+          "按下",
+          "边沿触发",
+          "在可交互范围内投递"
+        ]
+      ],
+      "row_count": 5,
+      "column_count": 4
+    },
+    {
+      "type": "paragraph",
+      "index": 53,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "paragraph",
+      "index": 54,
+      "style": "图样式",
+      "text": "代码6-1　基础水平移动组件",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "代码6-1　基础水平移动组件",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "index": 8,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "using UnityEngine;\n\n[RequireComponent(typeof(Rigidbody2D))]\npublic class PlayerMotor : MonoBehaviour\n{\n    [SerializeField, Min(0f)] private float moveSpeed = 6f;\n    private Rigidbody2D body;\n    private float moveInput;\n\n    private void Awake() => body = GetComponent<Rigidbody2D>();\n\n    private void Update()\n    {\n        moveInput = Input.GetAxisRaw(\"Horizontal\");\n    }\n\n    private void FixedUpdate()\n    {\n        body.velocity = new Vector2(moveInput * moveSpeed, body.velocity.y);\n    }\n}"
+        ]
+      ],
+      "row_count": 1,
+      "column_count": 1
+    },
+    {
+      "type": "paragraph",
+      "index": 55,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "table",
+      "index": 9,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n从键盘/手柄进入动作映射，再连接PlayerInput、PlayerMotor、Animator和状态反馈；标出设备层与玩法层的隔离。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图6-4　输入动作到角色响应的数据流"
+        ]
+      ],
+      "row_count": 2,
+      "column_count": 1
+    },
+    {
+      "type": "paragraph",
+      "index": 56,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "paragraph",
+      "index": 57,
+      "style": "三级一、",
+      "text": "二、碰撞检测与触发事件",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "二、碰撞检测与触发事件",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 58,
+      "style": "Normal",
+      "text": "碰撞用于实体阻挡和物理接触，触发器用于检测进入、停留和离开而不产生阻挡。平台使用实体Collider2D，晶体、检查点和邮箱通常使用Is Trigger；对象双方至少需要满足Unity 2D物理回调所需的Rigidbody2D与Collider2D配置。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "碰撞用于实体阻挡和物理接触，触发器用于检测进入、停留和离开而不产生阻挡。平台使用实体Collider2D，晶体、检查点和邮箱通常使用Is Trigger；对象双方至少需要满足Unity 2D物理回调所需的Rigidbody2D与Collider2D配置。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 59,
+      "style": "Normal",
+      "text": "判断对象身份时优先使用明确的组件、Layer或Tag，并在项目中统一。字符串Tag简单但容易因配置遗漏失效；GetComponent能够同时确认对象具有所需行为。无论采用哪种方式，都要测试禁用、重复进入和多个碰撞体。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "判断对象身份时优先使用明确的组件、Layer或Tag，并在项目中统一。字符串Tag简单但容易因配置遗漏失效；GetComponent能够同时确认对象具有所需行为。无论采用哪种方式，都要测试禁用、重复进入和多个碰撞体。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 60,
+      "style": "Normal",
+      "text": "触发事件要防止重复执行。晶体被收集后应立即进入已收集状态或禁用碰撞；投递成功后应锁定结算状态；检查点只在新检查点编号数字变化时更新。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "触发事件要防止重复执行。晶体被收集后应立即进入已收集状态或禁用碰撞；投递成功后应锁定结算状态；检查点只在新检查点编号",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        },
+        {
+          "text": "数字变化",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        },
+        {
+          "text": "时更新。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 61,
+      "style": "图样式",
+      "text": "表6-6　2D交互对象配置",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "表6-6　2D交互对象配置",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "index": 10,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "对象",
+          "Collider2D",
+          "Rigidbody2D",
+          "回调与防重复"
+        ],
+        [
+          "地形",
+          "实体",
+          "通常由静态地形承担",
+          "碰撞，不触发状态"
+        ],
+        [
+          "能量晶体",
+          "Trigger",
+          "按场景结构配置",
+          "OnTriggerEnter2D；收集后禁用"
+        ],
+        [
+          "检查点",
+          "Trigger",
+          "按场景结构配置",
+          "仅更新更靠后的节点"
+        ],
+        [
+          "邮箱",
+          "Trigger",
+          "按场景结构配置",
+          "进入范围允许交互；成功后锁定"
+        ],
+        [
+          "危险区",
+          "Trigger或实体",
+          "按物理需求配置",
+          "设置失败原因并请求重生"
+        ]
+      ],
+      "row_count": 6,
+      "column_count": 4
+    },
+    {
+      "type": "paragraph",
+      "index": 62,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "paragraph",
+      "index": 63,
+      "style": "图样式",
+      "text": "代码6-2　可收集能量晶体",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "代码6-2　可收集能量晶体",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "index": 11,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "using UnityEngine;\n\npublic class EnergyPickup : MonoBehaviour\n{\n    [SerializeField, Min(0f)] private float amount = 25f;\n    private bool collected;\n\n    private void OnTriggerEnter2D(Collider2D other)\n    {\n        if (collected || !other.TryGetComponent(out GlideEnergy energy)) return;\n        collected = true;\n        energy.Add(amount);\n        gameObject.SetActive(false);\n    }\n}"
+        ]
+      ],
+      "row_count": 1,
+      "column_count": 1
+    },
+    {
+      "type": "paragraph",
+      "index": 64,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "table",
+      "index": 12,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n对比实体碰撞和触发区域：画出玩家、平台、晶体、邮箱与危险区的Collider边界，并标出Enter、Stay、Exit事件。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图6-5　碰撞与触发事件的使用场景"
+        ]
+      ],
+      "row_count": 2,
+      "column_count": 1
+    },
+    {
+      "type": "paragraph",
+      "index": 65,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "paragraph",
+      "index": 66,
+      "style": "三级一、",
+      "text": "三、物体交互与状态管理",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "三、物体交互与状态管理",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 67,
+      "style": "Normal",
+      "text": "状态管理要有单一事实来源。滑翔能量由GlideEnergy组件维护，信件完整度由MailState维护，关卡是否完成由LevelFlow维护。UI只显示这些状态，不应另存一份可独立变化的数值。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "状态管理要有单一事实来源。滑翔能量由GlideEnergy组件维护，信件完整度由MailState维护，关卡是否完成由LevelFlow维护。UI只显示这些状态，不应另存一份可独立变化的数值。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 68,
+      "style": "Normal",
+      "text": "状态变化通过方法或事件发生，例如AddEnergy、DamageMail和CompleteDelivery。方法负责检查范围与合法性，事件负责通知UI、音效和动画。这样可以避免多个脚本直接修改字段导致状态不一致。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "状态变化通过方法或事件发生，例如AddEnergy、DamageMail和CompleteDelivery。方法负责检查范围与合法性，事件负责通知UI、音效和动画。这样可以避免多个脚本直接修改字段导致状态不一致。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 69,
+      "style": "Normal",
+      "text": "状态机应明确允许的转换。关卡可从Ready进入Playing，再进入Completed或Failed；Completed后不再接受伤害与重复投递；Failed可以进入Respawning后回到Playing。每个转换都要说明进入条件、退出动作和反馈。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "状态机应明确允许的转换。关卡可从Ready进入Playing，再进入Completed或Failed；Completed后不再接受伤害与重复投递；Failed可以进入Respawning后回到Playing。每个转换都要说明进入条件、退出动作和反馈。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 70,
+      "style": "图样式",
+      "text": "表6-7　核心状态与责任组件",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "表6-7　核心状态与责任组件",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "index": 13,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "状态",
+          "负责组件",
+          "允许修改方式",
+          "订阅者"
+        ],
+        [
+          "滑翔能量",
+          "GlideEnergy",
+          "Consume、Add、Reset",
+          "UI、滑翔控制、音效"
+        ],
+        [
+          "信件完整度",
+          "MailState",
+          "Damage、Restore",
+          "UI、失败判定、结算"
+        ],
+        [
+          "检查点",
+          "CheckpointState",
+          "Activate",
+          "重生系统、保存提示"
+        ],
+        [
+          "关卡流程",
+          "LevelFlow",
+          "Start、Complete、Fail",
+          "UI、输入锁定、音频"
+        ]
+      ],
+      "row_count": 5,
+      "column_count": 4
+    },
+    {
+      "type": "paragraph",
+      "index": 71,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "paragraph",
+      "index": 72,
+      "style": "图样式",
+      "text": "代码6-3　范围受控的滑翔能量",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "代码6-3　范围受控的滑翔能量",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "index": 14,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "using System;\nusing UnityEngine;\n\npublic class GlideEnergy : MonoBehaviour\n{\n    [SerializeField, Min(1f)] private float maxValue = 100f;\n    public float Current { get; private set; }\n    public float MaxValue => maxValue;\n    public event Action<float, float> Changed;\n\n    private void Awake() => SetValue(maxValue);\n\n    public bool Consume(float amount)\n    {\n        if (amount <= 0f || Current < amount) return false;\n        SetValue(Current - amount);\n        return true;\n    }\n\n    public void Add(float amount) => SetValue(Current + Mathf.Max(0f, amount));\n\n    private void SetValue(float value)\n    {\n        Current = Mathf.Clamp(value, 0f, maxValue);\n        Changed?.Invoke(Current, maxValue);\n    }\n}"
+        ]
+      ],
+      "row_count": 1,
+      "column_count": 1
+    },
+    {
+      "type": "paragraph",
+      "index": 73,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "table",
+      "index": 15,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n绘制Ready、Playing、Completed、Failed和Respawning状态及其转换条件，标出哪些输入和碰撞在各状态下有效。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图6-6　关卡状态机与交互边界"
+        ]
+      ],
+      "row_count": 2,
+      "column_count": 1
+    },
+    {
+      "type": "paragraph",
+      "index": 74,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "paragraph",
+      "index": 75,
+      "style": "任务",
+      "text": "任务三 AI辅助编程与代码规范",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "任务三 AI辅助编程与代码规范",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 76,
+      "style": "Normal",
+      "text": "AI编程协作的价值在于减少重复劳动和扩大检查视角，前提是提供足够上下文并建立验证门槛。本任务把需求描述、代码审查、错误定位和规范整理形成可追溯流程。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "AI编程协作的价值在于减少重复劳动和扩大检查视角，前提是提供足够上下文并建立验证门槛。本任务把需求描述、代码审查、错误定位和规范整理形成可追溯流程。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 77,
+      "style": "三级一、",
+      "text": "一、AI辅助代码生成方法",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "一、AI辅助代码生成方法",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 78,
+      "style": "Normal",
+      "text": "请求AI生成代码前，应提供Unity版本、输入方案、已有组件、字段含义、允许修改的文件、禁止新增的依赖和验收场景。把完整工程或含密钥、账号、未授权资源的内容上传到外部服务会带来隐私与版权风险。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "请求AI生成代码前，应提供Unity版本、输入方案、已有组件、字段含义、允许修改的文件、禁止新增的依赖和验收场景。把完整工程或含密钥、账号、未授权资源的内容上传到外部服务会带来隐私与版权风险。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 79,
+      "style": "Normal",
+      "text": "一次只请求一个小职责，例如“为现有GlideEnergy补充范围检查和Changed事件”，不要要求一次生成完整玩家系统。输出后先检查API是否适用于项目版本、类名与文件名是否一致、引用是否存在，再在独立分支或副本中编译。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "一次只请求一个小职责，例如“为现有GlideEnergy补充范围检查和Changed事件”，不要要求一次生成完整玩家系统。输出后先检查API是否适用于项目版本、类名与文件名是否一致、引用是否存在，再在独立分支或副本中编译。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 80,
+      "style": "Normal",
+      "text": "使用AI代码时要保留人工修改说明。若团队成员无法解释关键分支、事件订阅和异常处理，这段代码就不具备可维护性。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "使用AI代码时要保留人工修改说明。若团队成员无法解释关键分支、事件订阅和异常处理，这段代码就不具备可维护性。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 81,
+      "style": "图样式",
+      "text": "表6-8　AI代码请求的最小上下文",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "表6-8　AI代码请求的最小上下文",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "index": 16,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "信息",
+          "示例",
+          "缺失风险",
+          "人工验证"
+        ],
+        [
+          "环境",
+          "Unity 2022.3 LTS、2D、C#",
+          "API或包不兼容",
+          "编译与官方文档核对"
+        ],
+        [
+          "现有接口",
+          "GlideEnergy.Consume(float)",
+          "重复创建状态",
+          "类关系检查"
+        ],
+        [
+          "职责边界",
+          "只修改能量组件",
+          "跨文件大改",
+          "差异审查"
+        ],
+        [
+          "验收条件",
+          "0与最大值不越界，事件只触发一次",
+          "代码能编译但规则错误",
+          "边界测试"
+        ]
+      ],
+      "row_count": 5,
+      "column_count": 4
+    },
+    {
+      "type": "paragraph",
+      "index": 82,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "table",
+      "index": 17,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "提示词示例：为现有组件补充边界控制\n环境：Unity 2022.3 LTS、2D项目。请只修改我提供的GlideEnergy类，不新增第三方包，不改公开类名。要求：能量范围0～maxValue；负数Add不生效；Consume在能量不足时返回false且不改变状态；状态改变时触发一次事件。先列出假设，再给出最小修改版代码和5个边界测试。无法确认的API标记为待核对。"
+        ]
+      ],
+      "row_count": 1,
+      "column_count": 1
+    },
+    {
+      "type": "paragraph",
+      "index": 83,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "table",
+      "index": 18,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n展示需求卡、最小上下文、AI草案、逐行审查、编译、最小场景测试、完整关卡测试和提交记录，未通过时返回需求卡或代码修正。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图6-7　AI辅助代码生成与验证流程"
+        ]
+      ],
+      "row_count": 2,
+      "column_count": 1
+    },
+    {
+      "type": "paragraph",
+      "index": 84,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "paragraph",
+      "index": 85,
+      "style": "三级一、",
+      "text": "二、提示词设计与代码优化",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "二、提示词设计与代码优化",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 86,
+      "style": "Normal",
+      "text": "代码优化提示词应以可测量问题为起点，例如重复GetComponent、每帧分配、重复事件订阅或方法职责过大。只要求“优化代码”容易得到大范围重写，增加回归风险。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "代码优化提示词应以可测量问题为起点，例如重复GetComponent、每帧分配、重复事件订阅或方法职责过大。只要求“优化代码”容易得到大范围重写，增加回归风险。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 87,
+      "style": "Normal",
+      "text": "要求AI先解释现有行为和风险，再提出最小差异修改；对于性能问题，应说明如何在Profiler或日志中验证，而不是仅凭常识判断。可读性优化也要保持公开接口和序列化字段兼容，防止场景引用丢失。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "要求AI先解释现有行为和风险，再提出最小差异修改；对于性能问题，应说明如何在Profiler或日志中验证，而不是仅凭常识判断。可读性优化也要保持公开接口和序列化字段兼容，防止场景引用丢失。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 88,
+      "style": "Normal",
+      "text": "审查输出时关注行为是否变化、空值与禁用状态、事件是否重复、时间与物理API是否混用、以及是否引入没有说明的新依赖。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "审查输出时关注行为是否变化、空值与禁用状态、事件是否重复、时间与物理API是否混用、以及是否引入没有说明的新依赖。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 89,
+      "style": "图样式",
+      "text": "表6-9　代码审查问题表",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "表6-9　代码审查问题表",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "index": 19,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "维度",
+          "审查问题",
+          "常见AI输出风险",
+          "验证"
+        ],
+        [
+          "正确性",
+          "边界和状态转换是否完整",
+          "只覆盖正常路径",
+          "边界用例"
+        ],
+        [
+          "兼容性",
+          "API与包版本是否匹配",
+          "使用新版本属性",
+          "项目编译"
+        ],
+        [
+          "可读性",
+          "职责和命名是否清楚",
+          "过度抽象",
+          "同伴解释"
+        ],
+        [
+          "性能",
+          "是否存在可复现开销",
+          "无数据提前优化",
+          "Profiler对比"
+        ],
+        [
+          "引用安全",
+          "序列化字段是否改名",
+          "Prefab引用丢失",
+          "场景与Prefab检查"
+        ]
+      ],
+      "row_count": 6,
+      "column_count": 4
+    },
+    {
+      "type": "paragraph",
+      "index": 90,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "table",
+      "index": 20,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n用差异审查图展示原代码、AI建议、人工采纳部分、拒绝部分和测试结果，强调只合并通过验证的最小修改。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图6-8　AI代码建议的差异审查"
+        ]
+      ],
+      "row_count": 2,
+      "column_count": 1
+    },
+    {
+      "type": "paragraph",
+      "index": 91,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "paragraph",
+      "index": 92,
+      "style": "三级一、",
+      "text": "三、程序调试与代码规范",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "三、程序调试与代码规范",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 93,
+      "style": "Normal",
+      "text": "调试从稳定复现开始。记录场景、对象、操作步骤、预期结果、实际结果和Console首个错误。后续错误可能由第一个异常连锁产生，应先解决最早出现且能稳定复现的问题。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "调试从稳定复现开始。记录场景、对象、操作步骤、预期结果、实际结果和Console首个错误。后续错误可能由第一个异常连锁产生，应先解决最早出现且能稳定复现的问题。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 94,
+      "style": "Normal",
+      "text": "空引用问题先定位对象和字段，再检查脚本是否附加、Inspector是否绑定、对象是否在运行中被销毁或禁用。逻辑问题可通过断点、临时日志和状态可视化缩小范围，修复后删除噪声日志。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "空引用问题先定位对象和字段，再检查脚本是否附加、Inspector是否绑定、对象是否在运行中被销毁或禁用。逻辑问题可通过断点、临时日志和状态可视化缩小范围，修复后删除噪声日志。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 95,
+      "style": "Normal",
+      "text": "代码规范服务于协作。统一类、方法、字段和常量命名；公开接口写清输入、输出和副作用；一个脚本只承担清楚职责；提交前确保Console无未解释错误和警告。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "代码规范服务于协作。统一类、方法、字段和常量命名；公开接口写清输入、输出和副作用；一个脚本只承担清楚职责；提交前确保Console无未解释错误和警告。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 96,
+      "style": "图样式",
+      "text": "表6-10　调试记录模板",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "表6-10　调试记录模板",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "index": 21,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "字段",
+          "记录示例",
+          "目的",
+          "完成标准"
+        ],
+        [
+          "复现步骤",
+          "进入Level05→拾取晶体→重生",
+          "让问题可重复",
+          "其他成员可复现"
+        ],
+        [
+          "预期/实际",
+          "能量恢复/保持旧值",
+          "明确偏差",
+          "状态可观察"
+        ],
+        [
+          "首个错误",
+          "NullReference及脚本行号",
+          "定位连锁起点",
+          "完整堆栈已保存"
+        ],
+        [
+          "修复与回归",
+          "补绑引用并测试5种路径",
+          "防止副作用",
+          "原问题和相关流程均通过"
+        ]
+      ],
+      "row_count": 5,
+      "column_count": 4
+    },
+    {
+      "type": "paragraph",
+      "index": 97,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "table",
+      "index": 22,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "提示词示例：解释Console错误并给出排查顺序\n请根据我提供的完整Console首个错误、脚本行号、Hierarchy和Inspector字段，先解释错误发生的直接条件，再列出按成本排序的排查步骤。不要假设未提供的对象存在，不要重写整个系统。每一步说明预期观察结果；最后列出修复后必须回归的交互路径。"
+        ]
+      ],
+      "row_count": 1,
+      "column_count": 1
+    },
+    {
+      "type": "paragraph",
+      "index": 98,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "table",
+      "index": 23,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n从复现、收集首个错误、最小化场景、提出假设、修改、回归测试到提交记录绘制调试闭环。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图6-9　Unity交互逻辑调试闭环"
+        ]
+      ],
+      "row_count": 2,
+      "column_count": 1
+    },
+    {
+      "type": "paragraph",
+      "index": 99,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "paragraph",
+      "index": 100,
+      "style": "任务",
+      "text": "【项目实训】",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "【项目实训】",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 101,
+      "style": "任务",
+      "text": "AI辅助玩家核心交互逻辑开发",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "AI辅助玩家核心交互逻辑开发",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 102,
+      "style": "Normal",
+      "text": "以《星跃邮差》Level05场景为基础，实现移动、跳跃或滑翔输入、能量收集、信件状态、检查点、危险重生和投递结算。所有脚本都要通过最小场景和完整关卡测试，并保留AI建议与人工决定。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "以《星跃邮差》Level05场景为基础，实现移动、跳跃或滑翔输入、能量收集、信件状态、检查点、危险重生和投递结算。所有脚本都要通过最小场景和完整关卡测试，并保留AI建议与人工决定。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 103,
+      "style": "图样式",
+      "text": "表6-11　项目实训任务书",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "表6-11　项目实训任务书",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "index": 24,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "任务模块",
+          "主要任务",
+          "必备成果"
+        ],
+        [
+          "输入与移动",
+          "完成动作输入和基础运动接口",
+          "PlayerMotor及配置记录"
+        ],
+        [
+          "碰撞交互",
+          "完成晶体、检查点、危险和邮箱触发",
+          "Prefab与交互测试"
+        ],
+        [
+          "状态系统",
+          "统一管理能量、信件和关卡状态",
+          "状态机图与脚本"
+        ],
+        [
+          "调试测试",
+          "完成边界、重复触发与重生测试",
+          "测试记录和问题单"
+        ],
+        [
+          "AI协作",
+          "保留小范围生成、审查与验证记录",
+          "提示词、差异和结论"
+        ]
+      ],
+      "row_count": 6,
+      "column_count": 3
+    },
+    {
+      "type": "paragraph",
+      "index": 104,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "paragraph",
+      "index": 105,
+      "style": "Normal",
+      "text": "步骤1. 绘制组件职责图和关卡状态机，确定公开接口与事件。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "步骤1. 绘制组件职责图和关卡状态机，确定公开接口与事件。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 106,
+      "style": "Normal",
+      "text": "步骤2. 在最小场景实现输入和移动，验证不同帧率及边界值。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "步骤2. 在最小场景实现输入和移动，验证不同帧率及边界值。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 107,
+      "style": "Normal",
+      "text": "步骤3. 逐个实现晶体、检查点、危险和邮箱触发器，每完成一个即测试重复进入。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "步骤3. 逐个实现晶体、检查点、危险和邮箱触发器，每完成一个即测试重复进入。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 108,
+      "style": "Normal",
+      "text": "步骤4. 连接能量、信件、UI和关卡流程，确保状态只有一个事实来源。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "步骤4. 连接能量、信件、UI和关卡流程，确保状态只有一个事实来源。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 109,
+      "style": "Normal",
+      "text": "步骤5. 使用至少一轮AI辅助完成小范围审查或测试补充，逐行确认并记录决定。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "步骤5. 使用至少一轮AI辅助完成小范围审查或测试补充，逐行确认并记录决定。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 110,
+      "style": "Normal",
+      "text": "步骤6. 完成完整流程、失败重生和重复游玩回归测试，提交无未解释错误的版本。",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "步骤6. 完成完整流程、失败重生和重复游玩回归测试，提交无未解释错误的版本。",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "index": 25,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n中心为可运行关卡，周围连接组件职责图、脚本目录、Prefab、状态机、测试用例、Console记录、AI差异审查和版本日志。\n制作建议：成果包结构图；使用统一文件夹名称和箭头表示依赖关系，保留审核与回退节点。"
+        ],
+        [
+          "图6-10　项目实训成果包结构"
+        ]
+      ],
+      "row_count": 2,
+      "column_count": 1
+    },
+    {
+      "type": "paragraph",
+      "index": 111,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "paragraph",
+      "index": 112,
+      "style": "图样式",
+      "text": "表6-12　项目实训提交材料清单",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "表6-12　项目实训提交材料清单",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "index": 26,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "材料",
+          "最低要求",
+          "自检"
+        ],
+        [
+          "Unity工程",
+          "从开始到投递/失败的交互闭环可运行",
+          "□"
+        ],
+        [
+          "脚本与配置",
+          "职责清楚、引用完整、参数有范围",
+          "□"
+        ],
+        [
+          "测试记录",
+          "正常、边界、重复触发和重生路径均有结果",
+          "□"
+        ],
+        [
+          "调试证据",
+          "至少1个问题含复现、首错、修复和回归",
+          "□"
+        ],
+        [
+          "AI协作记录",
+          "说明输入、输出、人工修改和验证",
+          "□"
+        ]
+      ],
+      "row_count": 6,
+      "column_count": 3
+    },
+    {
+      "type": "paragraph",
+      "index": 113,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "paragraph",
+      "index": 114,
+      "style": "图样式",
+      "text": "表6-13　项目实训评价建议",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "表6-13　项目实训评价建议",
+          "bold": null,
+          "italic": null,
+          "size_pt": null,
+          "font": null,
+          "east_asia_font": null,
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "index": 27,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "评价维度",
+          "权重",
+          "优秀表现"
+        ],
+        [
+          "功能正确性",
+          "30%",
+          "核心交互稳定，状态转换和防重复完整"
+        ],
+        [
+          "代码结构",
+          "20%",
+          "职责清楚，接口与命名统一，引用安全"
+        ],
+        [
+          "调试与测试",
+          "25%",
+          "问题可复现，边界和回归证据充分"
+        ],
+        [
+          "AI协作质量",
+          "15%",
+          "请求范围合理，能够解释和审查输出"
+        ],
+        [
+          "项目规范",
+          "10%",
+          "目录、Prefab、版本和文档一致"
+        ]
+      ],
+      "row_count": 6,
+      "column_count": 3
+    },
+    {
+      "type": "paragraph",
+      "index": 115,
+      "style": "Normal",
+      "text": "",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": []
+    },
+    {
+      "type": "paragraph",
+      "index": 116,
+      "style": "Normal",
+      "text": "【课后思考】",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "【课后思考】",
+          "bold": true,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 117,
+      "style": "Normal",
+      "text": "1. 为什么UI不应保存一份可以独立修改的滑翔能量？",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "1. 为什么UI不应保存一份可以独立修改的滑翔能量？",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 118,
+      "style": "Normal",
+      "text": "2. Update与FixedUpdate各适合处理什么？混用会带来哪些现象？",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "2. Update与FixedUpdate各适合处理什么？混用会带来哪些现象？",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 119,
+      "style": "Normal",
+      "text": "3. 触发器重复执行的常见原因有哪些？怎样在逻辑和配置两层防止？",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "3. 触发器重复执行的常见原因有哪些？怎样在逻辑和配置两层防止？",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 120,
+      "style": "Normal",
+      "text": "4. AI生成代码能够编译，为什么仍不能证明它满足游戏规则？",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "4. AI生成代码能够编译，为什么仍不能证明它满足游戏规则？",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "index": 121,
+      "style": "Normal",
+      "text": "5. 出现多个Console错误时，为什么应优先处理最早且稳定复现的错误？",
+      "alignment": "None",
+      "left_indent_pt": null,
+      "first_line_indent_pt": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "runs": [
+        {
+          "text": "5. 出现多个Console错误时，为什么应优先处理最早且稳定复现的错误？",
+          "bold": null,
+          "italic": null,
+          "size_pt": 10.5,
+          "font": "Times New Roman",
+          "east_asia_font": "Songti SC",
+          "has_drawing": false
+        }
+      ]
+    }
+  ],
+  "package_parts": [
+    {
+      "path": "[Content_Types].xml",
+      "size": 1689
+    },
+    {
+      "path": "_rels/",
+      "size": 0
+    },
+    {
+      "path": "_rels/.rels",
+      "size": 737
+    },
+    {
+      "path": "docProps/",
+      "size": 0
+    },
+    {
+      "path": "docProps/app.xml",
+      "size": 566
+    },
+    {
+      "path": "docProps/core.xml",
+      "size": 844
+    },
+    {
+      "path": "docProps/custom.xml",
+      "size": 750
+    },
+    {
+      "path": "word/",
+      "size": 0
+    },
+    {
+      "path": "word/_rels/",
+      "size": 0
+    },
+    {
+      "path": "word/_rels/document.xml.rels",
+      "size": 1069
+    },
+    {
+      "path": "word/document.xml",
+      "size": 294547
+    },
+    {
+      "path": "word/fontTable.xml",
+      "size": 9965
+    },
+    {
+      "path": "word/footer1.xml",
+      "size": 1300
+    },
+    {
+      "path": "word/header1.xml",
+      "size": 1300
+    },
+    {
+      "path": "word/numbering.xml",
+      "size": 8605
+    },
+    {
+      "path": "word/settings.xml",
+      "size": 3107
+    },
+    {
+      "path": "word/styles.xml",
+      "size": 57269
+    },
+    {
+      "path": "word/theme/",
+      "size": 0
+    },
+    {
+      "path": "word/theme/theme1.xml",
+      "size": 1961
+    }
+  ]
+}

@@ -1,0 +1,4174 @@
+[
+  {
+    "chapter": 1,
+    "doc": "E:\\写教材\\1013样章\\样章01.docx",
+    "doc_sha256": "3ebfcd79d79bd8d587d424b66729905d75adffc095fc308c7518d754d6a75d73",
+    "files": [
+      {
+        "name": "图1-1 传统游戏AI与生成式AI作用关系示意.png",
+        "path": "E:\\写教材\\1013样章\\样章01-图\\图1-1 传统游戏AI与生成式AI作用关系示意.png",
+        "sha256": "3c42138c488303c97b0370fec478cbe961f1453d38421b1d53ed5342a51b9cbc",
+        "size": [
+          1265,
+          479
+        ],
+        "pixels": "ce58723b59dd794533810f50f8c66c660ff435e0ccfb8cac02aaacec571938b5"
+      },
+      {
+        "name": "图1-2 （1）.jpg",
+        "path": "E:\\写教材\\1013样章\\样章01-图\\图1-2 （1）.jpg",
+        "sha256": "254a00196f9a7b8b51990cf4ccdaf24c651858b613c9f45e1174a5680f09b7d8",
+        "size": [
+          391,
+          587
+        ],
+        "pixels": "c34450bfb9b5f480eaad5dbba967cf643e96a9e4f9a795383116b3daa063d9e0"
+      },
+      {
+        "name": "图1-2 （2）.jpg",
+        "path": "E:\\写教材\\1013样章\\样章01-图\\图1-2 （2）.jpg",
+        "sha256": "4d4cddffb4ff072f524e142598f5c5147caccc50db40bf0a76e4f18b69261f81",
+        "size": [
+          391,
+          586
+        ],
+        "pixels": "aad4bcf38d9e37990b3b6de028322a5ebac175ac19889ee2254213f1c3e3c3ac"
+      },
+      {
+        "name": "图1-2 （3）.jpg",
+        "path": "E:\\写教材\\1013样章\\样章01-图\\图1-2 （3）.jpg",
+        "sha256": "29a5128ca42343f0b81cf86c63f8a663a60f49ca286333025ee35cd309084f57",
+        "size": [
+          354,
+          586
+        ],
+        "pixels": "003d25184e5ad0e593aebaed9e13368a3e894944e3130088fcd355b8fe0cce98"
+      },
+      {
+        "name": "图1-3 Unity编辑器核心区域示意.png",
+        "path": "E:\\写教材\\1013样章\\样章01-图\\图1-3 Unity编辑器核心区域示意.png",
+        "sha256": "1a1cd03c9235f6a486647a9a46f5dc22c787f6eaf634ea37b0fcf696976676cd",
+        "size": [
+          1198,
+          675
+        ],
+        "pixels": "61ec257e0465f419215bf9ab150378cf8bd561fbe19db2389b5a753e364d44d0"
+      },
+      {
+        "name": "图1-4 Unity游戏项目开发流程.png",
+        "path": "E:\\写教材\\1013样章\\样章01-图\\图1-4 Unity游戏项目开发流程.png",
+        "sha256": "cd02cb1b3aa300a5bd7b1524065e294e6aa6d4e3731a6820024c427d2cae9eb6",
+        "size": [
+          671,
+          931
+        ],
+        "pixels": "2d141d23fb704084cbba3773321aaf5261d759849ccedb4c27832e7e9d4a965b"
+      },
+      {
+        "name": "图1-5 Unity与AI协同开发闭环.png",
+        "path": "E:\\写教材\\1013样章\\样章01-图\\图1-5 Unity与AI协同开发闭环.png",
+        "sha256": "87fd20de323e5d463e0736a316b728e7ef7c2d3fc39a4a3591afca971fe7ff59",
+        "size": [
+          1262,
+          364
+        ],
+        "pixels": "e1fc487df049bfbbf24c907a9fd0db33b4cebc150922eb5bdc9b4ac7d2695b94"
+      }
+    ],
+    "media": [
+      {
+        "part": "word/media/image1.png",
+        "rid": "rId8",
+        "size": [
+          2640,
+          994
+        ],
+        "sha256": "79f4b48ab9dc6359c207d525c97848de75f1c5e8d1879fd8ec0a1a361a536967",
+        "pixels": "66a2266db49699f835cba63b316e29c2d814dea910f8bc5223a98a9f382db68e",
+        "matches": [],
+        "caption": "图1-1 传统游戏AI与生成式AI作用关系示意",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch01-001.png",
+        "nearby": [
+          "人工智能与游戏的关系并不是近几年才出现。早期游戏中的敌人巡逻、路径搜索、状态切换、难度调节等内容，已经体现出传统游戏AI思想。传统游戏AI主要服务于游戏运行过程，让非玩家角色、关卡系统或对战系统表现出一定的智能行为；生成式AI则更多参与游戏生产过程，帮助开发者生成文本、图像、音频、代码、测试用例和分析报告。两类AI并不互相替代，而是在游戏开发的不同阶段承担不同任务（见图1-1）。",
+          "",
+          "图1-1 传统游戏AI与生成式AI作用关系示意",
+          "一、人工智能技术发展与游戏产业变革",
+          "从产业角度看，AI正在改变游戏项目前期探索和中期制作的工作方式。过去，一个角色设定或关卡方案往往需要策划、美术和程序人员多轮沟通后才能形成初稿；现在，学习者可以先使用大语言模型生成主题方向、角色能力和关卡目标，再利用图像生成工具探索美术风格（见图1-2），用代码助手理解Unity API或定位错误信息。这种方式能够降低创意试错成本，使小团队更快进入原型阶段。"
+        ]
+      },
+      {
+        "part": "word/media/image2.png",
+        "rid": "rId9",
+        "size": [
+          1664,
+          2496
+        ],
+        "sha256": "53623da7eb91897dbf5d41cfd15ad3f39f78171e78aca356f94da4027e0a28aa",
+        "pixels": "1d5f949e43433b0d474e6e3e76974bb2ee5d72ec05c3fc6d97fbdaecb15042bf",
+        "matches": [],
+        "caption": "图1-2 人物美术风格探索案例",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch01-002.png",
+        "nearby": [
+          "从产业角度看，AI正在改变游戏项目前期探索和中期制作的工作方式。过去，一个角色设定或关卡方案往往需要策划、美术和程序人员多轮沟通后才能形成初稿；现在，学习者可以先使用大语言模型生成主题方向、角色能力和关卡目标，再利用图像生成工具探索美术风格（见图1-2），用代码助手理解Unity API或定位错误信息。这种方式能够降低创意试错成本，使小团队更快进入原型阶段。",
+          "",
+          "图1-2 人物美术风格探索案例",
+          "",
+          "AI带来的效率提升并不意味着开发门槛消失。AI生成的内容常常存在三个问题：其一，表达看似完整，但缺少真实工程约束；其二，代码可能与Unity版本、包管理方式或项目结构不匹配；其三，图像、音乐和文本可能涉及版权归属、训练数据来源和平台规范等问题。因此，AI时代的学习重点是让AI帮助设计者更快形成可评估的初稿，再由设计者完成判断、修改和验证。"
+        ]
+      },
+      {
+        "part": "word/media/image3.png",
+        "rid": "rId10",
+        "size": [
+          1664,
+          2496
+        ],
+        "sha256": "d1d3f56da04dd723e4625be0e049f32f207bffe7fc0cd42030163271307850a9",
+        "pixels": "71665360f7e997900628f6396a442c930c3689143a4772f1ceadc029caf7817e",
+        "matches": [],
+        "caption": "图1-2 人物美术风格探索案例",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch01-003.png",
+        "nearby": [
+          "从产业角度看，AI正在改变游戏项目前期探索和中期制作的工作方式。过去，一个角色设定或关卡方案往往需要策划、美术和程序人员多轮沟通后才能形成初稿；现在，学习者可以先使用大语言模型生成主题方向、角色能力和关卡目标，再利用图像生成工具探索美术风格（见图1-2），用代码助手理解Unity API或定位错误信息。这种方式能够降低创意试错成本，使小团队更快进入原型阶段。",
+          "",
+          "图1-2 人物美术风格探索案例",
+          "",
+          "AI带来的效率提升并不意味着开发门槛消失。AI生成的内容常常存在三个问题：其一，表达看似完整，但缺少真实工程约束；其二，代码可能与Unity版本、包管理方式或项目结构不匹配；其三，图像、音乐和文本可能涉及版权归属、训练数据来源和平台规范等问题。因此，AI时代的学习重点是让AI帮助设计者更快形成可评估的初稿，再由设计者完成判断、修改和验证。"
+        ]
+      },
+      {
+        "part": "word/media/image4.png",
+        "rid": "rId11",
+        "size": [
+          1440,
+          2560
+        ],
+        "sha256": "fccb96179312d8119e09cb19229623a92ea6fbcc4c95473f8c3d23fc445f9c7f",
+        "pixels": "47e31d48bfa45656b9f8e1d7df36bb00a243574a513e8df6dafbc94270095eef",
+        "matches": [],
+        "caption": "图1-2 人物美术风格探索案例",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch01-004.png",
+        "nearby": [
+          "从产业角度看，AI正在改变游戏项目前期探索和中期制作的工作方式。过去，一个角色设定或关卡方案往往需要策划、美术和程序人员多轮沟通后才能形成初稿；现在，学习者可以先使用大语言模型生成主题方向、角色能力和关卡目标，再利用图像生成工具探索美术风格（见图1-2），用代码助手理解Unity API或定位错误信息。这种方式能够降低创意试错成本，使小团队更快进入原型阶段。",
+          "",
+          "图1-2 人物美术风格探索案例",
+          "",
+          "AI带来的效率提升并不意味着开发门槛消失。AI生成的内容常常存在三个问题：其一，表达看似完整，但缺少真实工程约束；其二，代码可能与Unity版本、包管理方式或项目结构不匹配；其三，图像、音乐和文本可能涉及版权归属、训练数据来源和平台规范等问题。因此，AI时代的学习重点是让AI帮助设计者更快形成可评估的初稿，再由设计者完成判断、修改和验证。"
+        ]
+      },
+      {
+        "part": "word/media/image5.png",
+        "rid": "rId12",
+        "size": [
+          1672,
+          941
+        ],
+        "sha256": "c0eaf383c047f246667f967df2b765b3f9b4ec54384eb895b78f6dbdae85f34f",
+        "pixels": "11cf2b8bd5c40aa99efc955387f2f57dccb06596df5930bfec1a3b13f0c41c95",
+        "matches": [],
+        "caption": "图1-3 Unity编辑器核心区域示意",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch01-005.png",
+        "nearby": [
+          "Unity的核心优势体现在组件化开发、可视化编辑、跨平台发布和资源整合能力等方面。在Unity中，一个角色并不是一段孤立代码，而是由Transform、Sprite Renderer、Collider、Rigidbody、Animator和自定义脚本等组件共同构成。学习者只有理解对象与组件的关系，才能判断AI生成的脚本应该挂载到哪个对象、需要哪些引用、怎样触发运行（见图1-3）。",
+          "",
+          "图1-3 Unity编辑器核心区域示意",
+          "以开发小型2D平台跳跃游戏为例，Unity可以将角色移动、跳跃检测、平台碰撞、道具收集、关卡终点、UI提示和音效反馈整合在同一场景中。AI工具可以帮助学习者生成脚本框架或解释报错信息，但目前较难自动完成对象绑定、参数调试和关卡体验优化。因此，Unity学习的重点是把抽象的创意方案转化为可见、可操作、可测试的工程结构。",
+          "二、Unity游戏开发基本流程"
+        ]
+      },
+      {
+        "part": "word/media/image6.png",
+        "rid": "rId13",
+        "size": [
+          1794,
+          2494
+        ],
+        "sha256": "805070c19fe86c4bc96c99ab4486b92b744179f10592d5e8d847e77869004ac2",
+        "pixels": "4e670bbf097033e9b9b3c7d7e796e272180c7ceb1a9a0c5721aac925e9f46409",
+        "matches": [],
+        "caption": "图1-4 Unity游戏项目开发流程",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch01-006.png",
+        "nearby": [
+          "在教学项目中，建议把复杂游戏拆分为多个可验证的小功能。以2D平台跳跃游戏为例，可以先验证角色左右移动和跳跃，再加入平台碰撞、收集道具、计分显示、失败重来和关卡终点。每完成一个功能，都应记录当前状态、存在问题和下一步修改方向（见图1-4）。",
+          "",
+          "图1-4 Unity游戏项目开发流程",
+          "三、Unity与AI工具协同开发思路",
+          "Unity与AI工具协同开发的关键，是建立“白盒协作”意识。所谓白盒协作，是指学习者不仅看到AI给出的结果，还要理解结果的结构、依据和适用条件。以AI生成C＃脚本为例，学生不应直接复制整段代码，而应要求AI解释变量含义、生命周期函数、输入检测方式、碰撞触发逻辑和可能的版本差异。"
+        ]
+      },
+      {
+        "part": "word/media/image7.png",
+        "rid": "rId14",
+        "size": [
+          2687,
+          768
+        ],
+        "sha256": "0adf128f31a9fd622ec0924c78c5c608fb3c30d579bbae6de78bb8e0387d2c55",
+        "pixels": "0f9ec004e62d722f176f0f1f02ddf204fa0afd0e6a6359d24d9ea6875e9e9b89",
+        "matches": [],
+        "caption": "图1-5 Unity与AI协同开发闭环",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch01-007.png",
+        "nearby": [
+          "在实际学习中，可采用“明确任务—结构化提示—生成初稿—人工评审—Unity验证—继续迭代”的闭环方式。AI负责提供初稿和解释，学习者负责约束任务、判断结果、落地验证和记录过程。只有经过Unity运行测试的结果，才能作为项目成果的一部分（见图1-5）。",
+          "",
+          "图1-5 Unity与AI协同开发闭环",
+          "任务三 AI辅助游戏创意初探",
+          "完成游戏创意方案是项目开发的基石。对于初学者而言，创意方案不宜过大，应围绕“可实现、可测试、可展示”的原则展开。本任务要求学习者使用结构化提示词，借助AI生成一个小型2D游戏概念方案，并通过追问、筛选和修改形成适合Unity后续开发的一页式文档。"
+        ]
+      }
+    ],
+    "svg": []
+  },
+  {
+    "chapter": 2,
+    "doc": "E:\\写教材\\1013样章\\样章02.docx",
+    "doc_sha256": "8f1ba37f53d717ba693e47eff7fdf15173eaa0e9872766b284d1d4428991146e",
+    "files": [
+      {
+        "name": "图2-1 Unity账号注册与邮箱验证流程.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-1 Unity账号注册与邮箱验证流程.png",
+        "sha256": "10dfe58d2178a8c014a3f60fee8e6ad0498f32e32a8b48c1c23500c0ac128122",
+        "size": [
+          908,
+          714
+        ],
+        "pixels": "5f5ab6f8169d95beca7aef549de52a8792dddb76172081030375fc859c75378c"
+      },
+      {
+        "name": "图2-10 （1）.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-10 （1）.png",
+        "sha256": "b7ee511cc1e7188afb602569d2efea0663bc6d2be4a2d3b0c354241c1d7a1b23",
+        "size": [
+          605,
+          1410
+        ],
+        "pixels": "57959cf9896c5700da6303a4efcec862a585d514111c859a15c383317d8fb1bd"
+      },
+      {
+        "name": "图2-10 （2）.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-10 （2）.png",
+        "sha256": "c4bdeb9de0262a31b4b7545184354cde2b615435b65f9c69eba8a67b1eb94ac0",
+        "size": [
+          605,
+          817
+        ],
+        "pixels": "e1c9c4fb1b72a7d568018cd7f269d17b27cda8767f241e4154f71d602ccd10ed"
+      },
+      {
+        "name": "图2-11 设置VS Code为外部脚本编辑器.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-11 设置VS Code为外部脚本编辑器.png",
+        "sha256": "a5032b9dd62f2d79d0498225347ebae6acb4c4146846cb66146c58a7a35a9e65",
+        "size": [
+          1195,
+          859
+        ],
+        "pixels": "79c8fdc37833ea07895aaddc08936a1d0409ce141609fb0780e0883e7a9a8ddf"
+      },
+      {
+        "name": "图2-12 Unity与VS Code脚本联调测试.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-12 Unity与VS Code脚本联调测试.png",
+        "sha256": "a5032b9dd62f2d79d0498225347ebae6acb4c4146846cb66146c58a7a35a9e65",
+        "size": [
+          1195,
+          859
+        ],
+        "pixels": "79c8fdc37833ea07895aaddc08936a1d0409ce141609fb0780e0883e7a9a8ddf"
+      },
+      {
+        "name": "图2-13 Unity编辑器重置布局.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-13 Unity编辑器重置布局.png",
+        "sha256": "3a7868e01365ab73c85656f5de9814dedea916bfb3d662f95d59bc43c419ab7a",
+        "size": [
+          847,
+          926
+        ],
+        "pixels": "1f8e078009e9a29dfd6eaf6db625fd293ff00254e0ba38e7453436acf9942334"
+      },
+      {
+        "name": "图2-14 Hierarchy、Scene与Inspector的对象联动.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-14 Hierarchy、Scene与Inspector的对象联动.png",
+        "sha256": "16baeb2cee1f0daac7d8d6edfaf746a1b4000a70339eb11d602ec3007a2d3a69",
+        "size": [
+          3840,
+          2160
+        ],
+        "pixels": "7a0b887e2e769a0d75967e5bde80a5211222421014d2a4ac024dd79c499f9e52"
+      },
+      {
+        "name": "图2-15 Scene窗口中的对象观察与聚焦.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-15 Scene窗口中的对象观察与聚焦.png",
+        "sha256": "961b589e6ce292704116a9d703693f1a5c205313a8788e7294c19e782bc73457",
+        "size": [
+          1872,
+          1028
+        ],
+        "pixels": "7c048c0d22542a14520a30fc2ded24c8796ea94cc3e8fff2a949da237133abe9"
+      },
+      {
+        "name": "图2-16 使用场景工具调整对象Transform.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-16 使用场景工具调整对象Transform.png",
+        "sha256": "177595f14a4ad238f3746fc5a9006c38ee47fd35f687e618ab16bd0e8d3194fb",
+        "size": [
+          1603,
+          1033
+        ],
+        "pixels": "7753bc902de28a527700c7489bc2c06bcd41fc1fbcdac25ed5a91521705f54e1"
+      },
+      {
+        "name": "图2-17 （1）.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-17 （1）.png",
+        "sha256": "f5e015b0eb0419f9ebc7146bbf9ea7a6a5033c58a55a02f40ce92befaad85b1b",
+        "size": [
+          2159,
+          1232
+        ],
+        "pixels": "701fa52953fd3cab8552575e7feb66985ce1cb3f7d3c2da4692c610b9dcbad34"
+      },
+      {
+        "name": "图2-17 （2）.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-17 （2）.png",
+        "sha256": "c338de963afc01a44906513794e98ef43e1ecd224b7d6e8e276bbb25a1403bba",
+        "size": [
+          2170,
+          1225
+        ],
+        "pixels": "006e47ca4759873d5ba1d469a047f20ed8d5491ef66b856231b16b5af43b7d47"
+      },
+      {
+        "name": "图2-18  Console窗口中的运行信息检查.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-18  Console窗口中的运行信息检查.png",
+        "sha256": "2a4fb40b1a384ebc6dd3ddbaf3f2511b9fed2bef748def3dc9d57fdc514e0f41",
+        "size": [
+          2888,
+          675
+        ],
+        "pixels": "4797fc5388a3b6dd880528c0db3df50c34a7a0f6a93b2f98b5c07f143e9c0e3f"
+      },
+      {
+        "name": "图2-19 Unity 2D项目基础资源目录.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-19 Unity 2D项目基础资源目录.png",
+        "sha256": "51cec6c4b16258c24a018df17903c7f133d9dc9554039c445c59858b5193454b",
+        "size": [
+          2881,
+          980
+        ],
+        "pixels": "a221118fd90912cdd8119684868f1d68d15c48d7350e8f985a51bf297248c85c"
+      },
+      {
+        "name": "图2-2 Unity Hub下载与启动.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-2 Unity Hub下载与启动.png",
+        "sha256": "75805d79a80772c064377d29767b0ed12fbb76c21dce90d8320ce0859926ea0f",
+        "size": [
+          836,
+          520
+        ],
+        "pixels": "2dcfe8332a0888b33e5ae3b1a63f6b263a5a5277c25f672cff91b59ffa24f4ac"
+      },
+      {
+        "name": "图2-20 2D Sprite资源导入设置.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-20 2D Sprite资源导入设置.png",
+        "sha256": "7dacaf68016ad985cae6477fef699a51ac1020a23072ece19526ae06b4957658",
+        "size": [
+          1703,
+          1523
+        ],
+        "pixels": "38df8b49ab91e7e90fbc1bb819df35bb9374776fb1a422b83d84bac6f7010ea7"
+      },
+      {
+        "name": "图2-21 Level01场景文件保存与命名.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-21 Level01场景文件保存与命名.png",
+        "sha256": "34fca77ee5f3c989ba6bfafa9a1a85614e889cdf2e56cc63766478bd2a525ea6",
+        "size": [
+          580,
+          474
+        ],
+        "pixels": "2eadbe8a111c592d522b7b41cb7d42b61d33d5f018bebe97fa8a1ff3bbee410f"
+      },
+      {
+        "name": "图2-22 Project窗口中的资源搜索与筛选.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-22 Project窗口中的资源搜索与筛选.png",
+        "sha256": "52ce6dc9e83aea6dae4a87bbcfb48d3b59b65d27b86505935aa60cb0d5dc9a09",
+        "size": [
+          1136,
+          582
+        ],
+        "pixels": "cfd48cf418b55360b79d951a0edcae9b1db0d227a6e2051301cee686452d4b54"
+      },
+      {
+        "name": "图2-23 Level01场景的基础层级结构.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-23 Level01场景的基础层级结构.png",
+        "sha256": "50deb490f34e4f937fa906d7478178f63677f312a2ce6b9a52e9acbc7ad5e608",
+        "size": [
+          386,
+          312
+        ],
+        "pixels": "d7e153c8b162b7484443b04c1b59f9609ea0284b062b19cc73ce66f9a1990141"
+      },
+      {
+        "name": "图2-24 Player游戏对象与Sprite Renderer组件.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-24 Player游戏对象与Sprite Renderer组件.png",
+        "sha256": "5592fa292d9ec4bacf9d07f26a67b1e5c7acb71ab1e9f9042395cb3d3994b4e6",
+        "size": [
+          2180,
+          1116
+        ],
+        "pixels": "e6f75af3ec6fc7d293014f3d6c8041dab0aa228dba46b1da7fd2cff5ecfd0695"
+      },
+      {
+        "name": "图2-25 GameObject的父子层级关系.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-25 GameObject的父子层级关系.png",
+        "sha256": "c67db8c6ad301ba415c4a343f5b6b33c1a09187662538db82c3841098ee3ffbc",
+        "size": [
+          1262,
+          611
+        ],
+        "pixels": "b0d6c8047c5680c1ebe42ec746e1f800c4650a273069b56960ec0071773af30d"
+      },
+      {
+        "name": "图2-26 GameObject的激活与禁用状态.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-26 GameObject的激活与禁用状态.png",
+        "sha256": "9737fe6285ecce3ce7c877cb7787670c2603ef02e2bbb6b536d6190da974d1a8",
+        "size": [
+          1261,
+          653
+        ],
+        "pixels": "0b9f6702b9e3208e640ba980295b24c5733653081ae16ef485b80f4400f5d3a5"
+      },
+      {
+        "name": "图2-27 Player对象的Transform参数.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-27 Player对象的Transform参数.png",
+        "sha256": "e593e39272e20d929fe7db96326519cae0a5fbaf531a1f507270bbaa61cd6a39",
+        "size": [
+          642,
+          348
+        ],
+        "pixels": "dff6969b30258e8468b995fc82dbad93c056641c2579d8c3a6151e764e55e251"
+      },
+      {
+        "name": "图2-28 （1）.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-28 （1）.png",
+        "sha256": "31b6460043292743adeb97e130471d55b01540ec3492d4a2588a43bbb4721be6",
+        "size": [
+          1470,
+          522
+        ],
+        "pixels": "6bab337a1e36281c8d29375accefff9fed675be85548a6a0b798da668ffdc80a"
+      },
+      {
+        "name": "图2-28 （2）.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-28 （2）.png",
+        "sha256": "a1a0f90cd285e8d5601a3e732aeaebef53f0ab86dc4ab8a7dae2e7b15c0ef948",
+        "size": [
+          980,
+          452
+        ],
+        "pixels": "6589312750364b3e70453d7091f0104872933593e038f6dd288c05b24b6b46a1"
+      },
+      {
+        "name": "图2-29 为Player添加Rigidbody2D组件.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-29 为Player添加Rigidbody2D组件.png",
+        "sha256": "a2afda68b4f461786c64f2cbbe7e95aeaf2a3fa8d67ba5b57b0fbf6bef3ea77c",
+        "size": [
+          1262,
+          1057
+        ],
+        "pixels": "07507a5e8777f1dc69f4a252e27a932f7389ac2d21639ff1217759f6c7e27cc8"
+      },
+      {
+        "name": "图2-3 Unity Hub路径设置.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-3 Unity Hub路径设置.png",
+        "sha256": "a795fb1b95d6148ea1475494ad72d3914d8d067f51673c0d1ea89097e851a3da",
+        "size": [
+          1210,
+          805
+        ],
+        "pixels": "25d360d9bcf0d1b15bf0b1d290794b85979a855794e614b0ae9cd100ecfe18eb"
+      },
+      {
+        "name": "图2-30 调整Player的Box Collider 2D边界.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-30 调整Player的Box Collider 2D边界.png",
+        "sha256": "bcbe9f22d5e1e39711a9e9a40a17e963cac5c89e2b79ac70524e09dcdecc201f",
+        "size": [
+          1261,
+          1042
+        ],
+        "pixels": "abf3e2fc617fd0b13fb1b21b99abffb84c15edd0478bd65e6b811aee7176a4dd"
+      },
+      {
+        "name": "图2-31 Ground平台对象的碰撞组件.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-31 Ground平台对象的碰撞组件.png",
+        "sha256": "6134142c79dcf19e462ba5fa52a10b4dc9ba6c7873bc364f02a449b1b6cbed5c",
+        "size": [
+          1261,
+          712
+        ],
+        "pixels": "1b77ac8ed66d50208c0babf49b8986a59a169702cab05a606eb58235e20cf220"
+      },
+      {
+        "name": "图2-32 Rigidbody2D与Collider2D的基础碰撞效果.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-32 Rigidbody2D与Collider2D的基础碰撞效果.png",
+        "sha256": "59a8c7a75f04d69bee1ebb9adfdcec757e167cd7aa3f4f32a2fe0e874c61d857",
+        "size": [
+          1260,
+          724
+        ],
+        "pixels": "d8e97e6004d9f121103d828b50217a2f4881ab25b8d77c6a9aca0363211a2340"
+      },
+      {
+        "name": "图2-33 Level01场景基础对象分类.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-33 Level01场景基础对象分类.png",
+        "sha256": "793bd12a8343176b357eab8a77eac6f3d116dadf9f4b7b7f90925f952ff4aa6b",
+        "size": [
+          338,
+          362
+        ],
+        "pixels": "0a8ca612b760fb8dd00647545d05bc493a8338a9c9d6b807ca62a1b46d8cc220"
+      },
+      {
+        "name": "图2-34 2D场景中的背景、平台与角色布局.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-34 2D场景中的背景、平台与角色布局.png",
+        "sha256": "d0a6d4aecfe927e228930578200bb23b8ca8c4a19ee4e67dc8bb9b67e69c58d1",
+        "size": [
+          1261,
+          867
+        ],
+        "pixels": "9c441555521a0d8b28e3d42222e1d0ec3c39e19c88ae9c49fb0f6de4274e0d45"
+      },
+      {
+        "name": "图2-35  2D主摄像机的基础设置.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-35  2D主摄像机的基础设置.png",
+        "sha256": "92208a19f0a9768a0ef32fe4ffc4cde860814036fee94e8cee23a3abe42b478e",
+        "size": [
+          632,
+          736
+        ],
+        "pixels": "6a2411a7c8a35314ce5416ce49c04661148b768518a3d5354cee794fde0386ae"
+      },
+      {
+        "name": "图2-36 2D URP 模板下 Sprite 默认渲染检查.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-36 2D URP 模板下 Sprite 默认渲染检查.png",
+        "sha256": "f0a597128d2efeb80754bec1f1a7fb2454f5337483275e311379eb49dbdf1fc4",
+        "size": [
+          1261,
+          805
+        ],
+        "pixels": "099183c6635c354fff87fea7e8464f38d50f31b9cf6f4ffc0c87b6ec2dc6cfb1"
+      },
+      {
+        "name": "图2-37 2D URP 光照与渲染器检查.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-37 2D URP 光照与渲染器检查.png",
+        "sha256": "a2b0801fb086e81b982538620d57e3cfc1e2b2e7a1df28c21d3d3b4f044e2370",
+        "size": [
+          1261,
+          734
+        ],
+        "pixels": "3cb26923aa938e4ca163554b95c0367d04ffd49b5b098abdf48d3792fdd324b0"
+      },
+      {
+        "name": "图2-38 Player预制体创建与场景实例.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-38 Player预制体创建与场景实例.png",
+        "sha256": "3adad88988abb84e2c64c3268398df377031be4aba79dae2b3658c26acfc3a7c",
+        "size": [
+          1775,
+          970
+        ],
+        "pixels": "fb21c8873691aff521f3a7d6f1a2df4f385ea2a9ff6859f9dda153068eb9c820"
+      },
+      {
+        "name": "图2-39 Ground 预制体模板与多个场景实例.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-39 Ground 预制体模板与多个场景实例.png",
+        "sha256": "2ca19cc2c4e24dec7d1d6a84ac74191972b8342c8c8f694de2d790ed87ac8f35",
+        "size": [
+          1261,
+          578
+        ],
+        "pixels": "be9c2660f99a397a48649642f78fe3b02e91413ede0a710ef45bc580777d55b9"
+      },
+      {
+        "name": "图2-4 Unity Hub登录与许可证激活.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-4 Unity Hub登录与许可证激活.png",
+        "sha256": "05e3ef72df343698ad433622b62f89d72f30984ca7a53fb169666aafac061bc5",
+        "size": [
+          552,
+          439
+        ],
+        "pixels": "a643cc07740fa5894b389a70eab3c0b906a64fdb5b11404b4509a88325ffb765"
+      },
+      {
+        "name": "图2-40 Prefab 实例覆盖与 Apply 操作.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-40 Prefab 实例覆盖与 Apply 操作.png",
+        "sha256": "5ce4329327b80000a351cb9ddf02093c0187fe2ec933f8034860ef6c15b58013",
+        "size": [
+          1260,
+          463
+        ],
+        "pixels": "ebfbdaf3cffa437d06214b4b7100c069eb2737216c5eac42611d521e6c78f58d"
+      },
+      {
+        "name": "图2-41 Unity 2D 项目的基础工程规范示例.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-41 Unity 2D 项目的基础工程规范示例.png",
+        "sha256": "6e5083a49097ea0960671261fc682be710d0b81bf3a54d39707ce3332056a38c",
+        "size": [
+          662,
+          914
+        ],
+        "pixels": "09732861d93841ea93c555a8a587177ce6109d004e1c2a0c8555d7c4a8472ed1"
+      },
+      {
+        "name": "图2-5 Unity编辑器与模块安装.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-5 Unity编辑器与模块安装.png",
+        "sha256": "74bc33cdda3e895051853c7f2ae48a5ce52283e41c959a4f7f2c03fcbd722646",
+        "size": [
+          1195,
+          414
+        ],
+        "pixels": "153df9814391e340b76ac58a5570d8afbb4fb75d4762eee3babc58a35982b74a"
+      },
+      {
+        "name": "图2-6 创建Universal 2D项目.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-6 创建Universal 2D项目.png",
+        "sha256": "37af2e78169bf5bbf58f118777fef7a584b32059098004362526282763d25e31",
+        "size": [
+          3378,
+          1870
+        ],
+        "pixels": "56287c185e726ffa2d9ef07799a6b55f5d77d98ec162ad297c2c035f127a2adf"
+      },
+      {
+        "name": "图2-7 Unity编辑器核心窗口.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-7 Unity编辑器核心窗口.png",
+        "sha256": "49715357caec5cacbdebaa5020ab007f7308ccb7f362d3b975d0f03ecd98e54c",
+        "size": [
+          3840,
+          2160
+        ],
+        "pixels": "ef81c92524d3d8804ce17a6971294140da6e6cbcb9ab4bfeeff8bcbb7524b72c"
+      },
+      {
+        "name": "图2-8 安装Visual Studio Editor包.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-8 安装Visual Studio Editor包.png",
+        "sha256": "1029f1a77c76e05da8654e43cb07fca3e7ce0a67ef324047c2a2f95971ebf7cc",
+        "size": [
+          1195,
+          849
+        ],
+        "pixels": "69fbc0c554295e3a8126982dfcced27c670c831f791ba0de7504196b1726991e"
+      },
+      {
+        "name": "图2-9 VS Code下载与安装.png",
+        "path": "E:\\写教材\\1013样章\\样章02-图\\图2-9 VS Code下载与安装.png",
+        "sha256": "7bf3eba09cd6cf1049709cf850bb09e8a24f91ef4c270da8d4eba1266d1a09d3",
+        "size": [
+          1195,
+          338
+        ],
+        "pixels": "48165c7789f722c2bacaaed9b649f0e770942b573c2947099a47b0bb3c8fdc3a"
+      }
+    ],
+    "media": [
+      {
+        "part": "word/media/image3.png",
+        "rid": "rId8",
+        "size": [
+          1040,
+          818
+        ],
+        "sha256": "1bb95785fa49f0827c84707e261d1a9fbf497fe8efeba00b2eca2fef1e1827de",
+        "pixels": "64fec97894adfc7561ddbcca2c6dc5a7bbe093d99c2e2196c65cce5081104874",
+        "matches": [],
+        "caption": "图2-1 Unity账号注册与邮箱验证流程",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-001.png",
+        "nearby": [
+          "步骤1：完成Unity账号注册与验证。本步骤的作用是取得Unity Hub登录和许可证，激活所需账号。操作时，进入Unity官方登录页面，选择“创建Unity ID”，依次完成信息填写、邮箱验证和必要的安全验证（见图2-1），再返回官网登录账号。",
+          "",
+          "图2-1 Unity账号注册与邮箱验证流程",
+          "步骤2：下载并启动Unity Hub。本步骤的作用是使用Hub集中管理编辑器版本、项目和许可证。操作时，从Unity官方下载页进入Hub下载入口，选择与当前操作系统匹配的安装程序，下载完成后双击运行（见图2-2）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image4.png",
+        "rid": "rId9",
+        "size": [
+          762,
+          416
+        ],
+        "sha256": "806a44ae5f1a2f1128f200ff9b3c5922fc15f18d8cda265c9b943907fcabf393",
+        "pixels": "c2f7162078517065f3ce185663c6fa4d3eeaafeacc9aeec746c107b6bad3077e",
+        "matches": [],
+        "caption": "图2-2 Unity Hub下载与启动",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-002.png",
+        "nearby": [
+          "",
+          "",
+          "图2-2 Unity Hub下载与启动",
+          "步骤3：设置Hub安装与默认路径。本步骤的作用是避免工程和编辑器安装在包含中文、空格或特殊字符的目录中。操作时，在安装向导中确认安装位置，并在Hub设置中检查项目和编辑器的默认保存路径，统一使用英文、数字和下划线（见图2-3）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image5.png",
+        "rid": "rId10",
+        "size": [
+          896,
+          596
+        ],
+        "sha256": "b5ca0fa6dec69c094b5ebdf2b0a1d92c6bfae05b8ee001af54b5aed773188943",
+        "pixels": "369cd8dd42aea682b23a8dc27fbfe73781d93d38ce5d431a8ca9ad869134cdd2",
+        "matches": [],
+        "caption": "图2-3 Unity Hub路径设置",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-003.png",
+        "nearby": [
+          "步骤3：设置Hub安装与默认路径。本步骤的作用是避免工程和编辑器安装在包含中文、空格或特殊字符的目录中。操作时，在安装向导中确认安装位置，并在Hub设置中检查项目和编辑器的默认保存路径，统一使用英文、数字和下划线（见图2-3）。",
+          "",
+          "图2-3 Unity Hub路径设置",
+          "步骤4：登录Hub并激活许可证。本步骤的作用是使编辑器具备正常创建和保存项目的授权状态。操作时，使用已验证账号登录Hub，按页面提示激活个人许可证，并检查Hub的项目路径、安装路径和语言选项（见图2-4）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image6.png",
+        "rid": "rId11",
+        "size": [
+          1368,
+          766
+        ],
+        "sha256": "ee7dd77a6179da4cc531d9ae8487004e65c3120190e24b0bf847d81c8351c813",
+        "pixels": "53c649eb659275559b9d32a8936e1f7efa57da92b2b3ffb6c6caf5e18b37e32d",
+        "matches": [],
+        "caption": "图2-4 Unity Hub登录与许可证激活",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-004.png",
+        "nearby": [
+          "",
+          "",
+          "图2-4 Unity Hub登录与许可证激活",
+          "步骤5：安装课程指定编辑器。本步骤的作用是保证课堂示例、插件和工程文件使用相同的运行环境。操作时，在Hub中选择“安装编辑器”，选择Unity2022.3.62f3c1，勾选脚本开发支持和Documentation等必要模块后开始安装（见图2-5）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image7.png",
+        "rid": "rId12",
+        "size": [
+          1368,
+          834
+        ],
+        "sha256": "99b24c1a2744987f2e0c0389e8e849b188994696ec3b7b8be5dd716c29d2c30a",
+        "pixels": "f170bfff8712b5403a3850ef7612f9201cfa535ba51a135168709da2336294f2",
+        "matches": [],
+        "caption": "图2-5 Unity编辑器与模块安装",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-005.png",
+        "nearby": [
+          "步骤5：安装课程指定编辑器。本步骤的作用是保证课堂示例、插件和工程文件使用相同的运行环境。操作时，在Hub中选择“安装编辑器”，选择Unity2022.3.62f3c1，勾选脚本开发支持和Documentation等必要模块后开始安装（见图2-5）。",
+          "",
+          "图2-5 Unity编辑器与模块安装",
+          "二、Unity项目创建与基础配置",
+          "步骤1：创建Universal 2D项目。本步骤的作用是生成适合本书2D游戏案例的标准工程结构。操作时，在Hub中选择“新建项目”，选用Universal 2D模板，填写项目名称并将项目保存到全英文路径（见图2-6）。"
+        ]
+      },
+      {
+        "part": "word/media/image8.png",
+        "rid": "rId13",
+        "size": [
+          1440,
+          797
+        ],
+        "sha256": "7318efc0d40ed0b3eb92d27c4b2601a5f955f7b488c54f8998d4bb305ff2b2b6",
+        "pixels": "21d9f384656e228e975f3a157d528a6dc76c57daef5bd6dc7b960bc916f09532",
+        "matches": [],
+        "caption": "图2-6 创建Universal 2D项目",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-006.png",
+        "nearby": [
+          "步骤1：创建Universal 2D项目。本步骤的作用是生成适合本书2D游戏案例的标准工程结构。操作时，在Hub中选择“新建项目”，选用Universal 2D模板，填写项目名称并将项目保存到全英文路径（见图2-6）。",
+          "",
+          "图2-6 创建Universal 2D项目",
+          "步骤2：检查首次启动界面。本步骤的作用是确认工程已正常载入，并建立对编辑器核心面板的初步认识。操作时，等待项目完成导入，查看Scene、Game、Hierarchy、Project和Inspector窗口，必要时使用默认布局恢复命令整理界面（见图2-7）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image9.png",
+        "rid": "rId14",
+        "size": [
+          1443,
+          812
+        ],
+        "sha256": "a87844cf561a99c36a9a088d0732fd34d6a25720bc6ea223dd31ba5ddee5e34b",
+        "pixels": "f8a1b3f7be187f23c2cea390fa254dcf11ad4246a11a9042aa4be970e0c63443",
+        "matches": [],
+        "caption": "图2-7 Unity编辑器核心窗口",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-007.png",
+        "nearby": [
+          "步骤2：检查首次启动界面。本步骤的作用是确认工程已正常载入，并建立对编辑器核心面板的初步认识。操作时，等待项目完成导入，查看Scene、Game、Hierarchy、Project和Inspector窗口，必要时使用默认布局恢复命令整理界面（见图2-7）。",
+          "",
+          "图2-7 Unity编辑器核心窗口",
+          "步骤3：配置Unity脚本开发支持。本步骤的作用是让Unity能够调用外部代码编辑器并识别C＃脚本。操作时，打开Window菜单中的Package Manager，切换至Unity Registry，搜索并安装Visual Studio Code Editor包（见图2-8）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image10.png",
+        "rid": "rId15",
+        "size": [
+          1204,
+          855
+        ],
+        "sha256": "233248609802124e1b9e8cdd3b8948f55c02649e3cb22aef3c23d5b86557989b",
+        "pixels": "9ea2da3871830a61bf20f94ca91fbdbce6893298a886fd0ed52807980eaf1d29",
+        "matches": [],
+        "caption": "图2-8 安装Visual Studio Code Editor包",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-008.png",
+        "nearby": [
+          "步骤3：配置Unity脚本开发支持。本步骤的作用是让Unity能够调用外部代码编辑器并识别C＃脚本。操作时，打开Window菜单中的Package Manager，切换至Unity Registry，搜索并安装Visual Studio Code Editor包（见图2-8）。",
+          "",
+          "图2-8 安装Visual Studio Code Editor包",
+          "三、脚本编辑器配置与VS Code应用",
+          "步骤1：安装VS Code。本步骤的作用是准备轻量、常用的C＃脚本编辑环境。操作时，进入Visual Studio Code官网下载安装程序，运行安装向导并按默认选项完成安装（见图2-9）。"
+        ]
+      },
+      {
+        "part": "word/media/image11.png",
+        "rid": "rId16",
+        "size": [
+          1368,
+          386
+        ],
+        "sha256": "2184f58990f3fa3afc83a6761ce530e36de03579eaea4794fa247b81b6c717f0",
+        "pixels": "028b5dc62eadf42c2d7102d3c1d1f0e5a18f1ee5c8f841b0c7abcb93eb55858c",
+        "matches": [],
+        "caption": "图2-9 VS Code下载与安装",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-009.png",
+        "nearby": [
+          "步骤1：安装VS Code。本步骤的作用是准备轻量、常用的C＃脚本编辑环境。操作时，进入Visual Studio Code官网下载安装程序，运行安装向导并按默认选项完成安装（见图2-9）。",
+          "",
+          "图2-9 VS Code下载与安装",
+          "步骤2：安装C＃与Unity扩展。本步骤的作用是为脚本编辑提供语法高亮、智能提示和Unity相关支持。操作时，打开VS Code扩展面板，搜索并安装C＃和Unity相关扩展，安装完成后按提示启用或重启编辑器（见图2-10）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image12.png",
+        "rid": "rId17",
+        "size": [
+          700,
+          1632
+        ],
+        "sha256": "2e93780ad6b1d158a482e706695ec14440f053de2fc8de7135603c617dc509e9",
+        "pixels": "2bb3a86fd8bd655cff5e1ea723a59f66c6fb9d95ed83bb023255c45ae760ea7f",
+        "matches": [],
+        "caption": "图2-10 安装C＃与Unity扩展",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-010.png",
+        "nearby": [
+          "步骤2：安装C＃与Unity扩展。本步骤的作用是为脚本编辑提供语法高亮、智能提示和Unity相关支持。操作时，打开VS Code扩展面板，搜索并安装C＃和Unity相关扩展，安装完成后按提示启用或重启编辑器（见图2-10）。",
+          "",
+          "图2-10 安装C＃与Unity扩展",
+          "步骤3：在Unity中设置外部编辑器。本步骤的作用是建立Unity与VS Code之间的脚本打开通道。操作时，依次选择Edit、Preferences、External Tools，在External Script Editor中选择Visual Studio Code；若列表未显示，可手动定位code．exe文件（见图2-11）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image13.png",
+        "rid": "rId18",
+        "size": [
+          686,
+          926
+        ],
+        "sha256": "6b0f21e3feadaf026a64ca7e04dc942901a4762b5988217d65ea5211064d764b",
+        "pixels": "e3fd57b00b6416ec29930e8d3e6ab9c57558525ed570e079fbf59c0afca12b07",
+        "matches": [],
+        "caption": "图2-10 安装C＃与Unity扩展",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-011.png",
+        "nearby": [
+          "步骤2：安装C＃与Unity扩展。本步骤的作用是为脚本编辑提供语法高亮、智能提示和Unity相关支持。操作时，打开VS Code扩展面板，搜索并安装C＃和Unity相关扩展，安装完成后按提示启用或重启编辑器（见图2-10）。",
+          "",
+          "图2-10 安装C＃与Unity扩展",
+          "步骤3：在Unity中设置外部编辑器。本步骤的作用是建立Unity与VS Code之间的脚本打开通道。操作时，依次选择Edit、Preferences、External Tools，在External Script Editor中选择Visual Studio Code；若列表未显示，可手动定位code．exe文件（见图2-11）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image14.png",
+        "rid": "rId19",
+        "size": [
+          1146,
+          824
+        ],
+        "sha256": "48f48fa38dff500b580dce2ddd171af9cfd3d963e6f164759658bf480c7f9a19",
+        "pixels": "a45d0b2dcd66d80862b430de7b83880fa7678cb205a310a75349b8cfb5296e06",
+        "matches": [],
+        "caption": "图2-11 设置VS Code为外部脚本编辑器",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-012.png",
+        "nearby": [
+          "步骤3：在Unity中设置外部编辑器。本步骤的作用是建立Unity与VS Code之间的脚本打开通道。操作时，依次选择Edit、Preferences、External Tools，在External Script Editor中选择Visual Studio Code；若列表未显示，可手动定位code．exe文件（见图2-11）。",
+          "",
+          "图2-11 设置VS Code为外部脚本编辑器",
+          "步骤4：新建脚本并完成绑定测试。本步骤的作用是验证开发环境已能完成Unity脚本创建和代码编辑。操作时，在Project窗口中新建C＃Script，双击脚本并确认其能在VS Code中打开，检查脚本模板是否正常显示（见图2-12）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image14.png",
+        "rid": "rId19",
+        "size": [
+          1146,
+          824
+        ],
+        "sha256": "48f48fa38dff500b580dce2ddd171af9cfd3d963e6f164759658bf480c7f9a19",
+        "pixels": "a45d0b2dcd66d80862b430de7b83880fa7678cb205a310a75349b8cfb5296e06",
+        "matches": [],
+        "caption": "图2-12 Unity与VS Code脚本联调测试",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-013.png",
+        "nearby": [
+          "步骤4：新建脚本并完成绑定测试。本步骤的作用是验证开发环境已能完成Unity脚本创建和代码编辑。操作时，在Project窗口中新建C＃Script，双击脚本并确认其能在VS Code中打开，检查脚本模板是否正常显示（见图2-12）。",
+          "",
+          "图2-12 Unity与VS Code脚本联调测试",
+          "任务小结：本任务完成后，学习者应能够使用Unity Hub管理账号、许可证和编辑器版本，创建Universal 2D项目，并完成Unity与VS Code的脚本编辑环境配置。",
+          "任务二 编辑器核心操作与资源管理"
+        ]
+      },
+      {
+        "part": "word/media/image15.png",
+        "rid": "rId20",
+        "size": [
+          450,
+          492
+        ],
+        "sha256": "f0ccc856aa67b62029beffc806cfe12f9caaf055c092689d38cd19f451cc4b77",
+        "pixels": "0eec4528f24137ac99edbb0e4ef600debfb9294363860f54509731bf16d40b9f",
+        "matches": [],
+        "caption": "图2-13 Unity编辑器重置布局",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-014.png",
+        "nearby": [
+          "步骤1：重置编辑器布局。该步骤的作用是排除窗口被拖动、隐藏或缩放后造成的操作差异。单击编辑器右上角的Layout，在下拉列表中选择Default或Reset All Layouts，使界面恢复为便于教学演示的基础布局（见图2-13）。",
+          "",
+          "图2-13 Unity编辑器重置布局",
+          "步骤2：观察对象选择与属性联动。该步骤的作用是理解各面板不是彼此独立的窗口，而是围绕当前选中对象协同工作的。分别在Hierarchy窗口中单击Main Camera、Directional Light和场景中的任意对象，观察Inspector窗口中显示的组件及参数变化，同时注意Scene窗口中的对象选中框（见图2-14）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image16.png",
+        "rid": "rId21",
+        "size": [
+          1443,
+          812
+        ],
+        "sha256": "7a7d6ef6ade1e915d34cd34d7144516db1a2ccc280a071f334a762a5ff17143d",
+        "pixels": "33d40a897fe825ba9f158eb332e03275274a41895e6222dc28cff3eaf729b112",
+        "matches": [],
+        "caption": "图2-14 Hierarchy、Scene与Inspector的对象联动",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-015.png",
+        "nearby": [
+          "步骤2：观察对象选择与属性联动。该步骤的作用是理解各面板不是彼此独立的窗口，而是围绕当前选中对象协同工作的。分别在Hierarchy窗口中单击Main Camera、Directional Light和场景中的任意对象，观察Inspector窗口中显示的组件及参数变化，同时注意Scene窗口中的对象选中框（见图2-14）。",
+          "",
+          "图2-14 Hierarchy、Scene与Inspector的对象联动",
+          "步骤3：练习场景视图导航。该步骤的作用是建立在二维或三维空间中观察对象的基本能力。将鼠标置于Scene窗口，使用鼠标中键拖动平移视图，滚动滚轮缩放视图；选中对象后按F键可将视图聚焦到该对象。对于2D项目，通常在正交视图下进行平移和缩放即可（见图2-15）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image17.png",
+        "rid": "rId22",
+        "size": [
+          1872,
+          1124
+        ],
+        "sha256": "4c5f58421565951318d976b4a7f7d142b26eee2be408e16fb7da1525c7ddcec7",
+        "pixels": "6132c321e9b13400ab80702df910a5d002d25b3191e5570ad53a096bc84925fe",
+        "matches": [],
+        "caption": "图2-15 Scene窗口中的对象观察与聚焦",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-016.png",
+        "nearby": [
+          "步骤3：练习场景视图导航。该步骤的作用是建立在二维或三维空间中观察对象的基本能力。将鼠标置于Scene窗口，使用鼠标中键拖动平移视图，滚动滚轮缩放视图；选中对象后按F键可将视图聚焦到该对象。对于2D项目，通常在正交视图下进行平移和缩放即可（见图2-15）。",
+          "",
+          "图2-15 Scene窗口中的对象观察与聚焦",
+          "步骤4：使用移动、旋转和缩放工具。该步骤的作用是让学习者能够直接调整对象在场景中的位置、方向和大小。选中对象后，分别按W、E、R键，或单击工具栏中的Move、Rotate、Scale工具，在Scene窗口中拖动控制柄；调整完成后，可在Inspector的Transform组件中核对数值（见图2-16）。",
+          "图2-16 使用场景工具调整对象Transform"
+        ]
+      },
+      {
+        "part": "word/media/image18.png",
+        "rid": "rId23",
+        "size": [
+          1603,
+          1033
+        ],
+        "sha256": "9d8d3251cad4391ad65bdef1c46a3dc81a1cc1325453847d88506a8dafbcbaa0",
+        "pixels": "7753bc902de28a527700c7489bc2c06bcd41fc1fbcdac25ed5a91521705f54e1",
+        "matches": [
+          "图2-16 使用场景工具调整对象Transform.png"
+        ],
+        "caption": "图2-16 使用场景工具调整对象Transform",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-017.png",
+        "nearby": [
+          "步骤4：使用移动、旋转和缩放工具。该步骤的作用是让学习者能够直接调整对象在场景中的位置、方向和大小。选中对象后，分别按W、E、R键，或单击工具栏中的Move、Rotate、Scale工具，在Scene窗口中拖动控制柄；调整完成后，可在Inspector的Transform组件中核对数值（见图2-16）。",
+          "图2-16 使用场景工具调整对象Transform",
+          "步骤5：区分Scene窗口与Game窗口。该步骤的作用是避免把编辑状态误认为游戏运行效果。Scene窗口用于编辑对象，Game窗口用于预览摄像机所拍摄的画面。单击顶部播放按钮进入Play模式后，优先在Game窗口检查画面比例、对象可见范围和运行提示；结束测试后再次单击播放按钮退出Play模式（见图2-17）。",
+          "",
+          "图2-17 Game窗口中的运行画面预览"
+        ]
+      },
+      {
+        "part": "word/media/image19.png",
+        "rid": "rId24",
+        "size": [
+          1445,
+          824
+        ],
+        "sha256": "953a11be204fb57165997ac73ec5ed3d2a5dddf805073b96889bbed8690ac800",
+        "pixels": "d0595d96339851a13fc6c6aebdb712974b8f69eb0cfb1c1b6e916056e4899e33",
+        "matches": [],
+        "caption": "图2-17 Game窗口中的运行画面预览",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-018.png",
+        "nearby": [
+          "步骤5：区分Scene窗口与Game窗口。该步骤的作用是避免把编辑状态误认为游戏运行效果。Scene窗口用于编辑对象，Game窗口用于预览摄像机所拍摄的画面。单击顶部播放按钮进入Play模式后，优先在Game窗口检查画面比例、对象可见范围和运行提示；结束测试后再次单击播放按钮退出Play模式（见图2-17）。",
+          "",
+          "图2-17 Game窗口中的运行画面预览",
+          "步骤6：检查Console窗口。该步骤的作用是建立“每次运行后查看报错”的开发习惯。选择Window＞General＞Console打开控制台，运行场景后观察Console是否出现红色Error、黄色Warning或普通Log信息。发生错误时，应先阅读报错内容、双击定位相关脚本或对象，再进行修改（见图2-18）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image20.png",
+        "rid": "rId25",
+        "size": [
+          1442,
+          814
+        ],
+        "sha256": "164dc7c7c5b5bb1d6566d080e9d12cb0cf035ad30a7ce8c9da61bc208bac17e8",
+        "pixels": "cbaadd17e46c2cdb39d51ab5b16b02545a393efe322a6a6b906af4d896ca21d8",
+        "matches": [],
+        "caption": "图2-17 Game窗口中的运行画面预览",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-019.png",
+        "nearby": [
+          "步骤5：区分Scene窗口与Game窗口。该步骤的作用是避免把编辑状态误认为游戏运行效果。Scene窗口用于编辑对象，Game窗口用于预览摄像机所拍摄的画面。单击顶部播放按钮进入Play模式后，优先在Game窗口检查画面比例、对象可见范围和运行提示；结束测试后再次单击播放按钮退出Play模式（见图2-17）。",
+          "",
+          "图2-17 Game窗口中的运行画面预览",
+          "步骤6：检查Console窗口。该步骤的作用是建立“每次运行后查看报错”的开发习惯。选择Window＞General＞Console打开控制台，运行场景后观察Console是否出现红色Error、黄色Warning或普通Log信息。发生错误时，应先阅读报错内容、双击定位相关脚本或对象，再进行修改（见图2-18）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image21.png",
+        "rid": "rId26",
+        "size": [
+          1443,
+          337
+        ],
+        "sha256": "47d9b2b28d5d49c0ded65350cd6b1c334f9a3c945fdb87f7f5ad7a951be00256",
+        "pixels": "8452e682be85f9a5c6e2066b72726f6a89a5d30c01d56e11f27ba9bda409cd36",
+        "matches": [],
+        "caption": "图2-18  Console窗口中的运行信息检查",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-020.png",
+        "nearby": [
+          "步骤6：检查Console窗口。该步骤的作用是建立“每次运行后查看报错”的开发习惯。选择Window＞General＞Console打开控制台，运行场景后观察Console是否出现红色Error、黄色Warning或普通Log信息。发生错误时，应先阅读报错内容、双击定位相关脚本或对象，再进行修改（见图2-18）。",
+          "",
+          "图2-18  Console窗口中的运行信息检查",
+          "二、资源导入与项目组织规范",
+          "Unity项目中的图像、音频、场景、脚本和预制体等内容通常保存在Assets目录中。资源管理的核心不是把文件放入工程即可，而是通过统一目录、清晰命名和正确导入设置，让开发者能够快速找到资源、判断资源用途，并减少多人协作时的覆盖和误用。Packages目录由Unity包管理器维护，初学阶段不应随意修改其中的文件。"
+        ]
+      },
+      {
+        "part": "word/media/image22.png",
+        "rid": "rId27",
+        "size": [
+          1443,
+          491
+        ],
+        "sha256": "3476fe77e2eedcb374e74588cb973dea7f2a7afb0392b7205e1ea49ac7e066f4",
+        "pixels": "70ff3b0599792de74079baaf77c52667100c5da8da89fa6061bb28322b0b9c63",
+        "matches": [],
+        "caption": "图2-19 Unity 2D项目基础资源目录",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-021.png",
+        "nearby": [
+          "步骤1：创建基础资源目录。该步骤的作用是为后续项目建立稳定的文件组织规则。在Project窗口中选中Assets，右键选择Create＞Folder，依次创建Art、Audio、Materials、Prefabs、Scenes、Scripts和Settings等一级文件夹；其中Art文件夹还可根据需要建立Sprites、Backgrounds和UI等子文件夹（见图2-19）。",
+          "",
+          "图2-19 Unity 2D项目基础资源目录",
+          "步骤2：导入并检查Sprite资源。该步骤的作用是使图像资源以适合2D游戏的方式进入Unity工程。将准备好的PNG图片拖入Art／Sprites文件夹，选中图片后在Inspector中将Texture Type设置为Sprite（2D and UI）；单张图片选择Single，多格精灵图选择Multiple。像素风素材还应根据画面需要调整Filter Mode和Compression设置，以避免边缘模糊（见图2-20）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image23.png",
+        "rid": "rId28",
+        "size": [
+          1444,
+          1291
+        ],
+        "sha256": "ee076e9c301a6192ecae600230a7d6ba3d6503c6cbc5264446f11ced6b21be55",
+        "pixels": "8dba9cf66dcae9708ea0bb2ffe5a195f1c111dcc4003746c799ae252d371c301",
+        "matches": [],
+        "caption": "图2-20 2D Sprite资源导入设置",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-022.png",
+        "nearby": [
+          "步骤2：导入并检查Sprite资源。该步骤的作用是使图像资源以适合2D游戏的方式进入Unity工程。将准备好的PNG图片拖入Art／Sprites文件夹，选中图片后在Inspector中将Texture Type设置为Sprite（2D and UI）；单张图片选择Single，多格精灵图选择Multiple。像素风素材还应根据画面需要调整Filter Mode和Compression设置，以避免边缘模糊（见图2-20）。",
+          "",
+          "图2-20 2D Sprite资源导入设置",
+          "步骤3：创建并保存场景文件。该步骤的作用是避免所有编辑内容都停留在未命名的临时场景中。选择File＞New Scene创建空场景，再选择File＞Save As，将场景保存到Scenes文件夹，命名为Level01。后续关卡可按Level02、Level03等规则继续编号，不建议使用“新场景”“测试”“最终版”等含义不明确的名称（见图2-21）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image24.png",
+        "rid": "rId29",
+        "size": [
+          580,
+          474
+        ],
+        "sha256": "8fee8b0e80973143eb15f63b5ccab842a7cefb25eae23ae18a64e01111522a20",
+        "pixels": "2eadbe8a111c592d522b7b41cb7d42b61d33d5f018bebe97fa8a1ff3bbee410f",
+        "matches": [
+          "图2-21 Level01场景文件保存与命名.png"
+        ],
+        "caption": "图2-21 Level01场景文件保存与命名",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-023.png",
+        "nearby": [
+          "步骤3：创建并保存场景文件。该步骤的作用是避免所有编辑内容都停留在未命名的临时场景中。选择File＞New Scene创建空场景，再选择File＞Save As，将场景保存到Scenes文件夹，命名为Level01。后续关卡可按Level02、Level03等规则继续编号，不建议使用“新场景”“测试”“最终版”等含义不明确的名称（见图2-21）。",
+          "",
+          "图2-21 Level01场景文件保存与命名",
+          "步骤4：使用搜索与筛选定位资源。该步骤的作用是提高工程资源增加后的检索效率。在Project窗口顶部搜索框中输入名称的一部分，或输入类型筛选条件，例如t：Sprite、t：Scene或t：Prefab，观察结果变化。搜索前应先形成统一命名规则，否则即使使用筛选功能也难以快速区分资源用途（见图2-22）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image25.png",
+        "rid": "rId30",
+        "size": [
+          1136,
+          582
+        ],
+        "sha256": "70b81ba6bca359957a6d17585d3d915352d8eabfca6c7c4272b495f2bbe4e83b",
+        "pixels": "cfd48cf418b55360b79d951a0edcae9b1db0d227a6e2051301cee686452d4b54",
+        "matches": [
+          "图2-22 Project窗口中的资源搜索与筛选.png"
+        ],
+        "caption": "图2-22 Project窗口中的资源搜索与筛选",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-024.png",
+        "nearby": [
+          "步骤4：使用搜索与筛选定位资源。该步骤的作用是提高工程资源增加后的检索效率。在Project窗口顶部搜索框中输入名称的一部分，或输入类型筛选条件，例如t：Sprite、t：Scene或t：Prefab，观察结果变化。搜索前应先形成统一命名规则，否则即使使用筛选功能也难以快速区分资源用途（见图2-22）。",
+          "",
+          "图2-22 Project窗口中的资源搜索与筛选",
+          "任务小结：完成任务二后，学习者应能够识别Unity编辑器各核心面板的作用，完成场景视图的基本导航与对象调整，并按照统一目录、命名和导入设置管理2D游戏资源。",
+          "任务三 游戏对象与组件系统"
+        ]
+      },
+      {
+        "part": "word/media/image26.png",
+        "rid": "rId31",
+        "size": [
+          386,
+          312
+        ],
+        "sha256": "ddbe32bb1ff5a705a594745be1aa0258a375c1b50fdf6f819d72d72049ff2578",
+        "pixels": "d7e153c8b162b7484443b04c1b59f9609ea0284b062b19cc73ce66f9a1990141",
+        "matches": [
+          "图2-23 Level01场景的基础层级结构.png"
+        ],
+        "caption": "图2-23 Level01场景的基础层级结构",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-025.png",
+        "nearby": [
+          "步骤1：创建场景组织节点。该步骤的作用是让Hierarchy层级反映游戏结构，而不是堆放大量无序对象。在Hierarchy窗口空白处右键选择Create Empty，依次创建Level01、Environment、Gameplay和UI对象；将Environment、Gameplay和UI拖动到Level01下，使它们成为Level01的子对象（见图2-23）。",
+          "",
+          "图2-23 Level01场景的基础层级结构",
+          "步骤2：创建并命名游戏对象。该步骤的作用是使对象名称直接表达其游戏职责，便于后续脚本和组件配置。将任务二导入的角色Sprite拖入Scene窗口，Unity会自动创建一个带有Sprite Renderer组件的GameObject；将其重命名为Player，并拖动到Gameplay节点下（见图2-24）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image27.png",
+        "rid": "rId32",
+        "size": [
+          2180,
+          1212
+        ],
+        "sha256": "b5e4d3e2a268311c874e5b12d9213761b242a1dd2959180b01790dc98fad2ea7",
+        "pixels": "9639192681ce7dc1c2bfd0b916fa1476b1f6f9168894442584f1be61abcb5112",
+        "matches": [],
+        "caption": "图2-24 Player游戏对象与Sprite Renderer组件",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-026.png",
+        "nearby": [
+          "步骤2：创建并命名游戏对象。该步骤的作用是使对象名称直接表达其游戏职责，便于后续脚本和组件配置。将任务二导入的角色Sprite拖入Scene窗口，Unity会自动创建一个带有Sprite Renderer组件的GameObject；将其重命名为Player，并拖动到Gameplay节点下（见图2-24）。",
+          "",
+          "图2-24 Player游戏对象与Sprite Renderer组件",
+          "步骤3：建立父子对象关系。该步骤的作用是理解子对象会继承父对象Transform变化的规律。创建空对象PlayerVisual，将角色Sprite对象拖动到PlayerVisual下，再移动或缩放PlayerVisual，观察子对象在Scene窗口中的同步变化。进行角色制作时，可将角色图像、碰撞体检测点等相关对象组织到同一父对象下（见图2-25）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image28.png",
+        "rid": "rId33",
+        "size": [
+          2182,
+          1154
+        ],
+        "sha256": "8ef51fab50dde646356b7bee4a5726bf911a22ac4c29ef16704b6ea54110d745",
+        "pixels": "54c998d93adb16c59407629c617a07725d1eee2d4fa96528a7f24142bb3e41d2",
+        "matches": [],
+        "caption": "图2-25 GameObject的父子层级关系",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-027.png",
+        "nearby": [
+          "步骤3：建立父子对象关系。该步骤的作用是理解子对象会继承父对象Transform变化的规律。创建空对象PlayerVisual，将角色Sprite对象拖动到PlayerVisual下，再移动或缩放PlayerVisual，观察子对象在Scene窗口中的同步变化。进行角色制作时，可将角色图像、碰撞体检测点等相关对象组织到同一父对象下（见图2-25）。",
+          "",
+          "图2-25 GameObject的父子层级关系",
+          "步骤4：启用与禁用对象。该步骤的作用是让学习者理解对象是否参与运行由激活状态控制。选中Player或任意测试对象，单击Inspector顶部对象名称左侧的启用复选框，观察Hierarchy中的对象图标、Scene窗口显示状态和Game窗口运行效果的变化。临时隐藏对象时，应优先使用此方法而不是删除对象（见图2-26）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image29.png",
+        "rid": "rId34",
+        "size": [
+          1445,
+          747
+        ],
+        "sha256": "5c9ed12e4fd4f4dddaac975005865fc1a1def9bf149c5f9b48ccf956cecd0aaa",
+        "pixels": "6e14007d7c99b40b26050c5ca521b2299be3d3bfa4f9d6d403b723b3c644e01c",
+        "matches": [],
+        "caption": "图2-26 GameObject的激活与禁用状态",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-028.png",
+        "nearby": [
+          "步骤4：启用与禁用对象。该步骤的作用是让学习者理解对象是否参与运行由激活状态控制。选中Player或任意测试对象，单击Inspector顶部对象名称左侧的启用复选框，观察Hierarchy中的对象图标、Scene窗口显示状态和Game窗口运行效果的变化。临时隐藏对象时，应优先使用此方法而不是删除对象（见图2-26）。",
+          "",
+          "图2-26 GameObject的激活与禁用状态",
+          "二、Transform组件与空间关系",
+          "每个GameObject都包含Transform组件，它记录对象的位置Position、旋转Rotation和缩放Scale。Transform是Unity场景组织的基础组件，不能被删除。对于2D平台跳跃游戏，通常主要关注X、Y方向的位置以及X、Y方向的缩放；Z轴一般用于控制前后层级或摄像机距离。"
+        ]
+      },
+      {
+        "part": "word/media/image30.png",
+        "rid": "rId35",
+        "size": [
+          642,
+          348
+        ],
+        "sha256": "e0e759b76345142fe72b5285e38d64501bb534d0ccadbbf1cfc4982b89f3dc07",
+        "pixels": "dff6969b30258e8468b995fc82dbad93c056641c2579d8c3a6151e764e55e251",
+        "matches": [
+          "图2-27 Player对象的Transform参数.png"
+        ],
+        "caption": "图2-27 Player对象的Transform参数",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-029.png",
+        "nearby": [
+          "步骤1：调整Player的Transform参数。该步骤的作用是使角色出现在摄像机可见区域内，并为后续碰撞测试预留合理位置。选中Player，在Inspector展开Transform，将Position设置为X＝0、Y＝0、Z＝0，将Scale保持为X＝1、Y＝1、Z＝1；再在Scene窗口中观察角色是否位于网格中心附近（见图2-27）。",
+          "",
+          "图2-27 Player对象的Transform参数",
+          "步骤2：比较本地坐标与世界坐标。该步骤的作用是理解子对象位置是相对于父对象计算的。选中PlayerVisual及其子对象，在Inspector中分别记录Position数值；移动父对象后再次观察子对象数值和画面位置。若子对象的Local Position未改变而世界位置发生变化，说明它仍在继承父对象的Transform（见图2-28）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image31.png",
+        "rid": "rId36",
+        "size": [
+          1470,
+          522
+        ],
+        "sha256": "31b6460043292743adeb97e130471d55b01540ec3492d4a2588a43bbb4721be6",
+        "pixels": "6bab337a1e36281c8d29375accefff9fed675be85548a6a0b798da668ffdc80a",
+        "matches": [
+          "图2-28 （1）.png"
+        ],
+        "caption": "图2-27 Player对象的Transform参数",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-030.png",
+        "nearby": [
+          "图2-27 Player对象的Transform参数",
+          "步骤2：比较本地坐标与世界坐标。该步骤的作用是理解子对象位置是相对于父对象计算的。选中PlayerVisual及其子对象，在Inspector中分别记录Position数值；移动父对象后再次观察子对象数值和画面位置。若子对象的Local Position未改变而世界位置发生变化，说明它仍在继承父对象的Transform（见图2-28）。",
+          "",
+          "图2-28 父子对象的Transform继承关系",
+          "三、常用核心组件的添加与配置"
+        ]
+      },
+      {
+        "part": "word/media/image32.png",
+        "rid": "rId37",
+        "size": [
+          980,
+          452
+        ],
+        "sha256": "a1a0f90cd285e8d5601a3e732aeaebef53f0ab86dc4ab8a7dae2e7b15c0ef948",
+        "pixels": "6589312750364b3e70453d7091f0104872933593e038f6dd288c05b24b6b46a1",
+        "matches": [
+          "图2-28 （2）.png"
+        ],
+        "caption": "图2-28 父子对象的Transform继承关系",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-031.png",
+        "nearby": [
+          "步骤2：比较本地坐标与世界坐标。该步骤的作用是理解子对象位置是相对于父对象计算的。选中PlayerVisual及其子对象，在Inspector中分别记录Position数值；移动父对象后再次观察子对象数值和画面位置。若子对象的Local Position未改变而世界位置发生变化，说明它仍在继承父对象的Transform（见图2-28）。",
+          "",
+          "图2-28 父子对象的Transform继承关系",
+          "三、常用核心组件的添加与配置",
+          "组件决定GameObject在游戏中的具体行为。初学阶段不需要掌握所有组件，但应重点理解显示、物理、碰撞和脚本四类组件的分工。显示组件让对象可见，Rigidbody2D使对象受物理系统影响，Collider2D定义碰撞范围，脚本组件则用于编写交互规则。组件配置应服务于具体玩法，不能只为了“添加组件”而添加。"
+        ]
+      },
+      {
+        "part": "word/media/image33.png",
+        "rid": "rId38",
+        "size": [
+          1300,
+          1188
+        ],
+        "sha256": "fb30a0b10adcbfb1f6222a14827b652701faa71f6d7c15dbb60a0701b5756083",
+        "pixels": "0fc554cf4d7247202aa04224ada94bf934d9387e1500b74a05d67d09900b0d8d",
+        "matches": [],
+        "caption": "图2-29 为Player添加Rigidbody2D组件",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-032.png",
+        "nearby": [
+          "步骤1：为Player添加Rigidbody2D。该步骤的作用是让角色能够受到重力、速度和力的影响。选中Player，在Inspector中单击Add Component，搜索并添加Rigidbody2D；在Constraints中勾选Freeze Rotation的Z轴，避免角色与平台碰撞后发生不符合横版游戏表现的旋转。Gravity Scale可先保持默认值，后续再结合跳跃效果调整（见图2-29）。",
+          "",
+          "图2-29 为Player添加Rigidbody2D组件",
+          "步骤2：为Player添加Box Collider 2D。该步骤的作用是为角色建立可参与碰撞检测的边界。继续选中Player，单击Add Component，搜索Box Collider 2D；单击Edit Collider后拖动绿色控制点，使碰撞框覆盖角色主体，同时尽量避开装饰性边缘和透明留白。碰撞框过大或过小都会影响角色站立、受击和拾取判断（见图2-30）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image34.png",
+        "rid": "rId39",
+        "size": [
+          1372,
+          1230
+        ],
+        "sha256": "f5e15eca515b51850dee09243d5e36b99989d4bda1a9485bfbebe5fcca731432",
+        "pixels": "3d1a8c019347713966846cc648eb01ee00a4f11070823fdab5b9ac3e6aad3c54",
+        "matches": [],
+        "caption": "图2-30 调整Player的Box Collider 2D边界",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-033.png",
+        "nearby": [
+          "步骤2：为Player添加Box Collider 2D。该步骤的作用是为角色建立可参与碰撞检测的边界。继续选中Player，单击Add Component，搜索Box Collider 2D；单击Edit Collider后拖动绿色控制点，使碰撞框覆盖角色主体，同时尽量避开装饰性边缘和透明留白。碰撞框过大或过小都会影响角色站立、受击和拾取判断（见图2-30）。",
+          "",
+          "图2-30 调整Player的Box Collider 2D边界",
+          "步骤3：创建平台并配置碰撞。该步骤的作用是验证角色与环境之间的物理交互。将一个平台Sprite拖入Scene窗口，命名为Ground，放置到Player下方；为Ground添加Box Collider 2D。静态平台通常不需要Rigidbody2D，若确实需要添加，则应将Body Type设置为Static，避免平台受到重力影响（见图2-31）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image35.png",
+        "rid": "rId40",
+        "size": [
+          1882,
+          1062
+        ],
+        "sha256": "aeb12c93f7fcfc58eb0d52c6196880ec5856a49d8f9dc73d668eeb5af57bf33d",
+        "pixels": "a8a06ee61ddfc2331e37218f42fcf1e5a2a7719d4a8cf9b800481d722f60f992",
+        "matches": [],
+        "caption": "图2-31 Ground平台对象的碰撞组件",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-034.png",
+        "nearby": [
+          "步骤3：创建平台并配置碰撞。该步骤的作用是验证角色与环境之间的物理交互。将一个平台Sprite拖入Scene窗口，命名为Ground，放置到Player下方；为Ground添加Box Collider 2D。静态平台通常不需要Rigidbody2D，若确实需要添加，则应将Body Type设置为Static，避免平台受到重力影响（见图2-31）。",
+          "",
+          "图2-31 Ground平台对象的碰撞组件",
+          "步骤4：运行场景检查物理效果。该步骤的作用是把组件参数与实际运行表现对应起来。单击播放按钮，观察Player是否因重力下落并停留在Ground上方；若角色直接穿过平台，应检查两个对象是否都具有Collider2D，以及Player是否已添加Rigidbody2D。测试结束后退出Play模式，确认不在运行状态下继续修改场景（见图2-32）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image36.png",
+        "rid": "rId41",
+        "size": [
+          1443,
+          829
+        ],
+        "sha256": "12b02c45bea4314f69e8952ef049028781135f9df9e078aa5dcdea25cc124656",
+        "pixels": "ca6f73923505a654cd0d28ac30204ecfb4f4928f9cb25629e1fef6a36724a302",
+        "matches": [],
+        "caption": "图2-32 Rigidbody2D与Collider2D的基础碰撞效果",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-035.png",
+        "nearby": [
+          "步骤4：运行场景检查物理效果。该步骤的作用是把组件参数与实际运行表现对应起来。单击播放按钮，观察Player是否因重力下落并停留在Ground上方；若角色直接穿过平台，应检查两个对象是否都具有Collider2D，以及Player是否已添加Rigidbody2D。测试结束后退出Play模式，确认不在运行状态下继续修改场景（见图2-32）。",
+          "",
+          "图2-32 Rigidbody2D与Collider2D的基础碰撞效果",
+          "任务小结：完成任务三后，学习者应能够使用Hierarchy组织场景对象，理解GameObject与组件的关系，正确调整Transform，并为角色和平台配置基础显示、物理与碰撞组件。",
+          "任务四 场景基础元素与开发规范"
+        ]
+      },
+      {
+        "part": "word/media/image37.png",
+        "rid": "rId42",
+        "size": [
+          338,
+          362
+        ],
+        "sha256": "d79c09ca7843b5746546d1fa3d98c920414109bf7e82dc1c3179baad2fd10cca",
+        "pixels": "0a8ca612b760fb8dd00647545d05bc493a8338a9c9d6b807ca62a1b46d8cc220",
+        "matches": [
+          "图2-33 Level01场景基础对象分类.png"
+        ],
+        "caption": "图2-33 Level01场景基础对象分类",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-036.png",
+        "nearby": [
+          "步骤1：建立Level01场景结构。该步骤的作用是为环境、玩法和界面元素预留清晰的归属位置。打开Scenes文件夹中的Level01场景，在Level01节点下检查Environment、Gameplay和UI是否存在；将背景、地面和装饰对象放入Environment，将Player和后续可交互对象放入Gameplay（见图2-33）。",
+          "",
+          "图2-33 Level01场景基础对象分类",
+          "步骤2：添加背景与平台元素。该步骤的作用是先建立角色可见的活动区域与落脚区域。将背景Sprite拖入Scene窗口并命名为BG，将其放入Environment；再放置一个或多个平台对象（如天空背景Sky），使Player初始位置位于平台上方。背景的缩放应覆盖Game窗口可见范围，平台之间应保留适合角色跳跃的距离（见图2-34）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image38.png",
+        "rid": "rId43",
+        "size": [
+          1306,
+          898
+        ],
+        "sha256": "2c96e7f14442c0768c499a918647b01ad76613d04f71f1bcd62765e8da9b3eb7",
+        "pixels": "a7642e5e447c1bd756bc66b5002a703354075cb461307b2777ddee49ed9f0779",
+        "matches": [],
+        "caption": "图2-34 2D场景中的背景、平台与角色布局",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-037.png",
+        "nearby": [
+          "步骤2：添加背景与平台元素。该步骤的作用是先建立角色可见的活动区域与落脚区域。将背景Sprite拖入Scene窗口并命名为BG，将其放入Environment；再放置一个或多个平台对象（如天空背景Sky），使Player初始位置位于平台上方。背景的缩放应覆盖Game窗口可见范围，平台之间应保留适合角色跳跃的距离（见图2-34）。",
+          "",
+          "图2-34 2D场景中的背景、平台与角色布局",
+          "步骤3：设置主摄像机。该步骤的作用是确定游戏最终呈现给玩家的画面范围。选中Main Camera，在Inspector中确认Projection为Orthographic；通常将Transform Position设置为X＝0、Y＝0、Z＝-10，再根据场景大小调整Orthographic Size。调整后切换到Game窗口，检查角色与平台是否完整位于画面内（见图2-35）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image39.png",
+        "rid": "rId44",
+        "size": [
+          632,
+          736
+        ],
+        "sha256": "deee1ed98bdf536e7501f66c36e9177cd5f0450be3b3a31c5b9918adb5a78ff1",
+        "pixels": "6a2411a7c8a35314ce5416ce49c04661148b768518a3d5354cee794fde0386ae",
+        "matches": [
+          "图2-35  2D主摄像机的基础设置.png"
+        ],
+        "caption": "图2-35  2D主摄像机的基础设置",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-038.png",
+        "nearby": [
+          "步骤3：设置主摄像机。该步骤的作用是确定游戏最终呈现给玩家的画面范围。选中Main Camera，在Inspector中确认Projection为Orthographic；通常将Transform Position设置为X＝0、Y＝0、Z＝-10，再根据场景大小调整Orthographic Size。调整后切换到Game窗口，检查角色与平台是否完整位于画面内（见图2-35）。",
+          "",
+          "图2-35  2D主摄像机的基础设置",
+          "步骤4：检查2D URP默认材质与Sprite渲染效果。选中Player、BG或Ground等Sprite对象，在Inspector中查看Sprite Renderer组件，确认Material保持默认时对象能正常显示；如需统一视觉色调，可优先调整Sprite Renderer的Color（见图2-36）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image40.png",
+        "rid": "rId45",
+        "size": [
+          1890,
+          1206
+        ],
+        "sha256": "f1cd000de087701f4e5acaf83b7a86c112360b69c728c77c8dab7fbdf6a4a036",
+        "pixels": "69692d9092391c13716f0726577f6e808f6105473c0258261180f8e505c9e393",
+        "matches": [],
+        "caption": "图2-36 2D URP 模板下 Sprite 默认渲染检查",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-039.png",
+        "nearby": [
+          "步骤4：检查2D URP默认材质与Sprite渲染效果。选中Player、BG或Ground等Sprite对象，在Inspector中查看Sprite Renderer组件，确认Material保持默认时对象能正常显示；如需统一视觉色调，可优先调整Sprite Renderer的Color（见图2-36）。",
+          "",
+          "图2-36 2D URP 模板下 Sprite 默认渲染检查",
+          "步骤5：检查2D光照与渲染器配置。本步骤用于确认Universal 2D模板已经使用2D Renderer，并且场景中已有可用的Global Light 2D或等效全局光照。一般情况下不需要重新创建光源或重新设置渲染管线；若Game视图中Sprite亮度正常，记录检查结果即可。若画面偏黑或光照无效，再检查Renderer Data是否为2D Renderer、场景中是否存在Global Light 2D（见图2-37）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image41.png",
+        "rid": "rId46",
+        "size": [
+          1884,
+          1096
+        ],
+        "sha256": "6b43a7ce1d77263da5e0149bce79dbd5dab9a0a2e596b4a51ef78ed36b71cbcc",
+        "pixels": "2f3fd9c1888405aa460e0052cc0bc987209c12f7fc22e7b06059614cd67c59a5",
+        "matches": [],
+        "caption": "图2-37 2D URP 光照与渲染器检查",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-040.png",
+        "nearby": [
+          "步骤5：检查2D光照与渲染器配置。本步骤用于确认Universal 2D模板已经使用2D Renderer，并且场景中已有可用的Global Light 2D或等效全局光照。一般情况下不需要重新创建光源或重新设置渲染管线；若Game视图中Sprite亮度正常，记录检查结果即可。若画面偏黑或光照无效，再检查Renderer Data是否为2D Renderer、场景中是否存在Global Light 2D（见图2-37）。",
+          "",
+          "图2-37 2D URP 光照与渲染器检查",
+          "二、预制体创建与资源复用",
+          "Prefab是可复用的对象模板。把角色、平台、道具等重复使用的对象制作为Prefab后，可以在多个场景或多个位置创建实例，并通过模板统一维护组件结构和默认参数。教学中应先区分三个概念：Project窗口中的Prefab是模板，Hierarchy中拖出来的是实例，Inspector中的Overrides表示实例相对于模板的差异。"
+        ]
+      },
+      {
+        "part": "word/media/image42.png",
+        "rid": "rId47",
+        "size": [
+          1444,
+          789
+        ],
+        "sha256": "4152337df02bd3991f35faf074e3c5fff40f9a89cb2f3a99587d34f515606d04",
+        "pixels": "b50d597b40868842267394d1ec20d41f4f2029130cb88c391e8f9a70e0a97a65",
+        "matches": [],
+        "caption": "图2-38 Player预制体创建与场景实例",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-041.png",
+        "nearby": [
+          "步骤1：创建Player预制体。本步骤用于固定角色对象的基础结构，方便后续关卡复用。先确认Player根对象负责Rigidbody2D、Collider2D和控制脚本，PlayerVisual子对象只负责Sprite Renderer；然后将Hierarchy中的Player根对象拖入Assets/Prefabs文件夹，生成pref_Player。以后需要角色时，应从pref_Player拖入场景，而不是重新手动搭建一套Player（见图2-38）。",
+          "",
+          "图2-38 Player预制体创建与场景实例",
+          "步骤2：用Ground预制体生成多个平台实例。本步骤用于理解“模板”和“实例”的关系。先保留一个已经调整好Sprite Renderer与Collider2D的Ground对象，将它拖入Assets/Prefabs文件夹，生成pref_Ground；再从Project窗口把pref_Ground拖回Scene三次，分别命名为Ground_01、Ground_02、Ground_03，并只调整它们的Transform Position。这样可以观察到多个平台实例共享同一套Sprite与Collider2D配置（见图2-39）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image43.png",
+        "rid": "rId48",
+        "size": [
+          1445,
+          662
+        ],
+        "sha256": "1c70d40dd3080c513ce2318b03d89fc385275bbe7ce723b97bde683b907de495",
+        "pixels": "fa512261f47fe6bb1c47ec8c0c751d6fada9b8131b2f75021a52a15cb0604879",
+        "matches": [],
+        "caption": "图2-39 Ground 预制体模板与多个场景实例",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-042.png",
+        "nearby": [
+          "步骤2：用Ground预制体生成多个平台实例。本步骤用于理解“模板”和“实例”的关系。先保留一个已经调整好Sprite Renderer与Collider2D的Ground对象，将它拖入Assets/Prefabs文件夹，生成pref_Ground；再从Project窗口把pref_Ground拖回Scene三次，分别命名为Ground_01、Ground_02、Ground_03，并只调整它们的Transform Position。这样可以观察到多个平台实例共享同一套Sprite与Collider2D配置（见图2-39）。",
+          "",
+          "图2-39 Ground 预制体模板与多个场景实例",
+          "步骤3：区分“修改实例”和“修改Prefab模板”。选中Ground_02，只改变它的位置或颜色，观察Inspector顶部的Overrides提示，这属于当前实例的覆盖修改；如果希望所有平台都使用同样的颜色或Collider2D尺寸，再点击Overrides中的Apply写回Prefab模板。教学中建议先演示一次“只改实例”，再演示一次“Apply到模板”，并提醒学生不要随意Apply不确定的改动（见图2-40）。",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image44.png",
+        "rid": "rId49",
+        "size": [
+          1444,
+          530
+        ],
+        "sha256": "4b0659b953d0f7533459d41621764ce574c4a810f171e75436ea94ecb8055999",
+        "pixels": "499c18bbd6ed144af692c0b0744f841a3984189f3a10011c6643d570b6e4f16d",
+        "matches": [],
+        "caption": "图2-40 Prefab 实例覆盖与 Apply 操作",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-043.png",
+        "nearby": [
+          "步骤3：区分“修改实例”和“修改Prefab模板”。选中Ground_02，只改变它的位置或颜色，观察Inspector顶部的Overrides提示，这属于当前实例的覆盖修改；如果希望所有平台都使用同样的颜色或Collider2D尺寸，再点击Overrides中的Apply写回Prefab模板。教学中建议先演示一次“只改实例”，再演示一次“Apply到模板”，并提醒学生不要随意Apply不确定的改动（见图2-40）。",
+          "",
+          "图2-40 Prefab 实例覆盖与 Apply 操作",
+          "三、项目开发规范与过程记录",
+          "开发规范不是额外增加操作量，而是把已经完成的目录、命名、层级、Prefab和过程记录整理成可检查、可复用、可协作的项目状态。对于课程项目，本节建议采用“检查项+记录结果”的方式呈现，避免与前序操作重复，同时训练学生在开发过程中留下可追溯的依据。"
+        ]
+      },
+      {
+        "part": "word/media/image45.png",
+        "rid": "rId50",
+        "size": [
+          662,
+          914
+        ],
+        "sha256": "360020af158b9bee9b3c9d7561697d06ef355f89b01c22704fefad158b1b0949",
+        "pixels": "09732861d93841ea93c555a8a587177ce6109d004e1c2a0c8555d7c4a8472ed1",
+        "matches": [
+          "图2-41 Unity 2D 项目的基础工程规范示例.png"
+        ],
+        "caption": "图2-41 Unity 2D 项目的基础工程规范示例",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch02-044.png",
+        "nearby": [
+          "步骤1：完成Level01开发规范检查。本步骤用于把前面分散完成的对象、资源和Prefab整理为清晰的关卡结构。检查Assets目录是否包含Scenes、Scripts、Sprites、Prefabs、Materials等常用文件夹；检查Hierarchy是否包含Environment、Gameplay、UI等分组；检查pref_Player、pref_Ground是否已经保存到Prefabs文件夹；最后保存Level01场景（见图2-41）。",
+          "",
+          "图2-41 Unity 2D 项目的基础工程规范示例",
+          "步骤2：填写项目开发过程记录。本步骤用于让项目在后续课程、不同设备和团队协作中能够被复现。在项目记录文档中填写Unity版本、项目模板、项目路径、主要资源目录、已创建Prefab、当前场景名称、已发现问题和处理结果。使用AI工具生成代码或检查清单时，应以实际Unity项目状态为准，并在记录中区分AI建议、人工修改和最终采用的内容（见表2-1～表2-7）。",
+          "《太空垃圾回收》Unity 2D项目开发过程记录日志示例"
+        ]
+      }
+    ],
+    "svg": []
+  },
+  {
+    "chapter": 3,
+    "doc": "E:\\写教材\\1013样章\\样章03.docx",
+    "doc_sha256": "ababdc447ce3bbfec1103e377ccd2a1a939823307a6065709f99656fd63fa6c0",
+    "files": [
+      {
+        "name": "图3-01.png",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-01.png",
+        "sha256": "c42891953c86a27db6849a1851de6a0f0f94d6a58cc548f1c80a7dccdca4db1f",
+        "size": [
+          3833,
+          2567
+        ],
+        "pixels": "7538ea1f9b182149a9d86f298016efe2b2b8bae72e5eab4922add72af8df7ab4"
+      },
+      {
+        "name": "图3-01.svg",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-01.svg",
+        "sha256": "6ab80638eb8af5a671098feddc8c3bc031d4cad16756f29b9ad70c4945062bb7"
+      },
+      {
+        "name": "图3-02.png",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-02.png",
+        "sha256": "0fc3a59472e3af1816a6c9f1e7ef86687ab18bfb2ae339bf42ea2412d9fbabf6",
+        "size": [
+          3833,
+          2250
+        ],
+        "pixels": "890f134718aa4f769fe63fa3a0d6d3501f2fc091b8d43659cb0109b5ccd83905"
+      },
+      {
+        "name": "图3-02.svg",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-02.svg",
+        "sha256": "d61bf5736232f6746690562eb7eb7cd029212568a30f6f103a99bccc71899414"
+      },
+      {
+        "name": "图3-03.png",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-03.png",
+        "sha256": "f66908da2e9edcdc27565c2db76d5501c754b1606e22345f8d4686e8ce5ff098",
+        "size": [
+          3833,
+          2017
+        ],
+        "pixels": "81e9fd82d50d408c8fde829c8ce68bfc296d7e8da3cff6533f6833446045cedc"
+      },
+      {
+        "name": "图3-03.svg",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-03.svg",
+        "sha256": "7d854d9bbe0e68d5629943bb43fb3ae5c88d1498775f56d94a094eebb713b51d"
+      },
+      {
+        "name": "图3-04.png",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-04.png",
+        "sha256": "83a27250329e65d0aa8666305a7478095400db62790a1606fe7f3fb148d9bb55",
+        "size": [
+          3833,
+          2042
+        ],
+        "pixels": "6d4cc3eee1e10a73ae10a4ea6fbd170741b90332744cb669ae38b148330a9bf9"
+      },
+      {
+        "name": "图3-04.svg",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-04.svg",
+        "sha256": "60bc9cb43a9eafc1a0046df65857036e7a96c5629e3f80f9edff317487161d72"
+      },
+      {
+        "name": "图3-05.png",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-05.png",
+        "sha256": "ef2b228e61acb25f1374f3d255d20b2b722fdd787305207c3a8f373f3b06b75f",
+        "size": [
+          3833,
+          2042
+        ],
+        "pixels": "45ba4b840a0bd6d1bc211dd4eb53a894cc7f0ba6e889150fe68f922005aabe94"
+      },
+      {
+        "name": "图3-05.svg",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-05.svg",
+        "sha256": "3546d363bf2955ffa215c942182d6aacfaeccf895af62e87e8a3d45851c3e42a"
+      },
+      {
+        "name": "图3-06.png",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-06.png",
+        "sha256": "65f07267b6567ba99cd72d72a933b7a4f2607271854015113eac8a5a9d9e1b4f",
+        "size": [
+          3833,
+          3292
+        ],
+        "pixels": "e0deecf37afff0202d7daf7aaa78f94408aebb90c70b37c5c3955a22b56c6b03"
+      },
+      {
+        "name": "图3-06.svg",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-06.svg",
+        "sha256": "9aa04b17e4a1b3f7b9d2734c82b98e926bf07aadb061ab696d8a876395bd97df"
+      },
+      {
+        "name": "图3-07.png",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-07.png",
+        "sha256": "8419aacb8ae232892432c81a556ad9ea1fc31668d04498e19940739cfa22d0c5",
+        "size": [
+          3833,
+          2567
+        ],
+        "pixels": "34578e5cb638f79d966da72682e67021e4b2b429f514de5f4ca9f46b4a5032b8"
+      },
+      {
+        "name": "图3-07.svg",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-07.svg",
+        "sha256": "548934732391525f15753b47565461ffe46dae17a3d65e9594793bdeb6ee4b7f"
+      },
+      {
+        "name": "图3-08.png",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-08.png",
+        "sha256": "8c1f404a47180247b393c77253de50854d927257522ae6272621774b2822db9f",
+        "size": [
+          3833,
+          2833
+        ],
+        "pixels": "9565db1d46e5abae23caafd291711ad6458f7760cc0a20a50997141b31a8bb77"
+      },
+      {
+        "name": "图3-08.svg",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-08.svg",
+        "sha256": "9ad18177f86d3f31e1154e159477f82b48cec83617a56089f96f44c736343048"
+      },
+      {
+        "name": "图3-09.png",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-09.png",
+        "sha256": "db05ce5fa8c3e0c6583bf20bf6a473d38becefe19ed187e8111ebbf0f9e1ca10",
+        "size": [
+          3833,
+          3117
+        ],
+        "pixels": "cd61a4b8a7c69ef207640a40c7c21caf97bf3a1dd0e27e9b139fdbd94e361ba8"
+      },
+      {
+        "name": "图3-09.svg",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-09.svg",
+        "sha256": "f4e09bd807808172109f429ca4b58d1c5c767d9ba7b05f8c6826f4ed100cf7b3"
+      },
+      {
+        "name": "图3-10.png",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-10.png",
+        "sha256": "de6f96fef1a03ea28d7655da673ba288e526f1e62f3ca173cbb094730ef74619",
+        "size": [
+          3833,
+          2567
+        ],
+        "pixels": "d227261b951e9592734151ad3d9fff964d3da136764141cd5f8a57ff8e36b7f9"
+      },
+      {
+        "name": "图3-10.svg",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-10.svg",
+        "sha256": "f66d8c32ddc34d5f5a47fc25b63d5ceb7b2580ebaee7e8eba11748d7ac4fbf50"
+      },
+      {
+        "name": "图3-11.png",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-11.png",
+        "sha256": "b88c5731c57717d5f8b8d5e1d637fa87be0d05a4050c46f3773ac0266bafb384",
+        "size": [
+          3833,
+          2875
+        ],
+        "pixels": "62b24dfcfcfc333f68b3740f29ea22b05c8b1dcd5b23b46218168d2e313d1c8e"
+      },
+      {
+        "name": "图3-11.svg",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-11.svg",
+        "sha256": "12795b28a9809815aa78f06daa667d24af9904f373bda57676e716dd0ec4d453"
+      },
+      {
+        "name": "图3-12.png",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-12.png",
+        "sha256": "7277b8051ab90b0d6cfaa1eac185150a4f12e3431bf62bb5e8274b8810f4b4f6",
+        "size": [
+          3833,
+          3833
+        ],
+        "pixels": "67208a2af8e46b3013d8c3cec472ed4f6445dc6cb2312df5a4c85780ba263aba"
+      },
+      {
+        "name": "图3-12.svg",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-12.svg",
+        "sha256": "56b3fbd31e62390086b8f413655855c88203d698028c64e2f71608c447fffaaf"
+      },
+      {
+        "name": "图3-13.png",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-13.png",
+        "sha256": "5c48e2a7dd7f1788532e3203ba6e9595ab6f0c7117b41f264c06ef16c7359289",
+        "size": [
+          3833,
+          2875
+        ],
+        "pixels": "1b0313118be236405482fdf6374583144e4110877de9dabab89602b57227ba7b"
+      },
+      {
+        "name": "图3-13.svg",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-13.svg",
+        "sha256": "55591188bea7aabeeba3a86318fa095f8125dff9ef690477ebb07dbf7f9a8e6c"
+      },
+      {
+        "name": "图3-14.png",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-14.png",
+        "sha256": "2c35a1511ccc327f89e6bcb2e0e719bf24156d870142907621d9d9443a2be4a8",
+        "size": [
+          3833,
+          3633
+        ],
+        "pixels": "178a6622a35d485b6f8d7c99603959b84c52a84880943f63c88044888bbfab76"
+      },
+      {
+        "name": "图3-14.svg",
+        "path": "E:\\写教材\\1013样章\\样章03-图\\图3-14.svg",
+        "sha256": "f4416852d1ee42803ce2513b271d9712395ee20b49c889a0df0346b702990cca"
+      }
+    ],
+    "media": [
+      {
+        "part": "word/media/image1.png",
+        "rid": "rId6",
+        "size": [
+          3833,
+          2567
+        ],
+        "sha256": "c42891953c86a27db6849a1851de6a0f0f94d6a58cc548f1c80a7dccdca4db1f",
+        "pixels": "7538ea1f9b182149a9d86f298016efe2b2b8bae72e5eab4922add72af8df7ab4",
+        "matches": [
+          "图3-01.png"
+        ],
+        "caption": "图3-1游戏类型、玩家动词与核心玩法的关系",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch03-001.png",
+        "nearby": [
+          "游戏类型确定体验预期，玩家动词将预期转化为操作，规则限定操作条件，反馈呈现行为结果。四者应共同服务于核心玩法，形成从类型定位到体验结果的设计关系（见图3-1）。",
+          "",
+          "图3-1游戏类型、玩家动词与核心玩法的关系",
+          "3. 构建核心循环。核心循环是玩家在短时间内不断重复的“行动—结果—调整”过程。它通常由目标提示、玩家操作、系统判定、即时反馈和下一目标组成。循环过长，玩家难以理解行为与结果的关系；循环过短且缺少变化，又容易产生重复感。",
+          "《星跃邮差》的核心循环可概括为“观察路线—选择落点—移动与跳跃—收集能量—完成投递—获得评价与新路线”（见图3-2）。"
+        ]
+      },
+      {
+        "part": "word/media/image2.png",
+        "rid": "rId7",
+        "size": [
+          3833,
+          2250
+        ],
+        "sha256": "0fc3a59472e3af1816a6c9f1e7ef86687ab18bfb2ae339bf42ea2412d9fbabf6",
+        "pixels": "890f134718aa4f769fe63fa3a0d6d3501f2fc091b8d43659cb0109b5ccd83905",
+        "matches": [
+          "图3-02.png"
+        ],
+        "caption": "图3-2 《星跃邮差》核心玩法循环",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch03-002.png",
+        "nearby": [
+          "《星跃邮差》的核心循环可概括为“观察路线—选择落点—移动与跳跃—收集能量—完成投递—获得评价与新路线”（见图3-2）。",
+          "",
+          "图3-2 《星跃邮差》核心玩法循环",
+          "为了避免核心循环停留在口号层面，需要逐项记录每个环节的玩家输入、系统判定与可观察输出，使玩法描述能够转化为可实现、可验证的规则（见表3-2）。",
+          "表3-2 《星跃邮差》核心循环拆解"
+        ]
+      },
+      {
+        "part": "word/media/image3.png",
+        "rid": "rId8",
+        "size": [
+          3833,
+          2017
+        ],
+        "sha256": "f66908da2e9edcdc27565c2db76d5501c754b1606e22345f8d4686e8ce5ff098",
+        "pixels": "81e9fd82d50d408c8fde829c8ce68bfc296d7e8da3cff6533f6833446045cedc",
+        "matches": [
+          "图3-03.png"
+        ],
+        "caption": "图3-3目标用户画像卡示例",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch03-003.png",
+        "nearby": [
+          "用户画像卡可以将使用情境、需求证据与设计响应关联起来，把分散的信息组织为团队共识。画像用于说明设计依据，不应捏造真实个人隐私，也不应把群体刻板印象当作事实（见图3-3）。",
+          "",
+          "图3-3目标用户画像卡示例",
+          "课堂活动：体验定位对照检查",
+          "小组分别用“紧张竞速”和“轻快探索”描述同一平台跳跃关卡，比较计时方式、失败惩罚、音乐节奏、平台间距与反馈强度的差异。由此说明：体验关键词必须能够影响具体设计，而不是宣传口号。"
+        ]
+      },
+      {
+        "part": "word/media/image4.png",
+        "rid": "rId9",
+        "size": [
+          3833,
+          2042
+        ],
+        "sha256": "83a27250329e65d0aa8666305a7478095400db62790a1606fe7f3fb148d9bb55",
+        "pixels": "6d4cc3eee1e10a73ae10a4ea6fbd170741b90332744cb669ae38b148330a9bf9",
+        "matches": [
+          "图3-04.png"
+        ],
+        "caption": "图3-4输入—规则—状态—反馈闭环",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch03-004.png",
+        "nearby": [
+          "",
+          "",
+          "图3-4输入—规则—状态—反馈闭环",
+          "任务二 AI辅助创意与叙事设计",
+          "生成式AI能够在短时间内提供大量主题、角色、任务和文本候选，但“数量多”并不等于“适合做成游戏”。本任务把AI放在发散、重组和检查环节，通过约束条件、评价维度和人工选择，使创意逐步收敛为能够进入开发的设计方案。"
+        ]
+      },
+      {
+        "part": "word/media/image5.png",
+        "rid": "rId10",
+        "size": [
+          3833,
+          2042
+        ],
+        "sha256": "ef2b228e61acb25f1374f3d255d20b2b722fdd787305207c3a8f373f3b06b75f",
+        "pixels": "45ba4b840a0bd6d1bc211dd4eb53a894cc7f0ba6e889150fe68f922005aabe94",
+        "matches": [
+          "图3-05.png"
+        ],
+        "caption": "图3-5 AI辅助主题与世界观设计流程",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch03-005.png",
+        "nearby": [
+          "3. 使用评价矩阵收敛。评价维度应与项目目标对应，例如玩法匹配度、视觉辨识度、2D实现难度、叙事扩展性、内容安全和原创风险。团队先独立评分，再讨论分歧，避免只选择“听起来最酷”的方案。主题与世界观设计应从人工定义约束出发，经AI生成候选、人工评价与整合删减，形成世界观卡和版本记录，并依据新证据持续修订（见图3-5）。",
+          "",
+          "图3-5 AI辅助主题与世界观设计流程",
+          "提示词示例：主题与世界观发散",
+          "你是一名小型独立游戏策划。请为一款面向10岁以上休闲玩家、单关3～5分钟、以“移动—跳跃—短距离滑翔—投递”为核心循环的2D平台游戏提出4个差异明显的主题方案。每个方案包含：一句话主题、3条世界规则、主要冲突、视觉母题、与核心玩法的对应关系、首版不应加入的内容。不要加入多人联网、复杂战斗或开放世界。最后用表格比较实现风险。"
+        ]
+      },
+      {
+        "part": "word/media/image6.png",
+        "rid": "rId11",
+        "size": [
+          3833,
+          3292
+        ],
+        "sha256": "65f07267b6567ba99cd72d72a933b7a4f2607271854015113eac8a5a9d9e1b4f",
+        "pixels": "e0deecf37afff0202d7daf7aaa78f94408aebb90c70b37c5c3955a22b56c6b03",
+        "matches": [
+          "图3-06.png"
+        ],
+        "caption": "图3-6 AI生成主题候选与人工批注示例",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch03-006.png",
+        "nearby": [
+          "AI协作记录应保留“约束输入—候选输出—人工批注”的证据链，将候选方案与采用、修改、删除的判断对应起来，使团队能够追溯选择依据。使用真实对话截图记录过程时，应遮盖账号、个人信息和无关内容（见图3-6）。",
+          "",
+          "图3-6 AI生成主题候选与人工批注示例",
+          "世界观卡的最小内容。收敛后的世界观可控制在一页：世界一句话、时间与地点、三条稳定规则、关键资源、主要冲突、视觉母题、与核心机制的解释关系、首版边界。对于《星跃邮差》，漂浮群岛需要能量邮路维持稳定，这一规则同时解释了能量收集、投递目标和关卡解锁。",
+          "二、AI辅助玩法机制与角色设定"
+        ]
+      },
+      {
+        "part": "word/media/image7.png",
+        "rid": "rId12",
+        "size": [
+          3833,
+          2567
+        ],
+        "sha256": "8419aacb8ae232892432c81a556ad9ea1fc31668d04498e19940739cfa22d0c5",
+        "pixels": "34578e5cb638f79d966da72682e67021e4b2b429f514de5f4ca9f46b4a5032b8",
+        "matches": [
+          "图3-07.png"
+        ],
+        "caption": "图3-7玩法机制—角色能力—关卡元素映射",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch03-007.png",
+        "nearby": [
+          "机制、角色能力、关卡元素与反馈应相互对应。例如，移动能力对应平台与落点反馈，滑翔能力对应风道和能量资源，投递行为对应目标区与完成提示，使每项能力都有明确的使用条件和可观察结果（见图3-7）。",
+          "",
+          "图3-7玩法机制—角色能力—关卡元素映射",
+          "角色首先承担系统功能。主角需要提供操作承载和成长动机；委托人提供目标与情绪变化；引导角色帮助玩家理解规则；阻碍角色或环境制造风险。角色数量越少，单个角色承担的功能越应明确。角色卡应明确玩法功能、短期目标、长期动机、优势与限制、视觉识别和语言规则，避免AI生成大量与玩法无关的传记（见表3-7）。",
+          "表3-7 《星跃邮差》角色功能卡"
+        ]
+      },
+      {
+        "part": "word/media/image8.png",
+        "rid": "rId13",
+        "size": [
+          3833,
+          2833
+        ],
+        "sha256": "8c1f404a47180247b393c77253de50854d927257522ae6272621774b2822db9f",
+        "pixels": "9565db1d46e5abae23caafd291711ad6458f7760cc0a20a50997141b31a8bb77",
+        "matches": [
+          "图3-08.png"
+        ],
+        "caption": "图3-8 《星跃邮差》角色关系与功能图",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch03-008.png",
+        "nearby": [
+          "主要角色与环境应围绕主角的行动形成清晰的功能关系：邮局管理员发布任务，居民提供生活线索，探险与研究委托人引导路线或反馈变化，风暴环境形成阻碍，共同推动露米完成投递（见图3-8）。",
+          "",
+          "图3-8 《星跃邮差》角色关系与功能图",
+          "提示词示例：机制与角色联合审核",
+          "请检查以下机制与角色设定是否支持“轻快、专注、温暖、愿意再试”的体验定位。逐项指出：对应的玩家行为、可能增加的按键或界面负担、Unity 2D最小实现、与现有规则的冲突、可以删减的部分。不要新增系统，先优化已有方案。"
+        ]
+      },
+      {
+        "part": "word/media/image9.png",
+        "rid": "rId14",
+        "size": [
+          3833,
+          3117
+        ],
+        "sha256": "db05ce5fa8c3e0c6583bf20bf6a473d38becefe19ed187e8111ebbf0f9e1ca10",
+        "pixels": "cd61a4b8a7c69ef207640a40c7c21caf97bf3a1dd0e27e9b139fdbd94e361ba8",
+        "matches": [
+          "图3-09.png"
+        ],
+        "caption": "图3-9任务流程与剧情信息并行结构",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch03-009.png",
+        "nearby": [
+          "任务流程与剧情信息应并行推进，避免先观看长篇文字再进入与剧情无关的关卡。接取、行动、风险、完成和奖励应分别对应提出疑问、发现线索、角色回应、世界变化与新的叙事钩子（见图3-9）。",
+          "",
+          "图3-9任务流程与剧情信息并行结构",
+          "对于3～5关的教学原型，可以使用“建立—变化—升级—抉择—回应”的五节拍结构安排剧情，使玩法学习、挑战递进与叙事发展相互配合（见表3-9）。",
+          "表3-9 《星跃邮差》五节拍剧情结构"
+        ]
+      },
+      {
+        "part": "word/media/image10.png",
+        "rid": "rId15",
+        "size": [
+          3833,
+          2567
+        ],
+        "sha256": "de6f96fef1a03ea28d7655da673ba288e526f1e62f3ca173cbb094730ef74619",
+        "pixels": "d227261b951e9592734151ad3d9fff964d3da136764141cd5f8a57ff8e36b7f9",
+        "matches": [
+          "图3-10.png"
+        ],
+        "caption": "图3-10轻量级游戏策划案结构",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch03-010.png",
+        "nearby": [
+          "策划案应从定位与体验出发，逐层说明核心玩法、规则、世界观与任务结构，再落实界面、资源、技术约束和测试方案。各层内容共同服务于核心玩法循环的实现与验证（见图3-10）。",
+          "",
+          "图3-10轻量级游戏策划案结构",
+          "1. 每一条描述都应支持决策。“画面很唯美”难以指导制作，可改写为“场景使用低饱和蓝紫色，交互物使用高亮暖黄色，并通过轮廓与亮度同时区分可交互对象”。后者能够转化为美术规范和测试问题。",
+          "2. 区分确定、假设与待办。已确认内容写入当前方案；尚未验证的内容标记为“假设”；需要补充的内容进入待办列表并指定负责人和截止时间。不要让推测以确定语气混入正式规格。"
+        ]
+      },
+      {
+        "part": "word/media/image11.png",
+        "rid": "rId16",
+        "size": [
+          3833,
+          2875
+        ],
+        "sha256": "b88c5731c57717d5f8b8d5e1d637fa87be0d05a4050c46f3773ac0266bafb384",
+        "pixels": "62b24dfcfcfc333f68b3740f29ea22b05c8b1dcd5b23b46218168d2e313d1c8e",
+        "matches": [
+          "图3-11.png"
+        ],
+        "caption": "图3-11 AI辅助策划文档撰写与人工审核闭环",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch03-011.png",
+        "nearby": [
+          "步骤5 记录采用与拒绝。将AI输出中的采用项、修改项、拒绝项及理由写入协作记录，最终由负责人签字或确认。事实清单、结构化提示、AI草稿、事实核验、一致性检查、人工定稿与版本记录应形成闭环；发现问题后返回相应环节修订（见图3-11）。",
+          "",
+          "图3-11 AI辅助策划文档撰写与人工审核闭环",
+          "提示词示例：把笔记整理为策划文档",
+          "请仅依据我提供的事实清单，将内容整理为“核心玩法”章节。结构为：一句话玩法、玩家动词、核心循环、成功与失败、首版边界、待确认事项。不得新增角色、机制或数值；材料中没有的信息统一写“待确认”。输出后另列一张“原始事实—文档表述”对应表，便于核验。"
+        ]
+      },
+      {
+        "part": "word/media/image12.png",
+        "rid": "rId17",
+        "size": [
+          3833,
+          3833
+        ],
+        "sha256": "7277b8051ab90b0d6cfaa1eac185150a4f12e3431bf62bb5e8274b8810f4b4f6",
+        "pixels": "67208a2af8e46b3013d8c3cec472ed4f6445dc6cb2312df5a4c85780ba263aba",
+        "matches": [
+          "图3-12.png"
+        ],
+        "caption": "图3-12 《星跃邮差》低保真原型四格流程",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch03-012.png",
+        "nearby": [
+          "《星跃邮差》的低保真原型可以先用四格流程呈现接取任务、观察路线、跳跃或滑翔、投递结算，明确各阶段的输入、状态变化与反馈，展示玩家从接取信件到结算的完整体验（见图3-12）。",
+          "",
+          "图3-12 《星跃邮差》低保真原型四格流程",
+          "2. 将假设改写为可验证问题。“滑翔很好玩”可以改写为：“首次接触滑翔的测试者能否在不阅读长文字的情况下，于两次尝试内穿过第一个风道？”问题应对应观察方法和通过标准。测试前应逐项确定待验证假设、原型形式、测试任务、观察指标和通过标准，使测试计划能够直接指导观察与判断（见表3-13）。",
+          "表3-13低保真原型测试计划"
+        ]
+      },
+      {
+        "part": "word/media/image13.png",
+        "rid": "rId18",
+        "size": [
+          3833,
+          2875
+        ],
+        "sha256": "5c48e2a7dd7f1788532e3203ba6e9595ab6f0c7117b41f264c06ef16c7359289",
+        "pixels": "1b0313118be236405482fdf6374583144e4110877de9dabab89602b57227ba7b",
+        "matches": [
+          "图3-13.png"
+        ],
+        "caption": "图3-13低保真原型验证闭环",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch03-013.png",
+        "nearby": [
+          "步骤5 形成迭代决定。每个问题指定保留、修改、删除或继续验证，并标注优先级和负责人。原型验证应从设计假设出发，经原型选择、任务与指标设计、观察测试和证据分析形成迭代决定，再更新GDD；证据不足时返回假设或调整原型，继续测试（见图3-13）。",
+          "",
+          "图3-13低保真原型验证闭环",
+          "测试过程应分别记录测试任务、可观察事实、测试者解释、问题判断与迭代决定。建议每位测试者单独一行或一页，避免用“大家都觉得”代替证据（见表3-14）。",
+          "表3-14玩法测试记录表"
+        ]
+      },
+      {
+        "part": "word/media/image14.png",
+        "rid": "rId19",
+        "size": [
+          3833,
+          3633
+        ],
+        "sha256": "2c35a1511ccc327f89e6bcb2e0e719bf24156d870142907621d9d9443a2be4a8",
+        "pixels": "178a6622a35d485b6f8d7c99603959b84c52a84880943f63c88044888bbfab76",
+        "matches": [
+          "图3-14.png"
+        ],
+        "caption": "图3-14项目实训成果包结构",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch03-014.png",
+        "nearby": [
+          "提交材料应组织为结构清楚的成果包，以GDD为统一索引，将AI协作记录、设计卡片、原型文件、测试证据、版本记录、资源许可清单与汇报材料对应起来，便于查阅和验证（见图3-14）。",
+          "",
+          "图3-14项目实训成果包结构",
+          "提交前应检查游戏策划案、AI协作记录、设计卡片、低保真原型、测试证据、版本与许可及汇报材料是否齐全，核对命名、版本、内容和最低要求（见表3-16）。",
+          "表3-16项目实训提交材料清单"
+        ]
+      }
+    ],
+    "svg": []
+  },
+  {
+    "chapter": 4,
+    "doc": "E:\\写教材\\1013样章\\样章04.docx",
+    "doc_sha256": "bcc7dd8a3e024c1109043061d5a628f485eafdd1449f1a1ae5b77d3b62f15430",
+    "files": [
+      {
+        "name": "图4-1 体验关键词与美术风格要素映射.png",
+        "path": "E:\\写教材\\1013样章\\样章04-图\\图4-1 体验关键词与美术风格要素映射.png",
+        "sha256": "3fc5f0a578b912c53a341ae46f9ddd2a2dae598f78bd6fc3e12ac6c6dbcdd71d",
+        "size": [
+          3000,
+          1580
+        ],
+        "pixels": "dfd1de06c6d1d23bc332c173d2c9cd071aa929ba77739f57fc22d4069715cf9e"
+      },
+      {
+        "name": "图4-10 UI图标的状态变化.png",
+        "path": "E:\\写教材\\1013样章\\样章04-图\\图4-10 UI图标的状态变化.png",
+        "sha256": "c85d4e446d225fca0bd84bbfda8cd9294d24e0c6f4c9e07b115f50b19fbe80b9",
+        "size": [
+          3000,
+          1910
+        ],
+        "pixels": "3b37c44691cee94aa4c7d24697ff0b750415441ad31ea9aed071f95e68b462cc"
+      },
+      {
+        "name": "图4-11 AI生成美术资源的来源与审核证据链.png",
+        "path": "E:\\写教材\\1013样章\\样章04-图\\图4-11 AI生成美术资源的来源与审核证据链.png",
+        "sha256": "8e8c13ed248cb7ca8bce88ac712b61399d9352782fcbb9d3aeefda43232ef0a4",
+        "size": [
+          3000,
+          1680
+        ],
+        "pixels": "9927b64c112a829ef491665b1ffdd9b83e255beb17243d3deb3ba756a68d9cc3"
+      },
+      {
+        "name": "图4-12 AI美术素材审核与风格修正闭环.png",
+        "path": "E:\\写教材\\1013样章\\样章04-图\\图4-12 AI美术素材审核与风格修正闭环.png",
+        "sha256": "90cfb7a4e5a6dde52897abe0c48c4ade03d580f1c663de644e34886b6ddea9ca",
+        "size": [
+          3000,
+          1680
+        ],
+        "pixels": "63fd116ef25c9637d553d76d604f93d065c3dd2d0d91dd30a78e4d1694d7c516"
+      },
+      {
+        "name": "图4-13 2D美术资源导入Unity的工作流程.png",
+        "path": "E:\\写教材\\1013样章\\样章04-图\\图4-13 2D美术资源导入Unity的工作流程.png",
+        "sha256": "2f20348767b74db632c611c1752ca05322b04e84621d8fb410eb61aa8010b720",
+        "size": [
+          3000,
+          1680
+        ],
+        "pixels": "11ef3a7ace8b9f64153c0da60919397bb39e3d06bf5121ac80a80b0e2ff31067"
+      },
+      {
+        "name": "图4-14 项目四实训成果包结构.png",
+        "path": "E:\\写教材\\1013样章\\样章04-图\\图4-14 项目四实训成果包结构.png",
+        "sha256": "472c747c55ac54791d58cd403d8eaa450ded03ac6046772206b15ab4e0b9d304",
+        "size": [
+          3000,
+          1750
+        ],
+        "pixels": "835571dbbcfb2b7b65715f01153a37b8e73aa17c13aba6a43161203016f3f3b8"
+      },
+      {
+        "name": "图4-2 游戏美术风格规范的约束层级.png",
+        "path": "E:\\写教材\\1013样章\\样章04-图\\图4-2 游戏美术风格规范的约束层级.png",
+        "sha256": "8bf1c68a72a4c255ad19b05e18e3756a2fe1dd7940f7fd2f03039eed639b2935",
+        "size": [
+          3000,
+          1730
+        ],
+        "pixels": "d44893c1e5463e52a20df1087d4c0b25bd0fb593644b509b8f27565411cdbf47"
+      },
+      {
+        "name": "图4-3 星跃邮差功能色与信息层级.png",
+        "path": "E:\\写教材\\1013样章\\样章04-图\\图4-3 星跃邮差功能色与信息层级.png",
+        "sha256": "e47b8ef65a08bd1fa42fbcf2d82f55e5b54a4b0b51164e37d8f7d3a6eacf089a",
+        "size": [
+          3000,
+          1670
+        ],
+        "pixels": "c2392f717a85097853b0498e0513d37cf632244e95f87ea337a5aaddb4268c7d"
+      },
+      {
+        "name": "图4-4 平台跳跃场景的构图与视线引导.png",
+        "path": "E:\\写教材\\1013样章\\样章04-图\\图4-4 平台跳跃场景的构图与视线引导.png",
+        "sha256": "9701864c592080098a5f1926769266b8b7679459facc205cea293f8055dcb89f",
+        "size": [
+          3000,
+          1900
+        ],
+        "pixels": "46ad7153cf8423d47677fb12da77f9de747288e1c62e29ce30b714f34da1f561"
+      },
+      {
+        "name": "图4-5 AI辅助角色原画生成与审核流程.png",
+        "path": "E:\\写教材\\1013样章\\样章04-图\\图4-5 AI辅助角色原画生成与审核流程.png",
+        "sha256": "33e4ea1a13277c92d5d11d3ef091b21e6d29727e5c9e4b1ce7bb7734cee166de",
+        "size": [
+          3000,
+          1680
+        ],
+        "pixels": "809ff0b61df29476a5b17fbef68890bf31731ae0b6539918a9b14b3a5f3e5b82"
+      },
+      {
+        "name": "图4-6 角色动作关键帧设定.png",
+        "path": "E:\\写教材\\1013样章\\样章04-图\\图4-6 角色动作关键帧设定.png",
+        "sha256": "94a01c69640d6dc51f36cefc9c33e683fe4077e6f97893deef482c91b71bc756",
+        "size": [
+          3000,
+          1800
+        ],
+        "pixels": "a36bf7fa0a0e870c27aa188b898623512e210eccd70288919af295ddd1912239"
+      },
+      {
+        "name": "图4-7 2D场景分层与可玩区域关系.png",
+        "path": "E:\\写教材\\1013样章\\样章04-图\\图4-7 2D场景分层与可玩区域关系.png",
+        "sha256": "122da9f32537dbb7baf76f8d2689cd29a88db177dfcf98fdd2ac8bf62a59b46b",
+        "size": [
+          1276,
+          838
+        ],
+        "pixels": "ae934e29e92f62f973ad2d8c0e21fc26d4d7756aeacb83c06e4a96e895d3b92d"
+      },
+      {
+        "name": "图4-8 道具功能族与状态变体设计.png",
+        "path": "E:\\写教材\\1013样章\\样章04-图\\图4-8 道具功能族与状态变体设计.png",
+        "sha256": "32631e5755c629efc066900626709d56eae8b62391bac28ed4b3f24fcb1915aa",
+        "size": [
+          3000,
+          1740
+        ],
+        "pixels": "48ce5be90bf1afed97611fd8548975624a6f1b6c25e6b2cfdf95d446cb5540c1"
+      },
+      {
+        "name": "图4-9 星跃邮差游戏界面信息层级.png",
+        "path": "E:\\写教材\\1013样章\\样章04-图\\图4-9 星跃邮差游戏界面信息层级.png",
+        "sha256": "b498ad9eec434a2d23b1c2aa25d15f8abf9061d129242d7353c97efdd490e9ed",
+        "size": [
+          3000,
+          1800
+        ],
+        "pixels": "a5425e5f79c511194f213fd6ec0999a97d69eb57233e3b57f0c7e615eddcb2a5"
+      }
+    ],
+    "media": [
+      {
+        "part": "word/media/image1.png",
+        "rid": "rId6",
+        "size": [
+          1443,
+          760
+        ],
+        "sha256": "b5943dec025acdb5a2f321135539e8cda4eac56ce2dac45b292a5dc3c8541256",
+        "pixels": "8156c69fa5120cf6ca85813b1c2ab16381c4db803bb1c3b2add471a82ef35623",
+        "matches": [],
+        "caption": "图4-1　体验关键词与美术风格要素映射",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch04-001.png",
+        "nearby": [
+          "《星跃邮差》的风格规范可按表4-3记录。",
+          "",
+          "图4-1　体验关键词与美术风格要素映射",
+          "",
+          "表4-3　《星跃邮差》美术风格规范表"
+        ]
+      },
+      {
+        "part": "word/media/image2.png",
+        "rid": "rId7",
+        "size": [
+          1443,
+          832
+        ],
+        "sha256": "e0b4a113ff9bd21fc766c4a3d8cd15754627443456360b500c3c45b0254ce5ab",
+        "pixels": "09225d3ce542838b99ced6914e085b8f0b01d7a1c1258d5f766c26a4ec16a8d0",
+        "matches": [],
+        "caption": "图4-2　游戏美术风格规范的约束层级",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch04-002.png",
+        "nearby": [
+          "风格规范的约束层级见图4-2。它可以帮助团队判断哪些内容必须统一，哪些内容允许局部变化。",
+          "",
+          "图4-2　游戏美术风格规范的约束层级",
+          "",
+          "风格审查提示"
+        ]
+      },
+      {
+        "part": "word/media/image3.png",
+        "rid": "rId8",
+        "size": [
+          1443,
+          803
+        ],
+        "sha256": "60dd5cc2e6f5a7320fe4f83abada2432d1543ee4c9d4550e34315000c1d04d6f",
+        "pixels": "fd836f6ff4a645d19f990aca9b26acb240490b41eb4bff592c488ef4571c5cee",
+        "matches": [],
+        "caption": "图4-3　《星跃邮差》功能色与信息层级",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch04-003.png",
+        "nearby": [
+          "《星跃邮差》的功能色与信息层级关系见图4-3。",
+          "",
+          "图4-3　《星跃邮差》功能色与信息层级",
+          "",
+          "平台跳跃场景的构图应同时显示起点、行动方向和下一步目标，其视线组织见图4-4。"
+        ]
+      },
+      {
+        "part": "word/media/image4.png",
+        "rid": "rId9",
+        "size": [
+          1443,
+          914
+        ],
+        "sha256": "ca8e3c66694c4b2d2df28ff7d250e7c26c0a2c951b5c0ee828b9dad5fcf8024f",
+        "pixels": "a1dc87402eb48e1b50242cb4bcdabf77d7b312957f2e1e8672dd97a667e5a81c",
+        "matches": [],
+        "caption": "图4-4　平台跳跃场景的构图与视线引导",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch04-004.png",
+        "nearby": [
+          "平台跳跃场景的构图应同时显示起点、行动方向和下一步目标，其视线组织见图4-4。",
+          "",
+          "图4-4　平台跳跃场景的构图与视线引导",
+          "",
+          "任务二 AI辅助核心资源生成"
+        ]
+      },
+      {
+        "part": "word/media/image5.png",
+        "rid": "rId10",
+        "size": [
+          3000,
+          1680
+        ],
+        "sha256": "33e4ea1a13277c92d5d11d3ef091b21e6d29727e5c9e4b1ce7bb7734cee166de",
+        "pixels": "809ff0b61df29476a5b17fbef68890bf31731ae0b6539918a9b14b3a5f3e5b82",
+        "matches": [
+          "图4-5 AI辅助角色原画生成与审核流程.png"
+        ],
+        "caption": "图4-5　AI辅助角色原画生成与审核流程",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch04-005.png",
+        "nearby": [
+          "",
+          "",
+          "图4-5　AI辅助角色原画生成与审核流程",
+          "",
+          "1. 先生成轮廓方向，再增加细节。第一轮只比较体型、装备位置和姿态，不要求完整材质。若轮廓不支持跳跃和滑翔，再精细的颜色与纹理也无法解决功能问题。"
+        ]
+      },
+      {
+        "part": "word/media/image6.png",
+        "rid": "rId11",
+        "size": [
+          1443,
+          866
+        ],
+        "sha256": "dc8e7a98e217d7b37cf98f55ea027054d9e4d12d146dcfecd427f83290022726",
+        "pixels": "ee52f0b02da7f2ec1bf25a50b50273031c3a94a6d63ac4ee4780a0959a774c58",
+        "matches": [],
+        "caption": "图4-6　角色动作关键帧设定",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch04-006.png",
+        "nearby": [
+          "接着应制作角色的动作关键帧，推荐结构见图4-6。",
+          "",
+          "图4-6　角色动作关键帧设定",
+          "二、AI生成2D场景概念与道具资源",
+          "场景概念图负责探索空间氛围、层级和视觉母题，但关卡制作需要可拆分的资源。生成场景时，应把“好看的远景”转化为前景遮挡、中景平台、背景层、交互物、危险物和装饰物等可复用模块。"
+        ]
+      },
+      {
+        "part": "word/media/image7.png",
+        "rid": "rId12",
+        "size": [
+          1276,
+          838
+        ],
+        "sha256": "122da9f32537dbb7baf76f8d2689cd29a88db177dfcf98fdd2ac8bf62a59b46b",
+        "pixels": "ae934e29e92f62f973ad2d8c0e21fc26d4d7756aeacb83c06e4a96e895d3b92d",
+        "matches": [
+          "图4-7 2D场景分层与可玩区域关系.png"
+        ],
+        "caption": "图4-7　2D场景分层与可玩区域关系",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch04-007.png",
+        "nearby": [
+          "场景资源应按照前景、中景和背景分层，关系见图4-7。",
+          "",
+          "图4-7　2D场景分层与可玩区域关系",
+          "",
+          "道具设计从功能族开始。平台、能量晶体、信件、邮箱、风道标记和危险装置应分别建立形状母题。相同功能的不同变体可以改变尺寸和局部装饰，但不能改变最关键的轮廓与状态反馈。"
+        ]
+      },
+      {
+        "part": "word/media/image8.png",
+        "rid": "rId13",
+        "size": [
+          1443,
+          837
+        ],
+        "sha256": "e09f6b41edc0f45ad4582029fed3537aa7f5609d69f4833b3e955249ab4f635b",
+        "pixels": "ebf52dff1f931322cb2f08f2c890a751bb5340e209b785413a51a4afbe085b5f",
+        "matches": [],
+        "caption": "图4-8　道具功能族与状态变体设计",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch04-008.png",
+        "nearby": [
+          "同一功能族的道具应共享轮廓、色彩和状态表达，其变体关系见图4-8。",
+          "",
+          "图4-8　道具功能族与状态变体设计",
+          "三、AI生成UI界面与图标资源",
+          "UI美术需要把任务、状态和反馈组织成可快速读取的信息。AI可以辅助探索布局和图形方向，但按钮大小、文字层级、状态差异、触控或键盘可达性都必须由人工按照实际使用场景验证。不得用一张完整AI界面图代替可交互的独立组件。"
+        ]
+      },
+      {
+        "part": "word/media/image9.png",
+        "rid": "rId14",
+        "size": [
+          1443,
+          866
+        ],
+        "sha256": "c53a4c8aa010348cda9c6304aef83137ac078c6daebefc9dc0a9132b1da07e87",
+        "pixels": "a86e00b7613dca20ad1719be8f34d95936a9594693af47ebe633204b2892a3f0",
+        "matches": [],
+        "caption": "图4-9　《星跃邮差》游戏界面信息层级",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch04-009.png",
+        "nearby": [
+          "游戏主界面的信息层级和组件拆分见图4-9。",
+          "",
+          "图4-9　《星跃邮差》游戏界面信息层级",
+          "图标要表达动作或状态，而不是装饰主题。投递、滑翔、能量不足和任务完成等图标，应先使用简单几何和方向关系表达含义，再加入项目风格。图标在小尺寸下必须保持清楚，并配合文字或声音承担关键反馈。",
+          "常用图标及其状态规范可按表4-10记录。"
+        ]
+      },
+      {
+        "part": "word/media/image10.png",
+        "rid": "rId15",
+        "size": [
+          1287,
+          820
+        ],
+        "sha256": "c258ee23e2627459455ba3f3d0d5a88b13b4a622d25d9de704a40647766f124e",
+        "pixels": "29f7a30fe321422cb5830bcaaceb6167cfe744cf24550e0f75d93cdb78b03d89",
+        "matches": [],
+        "caption": "图4-10　UI图标的状态变化",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch04-010.png",
+        "nearby": [
+          "图标不同状态的构建过程见图4-10。",
+          "",
+          "图4-10　UI图标的状态变化",
+          "",
+          "任务三 资源规范与导入优化"
+        ]
+      },
+      {
+        "part": "word/media/image11.png",
+        "rid": "rId16",
+        "size": [
+          1443,
+          808
+        ],
+        "sha256": "58596782003dec653b03961452ba31dddf5865a9c7e2817b579c24e69caeb57b",
+        "pixels": "2b53f2cb49ec0c768aa2556a21662df4abf345a2d1d5ade37e3ff4895558bcd1",
+        "matches": [],
+        "caption": "图4-11　AI生成美术资源的来源与审核证据链",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch04-011.png",
+        "nearby": [
+          "从输入材料到正式资产的来源证据链见图4-11。",
+          "",
+          "图4-11　AI生成美术资源的来源与审核证据链",
+          "二、素材审核与风格修正",
+          "素材审核不是只检查画面是否完整，还要判断它是否符合玩法、风格、技术和伦理约束。AI生成图常见的问题包括手脚结构错误、透视矛盾、光源漂移、轮廓不一致、局部符号异常、边缘脏像素和不同帧之间的服装变化。"
+        ]
+      },
+      {
+        "part": "word/media/image12.png",
+        "rid": "rId17",
+        "size": [
+          1443,
+          808
+        ],
+        "sha256": "479cc745841a6d438fd7533e411a7cb7056d7f5c4211d1bffdc9d92851e10c2a",
+        "pixels": "517e205484289984607d6c21424ce73e18d1528f927e3468fd18a637acd7baf6",
+        "matches": [],
+        "caption": "图4-12　AI美术素材审核与风格修正闭环",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch04-012.png",
+        "nearby": [
+          "素材从发现问题到再次验证的闭环见图4-12。",
+          "",
+          "图4-12　AI美术素材审核与风格修正闭环",
+          "",
+          "AI协作修改过程可按表4-13记录。"
+        ]
+      },
+      {
+        "part": "word/media/image13.png",
+        "rid": "rId18",
+        "size": [
+          1443,
+          808
+        ],
+        "sha256": "0fd5c651d29181d53a7c2e4d42a1a9361b1960f4343a0ddf1963a3d55dfc46c5",
+        "pixels": "b15e928a09d7c894af375d120eae7074b67ee96ed426a5c4cd027982c21dccb7",
+        "matches": [],
+        "caption": "图4-13　2D美术资源导入Unity的工作流程",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch04-013.png",
+        "nearby": [
+          "步骤6　保存预设与记录。对同类资源保存导入Preset或记录统一参数，后续批量导入时仍需抽样检查，防止不同来源图片出现异常。",
+          "从图片文件到Unity场景验证的完整流程见图4-13",
+          "图4-13　2D美术资源导入Unity的工作流程",
+          "",
+          "【项目实训】"
+        ]
+      },
+      {
+        "part": "word/media/image14.png",
+        "rid": "rId19",
+        "size": [
+          1443,
+          842
+        ],
+        "sha256": "1ad9431de0c8ba87758bec87b852730e8a13249ff443bd70a8ffd4a35f69809e",
+        "pixels": "7eb1a81c6d19f2fa7b8eecbb770f4c0ac01c48902607e8a1e4d452acc66a33c0",
+        "matches": [],
+        "caption": "图4-14　项目四实训成果包结构",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch04-014.png",
+        "nearby": [
+          "项目实训成果包的结构见图4-14。",
+          "",
+          "图4-14　项目四实训成果包结构",
+          "",
+          "提交前按表4-17检查材料完整性。"
+        ]
+      }
+    ],
+    "svg": []
+  },
+  {
+    "chapter": 5,
+    "doc": "E:\\写教材\\1013样章\\样章05.docx",
+    "doc_sha256": "093cbf5ce06388ecc4e2de4d40995cf6c37f332d4bfccae4059710a516e9ad9d",
+    "files": [
+      {
+        "name": "图5-10　项目实训成果包结构.png",
+        "path": "E:\\写教材\\1013样章\\样章05-图\\图5-10　项目实训成果包结构.png",
+        "sha256": "c4426a02ed4fbd60ea90a300fa5fe5e3e3c57b3d078e4a22aaadde16deebb982",
+        "size": [
+          3000,
+          1500
+        ],
+        "pixels": "14efb4b438ac70383730101c797d5522f4f87e9601dfd004def90ce53bba75cf"
+      },
+      {
+        "name": "图5-1　2D游戏场景的功能分层.png",
+        "path": "E:\\写教材\\1013样章\\样章05-图\\图5-1　2D游戏场景的功能分层.png",
+        "sha256": "b23a8c33f22651f85725b23bb41d723abef5e51600df36380d8489599565a2ea",
+        "size": [
+          3000,
+          1490
+        ],
+        "pixels": "7a1bd694cf88099c0f63372a676ea0d6b11505b0f58a074bc067b107901e8ef9"
+      },
+      {
+        "name": "图5-2　《星跃邮差》场景层级与Tilemap组织.png",
+        "path": "E:\\写教材\\1013样章\\样章05-图\\图5-2　《星跃邮差》场景层级与Tilemap组织.png",
+        "sha256": "57b53c66a1a781e9cc973ad75e0632580622ccef33c9948f9defa8cd7374cd97",
+        "size": [
+          3000,
+          1610
+        ],
+        "pixels": "561e48de02aa4f9660fd833cac9bce23fa85ce1017ec1cd21e5262c4453ff790"
+      },
+      {
+        "name": "图5-3　关卡动线与角色能力范围.png",
+        "path": "E:\\写教材\\1013样章\\样章05-图\\图5-3　关卡动线与角色能力范围.png",
+        "sha256": "365c3d71096e9a1e1224dde798c9d42fa1c4ea4aa5d941aaa855efb1f346a17e",
+        "size": [
+          3000,
+          1520
+        ],
+        "pixels": "5c7a4bc8a6e029eaaa107fb65da381ed09f7107f1b3cc5f80f574923833e4e0f"
+      },
+      {
+        "name": "图5-4　《星跃邮差》单关任务流程.png",
+        "path": "E:\\写教材\\1013样章\\样章05-图\\图5-4　《星跃邮差》单关任务流程.png",
+        "sha256": "fa3074c7974aa4f583756baede5748d1a3287dfe96f8d3424f20594813299a26",
+        "size": [
+          3000,
+          1140
+        ],
+        "pixels": "c38675234c5fe789d77514d5d49351495d6d29d80128a8c4a35af6d6d14e23b9"
+      },
+      {
+        "name": "图5-5　关卡难度与节奏曲线.png",
+        "path": "E:\\写教材\\1013样章\\样章05-图\\图5-5　关卡难度与节奏曲线.png",
+        "sha256": "8788043d964b7225f57e03ed494fedc233b829c35b3e0c6c6cadccc5c2cb1a13",
+        "size": [
+          3000,
+          1470
+        ],
+        "pixels": "59a04520d8a3dd5edbe76231cabe4ed4672b4960603f834567b2d21aeba12224"
+      },
+      {
+        "name": "图5-6　场景引导与操作反馈链.png",
+        "path": "E:\\写教材\\1013样章\\样章05-图\\图5-6　场景引导与操作反馈链.png",
+        "sha256": "0d024e0010c6a0db791381dd9a18d87a22f7ac76fbd01365193a4ad0c90f53af",
+        "size": [
+          3000,
+          1520
+        ],
+        "pixels": "4e5b5f49e5b0cf0f4b303bb03a35357c784a364e390da2a2893ea43c7f5c1fbe"
+      },
+      {
+        "name": "图5-7　AI辅助关卡创意到灰盒验证流程.png",
+        "path": "E:\\写教材\\1013样章\\样章05-图\\图5-7　AI辅助关卡创意到灰盒验证流程.png",
+        "sha256": "2616950042f6e55ed2e45e07e1b2970491dfa2534d3a13a821144adb3ca89eca",
+        "size": [
+          3000,
+          1140
+        ],
+        "pixels": "d8150743370c10425179097ed5bfafceae2c9da66833dfdaa6c7293c0190a970"
+      },
+      {
+        "name": "图5-8　基于试玩证据的关卡迭代闭环.png",
+        "path": "E:\\写教材\\1013样章\\样章05-图\\图5-8　基于试玩证据的关卡迭代闭环.png",
+        "sha256": "0e0b751c71b3e82684222c61163a91bc13529693867fc05ffb3d86372632daa3",
+        "size": [
+          3000,
+          1570
+        ],
+        "pixels": "d05ef75aa162b27662badf7e3583161d407b2f3124bd1f1a581c8a71eb738ffc"
+      },
+      {
+        "name": "图5-9　场景性能诊断与验证流程.png",
+        "path": "E:\\写教材\\1013样章\\样章05-图\\图5-9　场景性能诊断与验证流程.png",
+        "sha256": "2f09df0cc549415484ef149b21dfc6744c0498ef0fe1423e21bbc1bfb48fdd07",
+        "size": [
+          3000,
+          1140
+        ],
+        "pixels": "550756a9612d51d1c9f627212e61125b4bd1f8f94f4f7ade9d9b12177c54d59c"
+      }
+    ],
+    "media": [
+      {
+        "part": "word/media/image1.png",
+        "rid": "rId6",
+        "size": [
+          1443,
+          717
+        ],
+        "sha256": "a0b5cb7ee7e966b9813b91c3c7564f4edb75b3f5088799153146ea7fe3a0baed",
+        "pixels": "eb8a0aa0458ba8e79f3704479a00b62807577aae8fad733246e6cc7912ff1cbb",
+        "matches": [],
+        "caption": "图5-1　2D游戏场景的功能分层",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch05-001.png",
+        "nearby": [
+          "",
+          "",
+          "图5-1　2D游戏场景的功能分层",
+          "",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image2.png",
+        "rid": "rId7",
+        "size": [
+          1288,
+          691
+        ],
+        "sha256": "b97418957f54838372ffc04ed9528b0e7f9fcff8d710b0257099cc70f8b54164",
+        "pixels": "48aaf9925d171bd266622f0791b5f38d3863529419e6200f6d929ffb469a54d0",
+        "matches": [],
+        "caption": "图5-2　《星跃邮差》场景层级与Tilemap组织",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch05-002.png",
+        "nearby": [
+          "验收以运行结果为准：玩家从出生点能够走完主路线，跳跃与滑翔均有使用理由，碰撞边界与画面相符，拾取后能量与计数反馈更新，邮箱交互仅触发一次。若新增检查点，还须分别验证首次触发、重复触发和死亡后恢复。",
+          "",
+          "图5-2　《星跃邮差》场景层级与Tilemap组织",
+          "",
+          "三、空间布局与玩家动线设计"
+        ]
+      },
+      {
+        "part": "word/media/image3.png",
+        "rid": "rId8",
+        "size": [
+          1443,
+          731
+        ],
+        "sha256": "af812ed1d4dc6a56847262a1e6554232377183c2f35c9b60a39e245aa7f0be4f",
+        "pixels": "dc19be778728bd1b2f98f6fa299af52757c6e85fa2abddfde0525d2450c18260",
+        "matches": [],
+        "caption": "图5-3　关卡动线与角色能力范围",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch05-003.png",
+        "nearby": [
+          "",
+          "",
+          "图5-3　关卡动线与角色能力范围",
+          "",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image4.png",
+        "rid": "rId9",
+        "size": [
+          1443,
+          548
+        ],
+        "sha256": "3983eaebbe393f021002beda5097aecb38d8e7ed72a268b1ca9590a491268557",
+        "pixels": "03cdbf2fee32dceacecc323e46d9a16b71243df4e47355eca76e520e7d714208",
+        "matches": [],
+        "caption": "图5-4　《星跃邮差》单关任务流程",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch05-004.png",
+        "nearby": [
+          "",
+          "",
+          "图5-4　《星跃邮差》单关任务流程",
+          "",
+          "二、关卡难度与节奏控制"
+        ]
+      },
+      {
+        "part": "word/media/image5.png",
+        "rid": "rId10",
+        "size": [
+          1443,
+          707
+        ],
+        "sha256": "b5b0abd584c725e7d321ed47e1dd85a6f06a9dce72ad26b8a332ae7547eda33b",
+        "pixels": "18002230d7f67fb86465e67638b540f40dc8438608a4e33c9a8d82606f382eea",
+        "matches": [],
+        "caption": "图5-5　关卡难度与节奏曲线",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch05-005.png",
+        "nearby": [
+          "",
+          "",
+          "图5-5　关卡难度与节奏曲线",
+          "",
+          "三、玩家引导与反馈机制"
+        ]
+      },
+      {
+        "part": "word/media/image6.png",
+        "rid": "rId11",
+        "size": [
+          1443,
+          731
+        ],
+        "sha256": "2ae8908eed4f73e71086479dd57e2287c8936994bbb941eaadf387e880384253",
+        "pixels": "efe5542caa2df8e9f8f9c52d4828dd9d2c9819b7266430235d1518666bc93b1f",
+        "matches": [],
+        "caption": "图5-6　场景引导与操作反馈链",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch05-006.png",
+        "nearby": [
+          "",
+          "",
+          "图5-6　场景引导与操作反馈链",
+          "",
+          "任务三 AI辅助关卡优化与场景优化"
+        ]
+      },
+      {
+        "part": "word/media/image7.png",
+        "rid": "rId12",
+        "size": [
+          1443,
+          548
+        ],
+        "sha256": "6f8fea610d8a61574541e41d68c1229571e65f63a931f43b36430e4c61af1ca1",
+        "pixels": "7425adfb888cb2300222025fa7908a2b803731378c9f0d15259ad44f9f26b9b2",
+        "matches": [],
+        "caption": "图5-7　AI辅助关卡创意到灰盒验证流程",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch05-007.png",
+        "nearby": [
+          "",
+          "",
+          "图5-7　AI辅助关卡创意到灰盒验证流程",
+          "",
+          "二、AI辅助关卡问题分析与迭代"
+        ]
+      },
+      {
+        "part": "word/media/image8.png",
+        "rid": "rId13",
+        "size": [
+          1443,
+          755
+        ],
+        "sha256": "a4cd0201a5d506c8593d409627832c86750d33c0fdec89e4728f7706001cdd07",
+        "pixels": "609a5a88474d6649c44a921d153c9ef911e34b66e43601c29717193671cbe41e",
+        "matches": [],
+        "caption": "图5-8　基于试玩证据的关卡迭代闭环",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch05-008.png",
+        "nearby": [
+          "",
+          "",
+          "图5-8　基于试玩证据的关卡迭代闭环",
+          "",
+          "三、AI辅助场景性能诊断与优化策略"
+        ]
+      },
+      {
+        "part": "word/media/image9.png",
+        "rid": "rId14",
+        "size": [
+          1443,
+          548
+        ],
+        "sha256": "0b9f86c3457676c3c96a476337f321504cf80ae0979e030ac63a0d8822c8b807",
+        "pixels": "665098654e249ca7c3d094a5123d4e00308df561859525eeb190bde580da8884",
+        "matches": [],
+        "caption": "图5-9　场景性能诊断与验证流程",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch05-009.png",
+        "nearby": [
+          "",
+          "",
+          "图5-9　场景性能诊断与验证流程",
+          "",
+          "【项目实训】"
+        ]
+      },
+      {
+        "part": "word/media/image10.png",
+        "rid": "rId15",
+        "size": [
+          1443,
+          722
+        ],
+        "sha256": "7affd391f5eb7bbb063a8ff079b7f7f3f5c6914a37afaa1ea28ea5bea4040e7c",
+        "pixels": "896921e32321a435d0d6cb49500933fceeb6802fc93ee5d60bc0f88e9cc62bdc",
+        "matches": [],
+        "caption": "图5-10　项目实训成果包结构",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch05-010.png",
+        "nearby": [
+          "步骤6. 完成一轮单变量修改和复测；使用Profiler进行基础性能检查并归档版本。",
+          "",
+          "图5-10　项目实训成果包结构",
+          "",
+          "表5-12　项目实训提交材料清单"
+        ]
+      }
+    ],
+    "svg": []
+  },
+  {
+    "chapter": 6,
+    "doc": "E:\\写教材\\1013样章\\样章06.docx",
+    "doc_sha256": "f05e3f02bbbc9043442d5a6392048f74c340810e1891c1e73587ee17f8938e11",
+    "files": [
+      {
+        "name": "图6-1  当前角色交互场景层级.png",
+        "path": "E:\\写教材\\1013样章\\样章06-图\\图6-1  当前角色交互场景层级.png",
+        "sha256": "c0390ce122a490215121d24b5f3633913584214756d0e0f97703b0c9cdce1e52",
+        "size": [
+          1881,
+          810
+        ],
+        "pixels": "5d41c45562dfcb3768da2870097dfa69133551a2d62e2f471dc8a2d3519dd21e"
+      },
+      {
+        "name": "图6-2  Player的Animator状态连接参考.png",
+        "path": "E:\\写教材\\1013样章\\样章06-图\\图6-2  Player的Animator状态连接参考.png",
+        "sha256": "07174272db0de972018aa8bf049b7df0f11f334807fb0f7cceb8f7c4c25236ec",
+        "size": [
+          1900,
+          895
+        ],
+        "pixels": "fa071c0c20a897682981e085646e2b7ac2b08df1230af7be0caaa0a77aad33ad"
+      },
+      {
+        "name": "图6-3 收集与按键互动的两条流程.png",
+        "path": "E:\\写教材\\1013样章\\样章06-图\\图6-3 收集与按键互动的两条流程.png",
+        "sha256": "e047835c5540f3db0da531a9e71550efd36d720d1000c082b27d103ce055529a",
+        "size": [
+          3000,
+          2460
+        ],
+        "pixels": "51ebaed6380efc6d73419c589d8218dd118cbbc6d2f2316e272118cdb41c629b"
+      }
+    ],
+    "media": [
+      {
+        "part": "word/media/image1.png",
+        "rid": "rId6",
+        "size": [
+          1216,
+          523
+        ],
+        "sha256": "2560143822705c41ee1d77ca414dfadf2a495933f096fd027c2279e33bd30784",
+        "pixels": "22d3dba53cff77a99c62e9d6728bc59d3e0530b5506abd1b2f09b908748bf319",
+        "matches": [],
+        "caption": "图6-1  当前角色交互场景层级",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch06-001.png",
+        "nearby": [
+          "步骤3  添加PlayerInteractor。将PlayerInteractor挂载到InteractionSensor。脚本会从父对象取得PlayerInputReader和PlayerAnimation，并确保感应碰撞体是Trigger。",
+          "",
+          "图6-1  当前角色交互场景层级",
+          "三、输入系统与操作映射",
+          "步骤1  打开输入资源。在Assets/Settings/Input中选择XingYueInputActions.inputactions，双击进入Input Actions编辑器。"
+        ]
+      },
+      {
+        "part": "word/media/image2.png",
+        "rid": "rId7",
+        "size": [
+          1328,
+          625
+        ],
+        "sha256": "b3615c66815444fdd93e0f894e6a93c2dda779ba198593f3471fc5ac8cf270f2",
+        "pixels": "f6f4b2cf7ce65bece19875c84514846a625de481205e12d21f917159cd464eff",
+        "matches": [],
+        "caption": "图6-2  Player的Animator状态连接参考",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch06-002.png",
+        "nearby": [
+          "private void Update(){    animator.SetFloat(        VelocityX,        Mathf.Abs(body.velocity.x));    animator.SetFloat(VelocityY, body.velocity.y);    animator.SetBool(IsGrounded, physicsCheck.IsGrounded);    animator.SetBool(IsGliding, motor.IsGliding);}public void PlayInteraction(){    animator.SetTrigger(Interact);}",
+          "",
+          "图6-2  Player的Animator状态连接参考",
+          "",
+          ""
+        ]
+      },
+      {
+        "part": "word/media/image3.png",
+        "rid": "rId8",
+        "size": [
+          1443,
+          1183
+        ],
+        "sha256": "aba60234584edb9bfbe37497f8dce1e6cdcd8e953c23f4bc645351244fc718d4",
+        "pixels": "66bc870ea6353963a4c057cc58baa365d6d069a71341b452899928fbab0c0dfd",
+        "matches": [],
+        "caption": "图6-3  收集与按键互动的两条流程",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch06-003.png",
+        "nearby": [
+          "",
+          "",
+          "图6-3  收集与按键互动的两条流程",
+          "",
+          "【项目实训】"
+        ]
+      }
+    ],
+    "svg": []
+  },
+  {
+    "chapter": 7,
+    "doc": "E:\\写教材\\1013样章\\样章07.docx",
+    "doc_sha256": "a9a544a5eb97ebce494decf961a76363bc730791654ddaf5840483b93b355e29",
+    "files": [
+      {
+        "name": "图7-1  Automaton Bird对象层级与检测范围.png",
+        "path": "E:\\写教材\\1013样章\\样章07-图\\图7-1  Automaton Bird对象层级与检测范围.png",
+        "sha256": "fd236b0c39b0fed07e1fb569460fb2b625354d9636a77649d6682eb8ffaeba17",
+        "size": [
+          1605,
+          806
+        ],
+        "pixels": "0f4a52667c6d6b81ad8d97484f88c887df21a8c5bafdfbfd718df37a2d3de12d"
+      },
+      {
+        "name": "图7-2  Automaton Bird状态机与State参数.png",
+        "path": "E:\\写教材\\1013样章\\样章07-图\\图7-2  Automaton Bird状态机与State参数.png",
+        "sha256": "3aa2319bfba3fb7d7f377b7677be088a458cb12954611a181fd2058cca154af3",
+        "size": [
+          1900,
+          895
+        ],
+        "pixels": "d919cc0dfc2baf89d529dc34df9ae8c3bf1538c1c5bd30ef9273d83aaeefd799"
+      },
+      {
+        "name": "图7-3  Spike与vent的四阶段Animator.png",
+        "path": "E:\\写教材\\1013样章\\样章07-图\\图7-3  Spike与vent的四阶段Animator.png",
+        "sha256": "3e83b705bbd5648921077d16c10038da662c6f7bb075b7c8aa49ddc28ec2ef8e",
+        "size": [
+          1900,
+          735
+        ],
+        "pixels": "e63607bc87de7fa4d9e3b75baa83ccd92cbe5f8450eef36662e8a772f7376056"
+      },
+      {
+        "name": "图7-4  BlowMachine碰撞体、Gizmo与风向.png",
+        "path": "E:\\写教材\\1013样章\\样章07-图\\图7-4  BlowMachine碰撞体、Gizmo与风向.png",
+        "sha256": "31f58576a8632901e979b63f44f554074fad37f1b5770ccf30b9a09a304552b4",
+        "size": [
+          1594,
+          815
+        ],
+        "pixels": "f87f4fb27adaf79d808ebbc3e5578bb185e0e3b116c7c8d879f765d73abc2b25"
+      },
+      {
+        "name": "图7-5 Guide与Citizens对象配置.png",
+        "path": "E:\\写教材\\1013样章\\样章07-图\\图7-5 Guide与Citizens对象配置.png",
+        "sha256": "6e6a0dc166126296bc95b60d22c84e48ba7db338b6558825bd94368c526898f5",
+        "size": [
+          3000,
+          2460
+        ],
+        "pixels": "8e47d54d0616bf7c970c225316154b3cb86a9423f4603ce3c2840a71d5b43a5a"
+      },
+      {
+        "name": "图7-6 第七章实训成果结构.png",
+        "path": "E:\\写教材\\1013样章\\样章07-图\\图7-6 第七章实训成果结构.png",
+        "sha256": "9f6fec2f94cfc386ce010ba58e03a69fe890208a6f4d88c8b59a216f49444f32",
+        "size": [
+          3000,
+          2180
+        ],
+        "pixels": "8bb5fb583d91cf2e5a403f09c73733f258f647e9567f613dabb656cb99d8089f"
+      }
+    ],
+    "media": [
+      {
+        "part": "word/media/image1.png",
+        "rid": "rId6",
+        "size": [
+          1605,
+          806
+        ],
+        "sha256": "fd236b0c39b0fed07e1fb569460fb2b625354d9636a77649d6682eb8ffaeba17",
+        "pixels": "0f4a52667c6d6b81ad8d97484f88c887df21a8c5bafdfbfd718df37a2d3de12d",
+        "matches": [
+          "图7-1  Automaton Bird对象层级与检测范围.png"
+        ],
+        "caption": "图7-1  Automaton Bird对象层级与检测范围",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch07-001.png",
+        "nearby": [
+          "",
+          "",
+          "图7-1  Automaton Bird对象层级与检测范围",
+          "2. 规划四种状态与优先级",
+          "脚本中的BirdState枚举顺序与Animator整数参数State一一对应：Patrol为0，Alert为1，Chase为2，Attack为3。状态编号必须稳定，否则代码写入的整数会播放错误动画。"
+        ]
+      },
+      {
+        "part": "word/media/image2.png",
+        "rid": "rId7",
+        "size": [
+          1178,
+          555
+        ],
+        "sha256": "4fe2ddd2f95f8616cd02ccbc5c2773c5c09be76570b777a0842d722279cb74a2",
+        "pixels": "60d7fa043bb04d55c36572b91407c371aa9f8712e5a2aec554649e6fb0011455",
+        "matches": [],
+        "caption": "图7-2  Automaton Bird状态机与State参数",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch07-002.png",
+        "nearby": [
+          "",
+          "",
+          "图7-2  Automaton Bird状态机与State参数",
+          "2. 按状态序列测试机械鸟",
+          "表7-6  机械鸟核心测试用例"
+        ]
+      },
+      {
+        "part": "word/media/image3.png",
+        "rid": "rId8",
+        "size": [
+          1900,
+          735
+        ],
+        "sha256": "3e83b705bbd5648921077d16c10038da662c6f7bb075b7c8aa49ddc28ec2ef8e",
+        "pixels": "e63607bc87de7fa4d9e3b75baa83ccd92cbe5f8450eef36662e8a772f7376056",
+        "matches": [
+          "图7-3  Spike与vent的四阶段Animator.png"
+        ],
+        "caption": "图7-3  Spike与vent的四阶段Animator",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch07-003.png",
+        "nearby": [
+          "",
+          "",
+          "图7-3  Spike与vent的四阶段Animator",
+          "注意：Layer Overrides决定哪些层能产生回调，但不会自动完成扣血。当前DamageArea只提供伤害检测窗口，后续制作PlayerDamageReceiver或生命值系统时，再在Trigger回调中调用统一受伤接口。",
+          "4. 说明Fan当前实现边界"
+        ]
+      },
+      {
+        "part": "word/media/image4.png",
+        "rid": "rId9",
+        "size": [
+          1261,
+          645
+        ],
+        "sha256": "702500f662395634fe5876aaca3e707b69893611d3549ad76fe66c54ecb20272",
+        "pixels": "a1d84eb8fb253483c2df8ea233d0dfb7735875db134a0c8858684d2556f57603",
+        "matches": [],
+        "caption": "图7-4  BlowMachine碰撞体、Gizmo与风向",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch07-004.png",
+        "nearby": [
+          "",
+          "",
+          "图7-4  BlowMachine碰撞体、Gizmo与风向",
+          "任务三 NPC基础行为与交互拓展",
+          "本任务在项目六的E键互动基础上扩展三种对象：Guide需要进入范围打招呼并逐句对话；Citizen作为不阻挡玩家的背景角色随机待机与游走；Mailbox只允许一次投递，并联动玩家Deliver动画。"
+        ]
+      },
+      {
+        "part": "word/media/image5.png",
+        "rid": "rId10",
+        "size": [
+          1443,
+          1183
+        ],
+        "sha256": "2c4630462ea39e8b2ef0cc21b00730d0dfb0fa69904b3f7c92b15a66f9982f5f",
+        "pixels": "db2df6b64bd65db7fe5cc15085df0f82328f26973d8757abb481af3d2e097c2e",
+        "matches": [],
+        "caption": "图7-5 Guide与Citizens对象配置",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch07-005.png",
+        "nearby": [
+          "",
+          "",
+          "图7-5 Guide与Citizens对象配置",
+          "",
+          "三、邮箱投递与交互状态验证"
+        ]
+      },
+      {
+        "part": "word/media/image6.png",
+        "rid": "rId11",
+        "size": [
+          1443,
+          1049
+        ],
+        "sha256": "3b821d7f1c2464e7b5f0a26471cbaf1785e869c1056b836ea77265568d69286a",
+        "pixels": "b6b4c2835949bc79cee0a770c9c00dfaba69ed48e37d7ef60df807ab1d3ce47b",
+        "matches": [],
+        "caption": "图7-6  第七章实训成果结构",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch07-006.png",
+        "nearby": [
+          "步骤5  复用IInteractable实现Guide与Mailbox；给三个Citizen挂载同一CitizenWanderController。",
+          "步骤6  执行表7-6、表7-10和表7-14的全部路径，保存Console、Animator参数与Scene Gizmo证据。",
+          "",
+          "图7-6  第七章实训成果结构",
+          ""
+        ]
+      }
+    ],
+    "svg": []
+  },
+  {
+    "chapter": 8,
+    "doc": "E:\\写教材\\1013样章\\样章08.docx",
+    "doc_sha256": "3f8f9b1da73a2cb5f4866c17324459a298bac14b183cefb33c0a74a4ad7537e4",
+    "files": [
+      {
+        "name": "图8-1 动作事件与声音时间对齐.png",
+        "path": "E:\\写教材\\1013样章\\样章08-图\\图8-1 动作事件与声音时间对齐.png",
+        "sha256": "94eaa8e80e395621e7c410230013714e678fc85bc75684991f402d1f7c330dd3",
+        "size": [
+          3000,
+          2310
+        ],
+        "pixels": "03cbd17837313c1963f7c0092c1a24ff5bb2b51a31828c4fdef9fc45061a4946"
+      },
+      {
+        "name": "图8-2  Unity中的音频目录与资源清单.png",
+        "path": "E:\\写教材\\1013样章\\样章08-图\\图8-2  Unity中的音频目录与资源清单.png",
+        "sha256": "665584dbeb4e79daf4921da6be9bbe586600cc94fb76548fe4b3426923174b20",
+        "size": [
+          635,
+          260
+        ],
+        "pixels": "576bd92eeea893d9850896bd7fbf76baec6cb4b1c648707b24ec592802d8d246"
+      },
+      {
+        "name": "图8-3 两个场景中的声音控制器配置.png",
+        "path": "E:\\写教材\\1013样章\\样章08-图\\图8-3 两个场景中的声音控制器配置.png",
+        "sha256": "e618ce105aebf5b9e5c0a9b37bb749efa1b73b702dc7eb231840e72ac781197e",
+        "size": [
+          1885,
+          704
+        ],
+        "pixels": "3986ea530e85adf0b5b76e27d50a9fd6a67df1a68e843303413f3fc89e89e1fd"
+      },
+      {
+        "name": "图8-4 项目实训成果包结构.png",
+        "path": "E:\\写教材\\1013样章\\样章08-图\\图8-4 项目实训成果包结构.png",
+        "sha256": "bc600dc9dbff71adcdc10aa1a3105abce440fce2d545aabb6261925189ea6919",
+        "size": [
+          3000,
+          2400
+        ],
+        "pixels": "5508ac3c6aa60df6f589e73c676f6181cf0f4bccb14cbc24e855d133e208f088"
+      }
+    ],
+    "media": [
+      {
+        "part": "word/media/image1.png",
+        "rid": "rId6",
+        "size": [
+          1443,
+          1111
+        ],
+        "sha256": "79f9cf525a31caad3c7ff0a65ccb66a5806e0d782400872e8d14c3dd29b707e0",
+        "pixels": "f496ce2609d2616c20a754108708e19a2113610fc3a30c6a8fb7142282d52776",
+        "matches": [],
+        "caption": "图8-1  动作事件与声音时间对齐",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch08-001.png",
+        "nearby": [
+          "GameAudioController把UI、BGM和玩家关键反馈设为2D声音；敌人和机关使用0.75至0.85的Spatial Blend，并设置Min Distance为2、Max Distance为18、Linear Rolloff。近处机关清楚，远处逐渐减弱，但不会因为摄像机移动而突然完全消失。",
+          "",
+          "图8-1  动作事件与声音时间对齐",
+          "三、AI声音提示词与素材筛选",
+          "1. 编写AI声音提示词并进行人工筛选"
+        ]
+      },
+      {
+        "part": "word/media/image2.png",
+        "rid": "rId7",
+        "size": [
+          635,
+          260
+        ],
+        "sha256": "665584dbeb4e79daf4921da6be9bbe586600cc94fb76548fe4b3426923174b20",
+        "pixels": "576bd92eeea893d9850896bd7fbf76baec6cb4b1c648707b24ec592802d8d246",
+        "matches": [
+          "图8-2  Unity中的音频目录与资源清单.png"
+        ],
+        "caption": "图8-2  Unity中的音频目录与资源清单",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch08-002.png",
+        "nearby": [
+          "步骤5  打开Assets/Art/Audio/Audio_Catalog.csv，核对文件类别、是否循环、推荐音量、Spatial Blend与触发事件。README_AudioNaming.md记录命名规则和当前实装清单。",
+          "",
+          "图8-2  Unity中的音频目录与资源清单",
+          "2. 检查Unity音频导入设置",
+          "选择一个WAV后，Inspector显示AudioClip导入设置。当前工程保留Unity生成的导入配置，循环由运行时Audio Source控制，而不是写入音频文件。学生需要理解导入设置会影响内存与解码，但不要为了追求统一而一次性修改全部素材。"
+        ]
+      },
+      {
+        "part": "word/media/image3.png",
+        "rid": "rId8",
+        "size": [
+          1443,
+          539
+        ],
+        "sha256": "7d4392f8d2c6745d421598b38bf9c49dce9037299ac92dca0d20ae74e51cda17",
+        "pixels": "b5ec959686c90da62067568e5681843e8e862bcd8ed84ff96af1ab4f89adabb8",
+        "matches": [],
+        "caption": "图8-3  两个场景中的声音控制器配置",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch08-003.png",
+        "nearby": [
+          "无；本章所列字段全部指定",
+          "",
+          "图8-3  两个场景中的声音控制器配置",
+          "二、音效触发、循环播放与空间参数",
+          "1. 通过事件播放玩家与UI声音"
+        ]
+      },
+      {
+        "part": "word/media/image4.png",
+        "rid": "rId9",
+        "size": [
+          1443,
+          1155
+        ],
+        "sha256": "5a00feb7ffc60a3c20bf3730c81d1bd253558f4add515f64a721ca1865fced53",
+        "pixels": "f93c47e656033eced73914fd48d84ab71ee55ece674becd6bb19d30a8b9d3191",
+        "matches": [],
+        "caption": "图8-4  项目实训成果包结构",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch08-004.png",
+        "nearby": [
+          "步骤7  整理提示词、原始副本位置、Unity工作副本、事件映射、Inspector配置和测试证据，形成可追溯的声音成果包。",
+          "",
+          "图8-4  项目实训成果包结构",
+          "",
+          "表8-20  项目实训提交材料清单"
+        ]
+      }
+    ],
+    "svg": []
+  },
+  {
+    "chapter": 9,
+    "doc": "E:\\写教材\\1013样章\\样章09.docx",
+    "doc_sha256": "8920cf105f6ab495c03890b0b127d41eae9f2cec81f5923363e6b10f18a78911",
+    "files": [
+      {
+        "name": "图9-1 当前项目Canvas分层与数据流.png",
+        "path": "E:\\写教材\\1013样章\\样章09-图\\图9-1 当前项目Canvas分层与数据流.png",
+        "sha256": "64fd4dc9ae5c72a5b63be79f4c6e68d085eb094c4934d3ac1b24cefa2f411344",
+        "size": [
+          3000,
+          2220
+        ],
+        "pixels": "1938c4a9558cfd44290469c4cfb3219649e82eec0efde64a4871d0ddaca86efd"
+      },
+      {
+        "name": "图9-2 五颗爱心与GameOverPanel的Inspector绑定.png",
+        "path": "E:\\写教材\\1013样章\\样章09-图\\图9-2 五颗爱心与GameOverPanel的Inspector绑定.png",
+        "sha256": "0a4bf9076373abc1732e1a9878d0db5bd5704f6b09faea1548f6785989f441c1",
+        "size": [
+          3000,
+          1960
+        ],
+        "pixels": "b073733c98704e5740d5a843370a46692e159498f9c25546c692decbabca1e35"
+      },
+      {
+        "name": "图9-3 E键提示对象层级与屏幕跟随.png",
+        "path": "E:\\写教材\\1013样章\\样章09-图\\图9-3 E键提示对象层级与屏幕跟随.png",
+        "sha256": "7a334ffdc9115bbf0213e95d5048413adeb890f9011587532abc40f696558d88",
+        "size": [
+          3000,
+          2480
+        ],
+        "pixels": "beb2eea7e6695580fa0accebfc2467cd0a3ce3dd75e07afd07739c0fc1c7c107"
+      },
+      {
+        "name": "图9-4 Guide对话框与机械鸟警觉图标.png",
+        "path": "E:\\写教材\\1013样章\\样章09-图\\图9-4 Guide对话框与机械鸟警觉图标.png",
+        "sha256": "c083e0c97b470aaad4e46c6cd95671c739cd24439ba17d3e723340ffe91c8016",
+        "size": [
+          3000,
+          2020
+        ],
+        "pixels": "5cd0a0cd37d32c973c3e83885d6712613aebcc6d4b2493bdf7089c5cb218aa22"
+      },
+      {
+        "name": "图9-5 StartMenu场景层级与主菜单.png",
+        "path": "E:\\写教材\\1013样章\\样章09-图\\图9-5 StartMenu场景层级与主菜单.png",
+        "sha256": "857cadee9bd2385f8c30e314b28ec3f2b519d9ae81f70a006e2b66c50d5390f0",
+        "size": [
+          3000,
+          2290
+        ],
+        "pixels": "c207c50feb60712dccc4ef92f4e78c8e2de40ac06c6dc9af6559e0b49fa910b0"
+      },
+      {
+        "name": "图9-6 PauseMenuCanvas层级与覆盖关系.png",
+        "path": "E:\\写教材\\1013样章\\样章09-图\\图9-6 PauseMenuCanvas层级与覆盖关系.png",
+        "sha256": "c7114f92feaee2a6fe7ae9280da8addd3dc97b0e65b8b84e264e8bf1342c8e23",
+        "size": [
+          3000,
+          2340
+        ],
+        "pixels": "fad2b3bf9866793f73a010564e0bf641424b68095d279f90cf35e0e942dde6de"
+      },
+      {
+        "name": "图9-7 设置面板的分辨率与音量绑定.png",
+        "path": "E:\\写教材\\1013样章\\样章09-图\\图9-7 设置面板的分辨率与音量绑定.png",
+        "sha256": "566b6ac37f7176867200050ef5baa2da951b85d764a20a124d5b6a1c67b27724",
+        "size": [
+          3000,
+          2440
+        ],
+        "pixels": "3ca7179dcba80ee1cf846edbadda1c769f9ab035fcfc8703951bacf2d144a1d8"
+      },
+      {
+        "name": "图9-8 主菜单与暂停菜单完整导航流程.png",
+        "path": "E:\\写教材\\1013样章\\样章09-图\\图9-8 主菜单与暂停菜单完整导航流程.png",
+        "sha256": "3ce174e0f5c8c05a8d5969d71d7274ee576c178e017a814fe0a15d4aa3f0b39c",
+        "size": [
+          3000,
+          2320
+        ],
+        "pixels": "63ba2aa22aca59ef61e13a9967c6525972810c171d4c5b9e22f6041d64c50ab7"
+      },
+      {
+        "name": "图9-9 项目实训成果包结构.png",
+        "path": "E:\\写教材\\1013样章\\样章09-图\\图9-9 项目实训成果包结构.png",
+        "sha256": "f9bd7585f39e309419b640da7b0bcefc3f305bf601395b07f4d01140fbd6d7d2",
+        "size": [
+          3000,
+          2300
+        ],
+        "pixels": "0c599f471fd5d96928d4f0be5536eb4b3ba558d4baf5c0943a0fb632db4caefa"
+      }
+    ],
+    "media": [
+      {
+        "part": "word/media/image1.png",
+        "rid": "rId6",
+        "size": [
+          1443,
+          1068
+        ],
+        "sha256": "ed4945ff79276bd3db0a31ffb8455a91f2fcebc81bb01c154237645c99b35124",
+        "pixels": "2a373a111e4479bbc1aef74bb900610e01e9d11ede27f5559824204acf2e5486",
+        "matches": [],
+        "caption": "图9-1  当前项目Canvas分层与数据流",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch09-001.png",
+        "nearby": [
+          "",
+          "",
+          "图9-1  当前项目Canvas分层与数据流",
+          "",
+          "2. 创建GameCanvas并配置缩放"
+        ]
+      },
+      {
+        "part": "word/media/image2.png",
+        "rid": "rId7",
+        "size": [
+          1443,
+          943
+        ],
+        "sha256": "a816286cd5ad2c96890022d232b90bff98d958cd88fcfdfe5e2b5ad00d987c1d",
+        "pixels": "8efbdc8df712b7af6a4da752b095473a4b95ecd45dc38137f0f9a08d90c4eb16",
+        "matches": [],
+        "caption": "图9-2  生命值爱心与GameOverPanel的Inspector绑定",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch09-002.png",
+        "nearby": [
+          "OnEnable既订阅事件，又立即读取当前值；两种初始化路径同时存在，是为了兼容对象启用顺序和面板重新打开。OnDisable必须取消订阅，否则重复进入场景或反复启用对象后，同一个事件可能调用多次。",
+          "",
+          "图9-2  生命值爱心与GameOverPanel的Inspector绑定",
+          "2. 制作滑翔能量条",
+          "步骤1  在GlideEnergyPanel下创建能量图标与条形背景。图标使用Assets/Art/UI/Gameplay/UI_GlideEnergyIcon.png；能量条再创建一个Fill Image作为前景。"
+        ]
+      },
+      {
+        "part": "word/media/image3.png",
+        "rid": "rId8",
+        "size": [
+          1443,
+          1193
+        ],
+        "sha256": "ac104f2086ee2a34b485aa8c833a0a3f17eb68676e1516d875c32fd951f1f450",
+        "pixels": "e3fd35ba0c228b24690a513309326a82177f234a9f615c0c06e005eb77f887e0",
+        "matches": [],
+        "caption": "图9-3  E键提示对象层级与屏幕跟随",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch09-003.png",
+        "nearby": [
+          "Player播放Deliver，邮箱进入Delivered",
+          "",
+          "图9-3  E键提示对象层级与屏幕跟随",
+          "二、NPC交互信息界面",
+          "1. 为Guide创建头顶对话框"
+        ]
+      },
+      {
+        "part": "word/media/image4.png",
+        "rid": "rId9",
+        "size": [
+          1231,
+          829
+        ],
+        "sha256": "17821ee96f6da9ca9cbb23cd709080b2f635ef9928fe372aa9a67730d2ae3bac",
+        "pixels": "1653e965bbba178893174c7cb55dc043e02cce4d5b3dd072f66f579089b047f1",
+        "matches": [],
+        "caption": "图9-4  Guide对话框与机械鸟警觉图标",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch09-004.png",
+        "nearby": [
+          "",
+          "",
+          "图9-4  Guide对话框与机械鸟警觉图标",
+          "三、世界空间UI与显示适配",
+          "World Space UI可能被场景Sprite遮挡。当前项目通过较高的Sorting Order保证对话框和警觉图标显示在主要角色与平台前方。若Canvas使用独立Sorting Layer，也应保证它在Platform之后绘制。"
+        ]
+      },
+      {
+        "part": "word/media/image5.png",
+        "rid": "rId10",
+        "size": [
+          1443,
+          1102
+        ],
+        "sha256": "7a9180790f23899053dda6dcab743faf1573bdfd2502808eb0c2d19a6b457a58",
+        "pixels": "aba170b5850a42b42f658f841be4f89953e78fcf488666c00f0698a4aa54cda5",
+        "matches": [],
+        "caption": "图9-5  StartMenu场景层级与主菜单",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch09-005.png",
+        "nearby": [
+          "StartGame先把Time.timeScale恢复为1，避免从暂停或失败状态重新进入游戏时仍处于冻结状态。gameSceneName当前为SampleScene。QuitGame在正式构建中退出程序，在Unity编辑器中则停止Play Mode，便于直接测试按钮。",
+          "",
+          "图9-5  StartMenu场景层级与主菜单",
+          "2. 绑定主菜单按钮并配置Build Settings",
+          "步骤1  选择StartGameButton，在Button.On Click列表中添加MainMenuController所在对象，选择MainMenuController.StartGame。"
+        ]
+      },
+      {
+        "part": "word/media/image6.png",
+        "rid": "rId11",
+        "size": [
+          1443,
+          1126
+        ],
+        "sha256": "9d4a5f472208c2e578cc28abaaa3549259a5eeeb706e543aca41cac20bd899a3",
+        "pixels": "821546ebf5e09f88caf21c3bdba0af3a0438afe2277253768bb49a89315da635",
+        "matches": [],
+        "caption": "图9-6  PauseMenuCanvas层级与覆盖关系",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch09-006.png",
+        "nearby": [
+          "OnDisable是兜底清理：如果对象在暂停状态被销毁、场景切换或停止运行，时间缩放必须恢复。否则下一次运行可能看似“所有角色都不动”。",
+          "",
+          "图9-6  PauseMenuCanvas层级与覆盖关系",
+          "4. 制作分辨率设置",
+          "SettingsMenu在Awake中读取Screen.resolutions，过滤相同宽高的重复项，把可用分辨率写入Dropdown，并根据PlayerPrefs中保存的宽高选择默认项。可用选项数量由当前显示器和系统决定，不应在教材中写死。"
+        ]
+      },
+      {
+        "part": "word/media/image7.png",
+        "rid": "rId12",
+        "size": [
+          1443,
+          1174
+        ],
+        "sha256": "b614363226c089819dd236e2b4969f0520b998153f20499ad03baad850132ac1",
+        "pixels": "56eac6dee3e9aeb6b379803ba17d6345a615ec49e22330297a0289ea41a75278",
+        "matches": [],
+        "caption": "图9-7  设置面板的分辨率与音量绑定",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch09-007.png",
+        "nearby": [
+          "",
+          "",
+          "图9-7  设置面板的分辨率与音量绑定",
+          "二、UI输入与界面适配测试",
+          "1. 配置EventSystem与UI输入"
+        ]
+      },
+      {
+        "part": "word/media/image8.png",
+        "rid": "rId13",
+        "size": [
+          1443,
+          1116
+        ],
+        "sha256": "53235379a235d4b6299e150a0f59645816bfde092cfece0e9779b0d36dd4481f",
+        "pixels": "3b92e8ea9fd8ad7d52fd3b161b8bb0d000e56454f85ead861ec75f0674cdd8c5",
+        "matches": [],
+        "caption": "图9-8  主菜单与暂停菜单完整导航流程",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch09-008.png",
+        "nearby": [
+          "",
+          "",
+          "图9-8  主菜单与暂停菜单完整导航流程",
+          "三、AI辅助交互问题分析与优化",
+          "AI适合根据Hierarchy和脚本清单检查命名、遗漏引用、状态文案与测试用例，也可以生成不同宽高比下的风险清单。但AI无法从一张效果图判断Button事件是否绑定、事件是否取消订阅或Time.timeScale是否恢复。"
+        ]
+      },
+      {
+        "part": "word/media/image9.png",
+        "rid": "rId14",
+        "size": [
+          1443,
+          1106
+        ],
+        "sha256": "ac2d411ce2b85fae762cf163e3cd1718fcbde5db7c24e1b8db1ed05fbea46575",
+        "pixels": "15512a0781ebfb261f8b06c895ed148d1cdad97ec76107bea3bc5e49a2668032",
+        "matches": [],
+        "caption": "图9-9  项目实训成果包结构",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch09-009.png",
+        "nearby": [
+          "",
+          "",
+          "图9-9  项目实训成果包结构",
+          "",
+          "表9-16  项目实训提交材料清单"
+        ]
+      }
+    ],
+    "svg": []
+  },
+  {
+    "chapter": 10,
+    "doc": "E:\\写教材\\1013样章\\样章10.docx",
+    "doc_sha256": "56f84f9d38161b180be3500b692008eb76d60490c42301e6297184cad620a23b",
+    "files": [
+      {
+        "name": "图10-10　项目实训成果包结构.png",
+        "path": "E:\\写教材\\1013样章\\样章10-图\\图10-10　项目实训成果包结构.png",
+        "sha256": "accbec167f5aaac0540862bab0c10b8863e7aa7d3fa738991671c4011a253725",
+        "size": [
+          3000,
+          1500
+        ],
+        "pixels": "04f30f5c4d73a4ed0fd6b7c9fcfe67a457854280b17de22088540601a193a79b"
+      },
+      {
+        "name": "图10-1　《星跃邮差》全流程测试路径.png",
+        "path": "E:\\写教材\\1013样章\\样章10-图\\图10-1　《星跃邮差》全流程测试路径.png",
+        "sha256": "f0761e83553adfb74154a8bc69b7c04cd57d74f5cf3cc0332722c6e438277068",
+        "size": [
+          3000,
+          1140
+        ],
+        "pixels": "0a09423116c5aa6cf917bc861e1a44f9683bedd7a6b4c413a537ea15b5d1eae5"
+      },
+      {
+        "name": "图10-2　Unity性能分析与优化闭环.png",
+        "path": "E:\\写教材\\1013样章\\样章10-图\\图10-2　Unity性能分析与优化闭环.png",
+        "sha256": "83c0a50c1c4606f1946db7b7457f1fe1c53f41b8bb7f14f41a649bbb5461a9d9",
+        "size": [
+          3000,
+          1570
+        ],
+        "pixels": "a54c961c4fb1403af437641bb3c5dfdd3c12382c570fa747b16472ddd4aa3800"
+      },
+      {
+        "name": "图10-3　AI辅助测试与缺陷分析流程.png",
+        "path": "E:\\写教材\\1013样章\\样章10-图\\图10-3　AI辅助测试与缺陷分析流程.png",
+        "sha256": "0441a06cbbaf207b3169051b2d169359daad817b2fd166c93597b51afc384353",
+        "size": [
+          3000,
+          1140
+        ],
+        "pixels": "3e8860985fa117e87b4442067a39221d8658fc15d6996b80a0cec831738cff84"
+      },
+      {
+        "name": "图10-4　Unity PC构建与验证流程.png",
+        "path": "E:\\写教材\\1013样章\\样章10-图\\图10-4　Unity PC构建与验证流程.png",
+        "sha256": "5f208f24be5835602f7bf866870b3498497fa2edbba9a2b3d9000c23d0840c90",
+        "size": [
+          3000,
+          1140
+        ],
+        "pixels": "3501da41c3a48e9c3d339657cb3c9e5425a29ebe5fa10a412d7ce3269c39c294"
+      },
+      {
+        "name": "图10-5　线上平台发布工作流.png",
+        "path": "E:\\写教材\\1013样章\\样章10-图\\图10-5　线上平台发布工作流.png",
+        "sha256": "607457eea734f64e9e947536d323d033d7e10a909de8aa7829669d1aaaf147d1",
+        "size": [
+          3000,
+          1140
+        ],
+        "pixels": "ce03bc31ff8744b294095067c863cbc64668314a83ceb28201dac7284054bac6"
+      },
+      {
+        "name": "图10-6　版本更新与维护闭环.png",
+        "path": "E:\\写教材\\1013样章\\样章10-图\\图10-6　版本更新与维护闭环.png",
+        "sha256": "27329394c680e7bcc564109181c93fc24d5aeffcccea9f0ccb2a6e658cf8d77b",
+        "size": [
+          3000,
+          1570
+        ],
+        "pixels": "8eaa7400b303857388cd889a0648d9329856d3459dd412dd71af3d4fa51ead52"
+      },
+      {
+        "name": "图10-7　《星跃邮差》开发全流程复盘.png",
+        "path": "E:\\写教材\\1013样章\\样章10-图\\图10-7　《星跃邮差》开发全流程复盘.png",
+        "sha256": "48c36bce06571841abf3778f51f9bd1cbc96d912d28d0ccd0d93f375a7e3e14e",
+        "size": [
+          3000,
+          1390
+        ],
+        "pixels": "9c30ee57af048121029c82c29af49fb7b7e945c74ffdeba1776eb1b9e8b22a8f"
+      },
+      {
+        "name": "图10-8　《星跃邮差》作品集项目页结构.png",
+        "path": "E:\\写教材\\1013样章\\样章10-图\\图10-8　《星跃邮差》作品集项目页结构.png",
+        "sha256": "4158860607fdbeee6e283fcc2d9472d0dcd22abe655dea2e245275e34085087d",
+        "size": [
+          3000,
+          1520
+        ],
+        "pixels": "12066db69ce241c349234216449101bf9cc1785011a6e6035677382bb3451405"
+      },
+      {
+        "name": "图10-9　小型游戏项目协作看板.png",
+        "path": "E:\\写教材\\1013样章\\样章10-图\\图10-9　小型游戏项目协作看板.png",
+        "sha256": "d9aee4ccd5b775de0f65460412e32922d6d4bb0b79f7091c11c18abc4dc7d1f4",
+        "size": [
+          3000,
+          1550
+        ],
+        "pixels": "f939f4d01b8438c54e8c52bbec63cfd7c8e819e9db1fb524be280e8e5c1ba118"
+      }
+    ],
+    "media": [
+      {
+        "part": "word/media/image1.png",
+        "rid": "rId6",
+        "size": [
+          3000,
+          1140
+        ],
+        "sha256": "f0761e83553adfb74154a8bc69b7c04cd57d74f5cf3cc0332722c6e438277068",
+        "pixels": "0a09423116c5aa6cf917bc861e1a44f9683bedd7a6b4c413a537ea15b5d1eae5",
+        "matches": [
+          "图10-1　《星跃邮差》全流程测试路径.png"
+        ],
+        "caption": "图10-1　《星跃邮差》全流程测试路径",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch10-001.png",
+        "nearby": [
+          "",
+          "",
+          "图10-1　《星跃邮差》全流程测试路径",
+          "二、Unity Profiler性能分析与优化",
+          "性能分析先建立可复现基线：记录硬件、系统、分辨率、质量设置、构建类型、场景、操作路径和采样时间。编辑器数据适合快速比较，但最终结论应在目标平台的Player构建中确认。"
+        ]
+      },
+      {
+        "part": "word/media/image2.png",
+        "rid": "rId7",
+        "size": [
+          1443,
+          755
+        ],
+        "sha256": "95c35e3dae7f4500ba996125a05960c37a5660936f917ca9e0112e8b03c5af07",
+        "pixels": "a41f04f3a4f77d4de744e64e51b733020f2867eae2c9e0638b157651f9c4f90b",
+        "matches": [],
+        "caption": "图10-2　Unity性能分析与优化闭环",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch10-002.png",
+        "nearby": [
+          "",
+          "",
+          "图10-2　Unity性能分析与优化闭环",
+          "三、AI辅助测试用例生成与Bug分析",
+          "AI生成测试用例需要输入功能规则、状态图、已知边界、目标平台和用例格式。输出应先去重并映射到真实功能，避免为不存在的按钮、联网或存档系统生成用例。"
+        ]
+      },
+      {
+        "part": "word/media/image3.png",
+        "rid": "rId8",
+        "size": [
+          1443,
+          548
+        ],
+        "sha256": "915bcfc59151ae2a2d80898d21d6b09510ec365d413ea34ba8d9d3cc8fe5a266",
+        "pixels": "b2c029cc95055052e81e54b514bd88dbebbfba32695b97bf871ba4beeaf54701",
+        "matches": [],
+        "caption": "图10-3　AI辅助测试与缺陷分析流程",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch10-003.png",
+        "nearby": [
+          "",
+          "",
+          "图10-3　AI辅助测试与缺陷分析流程",
+          "任务二 游戏打包与发布维护",
+          "可运行编辑器工程不等于可发布产品。构建前要冻结版本、确认场景与设置，构建后要在独立目录和干净环境走完整流程。"
+        ]
+      },
+      {
+        "part": "word/media/image4.png",
+        "rid": "rId9",
+        "size": [
+          1443,
+          548
+        ],
+        "sha256": "738f233c283c764fa1596a780be0a22a6d7fc5c1c17d3658489c25213c7fbfe8",
+        "pixels": "96919288caa565550fb399ec7420e5f733eee169a514a2c5c7121a1dd37b4e22",
+        "matches": [],
+        "caption": "图10-4　Unity PC构建与验证流程",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch10-004.png",
+        "nearby": [
+          "",
+          "",
+          "图10-4　Unity PC构建与验证流程",
+          "二、线上平台发布流程",
+          "发布材料通常包括应用名称、简介、详细说明、操作方式、截图、封面、版本、系统需求、隐私与第三方许可。每项材料应与实际构建一致，不宣传未实现功能。"
+        ]
+      },
+      {
+        "part": "word/media/image5.png",
+        "rid": "rId10",
+        "size": [
+          1443,
+          548
+        ],
+        "sha256": "6385a5d1f6cc9fd652e853affc539894d316891e0bcf91c0d66f0f47564d1fb7",
+        "pixels": "c93073121f745e50d51f8810bdfa23848b46d651c7a02f21f12362602f834e2b",
+        "matches": [],
+        "caption": "图10-5　线上平台发布工作流",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch10-005.png",
+        "nearby": [
+          "",
+          "",
+          "图10-5　线上平台发布工作流",
+          "三、版本更新与后期维护",
+          "版本号、构建号和变更日志要统一。修复版聚焦错误与兼容，功能版增加可见功能；任何更新都需重新执行受影响用例和冒烟测试。"
+        ]
+      },
+      {
+        "part": "word/media/image6.png",
+        "rid": "rId11",
+        "size": [
+          1443,
+          755
+        ],
+        "sha256": "5320461353914a28ec2ec171a29da9db1844517a042998cd30f8dc23b53e81da",
+        "pixels": "c9df7d6b75567c2537e538544709da9aed376dc01387d3f4b97d94cff7e674b3",
+        "matches": [],
+        "caption": "图10-6　版本更新与维护闭环",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch10-006.png",
+        "nearby": [
+          "",
+          "",
+          "图10-6　版本更新与维护闭环",
+          "任务三 游戏项目全流程复盘与作品集建设",
+          "复盘不是总结“做得好不好”，而是用目标、过程与证据解释哪些决策有效、哪些假设失效、下次如何改进。作品集则把这些证据组织成可理解的项目故事。"
+        ]
+      },
+      {
+        "part": "word/media/image7.png",
+        "rid": "rId12",
+        "size": [
+          1443,
+          669
+        ],
+        "sha256": "7882529725cc421d0ad52ea10648f455ecb01ddd8d9f244511218eccc5ae5d66",
+        "pixels": "f2e63f43176ba827d14314fad8cd640ac65da8e184e8a32772a2bb35ca33e3ca",
+        "matches": [],
+        "caption": "图10-7　《星跃邮差》开发全流程复盘",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch10-007.png",
+        "nearby": [
+          "",
+          "",
+          "图10-7　《星跃邮差》开发全流程复盘",
+          "二、个人作品集整理与展示",
+          "作品集项目页应说明背景、本人职责、约束、过程、关键难题、解决方案、结果和反思。团队项目必须清楚标出本人完成的部分，不把团队成果全部归为个人。"
+        ]
+      },
+      {
+        "part": "word/media/image8.png",
+        "rid": "rId13",
+        "size": [
+          1443,
+          731
+        ],
+        "sha256": "c436db8c26b07bbbf6e098a09f4c7d30effe4d1fde9e9386bd16ab58fb156b89",
+        "pixels": "9b949edd1cc75c839cd46d89d9d6f3e600eac3a4172acdd356d2bf8267b88f91",
+        "matches": [],
+        "caption": "图10-8　《星跃邮差》作品集项目页结构",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch10-008.png",
+        "nearby": [
+          "",
+          "",
+          "图10-8　《星跃邮差》作品集项目页结构",
+          "三、团队协作与项目管理基础",
+          "协作需要统一任务、文件、版本和评审。任务卡写明目标、负责人、依赖、验收与截止时间；资源与代码使用稳定目录和命名；关键合并前先解决冲突并运行冒烟测试。"
+        ]
+      },
+      {
+        "part": "word/media/image9.png",
+        "rid": "rId14",
+        "size": [
+          3000,
+          1550
+        ],
+        "sha256": "d9aee4ccd5b775de0f65460412e32922d6d4bb0b79f7091c11c18abc4dc7d1f4",
+        "pixels": "f939f4d01b8438c54e8c52bbec63cfd7c8e819e9db1fb524be280e8e5c1ba118",
+        "matches": [
+          "图10-9　小型游戏项目协作看板.png"
+        ],
+        "caption": "图10-9　小型游戏项目协作看板",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch10-009.png",
+        "nearby": [
+          "",
+          "",
+          "图10-9　小型游戏项目协作看板",
+          "【项目实训】",
+          "游戏测试优化与PC端打包发布"
+        ]
+      },
+      {
+        "part": "word/media/image10.png",
+        "rid": "rId15",
+        "size": [
+          1443,
+          722
+        ],
+        "sha256": "fc132f45e69c6c2b862a825b412e4783169f7a46dd02ec51ce9702c5af797d31",
+        "pixels": "836267b76aaea7f9fce7a54ed48bc973ce50d586906447eb648976fe1d4e7cd8",
+        "matches": [],
+        "caption": "图10-10　项目实训成果包结构",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch10-010.png",
+        "nearby": [
+          "步骤6. 整理发布材料、许可、变更日志、复盘和作品集证据。",
+          "",
+          "图10-10　项目实训成果包结构",
+          "",
+          "表10-12　项目实训提交材料清单"
+        ]
+      }
+    ],
+    "svg": []
+  },
+  {
+    "chapter": 11,
+    "doc": "E:\\写教材\\1013样章\\样章11.docx",
+    "doc_sha256": "f9da4629ae62c49fd7919c456877da66a749fffe4af3cc319fb28947357e4014",
+    "files": [
+      {
+        "name": "图11-10　项目实训成果包结构.png",
+        "path": "E:\\写教材\\1013样章\\样章11-图\\图11-10　项目实训成果包结构.png",
+        "sha256": "c99e5ef54772d9375e07507b16e7e05dde03ffbef50d472b8768264d39132205",
+        "size": [
+          3000,
+          1500
+        ],
+        "pixels": "46a765fe8727cf94279c283f3f10cc4abab462ed8f9f91b06ded117e64707b32"
+      },
+      {
+        "name": "图11-1　综合项目一页项目简报.png",
+        "path": "E:\\写教材\\1013样章\\样章11-图\\图11-1　综合项目一页项目简报.png",
+        "sha256": "ebe3f56a88f1226d41dccb5c1d2b71d24d712af18029a4951371a8e3f629b40e",
+        "size": [
+          3000,
+          1520
+        ],
+        "pixels": "8d7a3e0bafd010df79413f2d6ec3d624d9768b05816bfda5b70e0c493069edd3"
+      },
+      {
+        "name": "图11-2　综合项目模块依赖与责任分工.png",
+        "path": "E:\\写教材\\1013样章\\样章11-图\\图11-2　综合项目模块依赖与责任分工.png",
+        "sha256": "861621de4985d052569def9359c88cafaf22c41783bdd5051d9e9227eeb53aa1",
+        "size": [
+          3000,
+          1640
+        ],
+        "pixels": "bb676715b29314eaeec6719d84f18db82118c46175cb4326a49a0b51ed9aba99"
+      },
+      {
+        "name": "图11-3　综合项目进度与关键路径.png",
+        "path": "E:\\写教材\\1013样章\\样章11-图\\图11-3　综合项目进度与关键路径.png",
+        "sha256": "b359cefc14ac291870f819d2fdaccb0a6d70f9466c56c3b87d9cdca469f335e2",
+        "size": [
+          3000,
+          1390
+        ],
+        "pixels": "5db1372bd93abba97ebff60c98c26e3aec1613b37684fc9c50aa3926c66b5700"
+      },
+      {
+        "name": "图11-4　综合项目垂直切片结构.png",
+        "path": "E:\\写教材\\1013样章\\样章11-图\\图11-4　综合项目垂直切片结构.png",
+        "sha256": "a505a9de10e341dc872850f3532ec823958a89e7c53662c3fb1c6b27ccfb8f6b",
+        "size": [
+          3000,
+          1140
+        ],
+        "pixels": "e7245e3638c64fde30806b64d181e06b032aee8fbd81469e2963b2fd95238e39"
+      },
+      {
+        "name": "图11-5　道具事件与胜负判定中心.png",
+        "path": "E:\\写教材\\1013样章\\样章11-图\\图11-5　道具事件与胜负判定中心.png",
+        "sha256": "3082f9665b24930476c3c94a4f74c1804d701113e4a138ae0a4af182aac13b3e",
+        "size": [
+          3000,
+          1460
+        ],
+        "pixels": "c92a3f53c7cd7c95aded99a1524fec31500bc0fb78054990ee2f0f7b5b8c38cd"
+      },
+      {
+        "name": "图11-6　美术音效资源整合流程.png",
+        "path": "E:\\写教材\\1013样章\\样章11-图\\图11-6　美术音效资源整合流程.png",
+        "sha256": "4e2abf24e760baed1c6dfd0530e459524c0fdc2fe2683b00f931871ba636b555",
+        "size": [
+          3000,
+          1140
+        ],
+        "pixels": "c740d488d92133073cee8da0256b742b6eeeca32552859d50fbfaceb42d670cb"
+      },
+      {
+        "name": "图11-7　AI辅助优化的变更控制流程.png",
+        "path": "E:\\写教材\\1013样章\\样章11-图\\图11-7　AI辅助优化的变更控制流程.png",
+        "sha256": "db310b38db9fa5dfb290b5f28ddd7b739684a7b7363a27bc016765a039b2de8c",
+        "size": [
+          3000,
+          1140
+        ],
+        "pixels": "c6c26eb95b1179a7f9df5cae569c22b54066c20f5cb01e8e1476ea990347fed1"
+      },
+      {
+        "name": "图11-8　综合项目交付文档关系.png",
+        "path": "E:\\写教材\\1013样章\\样章11-图\\图11-8　综合项目交付文档关系.png",
+        "sha256": "d3d07b891aa9d8662cebc979aa856eb52ba530da8348e35636929133767815ac",
+        "size": [
+          3000,
+          1500
+        ],
+        "pixels": "8ec76b1a83a31ba9ff0fb9caea545d4e95b34ce846907e90f4bb40122e005be0"
+      },
+      {
+        "name": "图11-9　综合项目最终展示与答辩结构.png",
+        "path": "E:\\写教材\\1013样章\\样章11-图\\图11-9　综合项目最终展示与答辩结构.png",
+        "sha256": "deeb53b13f103d2136a5f3e5ef666a101a364f0faeae1c011791861694cb31a8",
+        "size": [
+          3000,
+          1390
+        ],
+        "pixels": "184e3f265da376aa0101c43eb20eb299c55415856f2d05973f216e626153ce98"
+      }
+    ],
+    "media": [
+      {
+        "part": "word/media/image1.png",
+        "rid": "rId6",
+        "size": [
+          1443,
+          731
+        ],
+        "sha256": "68e59b6d7f7321ec9e311d84e99688a0844414ed72e36aeea286fe50b4aa5fbd",
+        "pixels": "4a209a21ed900b98b02578fa0556e33c7e9c18abbcdc9c5738f9449f4f9fd66b",
+        "matches": [],
+        "caption": "图11-1　综合项目一页项目简报",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch11-001.png",
+        "nearby": [
+          "",
+          "",
+          "图11-1　综合项目一页项目简报",
+          "",
+          "二、功能模块划分与任务分工"
+        ]
+      },
+      {
+        "part": "word/media/image2.png",
+        "rid": "rId7",
+        "size": [
+          1443,
+          789
+        ],
+        "sha256": "12fc5dec5be448c3958d6e2558dec47d733ad0814d401326186ef36169db50f1",
+        "pixels": "1eb6f3b9fadf4586cd586c9f20a87eabad63639bf6acecdb12e8a2bf38f9a6e6",
+        "matches": [],
+        "caption": "图11-2　综合项目模块依赖与责任分工",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch11-002.png",
+        "nearby": [
+          "",
+          "",
+          "图11-2　综合项目模块依赖与责任分工",
+          "",
+          "三、项目开发流程与进度管理"
+        ]
+      },
+      {
+        "part": "word/media/image3.png",
+        "rid": "rId8",
+        "size": [
+          1443,
+          669
+        ],
+        "sha256": "098bef0089b6829f8001f018cbc430aa0719003d3e3dde9cfebd6582a0ba3513",
+        "pixels": "eddb860360ebac13d2eb489dfe2a86c664a984b74c1051857b8329b6de76d12b",
+        "matches": [],
+        "caption": "图11-3　综合项目进度与关键路径",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch11-003.png",
+        "nearby": [
+          "",
+          "",
+          "图11-3　综合项目进度与关键路径",
+          "",
+          "任务二 核心系统开发与资源整合"
+        ]
+      },
+      {
+        "part": "word/media/image4.png",
+        "rid": "rId9",
+        "size": [
+          1443,
+          548
+        ],
+        "sha256": "3775b7058b23d3d97872349fdc9058e14db1c6298556d9c6fe6885a5714bc714",
+        "pixels": "4ad057d658614c9ddaf7996d5fe1cdcb3b3d21c375fb7141cb56e88663df9463",
+        "matches": [],
+        "caption": "图11-4　综合项目垂直切片结构",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch11-004.png",
+        "nearby": [
+          "",
+          "",
+          "图11-4　综合项目垂直切片结构",
+          "",
+          "二、道具与胜负判定系统"
+        ]
+      },
+      {
+        "part": "word/media/image5.png",
+        "rid": "rId10",
+        "size": [
+          1443,
+          702
+        ],
+        "sha256": "db7f46033d38a5a3bddfa02effea481e6536c1ab0626f4742a89318f5c907a6d",
+        "pixels": "8da4c64997c0c13c3aa63092f1abb2de9d77dc241e636cdc448fddd53d93a3c7",
+        "matches": [],
+        "caption": "图11-5　道具事件与胜负判定中心",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch11-005.png",
+        "nearby": [
+          "",
+          "",
+          "图11-5　道具事件与胜负判定中心",
+          "",
+          "三、美术音效资源整合"
+        ]
+      },
+      {
+        "part": "word/media/image6.png",
+        "rid": "rId11",
+        "size": [
+          1443,
+          548
+        ],
+        "sha256": "97ef5353810b700fe70b5c81d82f3523db32ac95002bcbac6c13b73e9d1eb83f",
+        "pixels": "ffe1bfeda140ad9b3a90036979b513e7823f39724ce4a4979b5f6634459bced2",
+        "matches": [],
+        "caption": "图11-6　美术音效资源整合流程",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch11-006.png",
+        "nearby": [
+          "",
+          "",
+          "图11-6　美术音效资源整合流程",
+          "",
+          "任务三 AI辅助迭代与项目交付"
+        ]
+      },
+      {
+        "part": "word/media/image7.png",
+        "rid": "rId12",
+        "size": [
+          1443,
+          548
+        ],
+        "sha256": "bf00a948ba014ec04b27df64e032992307fd7b623ac32754ae1d829cd3dadf0d",
+        "pixels": "4cbc372dee8e1b5553ebf3d68b77aaa314e8353f62965c348a24284a1b57e4aa",
+        "matches": [],
+        "caption": "图11-7　AI辅助优化的变更控制流程",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch11-007.png",
+        "nearby": [
+          "",
+          "",
+          "图11-7　AI辅助优化的变更控制流程",
+          "",
+          "二、AI辅助项目文档整理"
+        ]
+      },
+      {
+        "part": "word/media/image8.png",
+        "rid": "rId13",
+        "size": [
+          1443,
+          722
+        ],
+        "sha256": "6cb21f568e4f6be9a40a38d1f08d750d1cbfc7645e7095751618fd028ea25b78",
+        "pixels": "9876318f8ab3ae63ce041b1ca9e3c15ce0980b35a96c80b0a73fefb035a9d983",
+        "matches": [],
+        "caption": "图11-8　综合项目交付文档关系",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch11-008.png",
+        "nearby": [
+          "",
+          "",
+          "图11-8　综合项目交付文档关系",
+          "",
+          "三、完整游戏案例开发与展示"
+        ]
+      },
+      {
+        "part": "word/media/image9.png",
+        "rid": "rId14",
+        "size": [
+          1443,
+          669
+        ],
+        "sha256": "b22cbc8fd6b589f24154f2ab6e0ce42b4e3e9c88bb19e5a695874ae899f14192",
+        "pixels": "f98445da024a597eeb5c87631b981a5780294695e40c1c26ac95a6e7d06919b4",
+        "matches": [],
+        "caption": "图11-9　综合项目最终展示与答辩结构",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch11-009.png",
+        "nearby": [
+          "",
+          "",
+          "图11-9　综合项目最终展示与答辩结构",
+          "",
+          "【项目实训】"
+        ]
+      },
+      {
+        "part": "word/media/image10.png",
+        "rid": "rId15",
+        "size": [
+          1225,
+          612
+        ],
+        "sha256": "c8942f2f8a9e8b4199de5aee78051a579aa73bda463a4e55002f7c7f7106aa6d",
+        "pixels": "dadaf73e72380a6b996ec3d25efe046d465773641246ee1104f0c10e5868c12a",
+        "matches": [],
+        "caption": "图11-10　项目实训成果包结构",
+        "preview": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\inventory\\ch11-010.png",
+        "nearby": [
+          "步骤6. 整理交付文档、AI协作记录、展示视频和个人贡献说明，完成答辩与复盘。",
+          "",
+          "图11-10　项目实训成果包结构",
+          "",
+          "表11-12　项目实训提交材料清单"
+        ]
+      }
+    ],
+    "svg": []
+  }
+]

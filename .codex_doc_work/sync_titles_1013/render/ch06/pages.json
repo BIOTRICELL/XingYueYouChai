@@ -1,0 +1,132 @@
+{
+  "Chapter": 6,
+  "Pages": 19,
+  "Pdf": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\sync_titles_1013\\render\\ch06\\document.pdf",
+  "Headings": [
+    {
+      "Kind": "task",
+      "Text": "任务一 Unity脚本基础与交互环境配置",
+      "Page": 2
+    },
+    {
+      "Kind": "section",
+      "Text": "一、工程配置与脚本应用基础",
+      "Page": 2
+    },
+    {
+      "Kind": "new_section",
+      "Text": "二、游戏对象与交互组件配置",
+      "Page": 2
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 建立Layer和Tag",
+      "Page": 2
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 搭建平台和玩家对象",
+      "Page": 3
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "3. 添加互动感应子对象",
+      "Page": 3
+    },
+    {
+      "Kind": "section",
+      "Text": "三、输入系统与操作映射",
+      "Page": 4
+    },
+    {
+      "Kind": "task",
+      "Text": "任务二 核心交互逻辑与角色动画实现",
+      "Page": 5
+    },
+    {
+      "Kind": "new_section",
+      "Text": "一、输入读取与角色移动控制",
+      "Page": 5
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 读取Gameplay输入",
+      "Page": 5
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 检测角色是否落地",
+      "Page": 5
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "3. 配置PlayerMotor参数",
+      "Page": 6
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "4. 实现水平移动和朝向",
+      "Page": 7
+    },
+    {
+      "Kind": "new_section",
+      "Text": "二、碰撞检测与跳跃滑翔实现",
+      "Page": 7
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 实现跳跃与滑翔输入规则",
+      "Page": 7
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 更新滑翔物理和能量",
+      "Page": 9
+    },
+    {
+      "Kind": "section",
+      "Text": "三、Animator动画状态与交互反馈",
+      "Page": 10
+    },
+    {
+      "Kind": "task",
+      "Text": "任务三 物体交互与程序调试",
+      "Page": 12
+    },
+    {
+      "Kind": "new_section",
+      "Text": "一、能量收集与对象状态管理",
+      "Page": 12
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 添加EnergyShard游戏对象",
+      "Page": 12
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 开放能量恢复接口",
+      "Page": 12
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "3. 实现EnergyShard收集流程",
+      "Page": 13
+    },
+    {
+      "Kind": "section",
+      "Text": "二、通用交互接口与场景互动",
+      "Page": 14
+    },
+    {
+      "Kind": "section",
+      "Text": "三、程序调试与交互功能验证",
+      "Page": 16
+    },
+    {
+      "Kind": "training",
+      "Text": "AI辅助玩家核心交互逻辑开发",
+      "Page": 17
+    }
+  ]
+}

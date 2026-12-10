@@ -1,0 +1,641 @@
+{
+  "root": "E:\\写教材\\1013样章",
+  "documents": [
+    {
+      "path": "E:\\写教材\\1013样章\\样章01.docx",
+      "sha256": "39ee00101ee8f4941ba021f1642d05626d13df09fd72aca209d8a74ff32d9dc0"
+    },
+    {
+      "path": "E:\\写教材\\1013样章\\样章02.docx",
+      "sha256": "8f1ba37f53d717ba693e47eff7fdf15173eaa0e9872766b284d1d4428991146e"
+    },
+    {
+      "path": "E:\\写教材\\1013样章\\样章03.docx",
+      "sha256": "06f177d06c1fef33c12d9c212116c3f0850aa25590ef55de217d2dd7746d33f2"
+    },
+    {
+      "path": "E:\\写教材\\1013样章\\样章04.docx",
+      "sha256": "007132dbf9324eb990b5779a7c738a26826290436e348f780cb53d36ed20d407"
+    },
+    {
+      "path": "E:\\写教材\\1013样章\\样章05.docx",
+      "sha256": "e61b81ea9210b06bf78af5a8b85db3d57a620bd60dfb4f83280b062a97e33f70"
+    },
+    {
+      "path": "E:\\写教材\\1013样章\\样章06.docx",
+      "sha256": "99fee5b177ca34b26eb5732add39f94d134b33a1361d16f63fcb1bacc46aeb4c"
+    },
+    {
+      "path": "E:\\写教材\\1013样章\\样章07.docx",
+      "sha256": "7e06169ac59c0898a7920f75ffba07bf4b0121dd08dbf88836d540823eec9355"
+    },
+    {
+      "path": "E:\\写教材\\1013样章\\样章08.docx",
+      "sha256": "f47eda2bfa410b0e1e37650704fb97c507df847d01fe44c9920bfef03a29b5e0"
+    },
+    {
+      "path": "E:\\写教材\\1013样章\\样章09.docx",
+      "sha256": "0fd2899c2bfadee64cb14350f0edf4ab0f94e940c2b3f8434a8f8a97023cd6ed"
+    },
+    {
+      "path": "E:\\写教材\\1013样章\\样章10.docx",
+      "sha256": "cbc60215b45d2286c9fca3b4fcc8626b9a880e54210b545685a897c5a933c188"
+    },
+    {
+      "path": "E:\\写教材\\1013样章\\样章11.docx",
+      "sha256": "4eee10ce8945d9f2209ab37a9bf2a13aeac60b08f022d377984e2af9cc9fff71"
+    }
+  ],
+  "assets": [
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-01.png",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-01.png",
+      "original_sha256": "7f6b3c2ef4ce55fde25dae3aded6deb6e5f7707d908352f7cf9571195bd3f751",
+      "sha256": "c953acd8564d5fc45ae2cc06bdad0750378c0ff9674b262739a1948f48388f99"
+    },
+    {
+      "kind": "svg",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-01.svg",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-01.svg",
+      "original_sha256": "96b3c1231bf7e4835436f4f837b9077c5fecd074940c9c8d4059d2bf4ef24bbf",
+      "sha256": "c3b47e91b796d9555983d963dd7ec9d2205a65ecdba0f3e598536f8226e7ee0e"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-02.png",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-02.png",
+      "original_sha256": "01695fe32dd61eb04c680b94ca3d8067ca648d485403b5927237b93163205ff5",
+      "sha256": "c6c2ece231224c32babc9bd671ec2265d9cfef36691e38a6254cbb1730fba6a3"
+    },
+    {
+      "kind": "svg",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-02.svg",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-02.svg",
+      "original_sha256": "cbf3f6cf62faa720a80fcd9fa744e8867d697d77d8fe8389bdb9841ae5f253e4",
+      "sha256": "8454a657d07085a64d6415048683bae5666389e21a1b6a0a0fc715eb5899231d"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-03.png",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-03.png",
+      "original_sha256": "14fea3c08d0955fce7fdb8dd9f3b2a0b0b339cb3e58e91076ccbd3233069aeac",
+      "sha256": "030cb721126cbf6c08a865da43d5d5f1b2ac30792a5e8d20117c5f1e31b31679"
+    },
+    {
+      "kind": "svg",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-03.svg",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-03.svg",
+      "original_sha256": "c8f50bafbb49c35b69b13a5068d71c08fd36992792fefbc98ba2c0d83180fad1",
+      "sha256": "18471d5142e31f2d097687f872e8827fb1266f568b0ac4849de0d9b5178cfe92"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-04.png",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-04.png",
+      "original_sha256": "5367433fc2125115c87a75054786f487df030686f6a0f314f66aef5f3f49ae1f",
+      "sha256": "5196da3110ab38c8e8b24a0a210d5f97fe67e3c3e2f1fc6555ccfe280cf3ba1e"
+    },
+    {
+      "kind": "svg",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-04.svg",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-04.svg",
+      "original_sha256": "b4687a9f936fbc7b6aefbb433389978e629e9e3603ff513adcf8bad71a34cde1",
+      "sha256": "55f6a78f121dd31e20f20ad6b1d640dcee9ba17a2d53a7c986866e9b7feff7d0"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-05.png",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-05.png",
+      "original_sha256": "181dd06fa49ddf304684e5854a079983ee1ccd96838745482e3d3a556677d826",
+      "sha256": "4aca92cb6c8f27ef3ca363b7fe1786ebd1f93cc2ffa538e332e0e1022c159167"
+    },
+    {
+      "kind": "svg",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-05.svg",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-05.svg",
+      "original_sha256": "0f113daa4611371f4f7bf925716d0657a67162c1dcab3ed854b3db3987a270b3",
+      "sha256": "9cd2835bf533a4ab49ff087b5c9c8c8d79cf9e16d657068e11e7a4ce82a979db"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-06.png",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-06.png",
+      "original_sha256": "2e24dbded15c1f5a8dbdaaa8a2fdefcacc403a07198461d140e4314b7a07c84d",
+      "sha256": "c12c178f7ece21d4e17bbe2c695b3716d6a53b4d451051722e0602ef0a61b6b0"
+    },
+    {
+      "kind": "svg",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-06.svg",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-06.svg",
+      "original_sha256": "d68fe78de76bf6bb1dcdef3c71702346b4b03d8876aab3e8cdd640c05067673c",
+      "sha256": "02e41a7bb208b41ec207e36119848b4797a28a086cb9f83dce83fff683791229"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-07.png",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-07.png",
+      "original_sha256": "570b5a4defcbbc9ef52e1749c4c523729ab36f3dc46e5e81f319b7ba7a770068",
+      "sha256": "5e74b6cc15c8a73978f265089b25c8860b107a74f907838f598e5335196bc735"
+    },
+    {
+      "kind": "svg",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-07.svg",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-07.svg",
+      "original_sha256": "f41bdebc23571e65fed9194f51c5a0dd7f50527e81bf9fa349a4d6c5eb6c8095",
+      "sha256": "71d8e74da4abe79b0f20e81c7f1f9681d015040aee48197050f7fe85c8f29b8e"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-08.png",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-08.png",
+      "original_sha256": "9fe943fc52277aeb0bcfbf5cc6ebc5951676a5b87e9fd7cdaa030ba11e64f52a",
+      "sha256": "e7b9b481a1d9ceb81601c58a7bc0e6e44031e0076f9e53d0a168f6cd164db568"
+    },
+    {
+      "kind": "svg",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-08.svg",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-08.svg",
+      "original_sha256": "b02af3672e1109534bd2dd5a982fab60707c154b388df231869700ba0c445e43",
+      "sha256": "257b4b13d17d5f826cf9eceb73758d212455183d1aac1d46d5da880d49971496"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-09.png",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-09.png",
+      "original_sha256": "209aea48077723e375d9e527054802307b7ecb0d6fa4c9e4823c3893eee0a271",
+      "sha256": "3d00964a483ee91797616a86bffad558f8f508e8b52d82a41dd0b8d21d6af241"
+    },
+    {
+      "kind": "svg",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-09.svg",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-09.svg",
+      "original_sha256": "14fdb95edb2aa406537965ff9352124cbda95d8bc5c322f8f3344dafb09df621",
+      "sha256": "5e8c135e9a2d76df78540bcce866ce78259d2389501a852a3d2b8c4275cb0af3"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-10.png",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-10.png",
+      "original_sha256": "3a5629d55ca4f2b35d77f0205f32233f683d056a61733bff0b40eb87d8a3a04e",
+      "sha256": "e3181cbc96c56289172e6eaee271be8318c1618ab5fc7a544907ce2409afe498"
+    },
+    {
+      "kind": "svg",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-10.svg",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-10.svg",
+      "original_sha256": "fb2a980ce356aad9bbf990c3fb6845c7bb2f617e04d9591c6811cdda649bc0bf",
+      "sha256": "4adab56b455b9cf33ef49bdeecb7d8a4c0656d0c52df8d232c2979297f1a6ae1"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-11.png",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-11.png",
+      "original_sha256": "cb96dd6a3dc5932cc2374a61d64d952efc8f282338101bbbb8e9def70791843a",
+      "sha256": "6cba0b85a9eeb8495a22c0245443323bd76baa13c382863bf24c87a4d15e7fe9"
+    },
+    {
+      "kind": "svg",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-11.svg",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-11.svg",
+      "original_sha256": "b00d7776efbdc757700fbf7050868758c4947f84fc06b4dd9409665b6d5f3eca",
+      "sha256": "a35571ff1a87190b3c9cae0ba7855139fbf363541e2990b062df29ec3b511546"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-12.png",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-12.png",
+      "original_sha256": "906206f281392e8412c89732b4fdfaadc98832787eb92c4673dda1a13919c3e4",
+      "sha256": "bf8946747cafd8eaae98211ef52bd75eb84921160ef5a963675d014c467df317"
+    },
+    {
+      "kind": "svg",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-12.svg",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-12.svg",
+      "original_sha256": "705473f53fefb90609df7a1ea914d5f58c26d9778a3e06574a40a6f161158eb3",
+      "sha256": "9d7421293e1583771e2a33e2bccdceea2832d49af104377cd3dace2c95754df2"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-13.png",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-13.png",
+      "original_sha256": "0fb9ee45917e299796c49b721bc84980be7a9ced36944857eb94408821ffa4b0",
+      "sha256": "7137f9d27037bdc7eee97000706372f2d8a59862c2110f63329468530e40ccd6"
+    },
+    {
+      "kind": "svg",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-13.svg",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-13.svg",
+      "original_sha256": "2937c14f041732df5316b7a3511e5a158d49a0c90874729231d74e3d1482e198",
+      "sha256": "0df2d09d8924f67e6bb9295f9abb504d0b848abfe207b5b5cbe1761eab9e5095"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-14.png",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-14.png",
+      "original_sha256": "dad8fafc3545fbb2a69645871b8caeee23dfed2cc4b8f2267b6e1ac8ae953181",
+      "sha256": "871336b27ca0ba3b14d6dff3dcaf06ce38917263c5a7f32f3ca242d58b8f3023"
+    },
+    {
+      "kind": "svg",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章03-图\\图3-14.svg",
+      "destination": "E:\\写教材\\1013样章\\样章03-图\\图3-14.svg",
+      "original_sha256": "a4576912dca4aade664234540f30919fa0a1d3ca609d9221453a83438036f6ad",
+      "sha256": "e749d3bc44df85332a978d8650f3b96267a1183745fe1129e8fa412ecf942a07"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章01-图\\图1-1 传统游戏AI与生成式AI作用关系示意.png",
+      "destination": "E:\\写教材\\1013样章\\样章01-图\\图1-1 传统游戏AI与生成式AI作用关系示意.png",
+      "original_sha256": "0c0ee3b0c7bf850cc97ba7dad464ee1a560619fe608d5eac40663401e77bb5fe",
+      "sha256": "c9eac16e9f3dbe900c3ced727a7d844d9510a064aafb60a24223e4e78178280f"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章01-图\\图1-4 Unity游戏项目开发流程.png",
+      "destination": "E:\\写教材\\1013样章\\样章01-图\\图1-4 Unity游戏项目开发流程.png",
+      "original_sha256": "1bf445bf17097f988ba59ac5049f92c1aaed48592cb08c9510a10ca31763b0ed",
+      "sha256": "bf46e4bd5c3532c76d6c74d33b7a7109213a0e521583fc9db4e88aacfc25391c"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章01-图\\图1-5 Unity与AI协同开发闭环.png",
+      "destination": "E:\\写教材\\1013样章\\样章01-图\\图1-5 Unity与AI协同开发闭环.png",
+      "original_sha256": "bdf46f27e9dee577dc3075d4a672e08ea4b8b91693369ebb98944ddfa2ead216",
+      "sha256": "fa2dea59ae6abbbf76297e86d06840891e5fd1d0865031891e11b8826e63711b"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章05-图\\图5-1　2D游戏场景的功能分层.png",
+      "destination": "E:\\写教材\\1013样章\\样章05-图\\图5-1　2D游戏场景的功能分层.png",
+      "original_sha256": "b23a8c33f22651f85725b23bb41d723abef5e51600df36380d8489599565a2ea",
+      "sha256": "7b1ad0c46c470d3b79b3d0aff3b306c698ea4d00cc2cc2abefcd4232e520bf97"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章05-图\\图5-2　《星跃邮差》场景层级与Tilemap组织.png",
+      "destination": "E:\\写教材\\1013样章\\样章05-图\\图5-2　《星跃邮差》场景层级与Tilemap组织.png",
+      "original_sha256": "57b53c66a1a781e9cc973ad75e0632580622ccef33c9948f9defa8cd7374cd97",
+      "sha256": "827fc3f2bf72cb84528c49ae96566f6726f9482ceedfb15a1472536c585a3452"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章05-图\\图5-3　关卡动线与角色能力范围.png",
+      "destination": "E:\\写教材\\1013样章\\样章05-图\\图5-3　关卡动线与角色能力范围.png",
+      "original_sha256": "365c3d71096e9a1e1224dde798c9d42fa1c4ea4aa5d941aaa855efb1f346a17e",
+      "sha256": "e2b86e120b93b9b733ae8ee201f792939290cb5ab930842bdb33cc48206ce135"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章05-图\\图5-4　《星跃邮差》单关任务流程.png",
+      "destination": "E:\\写教材\\1013样章\\样章05-图\\图5-4　《星跃邮差》单关任务流程.png",
+      "original_sha256": "fa3074c7974aa4f583756baede5748d1a3287dfe96f8d3424f20594813299a26",
+      "sha256": "f608bcb82fec2a4897f741b6c83c7380d0a7f36e7eacc0ede21c9349ccf3ccfe"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章05-图\\图5-5　关卡难度与节奏曲线.png",
+      "destination": "E:\\写教材\\1013样章\\样章05-图\\图5-5　关卡难度与节奏曲线.png",
+      "original_sha256": "8788043d964b7225f57e03ed494fedc233b829c35b3e0c6c6cadccc5c2cb1a13",
+      "sha256": "eed7fe3383d82da711996ed830501b090b066e218aee1e4b7f79be10469d803f"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章05-图\\图5-6　场景引导与操作反馈链.png",
+      "destination": "E:\\写教材\\1013样章\\样章05-图\\图5-6　场景引导与操作反馈链.png",
+      "original_sha256": "0d024e0010c6a0db791381dd9a18d87a22f7ac76fbd01365193a4ad0c90f53af",
+      "sha256": "f958a376a588468781e8ad9d96c5747203047a9dc589b52e63f97f2a417a745a"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章05-图\\图5-7　AI辅助关卡创意到灰盒验证流程.png",
+      "destination": "E:\\写教材\\1013样章\\样章05-图\\图5-7　AI辅助关卡创意到灰盒验证流程.png",
+      "original_sha256": "2616950042f6e55ed2e45e07e1b2970491dfa2534d3a13a821144adb3ca89eca",
+      "sha256": "4f27a77945692ef11e29b13fab5df487ee8bf606ef4e8f7021b4f910e2607846"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章05-图\\图5-8　基于试玩证据的关卡迭代闭环.png",
+      "destination": "E:\\写教材\\1013样章\\样章05-图\\图5-8　基于试玩证据的关卡迭代闭环.png",
+      "original_sha256": "0e0b751c71b3e82684222c61163a91bc13529693867fc05ffb3d86372632daa3",
+      "sha256": "0d69367716d19d692aead35e52ebaae83649d4890c0285e322d8dcb4e6a8146e"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章05-图\\图5-9　场景性能诊断与验证流程.png",
+      "destination": "E:\\写教材\\1013样章\\样章05-图\\图5-9　场景性能诊断与验证流程.png",
+      "original_sha256": "2f09df0cc549415484ef149b21dfc6744c0498ef0fe1423e21bbc1bfb48fdd07",
+      "sha256": "78fd0d02d9e8a3d6f503d76e570a4b780ad299f2213a5baae15236821d445274"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章05-图\\图5-10　项目实训成果包结构.png",
+      "destination": "E:\\写教材\\1013样章\\样章05-图\\图5-10　项目实训成果包结构.png",
+      "original_sha256": "c4426a02ed4fbd60ea90a300fa5fe5e3e3c57b3d078e4a22aaadde16deebb982",
+      "sha256": "78de574946ec68c8d5fd500ec209196ed940d4f5bf5f456607f9f491549183c2"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章10-图\\图10-1　《星跃邮差》全流程测试路径.png",
+      "destination": "E:\\写教材\\1013样章\\样章10-图\\图10-1　《星跃邮差》全流程测试路径.png",
+      "original_sha256": "f0761e83553adfb74154a8bc69b7c04cd57d74f5cf3cc0332722c6e438277068",
+      "sha256": "20eeddc95ef81689ecdf707e446ba57270f607916bfd6a72d7deed324ff28e67"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章10-图\\图10-2　Unity性能分析与优化闭环.png",
+      "destination": "E:\\写教材\\1013样章\\样章10-图\\图10-2　Unity性能分析与优化闭环.png",
+      "original_sha256": "83c0a50c1c4606f1946db7b7457f1fe1c53f41b8bb7f14f41a649bbb5461a9d9",
+      "sha256": "f2ecce8e8c4e3958612ccebd745e0a0374da478eab9a3435e816f61e4f30f1eb"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章10-图\\图10-3　AI辅助测试与缺陷分析流程.png",
+      "destination": "E:\\写教材\\1013样章\\样章10-图\\图10-3　AI辅助测试与缺陷分析流程.png",
+      "original_sha256": "0441a06cbbaf207b3169051b2d169359daad817b2fd166c93597b51afc384353",
+      "sha256": "a2b91956483489ea59f7d39b8d2ac494ac1917db3c55c773123dadce1eb63961"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章10-图\\图10-4　Unity PC构建与验证流程.png",
+      "destination": "E:\\写教材\\1013样章\\样章10-图\\图10-4　Unity PC构建与验证流程.png",
+      "original_sha256": "5f208f24be5835602f7bf866870b3498497fa2edbba9a2b3d9000c23d0840c90",
+      "sha256": "9090f59d912cb5144c979286188c6442274954000a2e638718779c2fd9f256fb"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章10-图\\图10-5　线上平台发布工作流.png",
+      "destination": "E:\\写教材\\1013样章\\样章10-图\\图10-5　线上平台发布工作流.png",
+      "original_sha256": "607457eea734f64e9e947536d323d033d7e10a909de8aa7829669d1aaaf147d1",
+      "sha256": "c3b287e69f2ef4b9442b4ee31f72ca392be28f09e6fe348454c8206bbb4c19b8"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章10-图\\图10-6　版本更新与维护闭环.png",
+      "destination": "E:\\写教材\\1013样章\\样章10-图\\图10-6　版本更新与维护闭环.png",
+      "original_sha256": "27329394c680e7bcc564109181c93fc24d5aeffcccea9f0ccb2a6e658cf8d77b",
+      "sha256": "2af5c5e1ad26571d708ff9f0b32cf9e97f28aa68b957686585e1fb382f3950e3"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章10-图\\图10-7　《星跃邮差》开发全流程复盘.png",
+      "destination": "E:\\写教材\\1013样章\\样章10-图\\图10-7　《星跃邮差》开发全流程复盘.png",
+      "original_sha256": "48c36bce06571841abf3778f51f9bd1cbc96d912d28d0ccd0d93f375a7e3e14e",
+      "sha256": "48edecd942b2d2d9635012406a7ef01ae0baa29299442d19f1af5d55f19739e0"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章10-图\\图10-10　项目实训成果包结构.png",
+      "destination": "E:\\写教材\\1013样章\\样章10-图\\图10-10　项目实训成果包结构.png",
+      "original_sha256": "accbec167f5aaac0540862bab0c10b8863e7aa7d3fa738991671c4011a253725",
+      "sha256": "c620099d0663aafd7c6050b9c53eb4874b985436c336a8fd3367b95f89848dd8"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章11-图\\图11-2　综合项目模块依赖与责任分工.png",
+      "destination": "E:\\写教材\\1013样章\\样章11-图\\图11-2　综合项目模块依赖与责任分工.png",
+      "original_sha256": "861621de4985d052569def9359c88cafaf22c41783bdd5051d9e9227eeb53aa1",
+      "sha256": "f999056b517ffa15662c10509dce6d9873b34516e04533fedefd8f8ecbbe43fd"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章11-图\\图11-3　综合项目进度与关键路径.png",
+      "destination": "E:\\写教材\\1013样章\\样章11-图\\图11-3　综合项目进度与关键路径.png",
+      "original_sha256": "b359cefc14ac291870f819d2fdaccb0a6d70f9466c56c3b87d9cdca469f335e2",
+      "sha256": "cb5478fa45b6a0700af1adf5e1b66c243231fd89b894823fd9a1a57dc478b027"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章11-图\\图11-4　综合项目垂直切片结构.png",
+      "destination": "E:\\写教材\\1013样章\\样章11-图\\图11-4　综合项目垂直切片结构.png",
+      "original_sha256": "a505a9de10e341dc872850f3532ec823958a89e7c53662c3fb1c6b27ccfb8f6b",
+      "sha256": "cc8044134600a1c4bd778d2f405c6b0dd34418f2891336faad5300fbbed6beea"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章11-图\\图11-5　道具事件与胜负判定中心.png",
+      "destination": "E:\\写教材\\1013样章\\样章11-图\\图11-5　道具事件与胜负判定中心.png",
+      "original_sha256": "3082f9665b24930476c3c94a4f74c1804d701113e4a138ae0a4af182aac13b3e",
+      "sha256": "3e2b045a663bc33f2e4dd7f34004b92a821c9a333a4edac6510bc8a013e241e7"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章11-图\\图11-6　美术音效资源整合流程.png",
+      "destination": "E:\\写教材\\1013样章\\样章11-图\\图11-6　美术音效资源整合流程.png",
+      "original_sha256": "4e2abf24e760baed1c6dfd0530e459524c0fdc2fe2683b00f931871ba636b555",
+      "sha256": "7595519f6093a528b01e078cf8bbec3c97dc2617e088aa365365d7046a25c56d"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章11-图\\图11-7　AI辅助优化的变更控制流程.png",
+      "destination": "E:\\写教材\\1013样章\\样章11-图\\图11-7　AI辅助优化的变更控制流程.png",
+      "original_sha256": "db310b38db9fa5dfb290b5f28ddd7b739684a7b7363a27bc016765a039b2de8c",
+      "sha256": "05692237b5043c7e761f8a1373990eec4e18121a063e6169aa419afdee371a11"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章11-图\\图11-8　综合项目交付文档关系.png",
+      "destination": "E:\\写教材\\1013样章\\样章11-图\\图11-8　综合项目交付文档关系.png",
+      "original_sha256": "d3d07b891aa9d8662cebc979aa856eb52ba530da8348e35636929133767815ac",
+      "sha256": "a371b06c67c54db5fe4cbe4e5e7f0cb0cbd104b5983a4722c30b7dd8d7860c07"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章11-图\\图11-9　综合项目最终展示与答辩结构.png",
+      "destination": "E:\\写教材\\1013样章\\样章11-图\\图11-9　综合项目最终展示与答辩结构.png",
+      "original_sha256": "deeb53b13f103d2136a5f3e5ef666a101a364f0faeae1c011791861694cb31a8",
+      "sha256": "37c23ac1eee584095cca481fd4ddbc2564f009d88c1331e6dfbce368fb59bf7c"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章11-图\\图11-10　项目实训成果包结构.png",
+      "destination": "E:\\写教材\\1013样章\\样章11-图\\图11-10　项目实训成果包结构.png",
+      "original_sha256": "c99e5ef54772d9375e07507b16e7e05dde03ffbef50d472b8768264d39132205",
+      "sha256": "6a1a100d62af7c44a948340b2a00bbd8b6f704132a4f32cf8ddf611761e9c94c"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章06-图\\图6-3 收集与按键互动的两条流程.png",
+      "destination": "E:\\写教材\\1013样章\\样章06-图\\图6-3 收集与按键互动的两条流程.png",
+      "original_sha256": "e047835c5540f3db0da531a9e71550efd36d720d1000c082b27d103ce055529a",
+      "sha256": "bd46d748360be9433a79840710adb9857eb7efa8cd95c2641331cbdc420e0ee2"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章07-图\\图7-6 第七章实训成果结构.png",
+      "destination": "E:\\写教材\\1013样章\\样章07-图\\图7-6 第七章实训成果结构.png",
+      "original_sha256": "9f6fec2f94cfc386ce010ba58e03a69fe890208a6f4d88c8b59a216f49444f32",
+      "sha256": "ee1ff0b786ec0d1f574bd33be9bdfe4742bf9caba01f41ad5c124c49fc80c48e"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章08-图\\图8-4 项目实训成果包结构.png",
+      "destination": "E:\\写教材\\1013样章\\样章08-图\\图8-4 项目实训成果包结构.png",
+      "original_sha256": "bc600dc9dbff71adcdc10aa1a3105abce440fce2d545aabb6261925189ea6919",
+      "sha256": "8312229d526df80a3275a442e522026ec4cb52cbad4c9c42f61017c2ccdbb065"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章09-图\\图9-3 E键提示对象层级与屏幕跟随.png",
+      "destination": "E:\\写教材\\1013样章\\样章09-图\\图9-3 E键提示对象层级与屏幕跟随.png",
+      "original_sha256": "7a334ffdc9115bbf0213e95d5048413adeb890f9011587532abc40f696558d88",
+      "sha256": "f4a3d75fe3b18b984a681191bc87a9efc53995df88bca9cb72796c9c32f735b8"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章09-图\\图9-8 主菜单与暂停菜单完整导航流程.png",
+      "destination": "E:\\写教材\\1013样章\\样章09-图\\图9-8 主菜单与暂停菜单完整导航流程.png",
+      "original_sha256": "3ce174e0f5c8c05a8d5969d71d7274ee576c178e017a814fe0a15d4aa3f0b39c",
+      "sha256": "5552336db3441a64fb2e445861ee94db853cf408545a2dc3c2195150daabace8"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章09-图\\图9-9 项目实训成果包结构.png",
+      "destination": "E:\\写教材\\1013样章\\样章09-图\\图9-9 项目实训成果包结构.png",
+      "original_sha256": "f9bd7585f39e309419b640da7b0bcefc3f305bf601395b07f4d01140fbd6d7d2",
+      "sha256": "88feefde3f9baaac74b5e86390be2e6dbaebea24c0455a5cd80b4e094c196135"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章04-图\\图4-1 体验关键词与美术风格要素映射.png",
+      "destination": "E:\\写教材\\1013样章\\样章04-图\\图4-1 体验关键词与美术风格要素映射.png",
+      "original_sha256": "3fc5f0a578b912c53a341ae46f9ddd2a2dae598f78bd6fc3e12ac6c6dbcdd71d",
+      "sha256": "202256bbf257103fb0aa04c25d408b1c3f79ec57b0aa376e2e946f572c178ecc"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章04-图\\图4-2 游戏美术风格规范的约束层级.png",
+      "destination": "E:\\写教材\\1013样章\\样章04-图\\图4-2 游戏美术风格规范的约束层级.png",
+      "original_sha256": "8bf1c68a72a4c255ad19b05e18e3756a2fe1dd7940f7fd2f03039eed639b2935",
+      "sha256": "da7a315f9bf50cdb429e2f40c858c0f992191807f1dbee5f6af03ff35a628361"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章04-图\\图4-4 平台跳跃场景的构图与视线引导.png",
+      "destination": "E:\\写教材\\1013样章\\样章04-图\\图4-4 平台跳跃场景的构图与视线引导.png",
+      "original_sha256": "9701864c592080098a5f1926769266b8b7679459facc205cea293f8055dcb89f",
+      "sha256": "25ecf3b383ada3f9e94d18f598161d2ec377aba3c83e3e0f4a767c609c54e1de"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章04-图\\图4-5 AI辅助角色原画生成与审核流程.png",
+      "destination": "E:\\写教材\\1013样章\\样章04-图\\图4-5 AI辅助角色原画生成与审核流程.png",
+      "original_sha256": "33e4ea1a13277c92d5d11d3ef091b21e6d29727e5c9e4b1ce7bb7734cee166de",
+      "sha256": "66cbcab130e3f3cde0079c8fb33f40ebd2df4776ba01143556a7d84a279d3581"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章04-图\\图4-8 道具功能族与状态变体设计.png",
+      "destination": "E:\\写教材\\1013样章\\样章04-图\\图4-8 道具功能族与状态变体设计.png",
+      "original_sha256": "32631e5755c629efc066900626709d56eae8b62391bac28ed4b3f24fcb1915aa",
+      "sha256": "d5aae775140b97bea0add99111fff15576af7e61959ddf1c84ca6b876ac7928d"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章04-图\\图4-10 UI图标的状态变化.png",
+      "destination": "E:\\写教材\\1013样章\\样章04-图\\图4-10 UI图标的状态变化.png",
+      "original_sha256": "c85d4e446d225fca0bd84bbfda8cd9294d24e0c6f4c9e07b115f50b19fbe80b9",
+      "sha256": "b08101179f506754732949da0974a9c58e53613ec6570f1a65fbd3bf4c20468b"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章04-图\\图4-11 AI生成美术资源的来源与审核证据链.png",
+      "destination": "E:\\写教材\\1013样章\\样章04-图\\图4-11 AI生成美术资源的来源与审核证据链.png",
+      "original_sha256": "8e8c13ed248cb7ca8bce88ac712b61399d9352782fcbb9d3aeefda43232ef0a4",
+      "sha256": "419e6d4a0d51d68339c87d20bda8646c7a4070693048d9d92a6f71a18b654f3d"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章04-图\\图4-12 AI美术素材审核与风格修正闭环.png",
+      "destination": "E:\\写教材\\1013样章\\样章04-图\\图4-12 AI美术素材审核与风格修正闭环.png",
+      "original_sha256": "90cfb7a4e5a6dde52897abe0c48c4ade03d580f1c663de644e34886b6ddea9ca",
+      "sha256": "b355efffbe784301240088cff13e7c6563b3551d23d583a86e7f801f085b1698"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章04-图\\图4-13 2D美术资源导入Unity的工作流程.png",
+      "destination": "E:\\写教材\\1013样章\\样章04-图\\图4-13 2D美术资源导入Unity的工作流程.png",
+      "original_sha256": "2f20348767b74db632c611c1752ca05322b04e84621d8fb410eb61aa8010b720",
+      "sha256": "85a5ab086f51d73a0ad965859d074565c4702a2125dcc2ec2627d5e4efaaaf8b"
+    },
+    {
+      "kind": "png",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\images\\样章04-图\\图4-14 项目四实训成果包结构.png",
+      "destination": "E:\\写教材\\1013样章\\样章04-图\\图4-14 项目四实训成果包结构.png",
+      "original_sha256": "472c747c55ac54791d58cd403d8eaa450ded03ac6046772206b15ab4e0b9d304",
+      "sha256": "c8b9580c2efcf1e74aa7e914d144264bd878ec0c9f3d218721f4bb3afad3ecde"
+    },
+    {
+      "kind": "docx",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\documents\\样章01.docx",
+      "destination": "E:\\写教材\\1013样章\\样章01.docx",
+      "original_sha256": "39ee00101ee8f4941ba021f1642d05626d13df09fd72aca209d8a74ff32d9dc0",
+      "sha256": "e10e6c6dd7ecd6bc2bb247e624eea8ba5f61f6e5bdeb58442560876c912a2f95"
+    },
+    {
+      "kind": "docx",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\documents\\样章03.docx",
+      "destination": "E:\\写教材\\1013样章\\样章03.docx",
+      "original_sha256": "06f177d06c1fef33c12d9c212116c3f0850aa25590ef55de217d2dd7746d33f2",
+      "sha256": "d450502ea40c67daf7a02f0edf6fc87f74a1f5bf4fe7e0fa25686e8521299e4a"
+    },
+    {
+      "kind": "docx",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\documents\\样章04.docx",
+      "destination": "E:\\写教材\\1013样章\\样章04.docx",
+      "original_sha256": "007132dbf9324eb990b5779a7c738a26826290436e348f780cb53d36ed20d407",
+      "sha256": "507cdaea961a323592f2710454aeabac19b878a3d39adc35f6c66e155fb371c3"
+    },
+    {
+      "kind": "docx",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\documents\\样章05.docx",
+      "destination": "E:\\写教材\\1013样章\\样章05.docx",
+      "original_sha256": "e61b81ea9210b06bf78af5a8b85db3d57a620bd60dfb4f83280b062a97e33f70",
+      "sha256": "f6cd5b688f6658f34a5f755d3349e655e25a44248a8feff2fc9d102448f943e7"
+    },
+    {
+      "kind": "docx",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\documents\\样章06.docx",
+      "destination": "E:\\写教材\\1013样章\\样章06.docx",
+      "original_sha256": "99fee5b177ca34b26eb5732add39f94d134b33a1361d16f63fcb1bacc46aeb4c",
+      "sha256": "bcc3e3cd2b0d2edc47e2681ad8a3c042cd647bc3cfa2ff76d6b341b7ddcb3171"
+    },
+    {
+      "kind": "docx",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\documents\\样章07.docx",
+      "destination": "E:\\写教材\\1013样章\\样章07.docx",
+      "original_sha256": "7e06169ac59c0898a7920f75ffba07bf4b0121dd08dbf88836d540823eec9355",
+      "sha256": "36654e75908665db1b95e2542d53c722ed43c36a6640ea89de1b76980decc9dc"
+    },
+    {
+      "kind": "docx",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\documents\\样章08.docx",
+      "destination": "E:\\写教材\\1013样章\\样章08.docx",
+      "original_sha256": "f47eda2bfa410b0e1e37650704fb97c507df847d01fe44c9920bfef03a29b5e0",
+      "sha256": "0f29d609bedf794bd7fb630c52facb3fac9be1d6932aa396758b7f1522215586"
+    },
+    {
+      "kind": "docx",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\documents\\样章09.docx",
+      "destination": "E:\\写教材\\1013样章\\样章09.docx",
+      "original_sha256": "0fd2899c2bfadee64cb14350f0edf4ab0f94e940c2b3f8434a8f8a97023cd6ed",
+      "sha256": "3792838630533e4958a1bb05ac01b19af47664e65b60cc7c18bd9a7a20ff1d62"
+    },
+    {
+      "kind": "docx",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\documents\\样章10.docx",
+      "destination": "E:\\写教材\\1013样章\\样章10.docx",
+      "original_sha256": "cbc60215b45d2286c9fca3b4fcc8626b9a880e54210b545685a897c5a933c188",
+      "sha256": "e192ff682369f3a4dbda9ea5035c94fcad9301b0f9124fccae18c17aa5cf217a"
+    },
+    {
+      "kind": "docx",
+      "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\arrow_alignment_1027\\documents\\样章11.docx",
+      "destination": "E:\\写教材\\1013样章\\样章11.docx",
+      "original_sha256": "4eee10ce8945d9f2209ab37a9bf2a13aeac60b08f022d377984e2af9cc9fff71",
+      "sha256": "31ec41fef56e58cef900dc98322a7dae7df1e7379d9043aef32a7ac4c442d46f"
+    }
+  ],
+  "png_count": 60,
+  "arrows": 329
+}

@@ -1,0 +1,61 @@
+Corrected SVG (3, 1) 4
+Corrected SVG (3, 2) 6
+Corrected SVG (3, 3) 6
+Corrected SVG (3, 4) 5
+Corrected SVG (3, 5) 5
+Corrected SVG (3, 6) 4
+Corrected SVG (3, 7) 8
+Corrected SVG (3, 8) 5
+Corrected SVG (3, 9) 5
+Corrected SVG (3, 10) 4
+Corrected SVG (3, 11) 7
+Corrected SVG (3, 12) 4
+Corrected SVG (3, 13) 7
+Corrected SVG (3, 14) 7
+Corrected SVG (1, 1) 7
+Corrected SVG (1, 4) 11
+Corrected SVG (1, 5) 8
+Rebuilt native arrow layer 5-1 4
+Rebuilt native arrow layer 5-2 4
+Rebuilt native arrow layer 5-3 3
+Rebuilt native arrow layer 5-4 5
+Rebuilt native arrow layer 5-5 2
+Rebuilt native arrow layer 5-6 3
+Rebuilt native arrow layer 5-7 5
+Rebuilt native arrow layer 5-8 5
+Rebuilt native arrow layer 5-9 5
+Rebuilt native arrow layer 5-10 8
+Rebuilt native arrow layer 10-1 5
+Rebuilt native arrow layer 10-2 6
+Rebuilt native arrow layer 10-3 5
+Rebuilt native arrow layer 10-4 5
+Rebuilt native arrow layer 10-5 5
+Rebuilt native arrow layer 10-6 6
+Rebuilt native arrow layer 10-7 1
+Rebuilt native arrow layer 10-10 8
+Rebuilt native arrow layer 11-2 8
+Rebuilt native arrow layer 11-3 1
+Rebuilt native arrow layer 11-4 5
+Rebuilt native arrow layer 11-5 6
+Rebuilt native arrow layer 11-6 5
+Rebuilt native arrow layer 11-7 5
+Rebuilt native arrow layer 11-8 8
+Rebuilt native arrow layer 11-9 1
+Rebuilt native arrow layer 11-10 8
+Rebuilt native arrow layer 6-3 6
+Rebuilt native arrow layer 7-6 6
+Rebuilt native arrow layer 8-4 8
+Rebuilt native arrow layer 9-3 3
+Rebuilt native arrow layer 9-8 8
+Rebuilt native arrow layer 9-9 4
+Rebuilt native arrow layer 4-1 8
+Rebuilt native arrow layer 4-2 3
+Rebuilt native arrow layer 4-4 5
+Rebuilt native arrow layer 4-5 6
+Rebuilt native arrow layer 4-8 6
+Rebuilt native arrow layer 4-10 4
+Rebuilt native arrow layer 4-11 6
+Rebuilt native arrow layer 4-12 6
+Rebuilt native arrow layer 4-13 7
+Rebuilt native arrow layer 4-14 8
+Checked 74 figures; 329 one-piece arrows; maximum center-axis error 1.9539925233402755e-13

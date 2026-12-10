@@ -1,0 +1,806 @@
+[
+  {
+    "Chapter": 1,
+    "Pages": 13,
+    "Pdf": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\sync_titles_1013\\render\\ch01\\document.pdf",
+    "Headings": [
+      {
+        "Kind": "new_training_title",
+        "Text": "AI辅助游戏创意生成与提示词优化",
+        "Page": 11
+      }
+    ]
+  },
+  {
+    "Chapter": 2,
+    "Pages": 32,
+    "Pdf": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\sync_titles_1013\\render\\ch02\\document.pdf",
+    "Headings": [
+      {
+        "Kind": "project",
+        "Text": "项目二 Unity游戏开发基础",
+        "Page": 1
+      },
+      {
+        "Kind": "part",
+        "Text": "PART01 基础认知篇",
+        "Page": 1
+      },
+      {
+        "Kind": "section",
+        "Text": "一、Unity Hub安装与版本配置",
+        "Page": 2
+      },
+      {
+        "Kind": "section",
+        "Text": "三、脚本编辑器配置与VS Code应用",
+        "Page": 6
+      },
+      {
+        "Kind": "section",
+        "Text": "一、Unity界面布局与场景视图操作",
+        "Page": 9
+      },
+      {
+        "Kind": "section",
+        "Text": "二、资源导入与项目组织规范",
+        "Page": 13
+      },
+      {
+        "Kind": "section",
+        "Text": "一、GameObject与场景层级组织",
+        "Page": 16
+      },
+      {
+        "Kind": "section",
+        "Text": "三、常用核心组件的添加与配置",
+        "Page": 19
+      },
+      {
+        "Kind": "section",
+        "Text": "一、2D场景元素与摄像机设置",
+        "Page": 22
+      },
+      {
+        "Kind": "section",
+        "Text": "二、预制体创建与资源复用",
+        "Page": 25
+      },
+      {
+        "Kind": "new_training_title",
+        "Text": "Unity 2D基础场景搭建与项目规范实践",
+        "Page": 30
+      },
+      {
+        "Kind": "example_log_level",
+        "Text": "一、项目基本信息",
+        "Page": 28
+      },
+      {
+        "Kind": "example_log_level",
+        "Text": "二、资源目录与命名记录",
+        "Page": 28
+      },
+      {
+        "Kind": "example_log_level",
+        "Text": "三、Level01场景结构记录",
+        "Page": 29
+      },
+      {
+        "Kind": "example_log_level",
+        "Text": "四、核心对象与组件记录",
+        "Page": 29
+      },
+      {
+        "Kind": "example_log_level",
+        "Text": "五、Prefab创建与复用记录",
+        "Page": 29
+      },
+      {
+        "Kind": "example_log_level",
+        "Text": "六、2D URP检查与问题处理记录",
+        "Page": 30
+      },
+      {
+        "Kind": "example_log_level",
+        "Text": "七、AI辅助记录",
+        "Page": 30
+      }
+    ]
+  },
+  {
+    "Chapter": 3,
+    "Pages": 32,
+    "Pdf": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\sync_titles_1013\\render\\ch03\\document.pdf",
+    "Headings": [
+      {
+        "Kind": "project",
+        "Text": "项目三 AI辅助游戏创意策划",
+        "Page": 1
+      },
+      {
+        "Kind": "part",
+        "Text": "PART02 核心技能篇",
+        "Page": 1
+      },
+      {
+        "Kind": "task",
+        "Text": "任务二 AI辅助创意与叙事设计",
+        "Page": 9
+      }
+    ]
+  },
+  {
+    "Chapter": 4,
+    "Pages": 24,
+    "Pdf": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\sync_titles_1013\\render\\ch04\\document.pdf",
+    "Headings": [
+      {
+        "Kind": "part",
+        "Text": "PART02 核心技能篇",
+        "Page": 1
+      },
+      {
+        "Kind": "section",
+        "Text": "二、AI生成2D场景概念与道具资源",
+        "Page": 10
+      }
+    ]
+  },
+  {
+    "Chapter": 5,
+    "Pages": 13,
+    "Pdf": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\sync_titles_1013\\render\\ch05\\document.pdf",
+    "Headings": []
+  },
+  {
+    "Chapter": 6,
+    "Pages": 19,
+    "Pdf": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\sync_titles_1013\\render\\ch06\\document.pdf",
+    "Headings": [
+      {
+        "Kind": "task",
+        "Text": "任务一 Unity脚本基础与交互环境配置",
+        "Page": 2
+      },
+      {
+        "Kind": "section",
+        "Text": "一、工程配置与脚本应用基础",
+        "Page": 2
+      },
+      {
+        "Kind": "new_section",
+        "Text": "二、游戏对象与交互组件配置",
+        "Page": 2
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 建立Layer和Tag",
+        "Page": 2
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 搭建平台和玩家对象",
+        "Page": 3
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "3. 添加互动感应子对象",
+        "Page": 3
+      },
+      {
+        "Kind": "section",
+        "Text": "三、输入系统与操作映射",
+        "Page": 4
+      },
+      {
+        "Kind": "task",
+        "Text": "任务二 核心交互逻辑与角色动画实现",
+        "Page": 5
+      },
+      {
+        "Kind": "new_section",
+        "Text": "一、输入读取与角色移动控制",
+        "Page": 5
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 读取Gameplay输入",
+        "Page": 5
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 检测角色是否落地",
+        "Page": 5
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "3. 配置PlayerMotor参数",
+        "Page": 6
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "4. 实现水平移动和朝向",
+        "Page": 7
+      },
+      {
+        "Kind": "new_section",
+        "Text": "二、碰撞检测与跳跃滑翔实现",
+        "Page": 7
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 实现跳跃与滑翔输入规则",
+        "Page": 7
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 更新滑翔物理和能量",
+        "Page": 9
+      },
+      {
+        "Kind": "section",
+        "Text": "三、Animator动画状态与交互反馈",
+        "Page": 10
+      },
+      {
+        "Kind": "task",
+        "Text": "任务三 物体交互与程序调试",
+        "Page": 12
+      },
+      {
+        "Kind": "new_section",
+        "Text": "一、能量收集与对象状态管理",
+        "Page": 12
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 添加EnergyShard游戏对象",
+        "Page": 12
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 开放能量恢复接口",
+        "Page": 12
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "3. 实现EnergyShard收集流程",
+        "Page": 13
+      },
+      {
+        "Kind": "section",
+        "Text": "二、通用交互接口与场景互动",
+        "Page": 14
+      },
+      {
+        "Kind": "section",
+        "Text": "三、程序调试与交互功能验证",
+        "Page": 16
+      },
+      {
+        "Kind": "training",
+        "Text": "AI辅助玩家核心交互逻辑开发",
+        "Page": 17
+      }
+    ]
+  },
+  {
+    "Chapter": 7,
+    "Pages": 24,
+    "Pdf": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\sync_titles_1013\\render\\ch07\\document.pdf",
+    "Headings": [
+      {
+        "Kind": "task",
+        "Text": "任务一 角色行为控制与动画系统",
+        "Page": 2
+      },
+      {
+        "Kind": "new_section",
+        "Text": "一、敌人行为类型与状态规划",
+        "Page": 2
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 搭建机械鸟对象与物理组件",
+        "Page": 2
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 规划四种状态与优先级",
+        "Page": 3
+      },
+      {
+        "Kind": "new_section",
+        "Text": "二、巡逻追踪与攻击行为实现",
+        "Page": 4
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 实现巡逻、警觉和追逐",
+        "Page": 4
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 实现锁定位置攻击与冷却",
+        "Page": 6
+      },
+      {
+        "Kind": "new_section",
+        "Text": "三、Animator状态机连接与行为测试",
+        "Page": 8
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 连接机械鸟Animator",
+        "Page": 8
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 按状态序列测试机械鸟",
+        "Page": 8
+      },
+      {
+        "Kind": "task",
+        "Text": "任务二 场景环境要素状态与交互机制",
+        "Page": 9
+      },
+      {
+        "Kind": "new_section",
+        "Text": "一、周期机关结构与状态控制",
+        "Page": 9
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 理解周期机关的通用结构",
+        "Page": 9
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 配置Spike地刺",
+        "Page": 10
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "3. 配置vent喷气口",
+        "Page": 10
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "4. 说明Fan当前实现边界",
+        "Page": 11
+      },
+      {
+        "Kind": "new_section",
+        "Text": "二、方向风力与辅助机关实现",
+        "Page": 11
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 搭建BlowMachine对象",
+        "Page": 11
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 实现弱风强风切换与方向风力",
+        "Page": 12
+      },
+      {
+        "Kind": "section",
+        "Text": "三、机关范围预览与运行验证",
+        "Page": 14
+      },
+      {
+        "Kind": "task",
+        "Text": "任务三 NPC基础行为与交互拓展",
+        "Page": 14
+      },
+      {
+        "Kind": "new_section",
+        "Text": "一、NPC功能定位与交互接口",
+        "Page": 15
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 复用IInteractable与PlayerInteractor",
+        "Page": 15
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 搭建Guide并配置Animator",
+        "Page": 16
+      },
+      {
+        "Kind": "new_section",
+        "Text": "二、NPC对话与随机游走行为",
+        "Page": 16
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 实现朝向、打招呼与逐句对话",
+        "Page": 16
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 让三种Citizen随机待机与游走",
+        "Page": 17
+      },
+      {
+        "Kind": "new_section",
+        "Text": "三、邮箱投递与交互状态验证",
+        "Page": 19
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 实现Mailbox一次性投递",
+        "Page": 19
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 完成NPC与投递测试",
+        "Page": 20
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "3. 整理当前系统边界与常见错误",
+        "Page": 21
+      },
+      {
+        "Kind": "training",
+        "Text": "角色动画与智能行为综合实践",
+        "Page": 21
+      },
+      {
+        "Kind": "extension",
+        "Text": "敌人与环境要素的组合挑战",
+        "Page": 23
+      }
+    ]
+  },
+  {
+    "Chapter": 8,
+    "Pages": 20,
+    "Pdf": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\sync_titles_1013\\render\\ch08\\document.pdf",
+    "Headings": [
+      {
+        "Kind": "task",
+        "Text": "任务一 游戏声音设计基础与AI辅助创意",
+        "Page": 2
+      },
+      {
+        "Kind": "new_section",
+        "Text": "一、游戏音效、配乐与环境声的功能",
+        "Page": 2
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 从玩法事件建立声音优先级",
+        "Page": 2
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 建立幻想蒸汽朋克声音母题",
+        "Page": 2
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "3. 设计两首背景音乐的功能差异",
+        "Page": 3
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "4. 为每种功能选择一首代表音效",
+        "Page": 3
+      },
+      {
+        "Kind": "section",
+        "Text": "二、声音反馈与场景听觉设计",
+        "Page": 5
+      },
+      {
+        "Kind": "new_section",
+        "Text": "三、AI声音提示词与素材筛选",
+        "Page": 5
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 编写AI声音提示词并进行人工筛选",
+        "Page": 5
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 记录原创、来源与发布边界",
+        "Page": 6
+      },
+      {
+        "Kind": "task",
+        "Text": "任务二 声音资源制作与导入规范",
+        "Page": 7
+      },
+      {
+        "Kind": "new_section",
+        "Text": "一、声音资源的格式与命名规范",
+        "Page": 7
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 规划音频目录与命名规则",
+        "Page": 7
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 统一导出规格并检查文件时长",
+        "Page": 7
+      },
+      {
+        "Kind": "new_section",
+        "Text": "二、Unity声音资源导入与试听检查",
+        "Page": 8
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 把工作副本放入Unity工程",
+        "Page": 8
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 检查Unity音频导入设置",
+        "Page": 9
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "3. 试听循环边界与相对响度",
+        "Page": 9
+      },
+      {
+        "Kind": "section",
+        "Text": "三、声音素材来源与版本管理",
+        "Page": 10
+      },
+      {
+        "Kind": "task",
+        "Text": "任务三 Unity音频系统与交互声音实现",
+        "Page": 10
+      },
+      {
+        "Kind": "new_section",
+        "Text": "一、Audio Source、Audio Listener与声音控制结构",
+        "Page": 10
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 理解集中式声音控制结构",
+        "Page": 10
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 创建GameAudioController并配置声源",
+        "Page": 10
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "3. 在两个场景中指定背景音乐与音效",
+        "Page": 11
+      },
+      {
+        "Kind": "new_section",
+        "Text": "二、音效触发、循环播放与空间参数",
+        "Page": 12
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 通过事件播放玩家与UI声音",
+        "Page": 12
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 为交互对象广播声音事件",
+        "Page": 13
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "3. 播放一次性空间音效",
+        "Page": 14
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "4. 控制vent、BlowMachine与Fan循环声",
+        "Page": 14
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "5. 理解2D声音与空间声音的参数",
+        "Page": 15
+      },
+      {
+        "Kind": "new_section",
+        "Text": "三、音量控制与场景声音验证",
+        "Page": 16
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 连接设置界面的全局音量",
+        "Page": 16
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 取消订阅并完成运行测试",
+        "Page": 16
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "3. 排查常见声音问题",
+        "Page": 17
+      },
+      {
+        "Kind": "training",
+        "Text": "AI辅助游戏声音方案设计与Unity声音反馈实现",
+        "Page": 18
+      }
+    ]
+  },
+  {
+    "Chapter": 9,
+    "Pages": 23,
+    "Pdf": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\sync_titles_1013\\render\\ch09\\document.pdf",
+    "Headings": [
+      {
+        "Kind": "task",
+        "Text": "任务一 交互反馈与UI系统基础",
+        "Page": 2
+      },
+      {
+        "Kind": "new_section",
+        "Text": "一、Canvas类型与界面层级",
+        "Page": 2
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 梳理Canvas类型与当前界面层级",
+        "Page": 2
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 创建GameCanvas并配置缩放",
+        "Page": 3
+      },
+      {
+        "Kind": "new_section",
+        "Text": "二、核心UI组件与游戏状态反馈",
+        "Page": 3
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 制作五颗爱心生命UI",
+        "Page": 3
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 制作滑翔能量条",
+        "Page": 5
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "3. 制作EnergyShard收集数量",
+        "Page": 6
+      },
+      {
+        "Kind": "section",
+        "Text": "三、UI布局与状态显示验证",
+        "Page": 7
+      },
+      {
+        "Kind": "task",
+        "Text": "任务二 交互提示与核心功能界面实现",
+        "Page": 7
+      },
+      {
+        "Kind": "new_section",
+        "Text": "一、通用交互信息与按键提示",
+        "Page": 7
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 扩展通用交互信息",
+        "Page": 7
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 制作E键交互提示",
+        "Page": 8
+      },
+      {
+        "Kind": "new_section",
+        "Text": "二、NPC交互信息界面",
+        "Page": 9
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 为Guide创建头顶对话框",
+        "Page": 9
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 为机械鸟创建警觉提示",
+        "Page": 10
+      },
+      {
+        "Kind": "section",
+        "Text": "三、世界空间UI与显示适配",
+        "Page": 12
+      },
+      {
+        "Kind": "task",
+        "Text": "任务三 系统界面实现与AI辅助适配优化",
+        "Page": 12
+      },
+      {
+        "Kind": "new_section",
+        "Text": "一、主菜单、暂停菜单与系统设置",
+        "Page": 12
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 创建StartMenu场景与主界面",
+        "Page": 12
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 绑定主菜单按钮并配置Build Settings",
+        "Page": 14
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "3. 在SampleScene中创建暂停菜单",
+        "Page": 14
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "4. 制作分辨率设置",
+        "Page": 16
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "5. 制作音量设置",
+        "Page": 17
+      },
+      {
+        "Kind": "new_section",
+        "Text": "二、UI输入与界面适配测试",
+        "Page": 18
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "1. 配置EventSystem与UI输入",
+        "Page": 18
+      },
+      {
+        "Kind": "subordinate_operation",
+        "Text": "2. 完成菜单流程与适配测试",
+        "Page": 19
+      },
+      {
+        "Kind": "section",
+        "Text": "三、AI辅助交互问题分析与优化",
+        "Page": 20
+      },
+      {
+        "Kind": "training",
+        "Text": "游戏UI系统设计与界面适配实践",
+        "Page": 20
+      }
+    ]
+  },
+  {
+    "Chapter": 10,
+    "Pages": 10,
+    "Pdf": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\sync_titles_1013\\render\\ch10\\document.pdf",
+    "Headings": []
+  },
+  {
+    "Chapter": 11,
+    "Pages": 13,
+    "Pdf": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\sync_titles_1013\\render\\ch11\\document.pdf",
+    "Headings": []
+  }
+]

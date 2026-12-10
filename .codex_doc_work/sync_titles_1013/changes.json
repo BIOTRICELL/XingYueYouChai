@@ -1,0 +1,784 @@
+[
+  {
+    "chapter": 1,
+    "changes": [
+      {
+        "kind": "new_training_title",
+        "before": "",
+        "after": "AI辅助游戏创意生成与提示词优化"
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "changes": [
+      {
+        "kind": "project",
+        "before": "项目二Unity游戏开发基础",
+        "after": "项目二 Unity游戏开发基础"
+      },
+      {
+        "kind": "part",
+        "before": "PART01基础认知篇",
+        "after": "PART01 基础认知篇"
+      },
+      {
+        "kind": "section",
+        "before": "一、Unity Hub安装与编辑器配置",
+        "after": "一、Unity Hub安装与版本配置"
+      },
+      {
+        "kind": "section",
+        "before": "三、VS Code安装与外部编辑器绑定",
+        "after": "三、脚本编辑器配置与VS Code应用"
+      },
+      {
+        "kind": "section",
+        "before": "一、Unity编辑器界面与场景视图操作",
+        "after": "一、Unity界面布局与场景视图操作"
+      },
+      {
+        "kind": "section",
+        "before": "二、项目资源导入与目录管理",
+        "after": "二、资源导入与项目组织规范"
+      },
+      {
+        "kind": "section",
+        "before": "一、GameObject与Hierarchy层级组织",
+        "after": "一、GameObject与场景层级组织"
+      },
+      {
+        "kind": "section",
+        "before": "三、常用组件的添加与配置",
+        "after": "三、常用核心组件的添加与配置"
+      },
+      {
+        "kind": "section",
+        "before": "一、2D场景基础元素搭建",
+        "after": "一、2D场景元素与摄像机设置"
+      },
+      {
+        "kind": "section",
+        "before": "二、Prefab预制体的创建与复用",
+        "after": "二、预制体创建与资源复用"
+      },
+      {
+        "kind": "new_training_title",
+        "before": "",
+        "after": "Unity 2D基础场景搭建与项目规范实践"
+      },
+      {
+        "kind": "example_log_level",
+        "before": "一、项目基本信息",
+        "after": "一、项目基本信息"
+      },
+      {
+        "kind": "example_log_level",
+        "before": "二、资源目录与命名记录",
+        "after": "二、资源目录与命名记录"
+      },
+      {
+        "kind": "example_log_level",
+        "before": "三、Level01场景结构记录",
+        "after": "三、Level01场景结构记录"
+      },
+      {
+        "kind": "example_log_level",
+        "before": "四、核心对象与组件记录",
+        "after": "四、核心对象与组件记录"
+      },
+      {
+        "kind": "example_log_level",
+        "before": "五、Prefab创建与复用记录",
+        "after": "五、Prefab创建与复用记录"
+      },
+      {
+        "kind": "example_log_level",
+        "before": "六、2D URP检查与问题处理记录",
+        "after": "六、2D URP检查与问题处理记录"
+      },
+      {
+        "kind": "example_log_level",
+        "before": "七、AI辅助记录",
+        "after": "七、AI辅助记录"
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "changes": [
+      {
+        "kind": "project",
+        "before": "项目三AI辅助游戏创意策划",
+        "after": "项目三 AI辅助游戏创意策划"
+      },
+      {
+        "kind": "part",
+        "before": "PART02核心技能篇",
+        "after": "PART02 核心技能篇"
+      },
+      {
+        "kind": "task",
+        "before": "任务二AI辅助创意与叙事设计",
+        "after": "任务二 AI辅助创意与叙事设计"
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "changes": [
+      {
+        "kind": "part",
+        "before": "PART02核心技能篇",
+        "after": "PART02 核心技能篇"
+      },
+      {
+        "kind": "section",
+        "before": "二、AI生成场景概念与道具设计",
+        "after": "二、AI生成2D场景概念与道具资源"
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "changes": []
+  },
+  {
+    "chapter": 6,
+    "changes": [
+      {
+        "kind": "task",
+        "before": "任务一 搭建角色交互场景与输入系统",
+        "after": "任务一 Unity脚本基础与交互环境配置"
+      },
+      {
+        "kind": "section",
+        "before": "一、确认工程版本和目录",
+        "after": "一、工程配置与脚本应用基础"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "二、游戏对象与交互组件配置"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "二、建立Layer和Tag",
+        "after": "1. 建立Layer和Tag"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "三、搭建平台和玩家对象",
+        "after": "2. 搭建平台和玩家对象"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "四、添加互动感应子对象",
+        "after": "3. 添加互动感应子对象"
+      },
+      {
+        "kind": "section",
+        "before": "五、配置Input Action Asset",
+        "after": "三、输入系统与操作映射"
+      },
+      {
+        "kind": "task",
+        "before": "任务二 实现移动跳跃滑翔与角色动画",
+        "after": "任务二 核心交互逻辑与角色动画实现"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "一、输入读取与角色移动控制"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "一、读取Gameplay输入",
+        "after": "1. 读取Gameplay输入"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "二、检测角色是否落地",
+        "after": "2. 检测角色是否落地"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "三、配置PlayerMotor参数",
+        "after": "3. 配置PlayerMotor参数"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "四、实现水平移动和朝向",
+        "after": "4. 实现水平移动和朝向"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "二、碰撞检测与跳跃滑翔实现"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "五、实现跳跃与滑翔输入规则",
+        "after": "1. 实现跳跃与滑翔输入规则"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "六、更新滑翔物理和能量",
+        "after": "2. 更新滑翔物理和能量"
+      },
+      {
+        "kind": "section",
+        "before": "七、配置角色Animator",
+        "after": "三、Animator动画状态与交互反馈"
+      },
+      {
+        "kind": "task",
+        "before": "任务三 实现能量收集与场景互动",
+        "after": "任务三 物体交互与程序调试"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "一、能量收集与对象状态管理"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "一、添加EnergyShard游戏对象",
+        "after": "1. 添加EnergyShard游戏对象"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "二、开放能量恢复接口",
+        "after": "2. 开放能量恢复接口"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "三、实现EnergyShard收集流程",
+        "after": "3. 实现EnergyShard收集流程"
+      },
+      {
+        "kind": "section",
+        "before": "四、建立通用场景互动",
+        "after": "二、通用交互接口与场景互动"
+      },
+      {
+        "kind": "section",
+        "before": "五、按照验收路径测试",
+        "after": "三、程序调试与交互功能验证"
+      },
+      {
+        "kind": "training",
+        "before": "AI辅助角色基础交互功能搭建",
+        "after": "AI辅助玩家核心交互逻辑开发"
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "changes": [
+      {
+        "kind": "task",
+        "before": "任务一 实现Automaton Bird基础敌人AI",
+        "after": "任务一 角色行为控制与动画系统"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "一、敌人行为类型与状态规划"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "一、搭建机械鸟对象与物理组件",
+        "after": "1. 搭建机械鸟对象与物理组件"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "二、规划四种状态与优先级",
+        "after": "2. 规划四种状态与优先级"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "二、巡逻追踪与攻击行为实现"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "三、实现巡逻、警觉和追逐",
+        "after": "1. 实现巡逻、警觉和追逐"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "四、实现锁定位置攻击与冷却",
+        "after": "2. 实现锁定位置攻击与冷却"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "三、Animator状态机连接与行为测试"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "五、连接机械鸟Animator",
+        "after": "1. 连接机械鸟Animator"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "六、按状态序列测试机械鸟",
+        "after": "2. 按状态序列测试机械鸟"
+      },
+      {
+        "kind": "task",
+        "before": "任务二 实现周期陷阱与方向吹风机制",
+        "after": "任务二 场景环境要素状态与交互机制"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "一、周期机关结构与状态控制"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "一、理解周期机关的通用结构",
+        "after": "1. 理解周期机关的通用结构"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "二、配置Spike地刺",
+        "after": "2. 配置Spike地刺"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "三、配置vent喷气口",
+        "after": "3. 配置vent喷气口"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "四、说明Fan当前实现边界",
+        "after": "4. 说明Fan当前实现边界"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "二、方向风力与辅助机关实现"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "五、搭建BlowMachine对象",
+        "after": "1. 搭建BlowMachine对象"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "六、实现弱风强风切换与方向风力",
+        "after": "2. 实现弱风强风切换与方向风力"
+      },
+      {
+        "kind": "section",
+        "before": "七、使用Gizmo预览风区并完成测试",
+        "after": "三、机关范围预览与运行验证"
+      },
+      {
+        "kind": "task",
+        "before": "任务三 实现NPC交互与邮箱投递",
+        "after": "任务三 NPC基础行为与交互拓展"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "一、NPC功能定位与交互接口"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "一、复用IInteractable与PlayerInteractor",
+        "after": "1. 复用IInteractable与PlayerInteractor"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "二、搭建Guide并配置Animator",
+        "after": "2. 搭建Guide并配置Animator"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "二、NPC对话与随机游走行为"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "三、实现朝向、打招呼与逐句对话",
+        "after": "1. 实现朝向、打招呼与逐句对话"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "四、让三种Citizen随机待机与游走",
+        "after": "2. 让三种Citizen随机待机与游走"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "三、邮箱投递与交互状态验证"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "五、实现Mailbox一次性投递",
+        "after": "1. 实现Mailbox一次性投递"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "六、完成NPC与投递测试",
+        "after": "2. 完成NPC与投递测试"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "七、整理当前系统边界与常见错误",
+        "after": "3. 整理当前系统边界与常见错误"
+      },
+      {
+        "kind": "training",
+        "before": "游戏角色智能行为与环境机制实现",
+        "after": "角色动画与智能行为综合实践"
+      },
+      {
+        "kind": "extension",
+        "before": "机械鸟与环境机关的组合挑战",
+        "after": "敌人与环境要素的组合挑战"
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "changes": [
+      {
+        "kind": "task",
+        "before": "任务一 设计《星跃邮差》的声音体系",
+        "after": "任务一 游戏声音设计基础与AI辅助创意"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "一、游戏音效、配乐与环境声的功能"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "一、从玩法事件建立声音优先级",
+        "after": "1. 从玩法事件建立声音优先级"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "二、建立幻想蒸汽朋克声音母题",
+        "after": "2. 建立幻想蒸汽朋克声音母题"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "三、设计两首背景音乐的功能差异",
+        "after": "3. 设计两首背景音乐的功能差异"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "四、为每种功能选择一首代表音效",
+        "after": "4. 为每种功能选择一首代表音效"
+      },
+      {
+        "kind": "section",
+        "before": "五、控制时机、循环与空间层级",
+        "after": "二、声音反馈与场景听觉设计"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "三、AI声音提示词与素材筛选"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "六、编写AI声音提示词并进行人工筛选",
+        "after": "1. 编写AI声音提示词并进行人工筛选"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "七、记录原创、来源与发布边界",
+        "after": "2. 记录原创、来源与发布边界"
+      },
+      {
+        "kind": "task",
+        "before": "任务二 制作并导入声音资源",
+        "after": "任务二 声音资源制作与导入规范"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "一、声音资源的格式与命名规范"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "一、规划音频目录与命名规则",
+        "after": "1. 规划音频目录与命名规则"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "二、统一导出规格并检查文件时长",
+        "after": "2. 统一导出规格并检查文件时长"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "二、Unity声音资源导入与试听检查"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "三、把工作副本放入Unity工程",
+        "after": "1. 把工作副本放入Unity工程"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "四、检查Unity音频导入设置",
+        "after": "2. 检查Unity音频导入设置"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "五、试听循环边界与相对响度",
+        "after": "3. 试听循环边界与相对响度"
+      },
+      {
+        "kind": "section",
+        "before": "六、保留原始副本与工程工作副本",
+        "after": "三、声音素材来源与版本管理"
+      },
+      {
+        "kind": "task",
+        "before": "任务三 在Unity中实现音乐与交互音效",
+        "after": "任务三 Unity音频系统与交互声音实现"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "一、Audio Source、Audio Listener与声音控制结构"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "一、理解集中式声音控制结构",
+        "after": "1. 理解集中式声音控制结构"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "二、创建GameAudioController并配置声源",
+        "after": "2. 创建GameAudioController并配置声源"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "三、在两个场景中指定背景音乐与音效",
+        "after": "3. 在两个场景中指定背景音乐与音效"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "二、音效触发、循环播放与空间参数"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "四、通过事件播放玩家与UI声音",
+        "after": "1. 通过事件播放玩家与UI声音"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "五、为交互对象广播声音事件",
+        "after": "2. 为交互对象广播声音事件"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "六、播放一次性空间音效",
+        "after": "3. 播放一次性空间音效"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "七、控制vent、BlowMachine与Fan循环声",
+        "after": "4. 控制vent、BlowMachine与Fan循环声"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "八、理解2D声音与空间声音的参数",
+        "after": "5. 理解2D声音与空间声音的参数"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "三、音量控制与场景声音验证"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "九、连接设置界面的全局音量",
+        "after": "1. 连接设置界面的全局音量"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "十、取消订阅并完成运行测试",
+        "after": "2. 取消订阅并完成运行测试"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "十一、排查常见声音问题",
+        "after": "3. 排查常见声音问题"
+      },
+      {
+        "kind": "training",
+        "before": "《星跃邮差》声音设计与Unity实装复现",
+        "after": "AI辅助游戏声音方案设计与Unity声音反馈实现"
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "changes": [
+      {
+        "kind": "task",
+        "before": "任务一 搭建GameCanvas与状态HUD",
+        "after": "任务一 交互反馈与UI系统基础"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "一、Canvas类型与界面层级"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "一、梳理Canvas类型与当前界面层级",
+        "after": "1. 梳理Canvas类型与当前界面层级"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "二、创建GameCanvas并配置缩放",
+        "after": "2. 创建GameCanvas并配置缩放"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "二、核心UI组件与游戏状态反馈"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "三、制作五颗爱心生命UI",
+        "after": "1. 制作五颗爱心生命UI"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "四、制作滑翔能量条",
+        "after": "2. 制作滑翔能量条"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "五、制作EnergyShard收集数量",
+        "after": "3. 制作EnergyShard收集数量"
+      },
+      {
+        "kind": "section",
+        "before": "六、验证HUD的初始显示与变化",
+        "after": "三、UI布局与状态显示验证"
+      },
+      {
+        "kind": "task",
+        "before": "任务二 制作交互提示与World Space UI",
+        "after": "任务二 交互提示与核心功能界面实现"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "一、通用交互信息与按键提示"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "一、扩展通用交互信息",
+        "after": "1. 扩展通用交互信息"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "二、制作E键交互提示",
+        "after": "2. 制作E键交互提示"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "二、NPC交互信息界面"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "三、为Guide创建头顶对话框",
+        "after": "1. 为Guide创建头顶对话框"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "四、为机械鸟创建警觉提示",
+        "after": "2. 为机械鸟创建警觉提示"
+      },
+      {
+        "kind": "section",
+        "before": "五、处理遮挡、朝向与摄像机边界",
+        "after": "三、世界空间UI与显示适配"
+      },
+      {
+        "kind": "task",
+        "before": "任务三 实现开始菜单、暂停菜单与设置",
+        "after": "任务三 系统界面实现与AI辅助适配优化"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "一、主菜单、暂停菜单与系统设置"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "一、创建StartMenu场景与主界面",
+        "after": "1. 创建StartMenu场景与主界面"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "二、绑定主菜单按钮并配置Build Settings",
+        "after": "2. 绑定主菜单按钮并配置Build Settings"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "三、在SampleScene中创建暂停菜单",
+        "after": "3. 在SampleScene中创建暂停菜单"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "四、制作分辨率设置",
+        "after": "4. 制作分辨率设置"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "五、制作音量设置",
+        "after": "5. 制作音量设置"
+      },
+      {
+        "kind": "new_section",
+        "before": "",
+        "after": "二、UI输入与界面适配测试"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "六、配置EventSystem与UI输入",
+        "after": "1. 配置EventSystem与UI输入"
+      },
+      {
+        "kind": "subordinate_operation",
+        "before": "七、完成菜单流程与适配测试",
+        "after": "2. 完成菜单流程与适配测试"
+      },
+      {
+        "kind": "section",
+        "before": "八、使用AI辅助检查而不替代工程验证",
+        "after": "三、AI辅助交互问题分析与优化"
+      },
+      {
+        "kind": "training",
+        "before": "《星跃邮差》UI系统复现与验收",
+        "after": "游戏UI系统设计与界面适配实践"
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "changes": []
+  },
+  {
+    "chapter": 11,
+    "changes": []
+  }
+]

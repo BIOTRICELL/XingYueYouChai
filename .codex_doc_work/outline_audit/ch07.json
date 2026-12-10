@@ -1,0 +1,1311 @@
+[
+  {
+    "index": 0,
+    "text": "PART02 核心技能篇",
+    "style": "项目",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 1,
+    "text": "项目七 游戏角色控制与智能行为设计",
+    "style": "项目",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 2,
+    "text": "【项目导读】",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 3,
+    "text": "项目六已经完成《星跃邮差》的移动、跳跃、滑翔、能量收集和E键互动。本项目继续使用当前SampleScene，在不改动角色基础控制规则的前提下，为关卡补充能够追踪玩家的机械鸟、按时间循环的机关、具有方向性的吹风装置、可对话的向导、随机游走的背景居民和一次性邮箱投递。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 4,
+    "text": "本章严格依据当前工程配置编写。Automaton Bird使用Patrol、Alert、Chase、Attack四种状态；Spike与vent通过协程控制危险窗口；Fan目前只表现叶片启停动画；BlowMachine用弱风和强风两种状态改变风区与速度；Guide和Mailbox实现IInteractable接口；三个Citizen共用CitizenWanderController。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 5,
+    "text": "当前工程已经完成攻击或陷阱碰撞体的启用时机，但玩家受伤、生命值、无敌帧和失败流程尚未制作。因此本章只验证伤害检测区域是否在正确时段开启，不把“碰到后扣血”写成已完成结果。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 6,
+    "text": "AI可以帮助整理状态表、检查Animator连线和生成边界测试，但对象层级、序列化参数、动画名称和运行结果必须以Unity工程为准。涉及动画片段时，本章只配置状态与转换，不改写已经完成的Sprite帧和关键帧。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 7,
+    "text": "【学习目标】",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 8,
+    "text": "知识目标",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 9,
+    "text": "1. 理解有限状态机、感知范围、丢失目标计时、攻击锁定位置与冷却时间之间的关系。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 10,
+    "text": "2. 理解协程、Animator状态和Collider启用时机如何共同组成周期机关。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 11,
+    "text": "3. 理解IInteractable、PlayerInteractor、PlayerMotor与Animator之间的交互协作。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 12,
+    "text": "技能目标",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 13,
+    "text": "1. 能从空对象开始配置Automaton Bird，并完成巡逻、警觉、追逐、攻击和返回巡逻。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 14,
+    "text": "2. 能配置Spike、vent、Fan和BlowMachine，完成危险窗口与方向风力测试。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 15,
+    "text": "3. 能实现Guide对话、Citizen随机游走和Mailbox一次性投递。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 16,
+    "text": "素养目标",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 17,
+    "text": "1. 形成先画状态表、再连Animator、最后按边界路径验证的开发习惯。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 18,
+    "text": "2. 形成区分视觉表现、检测区域和最终结算接口的系统意识。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 19,
+    "text": "3. 形成不重复造轮子、优先复用接口与共享组件的代码维护意识。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 20,
+    "text": "【课时建议】",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 21,
+    "text": "本项目的教学环节、建议课时和主要内容如表7-1所示。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 22,
+    "text": "表7-1  课时建议",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 24,
+    "text": "任务一 实现Automaton Bird基础敌人AI",
+    "style": "任务",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 25,
+    "text": "Automaton Bird是当前关卡中的飞行危险对象。它不使用NavMesh，而是围绕出生点进行水平巡逻；发现玩家后先停下警觉，再追向玩家；接近后锁定玩家当时的位置并直线突进。玩家离开警觉范围后，机械鸟会在倒计时结束时回到原巡逻逻辑。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 26,
+    "text": "一、搭建机械鸟对象与物理组件",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 27,
+    "text": "步骤1  在Hierarchy中创建空对象Enemy，再在其下创建Automaton Bird。将对象放到Enemy层，Transform Scale设为(0.8,0.8,0.8)。当前SampleScene中的起始位置约为(34.87,7.97,0)。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 28,
+    "text": "步骤2  添加SpriteRenderer并指定机械鸟图集中的Patrol第一帧。当前SpriteRenderer位于独立于Platform的前景排序层，Sorting Order为0；Platform位于较后的排序层，因此机械鸟经过平台区域时仍显示在平台前方。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 29,
+    "text": "步骤3  添加Rigidbody2D，将Body Type设为Kinematic，Gravity Scale设为0，Interpolation设为Interpolate，Collision Detection设为Continuous，并冻结Z轴旋转。机械鸟通过MovePosition飞行，不受重力影响。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 30,
+    "text": "步骤4  添加CircleCollider2D作为机械鸟本体碰撞范围。飞行单位与同为Kinematic的平台不会形成普通动态刚体的阻挡效果，因此可以按预定飞行路线穿过平台；显示前后关系由Sorting Layer决定，而不是由Collider决定。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 31,
+    "text": "步骤5  在机械鸟下创建AttackArea子对象，添加Collider2D并勾选Is Trigger。初始取消Enabled，将该Collider拖入AutomatonBirdController的Attack Collider字段。攻击脚本只在最后攻击帧附近短暂开启它。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 32,
+    "text": "步骤6  给根对象添加Animator，指定Assets/Art/Characters/NPCs/Automaton Bird/Animations/Automaton Bird.controller，再挂载AutomatonBirdController.cs。注意不要选择目录中同名但未配置状态的AutomatonBird.controller。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 33,
+    "text": "表7-2  Automaton Bird当前组件与关键配置",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 36,
+    "text": "图7-1  Automaton Bird对象层级与检测范围",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 37,
+    "text": "二、规划四种状态与优先级",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 38,
+    "text": "脚本中的BirdState枚举顺序与Animator整数参数State一一对应：Patrol为0，Alert为1，Chase为2，Attack为3。状态编号必须稳定，否则代码写入的整数会播放错误动画。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 39,
+    "text": "表7-3  机械鸟有限状态机",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 41,
+    "text": "代码7-1  机械鸟状态定义与统一更新入口",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 43,
+    "text": "状态切换统一通过ChangeState完成。该方法把stateTimer清零，并把枚举值写入Animator的State参数。这样移动逻辑只决定“当前是什么状态”，动画状态机只决定“这个状态播放哪个Clip”。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 44,
+    "text": "三、实现巡逻、警觉和追逐",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 45,
+    "text": "Awake以出生点为中心，把patrolDistance平均分到左右两侧。当前场景Patrol Distance为6，Patrol Speed覆盖值为2.5，因此机械鸟在相距6个世界单位的两个端点间往返。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 46,
+    "text": "代码7-2  建立巡逻端点并在端点间切换",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 48,
+    "text": "FindPlayer使用Physics2D.OverlapCircleAll在指定半径内查找Player层，再向父对象查找PlayerMotor。警觉期间机械鸟不移动，但每个物理帧仍更新lastKnownPlayerPosition；0.75秒结束后才进入Chase，给玩家留下可见预警。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 49,
+    "text": "代码7-3  丢失玩家后回到巡逻",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 51,
+    "text": "这里的关键是超时后立即ChangeState并return。若只改变动画而继续执行后面的追逐与攻击判断，机械鸟到达最后记录点后就可能在Chase和Attack之间循环。切回Patrol后，原有patrolTarget仍指向巡逻线的一端，机械鸟会从当前位置飞回原巡逻路线。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 52,
+    "text": "四、实现锁定位置攻击与冷却",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 53,
+    "text": "Chase中只有attackCooldownTimer小于等于0时才检查攻击半径。进入攻击范围后，StartAttack把玩家当时的位置复制到attackTarget。之后玩家即使改变方向，机械鸟也沿原直线冲刺，这样攻击具有预判与躲避空间。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 54,
+    "text": "代码7-4  攻击位移、末帧判定与结束条件",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 56,
+    "text": "Attack动画片段必须关闭Loop Time。脚本在attackAnimationDuration到达后开启攻击碰撞体；只要机械鸟还未到达attackTarget，非循环Clip就会保持最后一帧。位移完成且0.12秒判定窗口结束后，FinishAttack关闭Collider、开始2秒冷却并返回Chase。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 57,
+    "text": "表7-4  AutomatonBirdController当前参数",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 59,
+    "text": "五、连接机械鸟Animator",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 60,
+    "text": "步骤1  打开Automaton Bird.controller，确认只有一个Integer参数State，默认值为0。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 61,
+    "text": "步骤2  建立Patrol、Alert、Chase和Attack四个状态，将Patrol设为默认状态。Patrol与Chase循环；Alert按现有动画播放；Attack关闭Loop Time。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 62,
+    "text": "步骤3  连接Patrol→Alert，条件State Equals 1；Alert→Chase，条件State Equals 2；Chase→Patrol，条件State Equals 0；Chase→Attack，条件State Equals 3；Attack→Chase，条件State Equals 2。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 63,
+    "text": "步骤4  所有连线关闭Has Exit Time，并使用很短的Transition Duration。状态持续时间由脚本控制，不再让Animator自行决定攻击何时结束。不要创建Any State连线。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 64,
+    "text": "表7-5  机械鸟Animator主要连线",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 67,
+    "text": "图7-2  Automaton Bird状态机与State参数",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 68,
+    "text": "六、按状态序列测试机械鸟",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 69,
+    "text": "表7-6  机械鸟核心测试用例",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 71,
+    "text": "提示：当前Player尚未实现受伤接口。测试AttackArea时，应在Inspector调试模式、Scene视图或临时日志中确认Collider启用时机，不以玩家扣血作为验收条件。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 72,
+    "text": "任务二 实现周期陷阱与方向吹风机制",
+    "style": "任务",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 73,
+    "text": "本任务包含两类环境对象。Spike和vent属于危险机关：动画状态决定何时打开DamageArea；Fan目前是纯动画背景机关；BlowMachine属于移动辅助机关：通过Trigger持续把风速写入PlayerMotor。四者都强调“状态与表现同步”，但Collider的职责不同。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 74,
+    "text": "一、理解周期机关的通用结构",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 75,
+    "text": "周期机关通常分为等待、启动过渡、持续有效、收束过渡四个阶段。启动与收束动画只播放一遍，持续有效阶段可以循环或保持一帧；危险Collider只在持续有效阶段开启。这样既能给玩家预警，也能让判定时间独立于动画总长度。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 76,
+    "text": "表7-7  周期机关阶段与职责",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 78,
+    "text": "二、配置Spike地刺",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 79,
+    "text": "步骤1  在场景机关父对象下创建Spike，设置到Hazard层，添加SpriteRenderer、Animator和SpikeTrap。当前Scale为(0.4,0.4,0.4)。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 80,
+    "text": "步骤2  为Spike创建DamageArea子对象，添加CircleCollider2D或与地刺尖端相符的Collider2D，勾选Is Trigger并取消Enabled。把它拖入SpikeTrap的Damage Area字段。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 81,
+    "text": "步骤3  打开Spike.controller，确认参数IsActive为Bool。状态按Default→Extend→Active→Retract→Default连接：Default→Extend条件为IsActive=true；Active→Retract条件为IsActive=false；Extend→Active与Retract→Default使用Has Exit Time。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 82,
+    "text": "步骤4  Default、Extend和Retract关闭Loop Time。Active可以是完全伸出的单帧或短循环。本章不修改现有动画帧，脚本通过等待进入Active来确定地刺已经完全伸出。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 83,
+    "text": "步骤5  在Inspector中设置Inactive Duration=2、Active Duration=1，并指定DamageArea。运行后观察地刺先等待2秒，再伸出并保持1秒判定，随后缩回。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 84,
+    "text": "代码7-5  SpikeTrap的周期协程",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 86,
+    "text": "将完全伸出的画面独立为Active状态，比在Extend的第三帧上通过修改播放速度“暂停”更清楚。协程只负责状态时间，Animator负责过渡帧，DamageArea负责检测范围，三个职责彼此独立。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 87,
+    "text": "三、配置vent喷气口",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 88,
+    "text": "vent与Spike使用相同的协程结构，但表现要求不同：Extend和Retract只播放一遍，Active是循环喷气动画并持续开启伤害碰撞体。当前动画片段与关键帧已经重新设置，本章不再修改任何Sprite帧、采样率或Animation Event。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 89,
+    "text": "步骤1  在Hierarchy中选择vent，确认SpriteRenderer、Animator和VentTrap已挂载，并在其下创建DamageArea Trigger。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 90,
+    "text": "步骤2  将Vent.controller指定给Animator。IsActive=false时停留Default；变为true后依次播放Extend并进入Active；变为false后播放Retract并回到Default。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 91,
+    "text": "步骤3  将Inactive Duration设为3，Active Duration设为1.2，把DamageArea拖入脚本字段。DamageArea在Awake中被关闭，防止场景一开始就产生误判。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 92,
+    "text": "表7-8  Spike与vent当前配置对比",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 95,
+    "text": "图7-3  Spike与vent的四阶段Animator",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 96,
+    "text": "注意：Layer Overrides决定哪些层能产生回调，但不会自动完成扣血。当前DamageArea只提供伤害检测窗口，后续制作PlayerDamageReceiver或生命值系统时，再在Trigger回调中调用统一受伤接口。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 97,
+    "text": "四、说明Fan当前实现边界",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 98,
+    "text": "场景中的Fan挂载Fan.controller，包含Active和Shutdown两个动画状态，二者通过Has Exit Time自动交替。它没有独立脚本、DamageArea或PlayerMotor风力调用，因此当前只表示风扇叶片的间歇启停，不会单独击伤或吹动玩家。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 99,
+    "text": "步骤1  选择Fan，确认SpriteRenderer与Animator存在，并指定Fan.controller。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 100,
+    "text": "步骤2  确认Active和Shutdown都使用当前已制作的Clip；两条Transition启用Has Exit Time，Transition Duration保持0.25，Exit Time保持0.75。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 101,
+    "text": "步骤3  运行场景，观察两个状态按动画时长自动切换。若后续需要精确可调的启停秒数，可再参照SpikeTrap增加脚本参数；当前章节不擅自增加工程中不存在的逻辑。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 102,
+    "text": "五、搭建BlowMachine对象",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 103,
+    "text": "BlowMachine不是伤害机关，而是平台跳跃辅助装置。玩家进入风区后，小风逐渐把沿风向的速度推向目标值，大风立即把沿风向速度提升到较高值。装置旋转时，风力方向使用transform.up同步旋转。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 104,
+    "text": "步骤1  在Hierarchy根节点创建BlowMachine，添加SpriteRenderer、Animator、BoxCollider2D、CapsuleCollider2D和BlowMachineController。当前Scale为(0.8,0.8,0.8)。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 105,
+    "text": "步骤2  BoxCollider2D保持非Trigger，只表示风扇机座的实体范围；CapsuleCollider2D勾选Is Trigger并只包含Player层，作为实际风区。不要把两个Collider的作用互换。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 106,
+    "text": "步骤3  在BlowMachine下创建weakWindVisual与heavyWindVisual两个子对象，分别配置小风气流和大风气流的动画。把两个对象拖入脚本对应字段。脚本切换风级时只激活其中一个。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 107,
+    "text": "步骤4  给父对象Animator指定BlowMachine.controller。参数IsHeavyWind为Bool；false播放LowSpeed，true播放HighSpeed。视觉子对象与父对象动画参数同时切换。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 108,
+    "text": "步骤5  将CapsuleCollider2D拖入Wind Area。当前小风范围Offset=(0,4.6)、Size=(2.3,8)；大风范围Offset=(0,13.1)、Size=(3.9,23.5)。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 109,
+    "text": "表7-9  BlowMachine当前参数",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 111,
+    "text": "六、实现弱风强风切换与方向风力",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 112,
+    "text": "代码7-6  切换视觉对象和风区尺寸",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 114,
+    "text": "使用同一个CapsuleCollider2D作为风区，比在两个子对象上分别建立Trigger更容易避免重复回调。状态切换时只修改offset和size，进入区域的玩家始终由同一个BlowMachineController管理。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 115,
+    "text": "代码7-7  把风向与BlowMachine旋转绑定",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 117,
+    "text": "transform.up是对象局部Y轴在世界空间中的方向。BlowMachine旋转90°后，它会指向水平方向；PlayerMotor通过点积取得玩家沿风向的当前速度，只调整这一分量并保留垂直于风向的速度。因此风向不再固定向上。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 118,
+    "text": "代码7-8  PlayerMotor中的小风渐变与大风即时推力",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 120,
+    "text": "大风把newWindSpeed立即提高到至少heavyWindSpeed，所以玩家一进入大风区就会被迅速吹离；小风使用Mathf.MoveTowards逐步接近目标速度，保留较柔和的漂浮感。玩家离开Trigger时，ClearWind只清除来自当前风源的影响。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 121,
+    "text": "七、使用Gizmo预览风区并完成测试",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 122,
+    "text": "Scene视图中的绿色或青色大方框来自OnDrawGizmosSelected，不是额外Collider。Show Wind Range、Preview Heavy Wind Range、Weak/Heavy Area Offset与Size以及两种颜色都已暴露在Inspector，可直接调整。OnValidate会在编辑参数时同步CapsuleCollider2D。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 123,
+    "text": "表7-10  环境机关测试用例",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 126,
+    "text": "图7-4  BlowMachine碰撞体、Gizmo与风向",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 127,
+    "text": "任务三 实现NPC交互与邮箱投递",
+    "style": "任务",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 128,
+    "text": "本任务在项目六的E键互动基础上扩展三种对象：Guide需要进入范围打招呼并逐句对话；Citizen作为不阻挡玩家的背景角色随机待机与游走；Mailbox只允许一次投递，并联动玩家Deliver动画。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 129,
+    "text": "一、复用IInteractable与PlayerInteractor",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 130,
+    "text": "可交互对象统一实现IInteractable。CanInteract表示当前是否允许互动，Interact接收发起互动的PlayerInteractor。PlayerInteractor挂在Player的InteractionSensor上，记录附近对象，并在按E时选择距离最近且CanInteract为true的目标。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 131,
+    "text": "代码7-9  通用交互接口",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 133,
+    "text": "代码7-10  按E选择最近的有效对象",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 135,
+    "text": "InteractionSensor的Trigger可能与交互对象本体或其子碰撞体相交，因此FindInteractable会逐级向父对象查找接口。Guide和Mailbox都能复用这一入口，PlayerMotor不需要知道具体互动对象。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 136,
+    "text": "二、搭建Guide并配置Animator",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 137,
+    "text": "步骤1  在NPC父对象下创建Guide，设置到NPC层。添加SpriteRenderer并指定Idle第一帧，避免进入Play Mode前或Animator尚未采样时显示为空。当前Scale可按场景视觉尺寸调整。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 138,
+    "text": "步骤2  添加Animator并指定Guide.controller。状态包含Idle、Greet和Speak；参数Greet、Speak均为Trigger。Idle为默认状态。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 139,
+    "text": "步骤3  添加CircleCollider2D并勾选Is Trigger，当前Offset约为(0.16,1.11)、Radius约为1.10。这个范围既用于接近打招呼，也使PlayerInteractor能够发现Guide。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 140,
+    "text": "步骤4  挂载GuideInteraction.cs。Dialogue Lines默认包含四句，可在Inspector中修改文本，但本章运行时仍输出到Console，不创建对话UI。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 141,
+    "text": "步骤5  连接Idle→Greet，条件Greet；Greet播放完通过Has Exit Time回Idle。Idle、Greet和Speak都允许由Speak触发进入Speak，Speak结束后通过Has Exit Time回Idle，使连续按E时每句都有说话反馈。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 142,
+    "text": "表7-11  Guide Animator参数与连线",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 144,
+    "text": "三、实现朝向、打招呼与逐句对话",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 145,
+    "text": "代码7-11  Guide始终面向Player",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 147,
+    "text": "当前Guide素材默认朝右，因此玩家在左侧时flipX=true。只翻转SpriteRenderer，不改变Collider和对象坐标，避免交互范围跟着缩放符号发生变化。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 148,
+    "text": "玩家本体Collider与InteractionSensor都可能进入Guide范围。GuideInteraction使用HashSet<Collider2D>保存进入的碰撞体，只有集合从0变为1时触发Greet，避免一次接近播放两次打招呼。最后一个Collider离开时结束对话并恢复移动。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 149,
+    "text": "代码7-12  每按一次E输出一句并锁定角色",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 151,
+    "text": "表7-12  Guide默认对话内容",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 153,
+    "text": "第一次互动把PlayerMotor的movementLocked设为true，FixedUpdate会把速度清零并停止移动、跳跃与滑翔。第四句输出后EndDialogue立即解锁；玩家中途离开范围或Guide被禁用时也会解锁，避免角色永久失去控制。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 154,
+    "text": "四、让三种Citizen随机待机与游走",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 155,
+    "text": "三个Citizen功能完全相同，只是Sprite与Animator Controller不同，因此不需要为了“看起来面向对象”而先写一个抽象父类。让三个对象共同挂载一个CitizenWanderController，比建立没有差异的继承层级更直接。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 156,
+    "text": "步骤1  在NPC父对象下创建Citizen1、Citizen2和Citizen3，分别指定各自Idle第一帧和Citizen1/2/3.controller。必须给SpriteRenderer设置有效Sprite，避免停止运行或Animator重置后显示为空。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 157,
+    "text": "步骤2  每个对象添加Rigidbody2D、Animator、SpriteRenderer与CitizenWanderController。脚本会在Awake把Rigidbody2D设为Kinematic、Gravity Scale设为0，并禁用Citizen自身Collider，使其不阻挡Player。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 158,
+    "text": "步骤3  三个Controller都只需要Bool参数IsWandering，Idle为默认状态。Idle→Wander条件为true，Wander→Idle条件为false，关闭Has Exit Time，Transition Duration约为0.1。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 159,
+    "text": "步骤4  保持默认Move Speed=0.8、Wander Distance=2.5、Idle Duration=(1.5,4)、Wander Duration=(2,5)、Background Sorting Order=-5。背景排序使Citizen显示在主要可玩对象之后。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 160,
+    "text": "代码7-13  随机切换Citizen的Idle与Wander",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 162,
+    "text": "Start随机决定初始状态和方向，三个Citizen不会整齐同步。游走时只改变X坐标；到达出生点左右各wanderDistance的位置后反向，并通过flipX改变朝向。OnDrawGizmosSelected会画出青色游走线，便于检查范围。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 163,
+    "text": "表7-13  Citizen共享脚本的职责",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 166,
+    "text": "图7-5 Guide与Citizens对象配置",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 168,
+    "text": "五、实现Mailbox一次性投递",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 169,
+    "text": "步骤1  在场景创建Mailbox，添加SpriteRenderer、Animator、CircleCollider2D和Mailbox.cs。CircleCollider2D勾选Is Trigger，当前Radius约为1.81。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 170,
+    "text": "步骤2  指定Mail.controller。创建Closed、Delivering和Delivered三个状态，Closed为默认状态；参数Deliver为Trigger。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 171,
+    "text": "步骤3  连接Closed→Delivering，条件Deliver，关闭Has Exit Time；连接Delivering→Delivered，启用Has Exit Time，等待投递动画播放完成。Delivered保持最终外观。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 172,
+    "text": "步骤4  运行场景，让Player进入Mailbox范围并按E。Mailbox把hasDelivered设为true，之后CanInteract返回false，因此重复按E不会再次投递。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 173,
+    "text": "代码7-14  Mailbox触发双方投递动画",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 175,
+    "text": "Mailbox只负责自己的状态和通知PlayerInteractor。PlayerInteractor再调用PlayerAnimation.PlayDelivery，使Player播放Deliver并临时锁定移动。职责分离后，邮箱不需要直接查找PlayerMotor或Player Animator。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 176,
+    "text": "代码7-15  Player投递期间锁定移动",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 178,
+    "text": "玩家Animator中的互动动作已经改名为Deliver。Any State可以通过Deliver Trigger进入Deliver，播放结束后回到基础移动状态。协程等到真正进入并离开Deliver后才恢复控制，避免用一个与动画长度不一致的固定秒数。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 179,
+    "text": "六、完成NPC与投递测试",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 180,
+    "text": "表7-14  NPC交互与投递测试用例",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 182,
+    "text": "若Guide或Citizen在运行一次后Sprite变为空，先检查SpriteRenderer是否手动指定了有效Idle第一帧，再检查Animator默认状态是否有Motion、Animation Clip是否引用有效Sprite。不要通过在Update中反复设置Sprite来掩盖资源引用问题。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 183,
+    "text": "七、整理当前系统边界与常见错误",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 184,
+    "text": "表7-15  常见问题排查",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 186,
+    "text": "【项目实训】",
+    "style": "任务",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 187,
+    "text": "游戏角色智能行为与环境机制实现",
+    "style": "任务",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 188,
+    "text": "以当前SampleScene为目标，从工程副本或空测试场景中独立复现Automaton Bird、两种周期危险机关、Fan动画、BlowMachine、Guide、三个Citizen和Mailbox。实训必须沿用本章现有状态与接口，不增加战斗、生命值或对话UI。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 189,
+    "text": "表7-16  项目实训任务书",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 191,
+    "text": "步骤1  建立Enemy、Hazard与NPC对象层级，先完成Layer、Collider、Rigidbody2D和Animator引用。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 192,
+    "text": "步骤2  按表7-3实现机械鸟四状态并连接State参数，不使用Any State。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 193,
+    "text": "步骤3  按Default、Extend、Active、Retract结构完成Spike与vent，记录DamageArea启用时段。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 194,
+    "text": "步骤4  完成Fan的Active/Shutdown动画交替，再建立BlowMachine两个风级、风区预览和方向测试。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 195,
+    "text": "步骤5  复用IInteractable实现Guide与Mailbox；给三个Citizen挂载同一CitizenWanderController。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 196,
+    "text": "步骤6  执行表7-6、表7-10和表7-14的全部路径，保存Console、Animator参数与Scene Gizmo证据。",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 198,
+    "text": "图7-6  第七章实训成果结构",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 200,
+    "text": "表7-17  项目实训提交材料清单",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 202,
+    "text": "表7-18  项目实训评价建议",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 204,
+    "text": "【拓展练习】",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 205,
+    "text": "机械鸟与环境机关的组合挑战",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 206,
+    "text": "利用工程中的Automaton Bird、Spike、vent、Fan或BlowMachine制作一段短路线，让玩家能识别危险状态、选择行动时机并到达安全落点。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 207,
+    "text": "练习要求：",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 208,
+    "text": "1.复制现有场景，先画出玩家路线、机械鸟巡逻范围和一个机关的安全窗口，标出可以等待的位置。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 209,
+    "text": "2.放置机械鸟与机关，核对Collider2D、Trigger、Animator状态和脚本引用，确认没有将装饰物误设为伤害区。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 210,
+    "text": "3.测试Patrol、Alert、Chase、Attack及返回Patrol的状态序列，同时记录机关启动、保持和停止的时点。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 211,
+    "text": "4.邀请至少3名同学试玩，记录他们首次发现危险提示的时刻、失败位置和是否理解下一步动作。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 212,
+    "text": "5.依据观察只调整一项提示或参数，复测后说明挑战是否更清楚，以及是否产生新的无解路径。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 213,
+    "text": "成果要求：",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 214,
+    "text": "提交场景、状态与路线标注图、完整状态序列测试记录、试玩观察表和修改前后对照。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 215,
+    "text": "【课后思考】",
+    "style": "Normal",
+    "size": [],
+    "bold": true
+  },
+  {
+    "index": 216,
+    "text": "1. 为什么机械鸟在Alert期间停止移动，却仍要更新lastKnownPlayerPosition？",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 217,
+    "text": "2. 玩家离开警觉范围后，为什么要先计时再返回Patrol，而不是立刻返回？",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 218,
+    "text": "3. Attack为什么锁定触发瞬间的位置，而不是每帧继续追踪Player？",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 219,
+    "text": "4. 为什么Attack动画需要保持最后一帧到位移结束？",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 220,
+    "text": "5. Spike与vent为什么把Active独立成状态，而不是暂停Extend中的某一帧？",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 221,
+    "text": "6. Fan与BlowMachine在当前工程中分别负责什么，为什么不能把动画变化当成物理风力？",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 222,
+    "text": "7. transform.up如何让BlowMachine在旋转后仍沿正确方向吹动玩家？",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 223,
+    "text": "8. 为什么三个Citizen更适合共享同一组件，而不是建立一个没有差异的父类？",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 224,
+    "text": "9. Guide为什么使用HashSet记录进入范围的Collider？",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 225,
+    "text": "10. Mailbox为什么通过PlayerInteractor通知PlayerAnimation，而不是直接控制Player对象？",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 226,
+    "text": "11. DamageArea已经能检测Player，为什么仍不能说明受伤系统已经完成？",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 227,
+    "text": "12. AI生成的状态机代码能够编译，为什么还必须执行完整状态序列测试？",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  }
+]

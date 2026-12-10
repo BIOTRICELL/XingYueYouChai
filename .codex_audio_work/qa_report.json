@@ -1,0 +1,605 @@
+{
+  "root": "E:\\unitywork\\XingYueYouChai\\.codex_audio_work\\generated",
+  "catalog_count": 66,
+  "wav_count": 66,
+  "total_duration_seconds": 170.911,
+  "total_bytes": 32817892,
+  "errors": [],
+  "warnings": [],
+  "files": [
+    {
+      "file": "BGM/BGM_Menu_StarlitDeparture_Loop.wav",
+      "duration_seconds": 36.0,
+      "peak": 0.72,
+      "rms": 0.1296,
+      "loop": true,
+      "boundary_jump": 0.0,
+      "bytes": 6912044
+    },
+    {
+      "file": "BGM/BGM_Level_CloudwayCourier_Loop.wav",
+      "duration_seconds": 36.571,
+      "peak": 0.74,
+      "rms": 0.1445,
+      "loop": true,
+      "boundary_jump": 0.0,
+      "bytes": 7021756
+    },
+    {
+      "file": "BGM/MUS_Stinger_DeliveryComplete.wav",
+      "duration_seconds": 1.26,
+      "peak": 0.86,
+      "rms": 0.155,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 241964
+    },
+    {
+      "file": "BGM/MUS_Stinger_GameOver.wav",
+      "duration_seconds": 1.58,
+      "peak": 0.86,
+      "rms": 0.1654,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 303404
+    },
+    {
+      "file": "SFX/UI/SFX_UI_Hover_01.wav",
+      "duration_seconds": 0.32,
+      "peak": 0.86,
+      "rms": 0.1747,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 61484
+    },
+    {
+      "file": "SFX/UI/SFX_UI_Confirm_01.wav",
+      "duration_seconds": 0.49,
+      "peak": 0.86,
+      "rms": 0.1532,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 94124
+    },
+    {
+      "file": "SFX/UI/SFX_UI_Back_01.wav",
+      "duration_seconds": 0.5,
+      "peak": 0.86,
+      "rms": 0.1943,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 96044
+    },
+    {
+      "file": "SFX/UI/SFX_UI_SettingsOpen_01.wav",
+      "duration_seconds": 0.53,
+      "peak": 0.86,
+      "rms": 0.1884,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 101804
+    },
+    {
+      "file": "SFX/UI/SFX_UI_SettingsClose_01.wav",
+      "duration_seconds": 0.53,
+      "peak": 0.86,
+      "rms": 0.2094,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 101804
+    },
+    {
+      "file": "SFX/UI/SFX_UI_SliderTick_01.wav",
+      "duration_seconds": 0.32,
+      "peak": 0.86,
+      "rms": 0.1739,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 61484
+    },
+    {
+      "file": "SFX/UI/SFX_UI_DropdownOpen_01.wav",
+      "duration_seconds": 0.475,
+      "peak": 0.86,
+      "rms": 0.1724,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 91244
+    },
+    {
+      "file": "SFX/UI/SFX_UI_Pause_01.wav",
+      "duration_seconds": 0.54,
+      "peak": 0.86,
+      "rms": 0.1736,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 103724
+    },
+    {
+      "file": "SFX/UI/SFX_UI_Resume_01.wav",
+      "duration_seconds": 0.54,
+      "peak": 0.86,
+      "rms": 0.1919,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 103724
+    },
+    {
+      "file": "SFX/UI/SFX_UI_Invalid_01.wav",
+      "duration_seconds": 0.5,
+      "peak": 0.86,
+      "rms": 0.2376,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 96044
+    },
+    {
+      "file": "SFX/Player/SFX_Player_Footstep_Wood_01.wav",
+      "duration_seconds": 0.16,
+      "peak": 0.72,
+      "rms": 0.1896,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 30764
+    },
+    {
+      "file": "SFX/Player/SFX_Player_Footstep_Wood_02.wav",
+      "duration_seconds": 0.16,
+      "peak": 0.72,
+      "rms": 0.1875,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 30764
+    },
+    {
+      "file": "SFX/Player/SFX_Player_Footstep_Wood_03.wav",
+      "duration_seconds": 0.16,
+      "peak": 0.72,
+      "rms": 0.1704,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 30764
+    },
+    {
+      "file": "SFX/Player/SFX_Player_Footstep_Wood_04.wav",
+      "duration_seconds": 0.16,
+      "peak": 0.72,
+      "rms": 0.1619,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 30764
+    },
+    {
+      "file": "SFX/Player/SFX_Player_Jump_01.wav",
+      "duration_seconds": 0.45,
+      "peak": 0.86,
+      "rms": 0.2094,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 86440
+    },
+    {
+      "file": "SFX/Player/SFX_Player_LandLight_01.wav",
+      "duration_seconds": 0.24,
+      "peak": 0.9,
+      "rms": 0.1466,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 46124
+    },
+    {
+      "file": "SFX/Player/SFX_Player_LandHeavy_01.wav",
+      "duration_seconds": 0.42,
+      "peak": 0.9,
+      "rms": 0.1229,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 80684
+    },
+    {
+      "file": "SFX/Player/SFX_Player_GlideStart_01.wav",
+      "duration_seconds": 0.59,
+      "peak": 0.86,
+      "rms": 0.285,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 113324
+    },
+    {
+      "file": "SFX/Player/SFX_Player_Glide_Loop.wav",
+      "duration_seconds": 5.0,
+      "peak": 0.65,
+      "rms": 0.1168,
+      "loop": true,
+      "boundary_jump": 0.0,
+      "bytes": 960044
+    },
+    {
+      "file": "SFX/Player/SFX_Player_GlideEnd_01.wav",
+      "duration_seconds": 0.53,
+      "peak": 0.86,
+      "rms": 0.2796,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 101804
+    },
+    {
+      "file": "SFX/Player/SFX_Player_GlideEnergyEmpty_01.wav",
+      "duration_seconds": 0.66,
+      "peak": 0.86,
+      "rms": 0.2105,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 126764
+    },
+    {
+      "file": "SFX/Player/SFX_Player_Hurt_01.wav",
+      "duration_seconds": 0.38,
+      "peak": 0.9,
+      "rms": 0.1383,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 73004
+    },
+    {
+      "file": "SFX/Player/SFX_Player_Hurt_02.wav",
+      "duration_seconds": 0.34,
+      "peak": 0.9,
+      "rms": 0.1221,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 65324
+    },
+    {
+      "file": "SFX/Player/SFX_Player_Death_01.wav",
+      "duration_seconds": 0.91,
+      "peak": 0.86,
+      "rms": 0.0838,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 174764
+    },
+    {
+      "file": "SFX/Collectible/SFX_EnergyShard_Collect_01.wav",
+      "duration_seconds": 0.59,
+      "peak": 0.86,
+      "rms": 0.1627,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 113324
+    },
+    {
+      "file": "SFX/Collectible/SFX_EnergyShard_Collect_02.wav",
+      "duration_seconds": 0.59,
+      "peak": 0.86,
+      "rms": 0.1646,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 113324
+    },
+    {
+      "file": "SFX/Collectible/SFX_EnergyShard_Collect_03.wav",
+      "duration_seconds": 0.59,
+      "peak": 0.86,
+      "rms": 0.1575,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 113324
+    },
+    {
+      "file": "SFX/Collectible/SFX_EnergyShard_Collect_04.wav",
+      "duration_seconds": 0.59,
+      "peak": 0.86,
+      "rms": 0.1833,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 113324
+    },
+    {
+      "file": "SFX/Interaction/SFX_Interact_Available_01.wav",
+      "duration_seconds": 0.35,
+      "peak": 0.86,
+      "rms": 0.178,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 67244
+    },
+    {
+      "file": "SFX/Interaction/SFX_Guide_Greet_01.wav",
+      "duration_seconds": 0.75,
+      "peak": 0.86,
+      "rms": 0.2573,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 144044
+    },
+    {
+      "file": "SFX/Interaction/SFX_Guide_Speak_01.wav",
+      "duration_seconds": 0.5,
+      "peak": 0.86,
+      "rms": 0.2806,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 96044
+    },
+    {
+      "file": "SFX/Interaction/SFX_Guide_Speak_02.wav",
+      "duration_seconds": 0.5,
+      "peak": 0.86,
+      "rms": 0.3017,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 96044
+    },
+    {
+      "file": "SFX/Interaction/SFX_Guide_Speak_03.wav",
+      "duration_seconds": 0.5,
+      "peak": 0.86,
+      "rms": 0.2939,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 96044
+    },
+    {
+      "file": "SFX/Interaction/SFX_Guide_Speak_04.wav",
+      "duration_seconds": 0.5,
+      "peak": 0.86,
+      "rms": 0.308,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 96044
+    },
+    {
+      "file": "SFX/Interaction/SFX_Mailbox_DeliverStart_01.wav",
+      "duration_seconds": 0.35,
+      "peak": 0.9,
+      "rms": 0.1362,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 67244
+    },
+    {
+      "file": "SFX/Interaction/SFX_Mailbox_Mechanism_01.wav",
+      "duration_seconds": 0.65,
+      "peak": 0.9,
+      "rms": 0.0931,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 124844
+    },
+    {
+      "file": "SFX/Interaction/SFX_Mailbox_LetterInsert_01.wav",
+      "duration_seconds": 0.45,
+      "peak": 0.7,
+      "rms": 0.1571,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 86444
+    },
+    {
+      "file": "SFX/Interaction/SFX_Mailbox_Complete_01.wav",
+      "duration_seconds": 0.99,
+      "peak": 0.86,
+      "rms": 0.1595,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 190124
+    },
+    {
+      "file": "SFX/Enemy/SFX_AutomatonBird_Patrol_Loop.wav",
+      "duration_seconds": 4.0,
+      "peak": 0.6,
+      "rms": 0.0786,
+      "loop": true,
+      "boundary_jump": 0.0,
+      "bytes": 768044
+    },
+    {
+      "file": "SFX/Enemy/SFX_AutomatonBird_Alert_01.wav",
+      "duration_seconds": 0.625,
+      "peak": 0.86,
+      "rms": 0.1448,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 120044
+    },
+    {
+      "file": "SFX/Enemy/SFX_AutomatonBird_Chase_Loop.wav",
+      "duration_seconds": 3.0,
+      "peak": 0.6,
+      "rms": 0.0909,
+      "loop": true,
+      "boundary_jump": 0.0,
+      "bytes": 576044
+    },
+    {
+      "file": "SFX/Enemy/SFX_AutomatonBird_AttackCharge_01.wav",
+      "duration_seconds": 0.76,
+      "peak": 0.86,
+      "rms": 0.2013,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 145964
+    },
+    {
+      "file": "SFX/Enemy/SFX_AutomatonBird_AttackDash_01.wav",
+      "duration_seconds": 0.7,
+      "peak": 0.9,
+      "rms": 0.1777,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 134444
+    },
+    {
+      "file": "SFX/Enemy/SFX_AutomatonBird_AttackHit_01.wav",
+      "duration_seconds": 0.4,
+      "peak": 0.9,
+      "rms": 0.1008,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 76844
+    },
+    {
+      "file": "SFX/Enemy/SFX_AutomatonBird_Cooldown_01.wav",
+      "duration_seconds": 0.55,
+      "peak": 0.86,
+      "rms": 0.19,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 105644
+    },
+    {
+      "file": "SFX/Hazards/Spike/SFX_Spike_Extend_01.wav",
+      "duration_seconds": 0.38,
+      "peak": 0.9,
+      "rms": 0.099,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 73004
+    },
+    {
+      "file": "SFX/Hazards/Spike/SFX_Spike_Active_Loop.wav",
+      "duration_seconds": 2.0,
+      "peak": 0.6,
+      "rms": 0.0778,
+      "loop": true,
+      "boundary_jump": 0.0,
+      "bytes": 384044
+    },
+    {
+      "file": "SFX/Hazards/Spike/SFX_Spike_Retract_01.wav",
+      "duration_seconds": 0.46,
+      "peak": 0.9,
+      "rms": 0.1037,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 88364
+    },
+    {
+      "file": "SFX/Hazards/Vent/SFX_Vent_Extend_01.wav",
+      "duration_seconds": 0.55,
+      "peak": 0.8199,
+      "rms": 0.2165,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 105644
+    },
+    {
+      "file": "SFX/Hazards/Vent/SFX_Vent_Active_Loop.wav",
+      "duration_seconds": 3.0,
+      "peak": 0.65,
+      "rms": 0.1278,
+      "loop": true,
+      "boundary_jump": 0.0,
+      "bytes": 576044
+    },
+    {
+      "file": "SFX/Hazards/Vent/SFX_Vent_Retract_01.wav",
+      "duration_seconds": 0.65,
+      "peak": 0.78,
+      "rms": 0.1379,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 124844
+    },
+    {
+      "file": "SFX/Hazards/BlowMachine/SFX_BlowMachine_WeakWind_Loop.wav",
+      "duration_seconds": 4.0,
+      "peak": 0.65,
+      "rms": 0.1339,
+      "loop": true,
+      "boundary_jump": 0.0,
+      "bytes": 768044
+    },
+    {
+      "file": "SFX/Hazards/BlowMachine/SFX_BlowMachine_ShiftToHeavy_01.wav",
+      "duration_seconds": 0.83,
+      "peak": 0.86,
+      "rms": 0.1821,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 159404
+    },
+    {
+      "file": "SFX/Hazards/BlowMachine/SFX_BlowMachine_HeavyWind_Loop.wav",
+      "duration_seconds": 4.0,
+      "peak": 0.65,
+      "rms": 0.1307,
+      "loop": true,
+      "boundary_jump": 0.0,
+      "bytes": 768044
+    },
+    {
+      "file": "SFX/Hazards/BlowMachine/SFX_BlowMachine_PlayerLift_01.wav",
+      "duration_seconds": 0.49,
+      "peak": 0.86,
+      "rms": 0.2625,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 94124
+    },
+    {
+      "file": "SFX/Hazards/Fan/SFX_Fan_Start_01.wav",
+      "duration_seconds": 0.65,
+      "peak": 0.86,
+      "rms": 0.1705,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 124844
+    },
+    {
+      "file": "SFX/Hazards/Fan/SFX_Fan_Active_Loop.wav",
+      "duration_seconds": 3.0,
+      "peak": 0.6,
+      "rms": 0.0885,
+      "loop": true,
+      "boundary_jump": 0.0,
+      "bytes": 576044
+    },
+    {
+      "file": "SFX/Hazards/Fan/SFX_Fan_Stop_01.wav",
+      "duration_seconds": 0.65,
+      "peak": 0.86,
+      "rms": 0.1761,
+      "loop": false,
+      "boundary_jump": 0.0,
+      "bytes": 124844
+    },
+    {
+      "file": "SFX/Environment/AMB_WindHighAltitude_Loop.wav",
+      "duration_seconds": 12.0,
+      "peak": 0.65,
+      "rms": 0.1167,
+      "loop": true,
+      "boundary_jump": 0.0,
+      "bytes": 2304044
+    },
+    {
+      "file": "SFX/Environment/AMB_DistantMachinery_Loop.wav",
+      "duration_seconds": 10.0,
+      "peak": 0.6,
+      "rms": 0.0751,
+      "loop": true,
+      "boundary_jump": 0.0,
+      "bytes": 1920044
+    },
+    {
+      "file": "SFX/Environment/AMB_CrystalField_Loop.wav",
+      "duration_seconds": 10.0,
+      "peak": 0.55,
+      "rms": 0.0411,
+      "loop": true,
+      "boundary_jump": 0.0,
+      "bytes": 1920044
+    },
+    {
+      "file": "SFX/Environment/AMB_TownWorkshop_Loop.wav",
+      "duration_seconds": 10.0,
+      "peak": 0.58,
+      "rms": 0.0707,
+      "loop": true,
+      "boundary_jump": 0.0,
+      "bytes": 1920044
+    }
+  ]
+}

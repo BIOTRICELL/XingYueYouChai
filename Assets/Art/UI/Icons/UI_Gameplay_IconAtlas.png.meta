@@ -1,0 +1,818 @@
+fileFormatVersion: 2
+guid: 4aa01e420f54a6746a9a8996f58eceb8
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 657
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfc8c78023eb667428902f15d4f209cd
+      internalID: -1921879966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_1
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 657
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5caf3640bf016e429be1b0a17281f32
+      internalID: -1159918727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_2
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 657
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3edccbfd8289541449fb47eed11a3bc0
+      internalID: 79391638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_3
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 657
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb0c2783a76f30f4a97d4a43284a387e
+      internalID: 1225179324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_4
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 657
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16b75da3d329b354292b8e5c18e30524
+      internalID: 1540133915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_5
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 657
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dab4585ca51f474990a85d754348968
+      internalID: -632849422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_6
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 657
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8568b48133165e24ca83c9ff4106f1b8
+      internalID: 1647237907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_7
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 657
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b13560b5bd0c5b4db77d5c079a0593d
+      internalID: -1265602484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 438
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 784f6ed196a648f4a9de5c86b6c49a6b
+      internalID: -40514117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_9
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 438
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df531d98a23186842bdd900ddf4de326
+      internalID: -348910372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_10
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 438
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d719f1035d6fd2940829898ba2097b4c
+      internalID: 1768670022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_11
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 438
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 685842c79bdef094db3d5743f1250c7b
+      internalID: 794656673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_12
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 438
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b632672ebd68b945b40ba32d3216dc4
+      internalID: 1724105952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_13
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 438
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db5f5116b04e3444e814bdcbdb1dfdb2
+      internalID: -1318535511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_14
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 438
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 125c585867540114aa691802e33e8cf0
+      internalID: -1696880753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_15
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 438
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44fa164d40dacdd45ace193d51e3d185
+      internalID: -445210492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 219
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3ee60f4494812a4aa59069e3329ac70
+      internalID: 1074484499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_17
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 219
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61333840418eed340afe3acd530c373e
+      internalID: -182297713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_18
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 219
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dfdb3f4dce882447a6e82d6285a2f75
+      internalID: -594253879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_19
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 219
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c72f2ac3c5059f540ae061561d0a6351
+      internalID: -2140298911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_20
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 219
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78013d37e903a684687f875efa90b9f3
+      internalID: -89840012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_21
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 219
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41cf5e14c7563604b8049c7468447495
+      internalID: 277976945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_22
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 219
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58f1463db588ec447bc17db8a0cf407e
+      internalID: -1045320661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_23
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 219
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25f4ae750c0a3a34f8acf70cb9f7d4d2
+      internalID: -1100398446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77c4fae0862631a4399a1dd0eab67e99
+      internalID: -755950806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_25
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 0
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a94c4d4dbb7dad642bc6a5d55405ef65
+      internalID: 294421246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_26
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 0
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f24e78e1bc2b4324583a68a8dad03cb2
+      internalID: -1451333628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_27
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 0
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f49abe7f21829440907f6fdf41053af
+      internalID: -534877019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_28
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 0
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c33cf781fb6aca42bc9b94cc5120a11
+      internalID: -59855093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_29
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 0
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 144db57b814417c459751c8229a24155
+      internalID: 243934822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_30
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 0
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90bd0d057ec4d5949ba3ea962653bd94
+      internalID: -820807467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Gameplay_IconAtlas_31
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 0
+        width: 221.75
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e64e188648728044afa31ab7ea39309
+      internalID: -1606971493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      UI_Gameplay_IconAtlas_0: -1921879966
+      UI_Gameplay_IconAtlas_1: -1159918727
+      UI_Gameplay_IconAtlas_10: 1768670022
+      UI_Gameplay_IconAtlas_11: 794656673
+      UI_Gameplay_IconAtlas_12: 1724105952
+      UI_Gameplay_IconAtlas_13: -1318535511
+      UI_Gameplay_IconAtlas_14: -1696880753
+      UI_Gameplay_IconAtlas_15: -445210492
+      UI_Gameplay_IconAtlas_16: 1074484499
+      UI_Gameplay_IconAtlas_17: -182297713
+      UI_Gameplay_IconAtlas_18: -594253879
+      UI_Gameplay_IconAtlas_19: -2140298911
+      UI_Gameplay_IconAtlas_2: 79391638
+      UI_Gameplay_IconAtlas_20: -89840012
+      UI_Gameplay_IconAtlas_21: 277976945
+      UI_Gameplay_IconAtlas_22: -1045320661
+      UI_Gameplay_IconAtlas_23: -1100398446
+      UI_Gameplay_IconAtlas_24: -755950806
+      UI_Gameplay_IconAtlas_25: 294421246
+      UI_Gameplay_IconAtlas_26: -1451333628
+      UI_Gameplay_IconAtlas_27: -534877019
+      UI_Gameplay_IconAtlas_28: -59855093
+      UI_Gameplay_IconAtlas_29: 243934822
+      UI_Gameplay_IconAtlas_3: 1225179324
+      UI_Gameplay_IconAtlas_30: -820807467
+      UI_Gameplay_IconAtlas_31: -1606971493
+      UI_Gameplay_IconAtlas_4: 1540133915
+      UI_Gameplay_IconAtlas_5: -632849422
+      UI_Gameplay_IconAtlas_6: 1647237907
+      UI_Gameplay_IconAtlas_7: -1265602484
+      UI_Gameplay_IconAtlas_8: -40514117
+      UI_Gameplay_IconAtlas_9: -348910372
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

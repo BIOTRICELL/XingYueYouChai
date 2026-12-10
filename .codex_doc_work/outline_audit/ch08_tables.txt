@@ -1,0 +1,283 @@
+教学环节 | 建议课时 | 主要内容
+任务一 | 6 | 听觉信息、风格母题、BGM与音效设计
+任务二 | 6 | AI辅助生成、资源审核、命名与Unity导入
+任务三 | 8 | 集中式音频控制、事件绑定、空间与循环播放
+项目实训 | 4 | 完整复现、试听测试与成果整理
+合计 | 24 | 设计、制作、导入、编码、配置、测试与复盘
+
+优先级 | 对应事件 | 设计目标 | 视觉补充
+最高 | 受伤、死亡、机械鸟警觉 | 第一时间说明危险和结果 | 爱心、失败面板、警觉图标
+高 | 跳跃、落地、收集、投递 | 确认输入与规则结算 | 角色动画、晶体消失、邮箱状态
+中 | 滑翔、机械鸟攻击、地刺、vent | 说明持续状态和危险窗口 | 动画、碰撞区域、能量条
+中 | BlowMachine、Fan | 提示风力等级与机关阶段 | 气流动画、风区与叶片状态
+较低 | BGM与背景机械质感 | 组织情绪并连接场景 | 场景色彩、构图与运动
+
+母题 | 主要对象 | 声音结构 | 需要避免
+风 | 滑翔、BlowMachine、vent、Fan | 宽频气流、柔和起伏、强弱层次 | 持续尖啸和过强低频
+纸张 | 邮包、邮箱投递 | 短促摩擦、轻拍与翻页质感 | 像撕纸或杂乱揉纸
+晶体 | EnergyShard与成功反馈 | 明亮短音、快速衰减、少量上行音高 | 长混响和刺耳高频
+轻金属 | 机械鸟、地刺、机关 | 齿轮、弹簧、薄金属瞬态 | 沉重工厂轰鸣
+木质 | 脚步、邮箱结构 | 柔和敲击与空腔共鸣 | 过硬撞击和夸张爆裂
+
+文件 | 时长 | 设计思路 | 循环与混音重点
+BGM_Menu_StarlitDeparture_Loop.wav | 36.000秒 | 温暖、轻快、带启程感；用明亮拨弦、柔和木管和少量钟音建立邮差与星空意象 | 首尾节拍与和声保持一致；整体音量低于UI确认声
+BGM_Level_CloudwayCourier_Loop.wav | 36.571秒 | 节奏稳定但不过密；用轻打击、拨弦、气流质感和克制低音支持平台移动 | 循环边界无突跳；为警觉、受伤、收集和机关声音让位
+
+功能 | 实装文件 | 听觉意图 | 触发时机
+脚步 | SFX_Player_Footstep_Wood_01.wav | 短、轻、不过度抢占注意 | 落地且水平移动时按0.32秒间隔
+跳跃 | SFX_Player_Jump_01.wav | 快速上行并确认离地 | PlayerMotor.StartJump
+落地 | SFX_Player_LandLight_01.wav | 柔和着地，不把普通落地做成撞击 | 空中状态重新接地
+滑翔 | SFX_Player_Glide_Loop.wav | 稳定气流，说明滑翔仍在持续 | GlideStateChanged为true至false
+受伤与死亡 | SFX_Player_Hurt_01 / Death_01 | 区分一次扣血与生命归零 | HealthChanged下降；Died
+EnergyShard | SFX_EnergyShard_Collect_01.wav | 明亮晶体短音，确认收集成功 | 计数事件增加
+可互动提示 | SFX_Interact_Available_01.wav | 低强度提示，避免反复催促 | CurrentTarget由空变为有效对象
+Guide对话 | SFX_Guide_Speak_01.wav | 短促拟声，不使用可识别语音 | 打招呼和每句对话
+邮箱完成 | SFX_Mailbox_Complete_01.wav | 纸张、机构与明亮完成感 | Mailbox进入Delivered
+
+功能 | 实装文件 | 播放方式 | 空间设计
+机械鸟警觉 | SFX_AutomatonBird_Alert_01.wav | 一次性 | 以机械鸟位置播放，清楚但不刺耳
+机械鸟攻击 | SFX_AutomatonBird_AttackDash_01.wav | 一次性 | 进入Attack时锁定并播放
+地刺启动 | SFX_Spike_Extend_01.wav | 一次性 | 在Spike位置播放
+vent有效阶段 | SFX_Vent_Active_Loop.wav | 循环 | Active期间播放，离开状态即停止
+BlowMachine风力 | SFX_BlowMachine_HeavyWind_Loop.wav | 循环并调整pitch/volume | 弱风较低较轻，大风恢复正常音高并提高音量
+Fan转动 | SFX_Fan_Active_Loop.wav | 循环 | Animator处于Active状态时播放
+
+类型 | 本项目示例 | 启动条件 | 停止条件
+一次性2D | UI、跳跃、收集、受伤 | 事件发生一次 | 自然播放结束
+角色循环2D | 滑翔 | IsGliding变为true | 松开Space、能量耗尽或落地
+场景一次性空间声 | 机械鸟、地刺、邮箱 | 对象状态进入 | 自然播放后销毁临时声源
+场景循环空间声 | vent、BlowMachine、Fan | 有效状态开始 | 有效状态结束或对象禁用
+背景音乐2D | 菜单与关卡BGM | 场景控制器Start | 切换或卸载场景
+
+字段 | Guide对话音示例 | 作用
+事件 | NPC每说一句话时播放 | 限定触发和使用频率
+声源 | 轻木管气息、纸张轻响、柔和机械咔嗒 | 建立项目母题
+时间 | 0.5秒，快速起音和自然短尾 | 避免拖慢逐句对话
+情绪 | 友善、可靠、轻快 | 匹配向导角色
+空间 | 近距离、少量房间感 | 为Unity空间衰减保留余地
+禁止项 | 无语言、无品牌旋律、无尖锐高频 | 控制版权与听觉风险
+
+为2D像素幻想平台游戏设计一段0.6秒左右的机械鸟警觉音效。
+声音由轻金属弹簧、短促齿轮咔嗒和略微上扬的晶体音组成，
+起音清楚，尾音快速收束，能够从轻快背景音乐中被辨认。
+保持清新蒸汽朋克气质，不使用鸟类真实尖叫、语音、品牌提示音、
+具体影视或游戏旋律，不加入强低频爆炸和长混响。
+
+检查项目 | 合格标准 | 本项目做法
+来源 | 能够说明录制、生成或授权途径 | 标记为程序化原创合成
+相似性 | 无具体作品旋律、品牌声或语音水印 | 只使用通用材质与功能描述
+音质 | 无削波、明显爆音和异常直流偏移 | 导出后进行波形和峰值检查
+循环 | 首尾听感连续，无节拍和噪声突跳 | 对BGM及机关循环逐一复听
+备份 | 原始副本与Unity工作副本分离 | E盘codex cache与Assets双份保存
+
+目录 | 主要内容 | 已实装示例
+Audio/BGM | 主菜单与关卡背景音乐 | BGM_Menu_StarlitDeparture_Loop
+Audio/SFX/UI | 按钮、下拉框与设置界面反馈 | SFX_UI_Confirm_01
+Audio/SFX/Player | 脚步、跳跃、滑翔、受伤和死亡 | SFX_Player_Glide_Loop
+Audio/SFX/Collectible | EnergyShard收集 | SFX_EnergyShard_Collect_01
+Audio/SFX/Interaction | 交互提示、Guide与Mailbox | SFX_Mailbox_Complete_01
+Audio/SFX/Enemy | 机械鸟警觉与攻击 | SFX_AutomatonBird_AttackDash_01
+Audio/SFX/Hazards | Spike、Vent、BlowMachine与Fan | SFX_Vent_Active_Loop
+Audio/SFX/Environment | 未实装的环境循环候选 | AMB_WindHighAltitude_Loop
+
+资源 | 时长 | 规格 | 检查重点
+菜单BGM | 36.000秒 | 48 kHz / 16-bit / Stereo | 循环首尾与UI可辨性
+关卡BGM | 36.571秒 | 48 kHz / 16-bit / Stereo | 长时循环与多声源遮蔽
+脚步 | 0.160秒 | 48 kHz / 16-bit / Stereo | 连续播放不刺耳
+跳跃 | 0.450秒 | 48 kHz / 16-bit / Stereo | 起音与离地同步
+收集 | 0.590秒 | 48 kHz / 16-bit / Stereo | 短尾音不拖延销毁
+机械鸟警觉 | 0.625秒 | 48 kHz / 16-bit / Stereo | 可穿透BGM但不过响
+vent循环 | 3.000秒 | 48 kHz / 16-bit / Stereo | 循环边界与状态停止
+滑翔循环 | 5.000秒 | 48 kHz / 16-bit / Stereo | 长按时无明显重复点
+
+设置 | 本项目检查方式 | 常见问题
+Force To Mono | 当前立体声资源保持关闭 | 误勾选后空间与音乐宽度变化
+Load Type | 当前资源保留导入值；构建前再做性能测试 | 长BGM解压后占用内存较高
+Compression Format | 以听测和平台构建结果为准 | 低质量压缩造成高频毛刺
+Preload Audio Data | 根据场景首次播放是否延迟检查 | 关闭后第一次播放可能等待
+Sample Rate Setting | 保持Preserve Sample Rate | 不必要重采样改变音色
+
+场景 | 检查内容 | 通过标准 | 可能调整
+主菜单 | BGM与按钮确认 | 按钮音清楚，音乐不抢焦点 | 降低musicSource音量
+正常移动 | 脚步、跳跃、落地 | 节奏清楚且不机械刺耳 | 调整脚步间隔或音量
+滑翔 | 循环开始和停止 | 进入无延迟，落地立即停止 | 检查GlideStateChanged
+敌人与机关重叠 | 警觉、Attack、vent、地刺 | 高优先级提示仍可辨认 | 降低循环声或缩短距离
+低音量与静音 | 关键信息可达性 | 低音量可听，静音可看懂 | 补充UI或动画提示
+
+模块 | 主要职责 | 对应对象
+BGM | 创建循环Audio Source并播放当前场景音乐 | StartMenuCanvas、GameCanvas
+通用一次性声源 | PlayOneShot播放UI与玩家关键反馈 | 按钮、下拉框、Player
+角色循环声源 | 播放与停止滑翔循环 | PlayerMotor
+空间一次性声音 | 在对象位置临时创建Audio Source | Guide、Mailbox、机械鸟、Spike
+机关循环声源 | 随Active或风力状态播放、停止和调节 | vent、BlowMachine、Fan
+事件管理 | Start订阅，OnDestroy取消订阅 | 所有广播事件的脚本
+
+private void Awake()
+{
+    musicSource = CreateSource(gameObject, false, 0f);
+    oneShotSource = CreateSource(gameObject, false, 0f);
+    glideSource = CreateSource(gameObject, true, 0f);
+
+    musicSource.loop = true;
+    musicSource.volume = 0.45f;
+    glideSource.clip = playerGlideLoop;
+}
+
+private void PlayBackgroundMusic()
+{
+    if (backgroundMusic == null) return;
+    musicSource.clip = backgroundMusic;
+    musicSource.Play();
+}
+
+场景对象 | 必须指定 | 保持为空
+StartMenuCanvas | 菜单BGM、UI Confirm | 全部玩家、交互、敌人与机关字段
+GameCanvas | 关卡BGM及17个功能音效 | 无；本章所列字段全部指定
+
+playerMotor = FindFirstObjectByType<PlayerMotor>();
+if (playerMotor != null)
+{
+    playerMotor.Jumped += OnPlayerJumped;
+    playerMotor.Landed += OnPlayerLanded;
+    playerMotor.GlideStateChanged += OnGlideStateChanged;
+}
+
+if (playerHealth != null)
+{
+    playerHealth.HealthChanged += OnHealthChanged;
+    playerHealth.Died += OnPlayerDied;
+}
+
+bool isWalking = playerBody != null &&
+    playerPhysicsCheck != null &&
+    playerPhysicsCheck.IsGrounded &&
+    Mathf.Abs(playerBody.velocity.x) > 0.1f;
+
+if (!isWalking)
+{
+    footstepTimer = 0f;
+    return;
+}
+
+footstepTimer -= Time.deltaTime;
+if (footstepTimer <= 0f)
+{
+    PlayOneShot(playerFootstep, 0.35f);
+    footstepTimer = 0.32f;
+}
+
+// Mailbox完成一次性投递
+hasDelivered = true;
+animator.SetTrigger(Deliver);
+Delivered?.Invoke(this);
+
+// Automaton Bird锁定攻击位置并进入Attack
+attackTarget = playerPosition;
+ChangeState(BirdState.Attack);
+AttackStarted?.Invoke(this);
+
+private void PlayWorldSound(AudioClip clip, Transform source, float volume)
+{
+    if (clip == null || source == null) return;
+
+    GameObject soundObject = new GameObject("Temporary World Sound");
+    soundObject.transform.position = source.position;
+
+    AudioSource audioSource = CreateSource(soundObject, false, 0.8f);
+    audioSource.clip = clip;
+    audioSource.volume = volume;
+    audioSource.Play();
+
+    StartCoroutine(
+        DestroySoundAfterPlaying(soundObject, clip.length));
+}
+
+private void OnVentActiveChanged(VentTrap source, bool isActive)
+{
+    if (!ventSources.TryGetValue(source, out AudioSource audioSource))
+        return;
+
+    if (isActive && ventActiveLoop != null)
+        audioSource.Play();
+    else
+        audioSource.Stop();
+}
+
+private void SetWindSound(AudioSource source, bool isHeavyWind)
+{
+    if (blowMachineWindLoop == null) return;
+
+    source.pitch = isHeavyWind ? 1f : 0.78f;
+    source.volume = isHeavyWind ? 0.55f : 0.25f;
+
+    if (!source.isPlaying)
+        source.Play();
+}
+
+声音类型 | Spatial Blend | 音量起始值 | 说明
+BGM | 0 | 0.45 | 全局2D，不随摄像机距离改变
+UI确认 | 0 | PlayOneShot 0.55 | 所有菜单与下拉选择统一反馈
+滑翔 | 0 | 0.40 | 角色关键状态，保持稳定可听
+Guide | 0.8 | 0.55 | 从NPC位置播放
+机械鸟警觉/攻击 | 0.8 | 0.90 | 高优先级危险提示
+Spike | 0.8 | 0.80 | 位置明确的一次性机关声
+vent/BlowMachine | 0.85 | 0.50左右 | 距离越远越弱的循环声
+Fan | 0.75 | 0.25 | 低优先级背景机关
+
+public void SetMusicVolume(float volume)
+{
+    volume = Mathf.Clamp01(volume);
+    AudioListener.volume = volume;
+    volumeValueText.text =
+        Mathf.RoundToInt(volume * 100f) + "%";
+
+    PlayerPrefs.SetFloat("MusicVolume", volume);
+    PlayerPrefs.Save();
+}
+
+编号 | 操作 | 预期声音 | 重点检查
+1 | 启动StartMenu | 菜单BGM循环 | 只播放一份，无重复声源
+2 | 点击按钮并调整Dropdown | 统一UI确认声 | ResumeButton不重复播放
+3 | 进入SampleScene | 菜单BGM停止，关卡BGM开始 | 场景切换自然
+4 | 移动、跳跃并落地 | 脚步、Jump、Land | 脚步只在地面移动时出现
+5 | 起跳后重新按住Space | 滑翔循环开始 | 松开、耗尽或落地立即停止
+6 | 收集EnergyShard | Collect音效一次 | 对象延迟销毁期间不重复结算
+7 | 接近Guide并逐句对话 | 打招呼和每句Speak | 声音来自Guide位置
+8 | 向Mailbox投递 | Complete一次 | Delivered后重复E无声音
+9 | 进入机械鸟范围并触发攻击 | Alert后播放Attack | 空间距离与状态同步
+10 | 观察Spike和vent周期 | Spike一次声；vent Active循环 | DamageArea结束时循环停止
+11 | 观察BlowMachine强弱风 | 同一循环声音量与音高改变 | 状态切换不中断或叠加
+12 | 观察Fan Active/Shutdown | Active播放，Shutdown停止 | 状态名拼写正确
+13 | 调整设置音量并重新运行 | 全部声音同步改变并保存 | 明确当前是全局音量
+
+现象 | 优先检查 | 处理方法
+完全没有BGM | GameAudioController与Background Music字段 | 确认组件挂在当前场景Canvas并指定AudioClip
+第一次播放后才有声音 | AudioClip导入、AudioListener与场景初始化 | 确认监听器有效，等待Unity完成导入并重新运行
+同一按钮响两次 | 重复监听或PauseChanged | 只保留一个绑定入口，ResumeButton跳过通用绑定
+滑翔声落地后不停 | GlideStateChanged(false) | 检查落地、松键和能量耗尽都调用SetGliding(false)
+多个vent互相停止 | 是否共用一个Audio Source | 为每个VentTrap建立独立字典映射
+空间声音忽远忽近 | Spatial Blend与Min/Max Distance | 根据镜头和关卡尺度重新试听
+Fan无声音 | 对象名称和Animator状态名 | 确认对象名为Fan，状态名为Active
+设置滑块只想调音乐却影响全部 | AudioListener.volume | 当前是全局音量；分组控制需后续Audio Mixer
+
+任务模块 | 主要任务 | 必备成果
+声音规划 | 整理玩法事件、优先级与五类声音母题 | 声音需求表与设计说明
+素材准备 | 选择两首BGM和每类一首功能音效 | WAV资源、命名目录与备份
+Unity实现 | 配置GameAudioController与事件 | 可运行的两个场景
+空间与循环 | 验证机关距离衰减和停止条件 | 测试记录与问题截图
+设置与边界 | 验证全局音量并说明Audio Mixer扩展 | 设置结果与实现边界说明
+
+材料 | 最低要求 | 自检
+声音设计说明 | 包含母题、优先级、两首BGM和单音效选择理由 | □
+音频资源 | 命名规范、目录清楚、规格一致、原始副本可恢复 | □
+Unity实现 | 两个场景控制器与全部事件触发正确 | □
+循环与空间 | 滑翔和机关能停止，敌人和机关有距离衰减 | □
+试听记录 | 正常、低音量、静音和多声源重叠均有结果 | □
+AI与合规记录 | 保留提示词、人工筛选、原创或许可说明 | □
+
+评价维度 | 权重 | 优秀表现
+声音设计 | 30% | 每个声音职责明确，母题统一，关键提示层级清楚
+资源规范 | 15% | 格式、命名、目录、备份和记录完整
+Unity实现 | 30% | 事件、一次性与循环播放稳定，无重复和残留
+空间与混音 | 15% | 距离衰减自然，多声源重叠仍能辨认重点
+测试与AI协作 | 10% | 提示词、人工筛选、边界测试和复测证据清楚

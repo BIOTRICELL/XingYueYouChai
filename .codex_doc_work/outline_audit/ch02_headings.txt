@@ -1,0 +1,54 @@
+001 [项目] 项目二Unity游戏开发基础
+002 [Normal] 【项目导读】
+004 [Normal] 项目二承担从“概念方案”到“Unity工程”的过渡作用。任务一需要完成Unity账号注册、Unity Hub安装、Unity编辑器安装、项目创建、VS Code配置和脚本绑定测试；任务二需要熟悉Unity编辑器布局、场景视图操作和项目资源管理；任务三需要理解GameObject、Transform和常用组件；任务四需要完成材质、灯光、摄像机、预制体和协作规范的基础学习。
+005 [Normal] 【学习目标】
+007 [Normal] 1.了解UnityHub、Unity编辑器、项目模板和外部脚本编辑器的关系。
+008 [Normal] 2.理解项目路径、版本、模板和包管理配置对项目稳定性的影响。
+009 [Normal] 3.掌握Project、Hierarchy、Scene、Game、Inspector等核心面板作用。
+011 [Normal] 1.能完成Unity账号、UnityHub、编辑器、VSCode和2D项目基础配置。
+012 [Normal] 2.能创建Unity2D项目，并完成资源导入、场景保存和脚本绑定测试。
+013 [Normal] 3.能规范建立资源目录、命名对象、配置组件并保存工程记录。
+015 [Normal] 1.形成路径命名、版本统一和资源管理的项目规范意识。
+016 [Normal] 2.形成安装、登录、包管理器和脚本绑定的问题排查意识。
+017 [Normal] 3.形成安全合规和过程记录意识，保留项目复现依据。
+018 [Normal] 【课时建议】
+019 [任务] 任务一 开发环境搭建与工程配置
+021 [三级一、] 一、Unity Hub安装与编辑器配置
+039 [三级一、] 二、Unity项目创建与基础配置
+049 [三级一、] 三、VS Code安装与外部编辑器绑定
+062 [Normal] 任务小结：本任务完成后，学习者应能够使用Unity Hub管理账号、许可证和编辑器版本，创建Universal 2D项目，并完成Unity与VS Code的脚本编辑环境配置。
+063 [任务] 任务二 编辑器核心操作与资源管理
+065 [三级一、] 一、Unity编辑器界面与场景视图操作
+084 [三级一、] 二、项目资源导入与目录管理
+098 [Normal] 任务小结：完成任务二后，学习者应能够识别Unity编辑器各核心面板的作用，完成场景视图的基本导航与对象调整，并按照统一目录、命名和导入设置管理2D游戏资源。
+099 [任务] 任务三 游戏对象与组件系统
+101 [三级一、] 一、GameObject与Hierarchy层级组织
+115 [三级一、] 二、Transform组件与空间关系
+123 [三级一、] 三、常用组件的添加与配置
+137 [Normal] 任务小结：完成任务三后，学习者应能够使用Hierarchy组织场景对象，理解GameObject与组件的关系，正确调整Transform，并为角色和平台配置基础显示、物理与碰撞组件。
+138 [任务] 任务四 场景基础元素与开发规范
+140 [三级一、] 一、2D场景基础元素搭建
+157 [三级一、] 二、Prefab预制体的创建与复用
+168 [三级一、] 三、项目开发规范与过程记录
+178 [Heading 1] 一、项目基本信息
+179 [Normal] 项目基本信息用于统一工程名称、模板、目标平台、Unity版本和保存位置，便于后续课堂检查与复现。相关记录如下（见表2-1）。
+181 [Heading 1] 二、资源目录与命名记录
+184 [Heading 1] 三、Level01场景结构记录
+187 [Heading 1] 四、核心对象与组件记录
+190 [Heading 1] 五、Prefab创建与复用记录
+193 [Heading 1] 六、2D URP检查与问题处理记录
+196 [Heading 1] 七、AI辅助记录
+200 [Normal] 任务小结：完成本任务后，学习者应能够在2D URP模板项目中整理Level01场景，检查基础Sprite渲染和2D光照状态，创建并复用Player、Ground等Prefab，统一资源目录与Hierarchy层级，并保存工程规范与过程记录。
+201 [任务] 【项目实训】
+205 [Normal] 【拓展练习】
+209 [Normal] 1.创建与项目主题对应的Unity2D工程。
+210 [Normal] 2.按照资源类型建立Scenes、Scripts、Sprites、Prefabs、Audio、UI等基础文件夹。
+211 [Normal] 3.创建Player、Ground、GameManager等基础游戏对象，并配置必要组件。
+212 [Normal] 4.将Player制作为Prefab，尝试修改实例并观察预制体与实例之间的关系。
+213 [Normal] 5.保存一个名为Prototype的基础场景，并对工程目录进行截图记录。
+217 [Normal] 【课后思考】
+218 [Normal] 1.为什么Unity项目路径、资源命名和编辑器版本需要保持统一？如果项目路径中包含中文、空格或特殊符号，可能会带来哪些问题？
+219 [Normal] 2.在Unity编辑器中，Project、Hierarchy、Scene、Game和Inspector面板分别承担什么作用？它们之间如何配合完成一个2D场景的搭建？
+220 [Normal] 3.GameObject、Transform、Component和Prefab之间有什么关系？请结合Player、Ground或Debris等对象说明。
+221 [Normal] 4.使用2D URP模板创建项目时，哪些渲染和光照设置通常已经由模板完成？为什么教材步骤中应更多采用“检查确认”而不是“重复配置”？
+222 [Normal] 5.在使用AI工具辅助生成脚本、整理清单或修改文档时，为什么仍然需要人工检查Unity项目状态、组件挂载和运行结果？

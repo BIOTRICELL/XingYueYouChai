@@ -1,0 +1,15 @@
+E:\unitywork\XingYueYouChai\.codex_tmp\bin\Debug\net10.0\parallax_compile.deps.json
+E:\unitywork\XingYueYouChai\.codex_tmp\bin\Debug\net10.0\parallax_compile.dll
+E:\unitywork\XingYueYouChai\.codex_tmp\bin\Debug\net10.0\parallax_compile.pdb
+E:\unitywork\XingYueYouChai\.codex_tmp\bin\Debug\net10.0\UnityEngine.CoreModule.dll
+E:\unitywork\XingYueYouChai\.codex_tmp\bin\Debug\net10.0\UnityEngine.SharedInternalsModule.dll
+E:\unitywork\XingYueYouChai\.codex_tmp\bin\Debug\net10.0\UnityEngine.CoreModule.xml
+E:\unitywork\XingYueYouChai\.codex_tmp\bin\Debug\net10.0\UnityEngine.SharedInternalsModule.xml
+E:\unitywork\XingYueYouChai\.codex_tmp\parallax_compile_obj\Debug\net10.0\parallax_compile.csproj.AssemblyReference.cache
+E:\unitywork\XingYueYouChai\.codex_tmp\parallax_compile_obj\Debug\net10.0\parallax_compile.GeneratedMSBuildEditorConfig.editorconfig
+E:\unitywork\XingYueYouChai\.codex_tmp\parallax_compile_obj\Debug\net10.0\parallax_compile.csproj.CoreCompileInputs.cache
+E:\unitywork\XingYueYouChai\.codex_tmp\parallax_compile_obj\Debug\net10.0\parallax.C06A03A1.Up2Date
+E:\unitywork\XingYueYouChai\.codex_tmp\parallax_compile_obj\Debug\net10.0\parallax_compile.dll
+E:\unitywork\XingYueYouChai\.codex_tmp\parallax_compile_obj\Debug\net10.0\refint\parallax_compile.dll
+E:\unitywork\XingYueYouChai\.codex_tmp\parallax_compile_obj\Debug\net10.0\parallax_compile.pdb
+E:\unitywork\XingYueYouChai\.codex_tmp\parallax_compile_obj\Debug\net10.0\ref\parallax_compile.dll

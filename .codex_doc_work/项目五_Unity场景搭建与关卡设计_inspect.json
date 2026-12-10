@@ -1,0 +1,2600 @@
+{
+  "path": "E:\\写教材\\项目五_Unity场景搭建与关卡设计.docx",
+  "sections": 1,
+  "page": {
+    "width": 21.00086111111111,
+    "height": 29.70036111111111,
+    "top": 2.54,
+    "bottom": 2.54,
+    "left": 2.4341666666666666,
+    "right": 1.8803055555555555
+  },
+  "styles": {
+    "Normal": {
+      "font": "Times New Roman",
+      "size": 10.5,
+      "bold": null
+    },
+    "Heading 1": {
+      "font": null,
+      "size": 22.0,
+      "bold": true
+    },
+    "Heading 2": {
+      "font": "Arial",
+      "size": 16.0,
+      "bold": true
+    },
+    "Heading 3": {
+      "font": "Arial",
+      "size": 14.0,
+      "bold": null
+    },
+    "Title": {
+      "font": "Calibri",
+      "size": 15.0,
+      "bold": true
+    }
+  },
+  "paragraphs": 124,
+  "tables": 25,
+  "images": 0,
+  "items": [
+    {
+      "kind": "p",
+      "i": 0,
+      "style": "项目",
+      "text": "PART02核心技能篇",
+      "align": "None",
+      "runs": [
+        {
+          "text": "PART02核心技能篇",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 1,
+      "style": "项目",
+      "text": "项目五 Unity场景搭建与关卡设计",
+      "align": "None",
+      "runs": [
+        {
+          "text": "项目五 Unity场景搭建与关卡设计",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 2,
+      "style": "Normal",
+      "text": "【项目导读】",
+      "align": "None",
+      "runs": [
+        {
+          "text": "【项目导读】",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 3,
+      "style": "Normal",
+      "text": "项目四已经为《星跃邮差》建立了角色、平台、道具和界面资源规范。本项目把这些独立资源组织为可以游玩的关卡，使玩家能够从起点出发，完成移动、跳跃、滑翔、收集能量和投递信件的完整流程。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "项目四已经为《星跃邮差》建立了角色、平台、道具和界面资源规范",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 4,
+      "style": "Normal",
+      "text": "场景搭建不是把素材摆进画面，而是同时处理玩法空间、碰撞边界、视觉层级、镜头范围、路线引导和性能预算。学习者将完成晨光岛教学关与风峡谷进阶关，建立Tilemap和背景分层，设置出生点、检查点、投递点、危险区及可复用关卡模块。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "场景搭建不是把素材摆进画面，而是同时处理玩法空间、碰撞边界、",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 5,
+      "style": "Normal",
+      "text": "AI在本项目中用于发散路线方案、检查关卡节奏、归纳试玩记录和提出可验证的优化假设。任何建议都要回到Unity场景中通过运行、观察和数据记录确认，不能用文字方案替代实际试玩。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "AI在本项目中用于发散路线方案、检查关卡节奏、归纳试玩记录和",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 6,
+      "style": "Normal",
+      "text": "【学习目标】",
+      "align": "None",
+      "runs": [
+        {
+          "text": "【学习目标】",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 7,
+      "style": "Normal",
+      "text": "知识目标",
+      "align": "None",
+      "runs": [
+        {
+          "text": "知识目标",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 8,
+      "style": "Normal",
+      "text": "1. 理解2D游戏场景的操作层、信息层和氛围层及其相互关系。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "1. 理解2D游戏场景的操作层、信息层和氛围层及其相互关系。",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 9,
+      "style": "Normal",
+      "text": "2. 理解关卡目标、路线、难度、节奏、引导和反馈的基本设计方法。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "2. 理解关卡目标、路线、难度、节奏、引导和反馈的基本设计方",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 10,
+      "style": "Normal",
+      "text": "3. 理解AI辅助关卡分析的输入要求、验证方式和责任边界。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "3. 理解AI辅助关卡分析的输入要求、验证方式和责任边界。",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 11,
+      "style": "Normal",
+      "text": "技能目标",
+      "align": "None",
+      "runs": [
+        {
+          "text": "技能目标",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 12,
+      "style": "Normal",
+      "text": "1. 能使用Grid、Tilemap、Sorting Layer和Collider完成模块化2D场景搭建。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "1. 能使用Grid、Tilemap、Sorting Lay",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 13,
+      "style": "Normal",
+      "text": "2. 能设计包含起点、教学段、挑战段、恢复段和投递终点的关卡流程。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "2. 能设计包含起点、教学段、挑战段、恢复段和投递终点的关卡",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 14,
+      "style": "Normal",
+      "text": "3. 能根据试玩记录定位失败点，调整平台间距、资源投放、镜头和场景性能。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "3. 能根据试玩记录定位失败点，调整平台间距、资源投放、镜头",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 15,
+      "style": "Normal",
+      "text": "素养目标",
+      "align": "None",
+      "runs": [
+        {
+          "text": "素养目标",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 16,
+      "style": "Normal",
+      "text": "1. 形成先验证核心路线、再增加装饰细节的迭代意识。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "1. 形成先验证核心路线、再增加装饰细节的迭代意识。",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 17,
+      "style": "Normal",
+      "text": "2. 形成尊重玩家差异、提供多线索引导和避免诱导性设计的责任意识。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "2. 形成尊重玩家差异、提供多线索引导和避免诱导性设计的责任",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 18,
+      "style": "Normal",
+      "text": "3. 形成场景命名统一、模块复用、版本留档和团队评审的协作习惯。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "3. 形成场景命名统一、模块复用、版本留档和团队评审的协作习",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 19,
+      "style": "Normal",
+      "text": "【课时建议】",
+      "align": "None",
+      "runs": [
+        {
+          "text": "【课时建议】",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 20,
+      "style": "Normal",
+      "text": "本项目的教学环节、建议课时和主要内容如表5-1所示。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "本项目的教学环节、建议课时和主要内容如表5-1所示。",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 21,
+      "style": "图样式",
+      "text": "表5-1　课时建议",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表5-1　课时建议",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 22,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "教学环节",
+          "建议课时",
+          "主要内容"
+        ],
+        [
+          "任务一",
+          "4",
+          "场景功能、Tilemap、背景分层与玩家动线"
+        ],
+        [
+          "任务二",
+          "4",
+          "关卡目标、难度节奏、引导与反馈"
+        ],
+        [
+          "任务三",
+          "4",
+          "AI辅助方案分析、试玩迭代与性能优化"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 3,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 25,
+      "style": "任务",
+      "text": "任务一 场景设计基础与环境搭建",
+      "align": "None",
+      "runs": [
+        {
+          "text": "任务一 场景设计基础与环境搭建",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 26,
+      "style": "Normal",
+      "text": "《星跃邮差》的场景既要表现漂浮群岛的世界观，也要为移动和滑翔提供清楚、稳定的操作空间。本任务从场景功能出发，建立可复用的网格、平台、背景与碰撞结构。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "《星跃邮差》的场景既要表现漂浮群岛的世界观，也要为移动和滑翔",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 27,
+      "style": "三级一、",
+      "text": "一、游戏场景的功能与类型",
+      "align": "None",
+      "runs": [
+        {
+          "text": "一、游戏场景的功能与类型",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 28,
+      "style": "Normal",
+      "text": "游戏场景至少承担四类功能：容纳玩法规则、传递路线信息、建立情绪氛围、控制资源与性能。教学关偏重规则说明，挑战关偏重技能组合，过渡场景负责缓冲节奏，结算场景则集中呈现任务结果。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "游戏场景至少承担四类功能：容纳玩法规则、传递路线信息、建立情",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 29,
+      "style": "Normal",
+      "text": "同一画面中的元素应按照功能划分，而不是只按美术类别划分。可落脚平台、危险区和投递点属于操作层；方向标记和能量提示属于信息层；远景云层、群岛和装饰物属于氛围层。操作层的轮廓、对比和碰撞必须最稳定。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "同一画面中的元素应按照功能划分，而不是只按美术类别划分。可落",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 30,
+      "style": "Normal",
+      "text": "设计场景前先确定目标分辨率、摄像机可见范围、角色高度、基础跳跃距离和滑翔距离。后续平台宽度与间距都应从角色能力出发，避免只凭画面感觉摆放。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "设计场景前先确定目标分辨率、摄像机可见范围、角色高度、基础跳",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 31,
+      "style": "图样式",
+      "text": "表5-2　《星跃邮差》场景功能分层",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表5-2　《星跃邮差》场景功能分层",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 32,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "层级",
+          "主要对象",
+          "设计要求",
+          "验证方式"
+        ],
+        [
+          "操作层",
+          "角色、平台、危险、投递点",
+          "轮廓清楚，碰撞与画面一致",
+          "关闭背景后仍可完成关卡"
+        ],
+        [
+          "信息层",
+          "箭头、风线、能量、检查点",
+          "与状态同步，不遮挡落点",
+          "快速移动时仍能看懂"
+        ],
+        [
+          "氛围层",
+          "天空、远岛、云雾、前景装饰",
+          "低对比、可分层、可复用",
+          "缩小后不抢夺注意力"
+        ]
+      ],
+      "row_count": 5,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 34,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 绘制同一场景的操作层、信息层、氛围层和系统层，分别标出可见对象、碰撞对象与触发区域，并用箭头表示层级依赖。 / 制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换"
+        ],
+        [
+          "图5-1　2D游戏场景的功能分层"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 37,
+      "style": "三级一、",
+      "text": "二、2D Tilemap、背景分层与环境元素",
+      "align": "None",
+      "runs": [
+        {
+          "text": "二、2D Tilemap、背景分层与环境元素",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 38,
+      "style": "Normal",
+      "text": "Grid负责统一空间尺度，Tilemap负责按照网格快速铺设地形。教学项目可分别建立Ground、Decoration和Collision等Tilemap，避免把外观、装饰与碰撞全部混在一个图层中。平台边缘、拐角和特殊状态应制作独立Tile，减少拉伸造成的变形。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "Grid负责统一空间尺度，Tilemap负责按照网格快速铺设",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 39,
+      "style": "Normal",
+      "text": "背景应拆分为远景、中景和前景。远景移动最慢，中景提供建筑与群岛信息，前景只用于短时遮挡和空间强调。游戏对象的Sorting Layer和Order in Layer应由项目统一定义，避免随意分配数值。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "背景应拆分为远景、中景和前景。远景移动最慢，中景提供建筑与群",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "游戏对象的",
+          "font": null,
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "Sorting Layer和Order in Layer应由",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 40,
+      "style": "Normal",
+      "text": "环境元素优先做成Prefab。风道、移动平台、能量晶体、邮箱和危险装置都应把显示、碰撞、状态脚本和音效入口封装在同一预制体中；关卡实例只修改允许变化的参数。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "环境元素优先做成Prefab。风道、移动平台、能量晶体、邮箱",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 41,
+      "style": "图样式",
+      "text": "表5-3　场景对象与图层组织建议",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表5-3　场景对象与图层组织建议",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 42,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "对象类别",
+          "Hierarchy示例",
+          "关键组件",
+          "复用规则"
+        ],
+        [
+          "地形",
+          "Environment/Grid/Ground",
+          "Tilemap、TilemapRenderer、Collider",
+          "统一网格尺寸和碰撞生成方式"
+        ],
+        [
+          "背景",
+          "Environment/Background/Far",
+          "SpriteRenderer或分层对象",
+          "按视差速度分组"
+        ],
+        [
+          "交互物",
+          "Gameplay/Interactables",
+          "Collider2D、触发脚本、反馈组件",
+          "使用Prefab和状态枚举"
+        ]
+      ],
+      "row_count": 5,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 44,
+      "style": "Normal",
+      "text": "步骤1. 创建Grid及Ground、Decoration、Collision三个子Tilemap，统一单元尺寸和原点。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤1. 创建Grid及Ground、Decoration、",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 45,
+      "style": "Normal",
+      "text": "步骤2. 建立Background_Far、Background_Mid和Foreground分组，设置Sorting Layer与初始位置。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤2. 建立Background_Far、Backgrou",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 46,
+      "style": "Normal",
+      "text": "步骤3. 导入平台Tile和装饰Tile，在调色板中分类，先铺主路线再补边缘与装饰。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤3. 导入平台Tile和装饰Tile，在调色板中分类，先",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 47,
+      "style": "Normal",
+      "text": "步骤4. 为地形设置TilemapCollider2D并检查缝隙；对复杂边缘使用Composite Collider 2D时同步检查刚体设置。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤4. 为地形设置",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "Tilemap",
+          "font": null,
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "Collider2D并检查缝隙；对复杂边缘使用Composi",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 48,
+      "style": "Normal",
+      "text": "步骤5. 将风道、晶体、邮箱和危险装置制成Prefab，在验证场景中逐个测试状态。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤5. 将风道、晶体、邮箱和危险装置制成Prefab，在验",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 49,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 展示Hierarchy中的Environment、Gameplay、Systems三组结构，并对应Scene视图中的Grid、三层背景、交互Prefab和边界触发器。 / 制作建议：教材式线"
+        ],
+        [
+          "图5-2　《星跃邮差》场景层级与Tilemap组织"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 51,
+      "style": "三级一、",
+      "text": "三、空间布局与玩家动线设计",
+      "align": "None",
+      "runs": [
+        {
+          "text": "三、空间布局与玩家动线设计",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 52,
+      "style": "Normal",
+      "text": "玩家动线是从起点到目标的行动顺序及视线变化。平台跳跃关卡的主路线应清楚，支线路线可以提供奖励或练习，但不能让玩家在没有信息的情况下反复试错。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "玩家动线是从起点到目标的行动顺序及视线变化。平台跳跃关卡的主",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 53,
+      "style": "Normal",
+      "text": "依据角色能力进行空间设计。先在测试场景记录原地跳、移动跳、滑翔和落地修正的安全范围，再以安全范围设计教学向流程，以接近上限的组合设计挑战流程。平台间距提升时，应同时增加预备空间、视觉提示或恢复机会。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "依据",
+          "font": null,
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "角色能力",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "进行",
+          "font": null,
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 54,
+      "style": "Normal",
+      "text": "镜头可见范围决定玩家能否提前规划。下一落点最好在起跳前可见；若必须离屏，应使用箭头、风线、目标光束或镜头预览等至少两种线索，并避免突然出现无法反应的危险。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "镜头可见范围决定玩家能否提前规划。下一落点最好在起跳前可见；",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 55,
+      "style": "图样式",
+      "text": "表5-4　关卡空间尺度基准表",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表5-4　关卡空间尺度基准表",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 56,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "尺度项目",
+          "记录方法",
+          "设计用途",
+          "验证标准"
+        ],
+        [
+          "角色高度",
+          "以碰撞体和Sprite同时记录",
+          "统一门洞、平台厚度与镜头比例",
+          "视觉脚底与碰撞底部一致"
+        ],
+        [
+          "安全跳距",
+          "多次操作取稳定成功范围",
+          "教学流程和普通连接",
+          "新玩家多数可一次通过"
+        ],
+        [
+          "极限跳距",
+          "记录最佳条件下上限",
+          "挑战流程风险边界",
+          "不作为强制主路线常态"
+        ]
+      ],
+      "row_count": 5,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 58,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 用平面线框绘制起点、教学平台、分支奖励、风道、检查点和投递终点；叠加角色安全跳距圆弧、滑翔范围与摄像机视野框。 / 制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可"
+        ],
+        [
+          "图5-3　关卡动线与角色能力范围"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 61,
+      "style": "任务",
+      "text": "任务二 关卡流程与玩家体验设计",
+      "align": "None",
+      "runs": [
+        {
+          "text": "任务二 关卡流程与玩家体验设计",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 62,
+      "style": "Normal",
+      "text": "关卡流程把单个空间连接成有起伏的体验。本任务围绕目标、难度、节奏和引导，设计晨光岛从认识移动到完成第一次投递的完整过程。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "关卡流程把单个空间连接成有起伏的体验。本任务围绕目标、难度、",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 63,
+      "style": "三级一、",
+      "text": "一、关卡目标与任务结构",
+      "align": "None",
+      "runs": [
+        {
+          "text": "一、关卡目标与任务结构",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 64,
+      "style": "Normal",
+      "text": "清楚的关卡目标包含要做什么、去哪里、完成条件和失败后如何继续。《星跃邮差》的单关目标可表述为：携带信件穿过风道，在完整度不低于最低值的情况下到达邮箱并完成投递。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "清楚的关卡目标包含要做什么、去哪里、完成条件和失败后如何继续",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 65,
+      "style": "Normal",
+      "text": "任务结构应拆成可验证节点：进入关卡、获得信件、通过教学段、激活检查点、完成挑战段、到达投递点、显示结算。每个节点只负责一种主要状态变化，便于脚本实现和故障定位。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "任务结构应拆成可验证节点：进入关卡、获得信件、通过教学段、激",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 66,
+      "style": "Normal",
+      "text": "可选目标用于丰富重复游玩，例如收集全部晶体或在限定次数内完成，但不能阻塞第一次通关。首版先保证主目标完整，再决定是否加入星级、时间或收集评价。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "可选目标用于丰富重复游玩，例如收集全部晶体或在限定次数内完成",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 67,
+      "style": "图样式",
+      "text": "表5-5　晨光岛任务节点",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表5-5　晨光岛任务节点",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 68,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "节点",
+          "玩家行为",
+          "系统状态",
+          "反馈"
+        ],
+        [
+          "接受信件",
+          "接近邮站并确认",
+          "任务激活，记录信件完整度",
+          "目标文字、音效、路线光束"
+        ],
+        [
+          "通过风道",
+          "跳跃并短距离滑翔",
+          "消耗或补充滑翔能量",
+          "能量条、风线、角色动画"
+        ],
+        [
+          "激活检查点",
+          "进入安全平台",
+          "保存重生位置",
+          "旗帜亮起、提示音"
+        ]
+      ],
+      "row_count": 5,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 70,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 以状态节点串联接受任务、教学、检查点、挑战、投递和结算；用分支标出失败重生和可选收集，不把可选目标放在主流程阻塞点。 / 制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，"
+        ],
+        [
+          "图5-4　《星跃邮差》单关任务流程"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 72,
+      "style": "三级一、",
+      "text": "二、关卡难度与节奏控制",
+      "align": "None",
+      "runs": [
+        {
+          "text": "二、关卡难度与节奏控制",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 73,
+      "style": "Normal",
+      "text": "难度来自操作要求、信息压力、时间压力、资源限制和失败代价。一次只提高一到两个维度，玩家才能理解失败原因。若平台更窄、风更强、镜头更近且检查点更少同时出现，就难以判断问题来源。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "难度来自操作要求、信息压力、时间压力、资源限制和失败代价。一",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 74,
+      "style": "Normal",
+      "text": "常用节奏单元是“介绍—练习—组合—测试—恢复”。介绍段允许观察，练习段只使用一个技能，组合段把技能与既有规则连接，测试段要求稳定完成，恢复段提供安全平台、能量和视觉远景。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "常用节奏单元是“介绍—练习—组合—测试—恢复”。介绍段允许观",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 75,
+      "style": "Normal",
+      "text": "难度曲线不必持续上升。短暂降低压力能让玩家整理信息，也能突出下一段挑战。关卡末段应检验本关核心技能，而不是突然引入未教学的新规则。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "难度曲线不必持续上升。短暂降低压力能让玩家整理信息，也能突出",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 76,
+      "style": "图样式",
+      "text": "表5-6　关卡段落与难度变量",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表5-6　关卡段落与难度变量",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 77,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "段落",
+          "主要技能",
+          "难度变量",
+          "恢复与容错"
+        ],
+        [
+          "A 教学",
+          "移动、短跳",
+          "宽平台、低失败代价",
+          "失败即近点重生"
+        ],
+        [
+          "B 练习",
+          "收集能量、滑翔",
+          "单一风道，目标可见",
+          "落点宽，补给充足"
+        ],
+        [
+          "C 组合",
+          "跳跃＋滑翔",
+          "间距增加，出现移动平台",
+          "中途检查点"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 79,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 绘制横轴为关卡时间、纵轴为操作压力的曲线，标出教学、练习、组合、测试和恢复段，并在曲线上标注检查点与能量补给。 / 制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可"
+        ],
+        [
+          "图5-5　关卡难度与节奏曲线"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 81,
+      "style": "三级一、",
+      "text": "三、玩家引导与反馈机制",
+      "align": "None",
+      "runs": [
+        {
+          "text": "三、玩家引导与反馈机制",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 82,
+      "style": "Normal",
+      "text": "引导的目标是让玩家依据环境和反馈做出正确判断，而不是不断弹出说明窗口。优先使用平台朝向、光照、运动、声音和角色视线等场景线索；只有关键规则首次出现时才使用简短文字。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "引导的目标是让玩家依据环境和反馈做出正确判断，而不是不断弹出",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 83,
+      "style": "Normal",
+      "text": "关键动作需要形成输入—过程—结果的反馈链。玩家按下跳跃键时，角色预备与音效确认输入；腾空阶段由动画和轨迹表达过程；落地或失败时由粒子、震动、音效和状态文字说明结果。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "关键动作需要形成输入—过程—结果的反馈链。玩家按下跳跃键时，",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 84,
+      "style": "Normal",
+      "text": "引导应经过无提示试玩。观察玩家在哪里停顿、回头、误入或重复失败，再判断是空间、规则、镜头还是反馈问题。不要先假定玩家“没有认真看”。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "引导应经过无提示试玩。观察玩家在哪里停顿、回头、误入或重复失",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 85,
+      "style": "图样式",
+      "text": "表5-7　引导方式选择表",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表5-7　引导方式选择表",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 86,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "方式",
+          "适用情境",
+          "优点",
+          "风险"
+        ],
+        [
+          "场景构图",
+          "路线方向和下一落点",
+          "不打断操作",
+          "装饰过多会削弱效果"
+        ],
+        [
+          "动态线索",
+          "风道、移动平台、可交互目标",
+          "吸引视线",
+          "过多闪烁造成干扰"
+        ],
+        [
+          "声音线索",
+          "目标接近、危险预警",
+          "可补充屏外信息",
+          "不能作为唯一线索"
+        ]
+      ],
+      "row_count": 5,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 88,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 展示同一教学场景中平台边缘、光束、风线、目标声音、短文字和落地反馈的位置，标注它们分别解决的判断问题。 / 制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实"
+        ],
+        [
+          "图5-6　场景引导与操作反馈链"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 90,
+      "style": "任务",
+      "text": "任务三 AI辅助关卡优化与场景优化",
+      "align": "None",
+      "runs": [
+        {
+          "text": "任",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "务三 AI辅助关卡优化与场景优化",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 91,
+      "style": "Normal",
+      "text": "AI能够帮助整理约束、发现假设和归纳试玩记录，但不能直接感受操作手感。本任务要求把AI输出转化为明确的修改项，并通过版本对照和再次试玩判断是否有效。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "AI能够帮助整理约束、发现假设和归纳试玩记录，但不能直接感受",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 92,
+      "style": "三级一、",
+      "text": "一、AI生成关卡创意与流程方案",
+      "align": "None",
+      "runs": [
+        {
+          "text": "一、AI生成关卡创意与流程方案",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 93,
+      "style": "Normal",
+      "text": "高质量关卡提示词需要包含玩家能力、关卡目标、可用模块、禁止新增内容、目标时长、检查点数量和输出格式。只输入“设计一个有趣关卡”会得到难以实现且无法比较的概念堆叠。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "高质量关卡提示词需要包含玩家能力、关卡目标、可用模块、禁止新",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 94,
+      "style": "Normal",
+      "text": "第一轮让AI生成差异明显的路线骨架，而不是细化装饰。人工先排除违反角色能力、资源预算或已定规则的方案，再将可用片段组合成纸面路线。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "第一轮让AI生成差异明显的路线骨架，而不是细化装饰。人工先排",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 95,
+      "style": "Normal",
+      "text": "AI方案进入Unity前必须转化为模块清单和测试问题。例如“逆风峡谷”应拆成风向触发器、可见风线、滑翔能量消耗、失败重生位置和玩家是否能提前识别风向等项目。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "AI方案进入Unity前必须转化为模块清单和测试问题。例如“",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 96,
+      "style": "图样式",
+      "text": "表5-8　AI关卡方案输入约束",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表5-8　AI关卡方案输入约束",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 97,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "约束",
+          "示例",
+          "必须说明的原因",
+          "验收方式"
+        ],
+        [
+          "玩家能力",
+          "移动、跳跃、短滑翔",
+          "决定空间上限",
+          "测试场景数据"
+        ],
+        [
+          "可用模块",
+          "平台、风道、晶体、邮箱",
+          "控制首版范围",
+          "资源清单核对"
+        ],
+        [
+          "关卡时长",
+          "首次3～5分钟",
+          "控制段落数量",
+          "新玩家试玩计时"
+        ]
+      ],
+      "row_count": 5,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 99,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "提示词示例：生成可验证的关卡骨架 / 请为《星跃邮差》生成3个差异明显的2D平台关卡骨架。角色只具备移动、跳跃和消耗能量的短距离滑翔；可用模块只有固定平台、移动平台、风道、能量晶体、检查点和投递邮箱；首次"
+        ]
+      ],
+      "row_count": 1,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F7F7F7"
+          ]
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 101,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 展示约束输入、AI候选、人工筛选、灰盒搭建、试玩验证和版本归档的闭环，标出不通过时返回约束或灰盒阶段。 / 制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实"
+        ],
+        [
+          "图5-7　AI辅助关卡创意到灰盒验证流程"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 103,
+      "style": "三级一、",
+      "text": "二、AI辅助关卡问题分析与迭代",
+      "align": "None",
+      "runs": [
+        {
+          "text": "二、AI辅助关卡问题分析与迭代",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 104,
+      "style": "Normal",
+      "text": "试玩记录应包含玩家位置、行为、失败次数、停顿时间、口头判断和观察者备注。提交给AI前先去除姓名等个人信息，并区分事实、推测和建议，避免让模型把观察者推测当成玩家真实原因。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "试玩记录应包含玩家位置、行为、失败次数、停顿时间、口头判断和",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 105,
+      "style": "Normal",
+      "text": "分析时要求AI先聚类问题，再提出可以单独验证的假设。例如“风道后落点失败率高”可能来自落点不可见、能量不足或碰撞边界异常，三种原因对应不同修改，不能笼统归为难度太高。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "分析时要求AI先聚类问题，再提出可以单独验证的假设。例如“风",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 106,
+      "style": "Normal",
+      "text": "每轮只修改少量变量，并保留修改前后数据。若同时改变平台位置、角色速度、镜头和能量，成功率即使提高也无法知道哪项修改有效。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "每轮只修改少量变量，并保留修改前后数据。若同时改变平台位置、",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 107,
+      "style": "图样式",
+      "text": "表5-9　试玩问题记录与修改示例",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表5-9　试玩问题记录与修改示例",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 108,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "观察事实",
+          "可能原因",
+          "本轮修改",
+          "复测指标"
+        ],
+        [
+          "8人中6人在风道出口坠落",
+          "落点离屏或滑翔能量不足",
+          "只提前显示落点",
+          "出口失败率与停顿时间"
+        ],
+        [
+          "多名玩家绕过第一颗晶体",
+          "晶体像装饰，位置偏离动线",
+          "调整轮廓与位置",
+          "识别率和拾取率"
+        ],
+        [
+          "检查点后仍回到起点",
+          "触发层或保存逻辑异常",
+          "检查触发器与状态记录",
+          "10次重生位置正确率"
+        ]
+      ],
+      "row_count": 5,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 110,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "提示词示例：归纳试玩记录并生成假设 / 请仅依据以下匿名试玩记录归纳问题。先把内容分为可观察事实、玩家表述和观察者推测，再按发生频率与阻塞程度排序。每个问题给出不超过3个原因假设、一次只改变一个变量的修改"
+        ]
+      ],
+      "row_count": 1,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F7F7F7"
+          ]
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 112,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 以问题卡形式展示事实记录、原因假设、单变量修改、复测数据和保留/撤销决定，形成关卡迭代闭环。 / 制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unit"
+        ],
+        [
+          "图5-8　基于试玩证据的关卡迭代闭环"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 114,
+      "style": "三级一、",
+      "text": "三、AI辅助场景性能诊断与优化策略",
+      "align": "None",
+      "runs": [
+        {
+          "text": "三、AI辅助场景性能诊断与优化策略",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 115,
+      "style": "Normal",
+      "text": "场景优化应先测量再处理。编辑器中的卡顿可能来自编辑器本身，最终判断要结合目标平台运行数据。常见检查对象包括活跃对象数量、Sprite图集与纹理尺寸、透明重叠、物理碰撞、频繁实例化和脚本每帧开销。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "场景优化应先测量再处理。编辑器中的卡顿可能来自编辑器本身，最",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 116,
+      "style": "Normal",
+      "text": "2D项目中，减少不可见装饰、合并可合并的Tilemap碰撞、复用对象、限制粒子数量和合理设置纹理压缩，通常比盲目降低所有图片质量更有效。优化不能破坏关键轮廓、碰撞准确性和反馈时机。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "2D项目中，减少不可见装饰、合并可合并的Tilemap碰撞、",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 117,
+      "style": "Normal",
+      "text": "AI可以根据Profiler截图说明排查顺序，但截图必须包含平台、场景、采样区间和复现步骤。输出只作为假设清单，实际原因仍需通过关闭对象、替换资源或对比构建验证。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "AI可以根据Profiler截图说明排查顺序，但截图必须包含",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 118,
+      "style": "图样式",
+      "text": "表5-10　场景性能排查表",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表5-10　场景性能排查表",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 119,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "现象",
+          "优先检查",
+          "验证动作",
+          "不可牺牲的体验"
+        ],
+        [
+          "进入装饰密集区掉帧",
+          "透明重叠、粒子、材质切换",
+          "分组禁用并对比帧时间",
+          "路线与危险可读性"
+        ],
+        [
+          "碰撞时出现尖峰",
+          "复杂Collider、接触数量、脚本回调",
+          "简化碰撞并记录Physics模块",
+          "落脚边界准确"
+        ],
+        [
+          "加载或重生卡顿",
+          "同步加载、频繁Instantiate",
+          "预加载或对象池对比",
+          "反馈即时"
+        ]
+      ],
+      "row_count": 5,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 121,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 绘制“复现问题—记录Profiler—锁定模块—最小化变量—修改—目标平台复测—记录结论”的性能诊断流程，并标出不可仅凭AI结论跳过测量。 / 制作建议：教材式线框或流程图；黑白灰为主，关键"
+        ],
+        [
+          "图5-9　场景性能诊断与验证流程"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 123,
+      "style": "任务",
+      "text": "【项目实训】",
+      "align": "None",
+      "runs": [
+        {
+          "text": "【项目实训】",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 124,
+      "style": "任务",
+      "text": "Unity关卡搭建与AI辅助体验优化",
+      "align": "None",
+      "runs": [
+        {
+          "text": "Unity关卡搭建与AI辅助体验优化",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 125,
+      "style": "Normal",
+      "text": "以3～5人为一组，使用《星跃邮差》既有资源完成晨光岛教学关和风峡谷挑战段。成果必须包含可运行场景、关卡流程、至少一次匿名试玩、问题分析、修改前后对照和性能检查记录。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "以3～5人为一组，使用《星跃邮差》既有资源完成晨光岛教学关和",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 126,
+      "style": "图样式",
+      "text": "表5-11　项目实训任务书",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表5-11　项目实训任务书",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 127,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "任务模块",
+          "主要任务",
+          "必备成果"
+        ],
+        [
+          "场景搭建",
+          "完成Grid、Tilemap、三层背景、碰撞和场景层级",
+          "可运行的Level05场景"
+        ],
+        [
+          "关卡流程",
+          "设置目标、检查点、资源、危险和投递终点",
+          "关卡流程图与节点清单"
+        ],
+        [
+          "引导反馈",
+          "为首次规则、危险和投递建立多线索反馈",
+          "引导标注图与运行截图"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 3,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 129,
+      "style": "Normal",
+      "text": "步骤1. 建立角色能力测试场景，记录安全跳距、极限跳距、滑翔距离和摄像机范围。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤1. 建立角色能力测试场景，记录安全跳距、极限跳距、滑翔",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 130,
+      "style": "Normal",
+      "text": "步骤2. 用灰盒搭建主路线，完成起点、教学、练习、组合、测试、恢复和投递节点。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤2. 用灰盒搭建主路线，完成起点、教学、练习、组合、测试",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 131,
+      "style": "Normal",
+      "text": "步骤3. 替换正式资源，设置Tilemap、背景分层、Sorting Layer、碰撞和Prefab。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤3. 替换正式资源，设置Tilemap、背景分层、Sor",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 132,
+      "style": "Normal",
+      "text": "步骤4. 加入检查点、能量、危险、目标与反馈，逐节点完成开发者自测。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤4. 加入检查点、能量、危险、目标与反馈，逐节点完成开发",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 133,
+      "style": "Normal",
+      "text": "步骤5. 组织匿名试玩，记录失败位置、停顿和口头判断，形成问题优先级。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤5. 组织匿名试玩，记录失败位置、停顿和口头判断，形成问",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 134,
+      "style": "Normal",
+      "text": "步骤6. 完成一轮单变量修改和复测；使用Profiler进行基础性能检查并归档版本。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤6. 完成一轮单变量修改和复测；使用Profiler进行",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 135,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "【配图位置】 / 中心为Level05场景，周围连接角色能力数据、Tilemap与Prefab、关卡流程图、试玩记录、AI分析记录、修改前后截图、Profiler证据和版本日志。 / 制作建议：成果包结构图；"
+        ],
+        [
+          "图5-10　项目实训成果包结构"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 1,
+      "fills": [
+        [
+          [
+            "F2F2F2"
+          ]
+        ],
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 137,
+      "style": "图样式",
+      "text": "表5-12　项目实训提交材料清单",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表5-12　项目实训提交材料清单",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 138,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "材料",
+          "最低要求",
+          "自检"
+        ],
+        [
+          "Unity工程",
+          "两段连续可玩流程，场景层级和命名符合规范",
+          "□"
+        ],
+        [
+          "关卡设计",
+          "流程图、节点表、难度曲线和引导说明完整",
+          "□"
+        ],
+        [
+          "试玩记录",
+          "至少5份匿名记录，事实与推测分开",
+          "□"
+        ]
+      ],
+      "row_count": 7,
+      "col_count": 3,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 140,
+      "style": "图样式",
+      "text": "表5-13　项目实训评价建议",
+      "align": "None",
+      "runs": [
+        {
+          "text": "表5-13　项目实训评价建议",
+          "font": null,
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 141,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "评价维度",
+          "权重",
+          "优秀表现"
+        ],
+        [
+          "场景结构与可玩性",
+          "25%",
+          "图层清楚、碰撞稳定、主流程可完整通关"
+        ],
+        [
+          "关卡节奏与引导",
+          "25%",
+          "难度递进合理，首次规则与失败原因可理解"
+        ],
+        [
+          "试玩与迭代",
+          "25%",
+          "记录可靠，问题优先级明确，修改有数据支持"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 3,
+      "fills": [
+        [
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ],
+          [
+            "D9EAF7"
+          ]
+        ],
+        [
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 143,
+      "style": "Normal",
+      "text": "【课后思考】",
+      "align": "None",
+      "runs": [
+        {
+          "text": "【课后思考】",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 144,
+      "style": "Normal",
+      "text": "1. 为什么关卡画面精美并不等于动线清楚？请从角色能力、镜头和信息层级说明。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "1. 为什么关卡画面精美并不等于动线清楚？请从角色能力、镜头",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 145,
+      "style": "Normal",
+      "text": "2. 同一位置失败率高时，怎样区分是空间难度、反馈不足还是碰撞错误？",
+      "align": "None",
+      "runs": [
+        {
+          "text": "2. 同一位置失败率高时，怎样区分是空间难度、反馈不足还是碰",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 146,
+      "style": "Normal",
+      "text": "3. 为什么一次修改多个变量会削弱试玩结论？怎样设计单变量复测？",
+      "align": "None",
+      "runs": [
+        {
+          "text": "3. 为什么一次修改多个变量会削弱试玩结论？怎样设计单变量复",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 147,
+      "style": "Normal",
+      "text": "4. 如果AI提出增加新机制解决关卡单调，你应先检查哪些边界和成本？",
+      "align": "None",
+      "runs": [
+        {
+          "text": "4. 如果AI提出增加新机制解决关卡单调，你应先检查哪些边界",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 148,
+      "style": "Normal",
+      "text": "5. 场景优化为什么必须在目标平台或构建版本中复测？",
+      "align": "None",
+      "runs": [
+        {
+          "text": "5. 场景优化为什么必须在目标平台或构建版本中复测？",
+          "font": "Times New Roman",
+          "size": 10.5,
+          "bold": null,
+          "color": null
+        }
+      ]
+    }
+  ]
+}

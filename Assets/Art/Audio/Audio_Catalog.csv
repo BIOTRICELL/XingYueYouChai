@@ -1,0 +1,67 @@
+﻿File,Category,Loop,RecommendedVolumeDb,SpatialBlend,SuggestedTrigger
+BGM/BGM_Menu_StarlitDeparture_Loop.wav,BGM,Yes,-10,0.0,StartMenu场景循环
+BGM/BGM_Level_CloudwayCourier_Loop.wav,BGM,Yes,-11,0.0,SampleScene关卡探索循环
+BGM/MUS_Stinger_DeliveryComplete.wav,BGM,No,-4,0.0,邮箱进入Delivered时
+BGM/MUS_Stinger_GameOver.wav,BGM,No,-5,0.0,PlayerHealth触发Died时
+SFX/UI/SFX_UI_Hover_01.wav,UI,No,-7,0.0,按钮Highlighted/Selected
+SFX/UI/SFX_UI_Confirm_01.wav,UI,No,-7,0.0,Button.OnClick确认
+SFX/UI/SFX_UI_Back_01.wav,UI,No,-7,0.0,返回按钮或Cancel
+SFX/UI/SFX_UI_SettingsOpen_01.wav,UI,No,-7,0.0,打开SettingsPanel
+SFX/UI/SFX_UI_SettingsClose_01.wav,UI,No,-7,0.0,关闭SettingsPanel
+SFX/UI/SFX_UI_SliderTick_01.wav,UI,No,-7,0.0,Slider跨越刻度时
+SFX/UI/SFX_UI_DropdownOpen_01.wav,UI,No,-7,0.0,展开ResolutionDropdown
+SFX/UI/SFX_UI_Pause_01.wav,UI,No,-7,0.0,PauseGame
+SFX/UI/SFX_UI_Resume_01.wav,UI,No,-7,0.0,ResumeGame
+SFX/UI/SFX_UI_Invalid_01.wav,UI,No,-7,0.0,无效操作
+SFX/Player/SFX_Player_Footstep_Wood_01.wav,Player,No,-10,0.1,Player移动脚步随机播放
+SFX/Player/SFX_Player_Footstep_Wood_02.wav,Player,No,-10,0.1,Player移动脚步随机播放
+SFX/Player/SFX_Player_Footstep_Wood_03.wav,Player,No,-10,0.1,Player移动脚步随机播放
+SFX/Player/SFX_Player_Footstep_Wood_04.wav,Player,No,-10,0.1,Player移动脚步随机播放
+SFX/Player/SFX_Player_Jump_01.wav,Player,No,-6,0.05,StartJump
+SFX/Player/SFX_Player_LandLight_01.wav,Player,No,-8,0.1,轻落地
+SFX/Player/SFX_Player_LandHeavy_01.wav,Player,No,-5,0.1,高速落地
+SFX/Player/SFX_Player_GlideStart_01.wav,Player,No,-6,0.05,GlideStateChanged为true
+SFX/Player/SFX_Player_Glide_Loop.wav,Player,Yes,-14,0.1,滑翔持续期间循环
+SFX/Player/SFX_Player_GlideEnd_01.wav,Player,No,-8,0.05,主动结束或落地结束滑翔
+SFX/Player/SFX_Player_GlideEnergyEmpty_01.wav,Player,No,-5,0.05,滑翔能量耗尽
+SFX/Player/SFX_Player_Hurt_01.wav,Player,No,-3,0.05,TakeDamage成功
+SFX/Player/SFX_Player_Hurt_02.wav,Player,No,-3,0.05,TakeDamage随机变体
+SFX/Player/SFX_Player_Death_01.wav,Player,No,-2,0.0,PlayerHealth.Died
+SFX/Collectible/SFX_EnergyShard_Collect_01.wav,Collectible,No,-5,0.1,EnergyShard收集，连续收集按序播放
+SFX/Collectible/SFX_EnergyShard_Collect_02.wav,Collectible,No,-5,0.1,EnergyShard收集，连续收集按序播放
+SFX/Collectible/SFX_EnergyShard_Collect_03.wav,Collectible,No,-5,0.1,EnergyShard收集，连续收集按序播放
+SFX/Collectible/SFX_EnergyShard_Collect_04.wav,Collectible,No,-5,0.1,EnergyShard收集，连续收集按序播放
+SFX/Interaction/SFX_Interact_Available_01.wav,Interaction,No,-10,0.0,CurrentTarget由空变为有效对象
+SFX/Interaction/SFX_Guide_Greet_01.wav,Interaction,No,-6,0.35,Guide播放Greet
+SFX/Interaction/SFX_Guide_Speak_01.wav,Interaction,No,-9,0.35,Guide每句对话随机播放
+SFX/Interaction/SFX_Guide_Speak_02.wav,Interaction,No,-9,0.35,Guide每句对话随机播放
+SFX/Interaction/SFX_Guide_Speak_03.wav,Interaction,No,-9,0.35,Guide每句对话随机播放
+SFX/Interaction/SFX_Guide_Speak_04.wav,Interaction,No,-9,0.35,Guide每句对话随机播放
+SFX/Interaction/SFX_Mailbox_DeliverStart_01.wav,Interaction,No,-7,0.45,Player触发Deliver
+SFX/Interaction/SFX_Mailbox_Mechanism_01.wav,Interaction,No,-5,0.55,Mailbox进入Delivering
+SFX/Interaction/SFX_Mailbox_LetterInsert_01.wav,Interaction,No,-8,0.45,信件投入动画中段
+SFX/Interaction/SFX_Mailbox_Complete_01.wav,Interaction,No,-3,0.35,Mailbox进入Delivered
+SFX/Enemy/SFX_AutomatonBird_Patrol_Loop.wav,Enemy,Yes,-15,0.8,Patrol状态循环
+SFX/Enemy/SFX_AutomatonBird_Alert_01.wav,Enemy,No,-2,0.75,进入Alert状态
+SFX/Enemy/SFX_AutomatonBird_Chase_Loop.wav,Enemy,Yes,-11,0.8,Chase状态循环
+SFX/Enemy/SFX_AutomatonBird_AttackCharge_01.wav,Enemy,No,-4,0.8,进入Attack并锁定位置
+SFX/Enemy/SFX_AutomatonBird_AttackDash_01.wav,Enemy,No,-3,0.8,Attack直线位移
+SFX/Enemy/SFX_AutomatonBird_AttackHit_01.wav,Enemy,No,-1,0.8,Attack Collider开启
+SFX/Enemy/SFX_AutomatonBird_Cooldown_01.wav,Enemy,No,-9,0.7,攻击结束进入冷却
+SFX/Hazards/Spike/SFX_Spike_Extend_01.wav,Hazards,No,-3,0.75,Spike Extend
+SFX/Hazards/Spike/SFX_Spike_Active_Loop.wav,Hazards,Yes,-17,0.75,Spike Active持续
+SFX/Hazards/Spike/SFX_Spike_Retract_01.wav,Hazards,No,-6,0.75,Spike Retract
+SFX/Hazards/Vent/SFX_Vent_Extend_01.wav,Hazards,No,-5,0.85,Vent Extend
+SFX/Hazards/Vent/SFX_Vent_Active_Loop.wav,Hazards,Yes,-9,0.85,Vent Active循环
+SFX/Hazards/Vent/SFX_Vent_Retract_01.wav,Hazards,No,-7,0.85,Vent Retract
+SFX/Hazards/BlowMachine/SFX_BlowMachine_WeakWind_Loop.wav,Hazards,Yes,-13,0.85,小风状态循环
+SFX/Hazards/BlowMachine/SFX_BlowMachine_ShiftToHeavy_01.wav,Hazards,No,-4,0.75,切换到大风
+SFX/Hazards/BlowMachine/SFX_BlowMachine_HeavyWind_Loop.wav,Hazards,Yes,-8,0.9,大风状态循环
+SFX/Hazards/BlowMachine/SFX_BlowMachine_PlayerLift_01.wav,Hazards,No,-7,0.15,玩家进入大风区域
+SFX/Hazards/Fan/SFX_Fan_Start_01.wav,Hazards,No,-10,0.75,Fan开始转动
+SFX/Hazards/Fan/SFX_Fan_Active_Loop.wav,Hazards,Yes,-17,0.75,Fan Active背景循环
+SFX/Hazards/Fan/SFX_Fan_Stop_01.wav,Hazards,No,-12,0.75,Fan停止
+SFX/Environment/AMB_WindHighAltitude_Loop.wav,Environment,Yes,-22,0.0,关卡全局高空风环境
+SFX/Environment/AMB_DistantMachinery_Loop.wav,Environment,Yes,-24,0.65,远处机械区域
+SFX/Environment/AMB_CrystalField_Loop.wav,Environment,Yes,-20,0.65,EnergyShard密集区域
+SFX/Environment/AMB_TownWorkshop_Loop.wav,Environment,Yes,-22,0.55,城镇工坊背景

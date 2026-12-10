@@ -1,0 +1,50 @@
+001 [项目] 项目六 AI辅助游戏交互逻辑开发
+002 [Normal] 【项目导读】
+003 [Normal] 项目五已经完成《星跃邮差》的基础场景搭建。本项目在当前SampleScene中继续实现角色移动、跳跃、滑翔、能量收集和场景互动，使玩家能够操作角色穿越平台，并通过收集EnergyShard补充滑翔能量。
+006 [Normal] 【学习目标】
+008 [Normal] 1. 理解Input Action、事件回调、Rigidbody2D速度和地面检测之间的关系。
+009 [Normal] 2. 理解移动、跳跃、下落、滑翔、收集和场景互动的状态条件。
+010 [Normal] 3. 理解Animator参数、状态和Transition与代码状态之间的对应关系。
+012 [Normal] 1. 能按照现有Hierarchy添加Player、InteractionSensor、EnergyShard和InteractionDemo。
+013 [Normal] 2. 能使用C#脚本实现A、D移动，Space跳跃与滑翔，以及E键互动。
+014 [Normal] 3. 能完成EnergyShard收集、能量恢复、Collected动画和延时销毁。
+016 [Normal] 1. 形成先配置场景、再编写单一职责脚本、最后验证状态转换的工程习惯。
+017 [Normal] 2. 形成不盲目复制AI代码、能够说明关键变量和分支作用的审慎意识。
+018 [Normal] 3. 形成命名统一、注释必要、Console无未解释错误的代码规范。
+019 [Normal] 【课时建议】
+023 [任务] 任务一 搭建角色交互场景与输入系统
+025 [三级一、] 一、确认工程版本和目录
+031 [三级一、] 二、建立Layer和Tag
+036 [三级一、] 三、搭建平台和玩家对象
+043 [三级一、] 四、添加互动感应子对象
+049 [三级一、] 五、配置Input Action Asset
+058 [任务] 任务二 实现移动跳跃滑翔与角色动画
+060 [三级一、] 一、读取Gameplay输入
+065 [三级一、] 二、检测角色是否落地
+070 [三级一、] 三、配置PlayerMotor参数
+074 [三级一、] 四、实现水平移动和朝向
+079 [三级一、] 五、实现跳跃与滑翔输入规则
+088 [三级一、] 六、更新滑翔物理和能量
+092 [三级一、] 七、配置角色Animator
+104 [任务] 任务三 实现能量收集与场景互动
+106 [三级一、] 一、添加EnergyShard游戏对象
+114 [三级一、] 二、开放能量恢复接口
+118 [三级一、] 三、实现EnergyShard收集流程
+123 [三级一、] 四、建立通用场景互动
+133 [三级一、] 五、按照验收路径测试
+141 [任务] 【项目实训】
+157 [Normal] 【拓展练习】
+161 [Normal] 1.复制SampleScene作为练习场景，记录PlayerInputReader、PlayerMotor、EnergyShard和PlayerInteractor的关键Inspector参数。
+162 [Normal] 2.分别测试落地前后快速按Space、按住Space不松开、能量耗尽后继续滑翔，并记录角色状态与能量条变化。
+163 [Normal] 3.在两个可交互对象距离接近的位置连续按E，核对最近目标选择、交互提示和一次性触发规则。
+164 [Normal] 4.把一次异常现象写成“前置条件—操作—预期—实际—可能原因”，请AI提出排查顺序，再逐项验证。
+165 [Normal] 5.只修改一个输入或交互参数，重跑原用例和正常操作路径，比较修复前后的证据。
+168 [Normal] 【课后思考】
+169 [Normal] 1. 为什么输入事件先记录请求，再在FixedUpdate中修改Rigidbody2D？
+170 [Normal] 2. 为什么起跳使用的Space必须先松开，才能在空中再次触发滑翔？
+171 [Normal] 3. 为什么从平台落下时不需要先经历一次跳跃，也可以滑翔？
+172 [Normal] 4. 为什么Jump不直接连接Idle，而Glide仍保留到Idle的连线？
+173 [Normal] 5. EnergyShard为什么既使用hasBeenCollected，又在收集后关闭Collider？
+174 [Normal] 6. PlayerInteractor为什么选择最近目标，而不是发现第一个对象就立即互动？
+175 [Normal] 7. 脚本初始值与场景Inspector覆盖值不同时，运行时使用哪一个？
+176 [Normal] 8. AI生成代码能够编译，为什么仍不能证明输入时序和Animator转换正确？

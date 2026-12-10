@@ -1,0 +1,184 @@
+[
+  {
+    "chapter": 1,
+    "page": 2,
+    "figures": [
+      "1",
+      "1",
+      "2",
+      "2"
+    ]
+  },
+  {
+    "chapter": 1,
+    "page": 4,
+    "figures": [
+      "3"
+    ]
+  },
+  {
+    "chapter": 1,
+    "page": 5,
+    "figures": [
+      "3",
+      "4"
+    ]
+  },
+  {
+    "chapter": 1,
+    "page": 6,
+    "figures": [
+      "4",
+      "5",
+      "5"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 3,
+    "figures": [
+      "1"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 4,
+    "figures": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 5,
+    "figures": [
+      "2"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 6,
+    "figures": [
+      "3",
+      "3"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 8,
+    "figures": [
+      "4",
+      "4"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 9,
+    "figures": [
+      "5",
+      "5"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 11,
+    "figures": [
+      "6"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 12,
+    "figures": [
+      "6"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 13,
+    "figures": [
+      "7",
+      "7"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 14,
+    "figures": [
+      "8",
+      "8"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 16,
+    "figures": [
+      "9"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 17,
+    "figures": [
+      "9"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 19,
+    "figures": [
+      "10"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 20,
+    "figures": [
+      "10",
+      "11"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 21,
+    "figures": [
+      "11"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 23,
+    "figures": [
+      "12",
+      "12"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 24,
+    "figures": [
+      "13"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 25,
+    "figures": [
+      "13"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 28,
+    "figures": [
+      "14"
+    ]
+  },
+  {
+    "chapter": 3,
+    "page": 29,
+    "figures": [
+      "14"
+    ]
+  }
+]

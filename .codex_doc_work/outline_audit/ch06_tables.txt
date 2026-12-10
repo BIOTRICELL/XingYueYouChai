@@ -1,0 +1,392 @@
+教学环节 | 建议课时 | 主要内容
+任务一 | 4 | 场景对象、Layer、输入资源与脚本职责
+任务二 | 8 | 移动、跳跃、滑翔、地面检测与角色Animator
+任务三 | 4 | EnergyShard收集、场景互动与调试验证
+项目实训 | 2 | 独立复现核心交互并提交测试记录
+合计 | 18 | 配置、编码、动画、测试与汇报
+
+目录 | 脚本 | 主要职责
+Input | PlayerInputReader | 读取Gameplay动作并发送按下、松开和互动事件
+Player | PlayerPhysicsCheck | 检测角色脚下是否接触Ground层
+Player | PlayerMotor | 处理水平移动、跳跃、滑翔和能量
+Player | PlayerAnimation | 把速度和角色状态写入Animator参数
+Interaction | IInteractable | 规定可交互对象必须提供的接口
+Interaction | PlayerInteractor | 记录感应范围内的对象并选择最近目标
+Interaction | BasicInteractable | 提供可在Inspector配置的基础互动行为
+Interaction | EnergyShard | 处理触碰收集、能量恢复和收集动画
+
+类型 | 名称 | 编号或用途 | 使用对象
+Layer | Ground | 8 | Grid/Platform
+Layer | Player | 9 | Player
+Layer | Collectable | 10 | EnergyShard
+Tag | Collectable | 标记可收集物 | EnergyShard
+
+组件 | 关键配置 | 用途
+Rigidbody2D | Dynamic；Freeze Rotation Z；Interpolate；Continuous | 执行角色物理运动
+CapsuleCollider2D | Size约0.59×1.49；非Trigger | 与平台产生实体碰撞
+PlayerInputReader | Input Actions指定XingYueInputActions | 读取Move、Jump和Interact
+PlayerPhysicsCheck | Offset(0.1,0.02)；Radius 0.16；Ground | 检测角色是否落地
+PlayerMotor | 按当前场景参数填写 | 控制移动、跳跃、滑翔与能量
+PlayerAnimation | 无需Inspector字段 | 同步Animator参数
+
+Action | 类型 | 键盘 | 手柄 | 代码用途
+Move | Value / Axis | A、D | Left Stick X | 输出-1到1的水平值
+Jump | Button | Space | Button South | 地面跳跃或空中滑翔
+Interact | Button | E | Button West | 与最近的可交互对象互动
+
+提示词示例：检查Input Action配置
+环境：Unity 2022.3.62f3c1，Input System 1.14.2。Gameplay包含Move、Jump、Interact。Move使用A/D的一维轴，Jump使用Space，Interact使用E。请检查动作类型、Control Type、事件阶段和代码读取方式是否一致，只指出与该配置直接相关的问题。
+
+public event Action JumpPressed;
+public event Action JumpReleased;
+public event Action InteractPressed;
+
+public float MoveInput =>
+    moveAction == null ? 0f : moveAction.ReadValue<float>();
+
+public bool JumpHeld =>
+    jumpAction != null && jumpAction.IsPressed();
+
+private void OnEnable()
+{
+    jumpAction.started += OnJumpStarted;
+    jumpAction.canceled += OnJumpCanceled;
+    interactAction.started += OnInteractStarted;
+    gameplayMap.Enable();
+}
+
+private void OnDisable()
+{
+    jumpAction.started -= OnJumpStarted;
+    jumpAction.canceled -= OnJumpCanceled;
+    interactAction.started -= OnInteractStarted;
+    gameplayMap.Disable();
+}
+
+[SerializeField]
+private Vector2 groundOffset = new Vector2(0.1f, 0.02f);
+
+[SerializeField]
+private float groundRadius = 0.16f;
+
+[SerializeField]
+private LayerMask groundLayers;
+
+public bool IsGrounded { get; private set; }
+
+private void FixedUpdate()
+{
+    Vector2 point = (Vector2)transform.position + groundOffset;
+    IsGrounded = Physics2D.OverlapCircle(
+        point,
+        groundRadius,
+        groundLayers) != null;
+}
+
+Inspector字段 | 当前值 | 作用
+Move Speed | 5 | 水平移动速度
+Jump Velocity | 12 | 起跳时写入的垂直速度
+Normal Gravity Scale | 3 | 普通跳跃和下落重力
+Glide Gravity Scale | 0.65 | 滑翔时减小重力
+Maximum Glide Fall Speed | 2 | 滑翔最大下落速度
+Maximum Glide Energy | 100 | 滑翔能量上限
+Glide Energy Per Second | 25 | 每秒滑翔消耗
+Grounded Recharge Per Second | 35 | 落地后每秒恢复
+
+private void MoveHorizontally(float inputValue)
+{
+    body.velocity = new Vector2(
+        inputValue * moveSpeed,
+        body.velocity.y);
+
+    if (Mathf.Abs(inputValue) <= 0.01f)
+    {
+        return;
+    }
+
+    Vector3 scale = transform.localScale;
+    scale.x = Mathf.Abs(scale.x)
+        * (inputValue < 0f ? -1f : 1f);
+    transform.localScale = scale;
+}
+
+角色状态 | 玩家操作 | 结果
+地面 | 按下Space | 只执行跳跃，并等待本次Space松开
+起跳后仍长按 | 不松开Space | 保持普通跳跃，不进入滑翔
+跳跃进入空中 | 松开后再次按住Space | 能量大于0时进入滑翔
+从平台直接落下 | 在空中按住Space | 能量大于0时进入滑翔
+滑翔中 | 松开Space | 立即退出滑翔
+滑翔中 | 能量耗尽或落地 | 退出滑翔
+
+private bool jumpRequested;
+private bool waitingForJumpRelease;
+private bool glideRequested;
+
+private void FixedUpdate()
+{
+    bool grounded = physicsCheck.IsGrounded;
+    MoveHorizontally(input.MoveInput);
+
+    if (jumpRequested)
+    {
+        if (grounded)
+        {
+            StartJump();
+            grounded = false;
+        }
+        else
+        {
+            TryStartGlide();
+        }
+    }
+
+    jumpRequested = false;
+
+    if (grounded)
+        UpdateGroundedState();
+    else
+        UpdateAirborneState();
+}
+
+private void StartJump()
+{
+    body.velocity = new Vector2(body.velocity.x, jumpVelocity);
+
+    // 起跳使用的按键不能同时触发滑翔。
+    waitingForJumpRelease = input.JumpHeld;
+    glideRequested = false;
+}
+
+private void ReleaseJump()
+{
+    waitingForJumpRelease = false;
+    glideRequested = false;
+    SetGliding(false);
+}
+
+private void TryStartGlide()
+{
+    bool hasEnergy = currentGlideEnergy > 0f;
+
+    if (!waitingForJumpRelease && hasEnergy)
+    {
+        glideRequested = true;
+    }
+}
+
+private void UpdateAirborneState()
+{
+    bool hasEnergy = currentGlideEnergy > 0f;
+    bool canGlide = glideRequested
+        && input.JumpHeld
+        && hasEnergy;
+
+    if (!canGlide)
+    {
+        SetGliding(false);
+        return;
+    }
+
+    SetGliding(true);
+    ConsumeEnergy(glideEnergyPerSecond * Time.fixedDeltaTime);
+
+    if (body.velocity.y < -maximumGlideFallSpeed)
+    {
+        body.velocity = new Vector2(
+            body.velocity.x,
+            -maximumGlideFallSpeed);
+    }
+
+    if (currentGlideEnergy <= 0f)
+    {
+        glideRequested = false;
+        SetGliding(false);
+    }
+}
+
+参数 | 类型 | 代码写入值 | 用途
+VelocityX | Float | abs(body.velocity.x) | 区分Idle与Move
+VelocityY | Float | body.velocity.y | 区分Jump与Fall
+IsGrounded | Bool | physicsCheck.IsGrounded | 判断地面与空中
+IsGliding | Bool | motor.IsGliding | 进入或退出Glide
+Interact | Trigger | PlayInteraction触发 | 播放Interact
+
+起点 | 终点 | 条件
+Idle | Move | IsGrounded=true；VelocityX>0.05
+Move | Idle | IsGrounded=true；VelocityX<0.05
+Idle或Move | Jump | IsGrounded=false；VelocityY>0.05
+Idle或Move | Fall | IsGrounded=false；VelocityY<0.05
+Jump | Fall | IsGrounded=false；IsGliding=false；VelocityY<0.05
+Jump或Fall | Glide | IsGrounded=false；IsGliding=true
+Glide | Fall | IsGrounded=false；IsGliding=false
+Fall或Glide | Idle | IsGrounded=true
+Any State | Interact | Interact Trigger
+
+private void Update()
+{
+    animator.SetFloat(
+        VelocityX,
+        Mathf.Abs(body.velocity.x));
+
+    animator.SetFloat(VelocityY, body.velocity.y);
+    animator.SetBool(IsGrounded, physicsCheck.IsGrounded);
+    animator.SetBool(IsGliding, motor.IsGliding);
+}
+
+public void PlayInteraction()
+{
+    animator.SetTrigger(Interact);
+}
+
+组件 | 关键配置 | 作用
+SpriteRenderer | EnergyShard Sprite；Scale 0.25 | 显示晶体
+Animator | EnergyShard.controller | 播放Idle和Collected
+Rigidbody2D | Kinematic | 参与2D触发回调
+PolygonCollider2D | Trigger；Used By Composite | 生成晶体轮廓
+CompositeCollider2D | Trigger | 提供最终触发范围
+EnergyShard | Energy 25；Duration 0.5 | 恢复能量并处理销毁
+
+public void RestoreGlideEnergy(float amount)
+{
+    if (amount <= 0f)
+    {
+        return;
+    }
+
+    SetEnergy(currentGlideEnergy + amount);
+}
+
+private void SetEnergy(float value)
+{
+    float clamped = Mathf.Clamp(
+        value,
+        0f,
+        maximumGlideEnergy);
+
+    if (Mathf.Approximately(clamped, currentGlideEnergy))
+    {
+        return;
+    }
+
+    currentGlideEnergy = clamped;
+    GlideEnergyChanged?.Invoke(
+        currentGlideEnergy,
+        maximumGlideEnergy);
+}
+
+private void OnTriggerEnter2D(Collider2D other)
+{
+    if (hasBeenCollected)
+    {
+        return;
+    }
+
+    PlayerMotor player =
+        other.GetComponentInParent<PlayerMotor>();
+
+    if (player == null)
+    {
+        return;
+    }
+
+    Collect(player);
+}
+
+private void Collect(PlayerMotor player)
+{
+    hasBeenCollected = true;
+    player.RestoreGlideEnergy(energyAmount);
+
+    Collider2D[] colliders = GetComponents<Collider2D>();
+    foreach (Collider2D itemCollider in colliders)
+    {
+        itemCollider.enabled = false;
+    }
+
+    animator.SetTrigger(CollectTrigger);
+    Destroy(gameObject, collectedAnimationDuration);
+}
+
+public interface IInteractable
+{
+    bool CanInteract { get; }
+
+    void Interact(PlayerInteractor interactor);
+}
+
+private void InteractWithNearest()
+{
+    IInteractable nearest = null;
+    float nearestDistance = float.PositiveInfinity;
+
+    for (int i = nearbyTargets.Count - 1; i >= 0; i--)
+    {
+        IInteractable target = nearbyTargets[i];
+
+        if (!(target is MonoBehaviour behaviour)
+            || behaviour == null)
+        {
+            nearbyTargets.RemoveAt(i);
+            continue;
+        }
+
+        if (!target.CanInteract)
+        {
+            continue;
+        }
+
+        float distance =
+            (behaviour.transform.position
+            - transform.position).sqrMagnitude;
+
+        if (distance < nearestDistance)
+        {
+            nearestDistance = distance;
+            nearest = target;
+        }
+    }
+
+    if (nearest == null) return;
+
+    nearest.Interact(this);
+    playerAnimation?.PlayInteraction();
+}
+
+编号 | 操作 | 预期结果
+1 | 按A或D | 分别向左或向右移动，角色朝向正确
+2 | 地面按住Space不松开 | 角色跳起，但不会自动进入Glide
+3 | 跳起后松开Space，再在空中按住 | 进入Glide并持续消耗能量
+4 | 直接走出平台后按住Space | 只要有能量即可进入Glide
+5 | 滑翔时松开Space | 立即退出Glide并恢复普通重力
+6 | 滑翔能量耗尽 | 退出Glide，能量保持0
+7 | 滑翔接触地面 | 进入Idle，停止滑翔并开始恢复能量
+8 | 能量未满时触碰EnergyShard | 增加25点但不超过100，播放Collected后消失
+9 | Collected播放期间再次接触 | 不重复增加能量
+10 | 进入InteractionDemo范围后按E | 调用最近目标并播放Interact
+11 | 离开互动范围后按E | 不触发InteractionDemo
+
+提示词示例：检查滑翔误触发
+环境：Unity 2022.3.62f3c1，Jump由Space驱动。规则：地面按下只跳跃；必须松开后在空中再次按住才滑翔；走出平台后空中第一次按住可以滑翔。请根据PlayerInputReader和PlayerMotor现有代码定位为什么长按起跳会自动滑翔，只给出最小修改，并列出上述三条回归路径。
+
+任务模块 | 主要任务 | 必备成果
+场景配置 | 建立Platform、Player、InteractionSensor和Collectable | Hierarchy与Inspector记录
+输入与运动 | 配置Gameplay并实现移动、跳跃和滑翔 | 4个角色脚本
+角色动画 | 配置6个状态、5个参数和转换条件 | Lumi.controller截图
+能量收集 | 制作EnergyShard并验证防重复 | 收集脚本与动画配置
+场景互动 | 实现接口、感应范围和最近目标互动 | 3个Interaction脚本
+AI协作 | 完成一次小范围审查并人工验证 | 提示词、差异与测试结论
+
+材料 | 最低要求 | 自检
+Unity工程 | 核心交互可运行，Console无未解释错误 | □
+场景配置 | 对象、Layer、Tag、Collider和Animator完整 | □
+脚本 | 职责清楚，命名与教程一致 | □
+Animator | 参数和连线符合表6-8、表6-9 | □
+测试记录 | 表6-11每条路径均有实际结果 | □
+AI协作记录 | 说明输入、输出、人工修改和验证 | □
+
+评价维度 | 权重 | 优秀表现
+功能正确性 | 35% | 移动、跳跃、滑翔、收集和互动均符合规则
+场景与Animator配置 | 20% | 组件、参数和状态转换完整且无冗余
+代码结构 | 20% | 职责清楚，关键状态命名准确，注释适量
+调试与测试 | 15% | 问题可复现，边界和回归证据充分
+AI协作质量 | 10% | 请求范围明确，能够解释并验证建议

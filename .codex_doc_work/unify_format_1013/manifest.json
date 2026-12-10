@@ -1,0 +1,280 @@
+[
+  {
+    "chapter": 1,
+    "source": "E:\\写教材\\1013样章\\样章01.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\unify_format_1013\\updated\\样章01.docx",
+    "original_sha256": "3ebfcd79d79bd8d587d424b66729905d75adffc095fc308c7518d754d6a75d73",
+    "sha256": "3ebfcd79d79bd8d587d424b66729905d75adffc095fc308c7518d754d6a75d73",
+    "changed": false
+  },
+  {
+    "chapter": 2,
+    "source": "E:\\写教材\\1013样章\\样章02.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\unify_format_1013\\updated\\样章02.docx",
+    "original_sha256": "e3c75621d52acf4af67d7e4fde802e7547e188a7fa374417195bfec1d3399dcd",
+    "sha256": "8f1ba37f53d717ba693e47eff7fdf15173eaa0e9872766b284d1d4428991146e",
+    "changed": true,
+    "counts": {
+      "project": 2,
+      "column": 5,
+      "body": 85,
+      "goal_heading": 3,
+      "goal_body": 9,
+      "task": 6,
+      "third": 11,
+      "figure": 41,
+      "fourth": 8,
+      "table_caption": 8,
+      "cell_header": 27,
+      "cell_body": 109
+    },
+    "changed_parts": [
+      "word/document.xml",
+      "word/footer1.xml",
+      "word/header1.xml",
+      "word/styles.xml"
+    ]
+  },
+  {
+    "chapter": 3,
+    "source": "E:\\写教材\\1013样章\\样章03.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\unify_format_1013\\updated\\样章03.docx",
+    "original_sha256": "58b946a44c22c8fc3734021ceca1bd87aeef1fcefce39a8cdf7f6fcd5eeb97cc",
+    "sha256": "04ca4b86df9644c951579e7106a83b6479b4ffe68f658b13490f70d52d1a8511",
+    "changed": true,
+    "counts": {
+      "project": 2,
+      "column": 5,
+      "body": 94,
+      "goal_heading": 3,
+      "goal_body": 9,
+      "task": 5,
+      "third": 9,
+      "table_caption": 17,
+      "cell_header": 86,
+      "cell_body": 388
+    },
+    "changed_parts": [
+      "word/document.xml",
+      "word/footer1.xml",
+      "word/header1.xml",
+      "word/styles.xml"
+    ]
+  },
+  {
+    "chapter": 4,
+    "source": "E:\\写教材\\1013样章\\样章04.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\unify_format_1013\\updated\\样章04.docx",
+    "original_sha256": "b7c19998c0db564d1e3cd27ece0ba71bca4a82031f8fdb0cb2b9c8e1388db4c9",
+    "sha256": "758287f0701880eaf0805d1c448ef272a481d16f269832053df61b60946a4526",
+    "changed": true,
+    "counts": {
+      "project": 2,
+      "column": 6,
+      "body": 98,
+      "goal_heading": 3,
+      "goal_body": 9,
+      "table_caption": 18,
+      "task": 4,
+      "third": 9,
+      "cell_header": 94,
+      "cell_body": 426
+    },
+    "changed_parts": [
+      "word/document.xml",
+      "word/footer1.xml",
+      "word/header1.xml",
+      "word/styles.xml"
+    ]
+  },
+  {
+    "chapter": 5,
+    "source": "E:\\写教材\\1013样章\\样章05.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\unify_format_1013\\updated\\样章05.docx",
+    "original_sha256": "fba189957ffbdcd9c6ad58a1198476c162949a5a7a8f0db4b429a4fe0ddaf04d",
+    "sha256": "3aefb491c3ad71a463ca5cc931c967a45ddb9627cdc6356682abfb3d82cfbcb8",
+    "changed": true,
+    "counts": {
+      "project": 2,
+      "column": 5,
+      "body": 69,
+      "goal_heading": 3,
+      "goal_body": 9,
+      "table_caption": 13,
+      "task": 5,
+      "third": 9,
+      "figure": 10,
+      "cell_header": 48,
+      "cell_body": 213
+    },
+    "changed_parts": [
+      "word/document.xml",
+      "word/styles.xml"
+    ]
+  },
+  {
+    "chapter": 6,
+    "source": "E:\\写教材\\1013样章\\样章06.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\unify_format_1013\\updated\\样章06.docx",
+    "original_sha256": "2256465deab8db5cba16ef070b45637bd5c5109bab54182a8c38dc734c47815c",
+    "sha256": "dc9491223de1aff9c1ef0fb29f40e406c9aa88006771e01651be1ceb871ada22",
+    "changed": true,
+    "counts": {
+      "project": 2,
+      "column": 5,
+      "body": 87,
+      "goal_heading": 3,
+      "goal_body": 9,
+      "table_caption": 14,
+      "task": 5,
+      "third": 9,
+      "fourth": 12,
+      "figure": 3,
+      "cell_header": 46,
+      "cell_body": 281,
+      "code": 11
+    },
+    "changed_parts": [
+      "word/document.xml",
+      "word/footer1.xml",
+      "word/header1.xml",
+      "word/styles.xml"
+    ]
+  },
+  {
+    "chapter": 7,
+    "source": "E:\\写教材\\1013样章\\样章07.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\unify_format_1013\\updated\\样章07.docx",
+    "original_sha256": "514814de0201957f2251affd8613d0ab032b2189616a6d663eae94aa242c3ee6",
+    "sha256": "a96eed09c1b91540330e47bd42cade92749dbfcfc515a97feebcb380014c583a",
+    "changed": true,
+    "counts": {
+      "project": 2,
+      "column": 5,
+      "body": 119,
+      "goal_heading": 3,
+      "goal_body": 9,
+      "table_caption": 18,
+      "task": 5,
+      "third": 9,
+      "fourth": 19,
+      "figure": 6,
+      "cell_header": 60,
+      "cell_body": 339,
+      "code": 13
+    },
+    "changed_parts": [
+      "word/document.xml",
+      "word/footer1.xml",
+      "word/header1.xml",
+      "word/styles.xml"
+    ]
+  },
+  {
+    "chapter": 8,
+    "source": "E:\\写教材\\1013样章\\样章08.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\unify_format_1013\\updated\\样章08.docx",
+    "original_sha256": "7ee6178a95bded08bf35a798d73b2f103d3bd42f785ea607c5295c04c3f48565",
+    "sha256": "4c2d12a0b4727412f9c8bee0a48250f84ff7cedf94c49cf7a71c27f77e6795ed",
+    "changed": true,
+    "counts": {
+      "project": 2,
+      "column": 5,
+      "body": 96,
+      "goal_heading": 3,
+      "goal_body": 9,
+      "table_caption": 21,
+      "task": 5,
+      "third": 9,
+      "fourth": 22,
+      "figure": 4,
+      "cell_header": 73,
+      "cell_body": 451,
+      "code": 5
+    },
+    "changed_parts": [
+      "word/document.xml",
+      "word/footer1.xml",
+      "word/header1.xml",
+      "word/styles.xml"
+    ]
+  },
+  {
+    "chapter": 9,
+    "source": "E:\\写教材\\1013样章\\样章09.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\unify_format_1013\\updated\\样章09.docx",
+    "original_sha256": "26efbab2b50af6ad8aca99d6736d32975e9b435d9cdac2f00b9688bac5fbf562",
+    "sha256": "ce44bf5c7a2eefda85ea8ea77d066d2e8ce804668e595c55e2813eba448c2167",
+    "changed": true,
+    "counts": {
+      "project": 2,
+      "column": 5,
+      "body": 110,
+      "goal_heading": 3,
+      "goal_body": 9,
+      "table_caption": 17,
+      "task": 5,
+      "third": 9,
+      "fourth": 16,
+      "figure": 9,
+      "cell_header": 58,
+      "cell_body": 281,
+      "code": 13
+    },
+    "changed_parts": [
+      "word/document.xml",
+      "word/footer1.xml",
+      "word/header1.xml",
+      "word/styles.xml"
+    ]
+  },
+  {
+    "chapter": 10,
+    "source": "E:\\写教材\\1013样章\\样章10.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\unify_format_1013\\updated\\样章10.docx",
+    "original_sha256": "3284f0de4eda285f75a9ae8eeaa02f02378181e026c7fa4f29b41e5382096bb7",
+    "sha256": "a710dd3ea1cc0f09e56b645e6652454d5dbc95c181f604088581a97ff497c083",
+    "changed": true,
+    "counts": {
+      "project": 2,
+      "column": 5,
+      "body": 70,
+      "goal_heading": 3,
+      "goal_body": 9,
+      "table_caption": 13,
+      "task": 5,
+      "third": 9,
+      "cell_header": 58,
+      "cell_body": 231
+    },
+    "changed_parts": [
+      "word/document.xml",
+      "word/styles.xml"
+    ]
+  },
+  {
+    "chapter": 11,
+    "source": "E:\\写教材\\1013样章\\样章11.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\unify_format_1013\\updated\\样章11.docx",
+    "original_sha256": "9edfb587a1d9e06400900c1a95b7a2cb3223aa41513cb6490e151729a7918958",
+    "sha256": "a07f5d651700540be7e627318228f435d549cdaf693ab1ea3764c57c2a0dafbb",
+    "changed": true,
+    "counts": {
+      "project": 2,
+      "column": 5,
+      "body": 64,
+      "goal_heading": 3,
+      "goal_body": 9,
+      "table_caption": 13,
+      "task": 5,
+      "third": 9,
+      "figure": 10,
+      "cell_header": 48,
+      "cell_body": 259
+    },
+    "changed_parts": [
+      "word/document.xml",
+      "word/styles.xml"
+    ]
+  }
+]

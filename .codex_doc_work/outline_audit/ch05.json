@@ -1,0 +1,1064 @@
+[
+  {
+    "index": 0,
+    "text": "PART02 核心技能篇",
+    "style": "项目",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 1,
+    "text": "项目五 Unity场景搭建与关卡设计",
+    "style": "项目",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 2,
+    "text": "【项目导读】",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": true
+  },
+  {
+    "index": 3,
+    "text": "项目四已经为《星跃邮差》建立了角色、平台、道具和界面资源规范。本项目把这些独立资源组织为可以游玩的关卡，使玩家能够从起点出发，完成移动、跳跃、滑翔、收集能量和投递信件的完整流程。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 4,
+    "text": "场景搭建要同时处理玩法空间、碰撞边界、视觉层级、镜头范围、路线引导和性能预算。本项目以工程中已有的SampleScene为观察起点，复用平台Tile、角色、风区、能量碎片、危险装置与邮箱，在新场景中制作教学段和进阶段；检查点与关卡结算由学习者按设计任务补充。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 5,
+    "text": "AI在本项目中用于发散路线方案、检查关卡节奏、归纳试玩记录和提出可验证的优化假设。任何建议都要回到Unity场景中通过运行、观察和数据记录确认，不能用文字方案替代实际试玩。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 6,
+    "text": "【学习目标】",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": true
+  },
+  {
+    "index": 7,
+    "text": "知识目标",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": true
+  },
+  {
+    "index": 8,
+    "text": "1. 理解2D游戏场景的操作层、信息层和氛围层及其相互关系。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 9,
+    "text": "2. 理解关卡目标、路线、难度、节奏、引导和反馈的基本设计方法。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 10,
+    "text": "3. 理解AI辅助关卡分析的输入要求、验证方式和责任边界。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 11,
+    "text": "技能目标",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": true
+  },
+  {
+    "index": 12,
+    "text": "1. 能使用Grid、Tilemap、Sorting Layer和Collider完成模块化2D场景搭建。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 13,
+    "text": "2. 能设计包含起点、教学段、挑战段、恢复段和投递终点的关卡流程。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 14,
+    "text": "3. 能根据试玩记录定位失败点，调整平台间距、资源投放、镜头和场景性能。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 15,
+    "text": "素养目标",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": true
+  },
+  {
+    "index": 16,
+    "text": "1. 形成先验证核心路线、再增加装饰细节的迭代意识。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 17,
+    "text": "2. 形成尊重玩家差异、提供多线索引导和避免诱导性设计的责任意识。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 18,
+    "text": "3. 形成场景命名统一、模块复用、版本留档和团队评审的协作习惯。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 19,
+    "text": "【课时建议】",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": true
+  },
+  {
+    "index": 20,
+    "text": "本项目的教学环节、建议课时和主要内容如表5-1所示。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 21,
+    "text": "表5-1　课时建议",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 24,
+    "text": "任务一 场景设计基础与环境搭建",
+    "style": "任务",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 25,
+    "text": "《星跃邮差》的场景既要表现漂浮群岛的世界观，也要为移动和滑翔提供清楚、稳定的操作空间。本任务从场景功能出发，建立可复用的网格、平台、背景与碰撞结构。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 26,
+    "text": "一、游戏场景的功能与类型",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 27,
+    "text": "游戏场景至少承担四类功能：容纳玩法规则、传递路线信息、建立情绪氛围、控制资源与性能。教学关偏重规则说明，挑战关偏重技能组合，过渡场景负责缓冲节奏，结算场景则集中呈现任务结果。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 28,
+    "text": "同一画面中的元素应按照功能划分，而不是只按美术类别划分。可落脚平台、危险区和投递点属于操作层；方向标记和能量提示属于信息层；远景云层、群岛和装饰物属于氛围层。操作层的轮廓、对比和碰撞必须最稳定。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 29,
+    "text": "设计场景前先确定目标分辨率、摄像机可见范围、角色高度、基础跳跃距离和滑翔距离。后续平台宽度与间距都应从角色能力出发，避免只凭画面感觉摆放。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 30,
+    "text": "表5-2　《星跃邮差》场景功能分层",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 33,
+    "text": "图5-1　2D游戏场景的功能分层",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 36,
+    "text": "二、2D Tilemap、背景分层与环境元素",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 37,
+    "text": "Grid负责统一空间尺度，Tilemap负责按照网格快速铺设地形。教学项目可分别建立Ground、Decoration和Collision等Tilemap，避免把外观、装饰与碰撞全部混在一个图层中。平台边缘、拐角和特殊状态应制作独立Tile，减少拉伸造成的变形。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 38,
+    "text": "工程核对：Assets/Scenes/SampleScene.unity中已有Grid和Platform对象；Assets/Tilemap/Tiles/Platform保存平台Tile，Assets/Art/Environments/Platform保存平台图集。新场景先沿用这些资源的Pixels Per Unit、碰撞配置与排序规则，避免同一图块因导入设置不同而出现缝隙。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 39,
+    "text": "SampleScene中的WeakWind、HeavyWind、EnergyShard、Spike、Fan、BlowMachine和Mailbox是可观察的场景实例。复用时应检查对象引用、触发器范围与脚本依赖；只有确认参数与引用完整后，才将反复使用的组合整理为Prefab。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 40,
+    "text": "背景应拆分为远景、中景和前景。远景移动最慢，中景提供建筑与群岛信息，前景只用于短时遮挡和空间强调。游戏对象的Sorting Layer和Order in Layer应由项目统一定义，避免随意分配数值。",
+    "style": "Normal",
+    "size": [
+      10.5,
+      10.5,
+      10.5,
+      10.5,
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 41,
+    "text": "环境元素优先做成Prefab。风道、移动平台、能量晶体、邮箱和危险装置都应把显示、碰撞、状态脚本和音效入口封装在同一预制体中；关卡实例只修改允许变化的参数。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 42,
+    "text": "表5-3　场景对象与图层组织建议",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 44,
+    "text": "步骤1. 创建Grid及Ground、Decoration、Collision三个子Tilemap，统一单元尺寸和原点。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 45,
+    "text": "步骤2. 建立Background_Far、Background_Mid和Foreground分组，设置Sorting Layer与初始位置。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 46,
+    "text": "步骤3. 导入平台Tile和装饰Tile，在调色板中分类，先铺主路线再补边缘与装饰。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 47,
+    "text": "步骤4. 为地形设置TilemapCollider2D并检查缝隙；对复杂边缘使用Composite Collider 2D时同步检查刚体设置。",
+    "style": "Normal",
+    "size": [
+      10.5,
+      10.5,
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 48,
+    "text": "步骤5. 将风道、晶体、邮箱和危险装置制成Prefab，在验证场景中逐个测试状态。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 49,
+    "text": "项目制作示例：新建Assets/Scenes/Level05_Practice.unity，建立Environment、Gameplay、UI三个根分组。先在Grid下铺一段连续安全地面，再放置两处相邻平台、一个高低差、一处风区和一处可见的投递落点；使用Player.prefab测试落脚空间，未通过前不增加装饰。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 50,
+    "text": "把能量碎片放在首次滑翔后容易看见的位置，把危险区放在已有安全平台之后，使玩家有机会先观察再行动。将风区的可视提示与触发范围对齐；若复制SampleScene对象，进入Play模式核对其脚本引用、Collider2D的Is Trigger状态和角色层级。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 51,
+    "text": "验收以运行结果为准：玩家从出生点能够走完主路线，跳跃与滑翔均有使用理由，碰撞边界与画面相符，拾取后能量与计数反馈更新，邮箱交互仅触发一次。若新增检查点，还须分别验证首次触发、重复触发和死亡后恢复。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 53,
+    "text": "图5-2　《星跃邮差》场景层级与Tilemap组织",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 55,
+    "text": "三、空间布局与玩家动线设计",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 56,
+    "text": "玩家动线是从起点到目标的行动顺序及视线变化。平台跳跃关卡的主路线应清楚，支线路线可以提供奖励或练习，但不能让玩家在没有信息的情况下反复试错。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 57,
+    "text": "依据角色能力进行空间设计。先在测试场景记录原地跳、移动跳、滑翔和落地修正的安全范围，再以安全范围设计教学向流程，以接近上限的组合设计挑战流程。平台间距提升时，应同时增加预备空间、视觉提示或恢复机会。",
+    "style": "Normal",
+    "size": [
+      10.5,
+      10.5,
+      10.5,
+      10.5,
+      10.5,
+      10.5,
+      10.5,
+      10.5,
+      10.5,
+      10.5,
+      10.5,
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 58,
+    "text": "可用PlayerMotor中的moveSpeed、jumpVelocity、滑翔能量消耗与落地恢复参数作为测量背景，但不能直接把这些数值当成关卡距离。让三名操作者分别完成普通跳、移动跳和滑翔测试，记录连续成功的距离区间；教学段采用稳定成功区间，挑战段再接近上限。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 59,
+    "text": "镜头可见范围决定玩家能否提前规划。下一落点最好在起跳前可见；若必须离屏，应使用箭头、风线、目标光束或镜头预览等至少两种线索，并避免突然出现无法反应的危险。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 60,
+    "text": "表5-4　关卡空间尺度基准表",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 63,
+    "text": "图5-3　关卡动线与角色能力范围",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 66,
+    "text": "任务二 关卡流程与玩家体验设计",
+    "style": "任务",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 67,
+    "text": "关卡流程把单个空间连接成有起伏的体验。本任务围绕目标、难度、节奏和引导，设计晨光岛从认识移动到完成第一次投递的完整过程。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 68,
+    "text": "一、关卡目标与任务结构",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 69,
+    "text": "清楚的关卡目标包含要做什么、去哪里、完成条件和失败后如何继续。现有工程的Mailbox组件提供一次性投递事件；本项目可将“到达邮箱并触发投递”作为最小目标，再由学习者扩展收集数量、检查点和结算规则，扩展条件应先写入关卡任务书。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 70,
+    "text": "任务结构应拆成可验证节点：进入关卡、学习移动与滑翔、穿过风区、补充能量、避开危险、到达邮箱。检查点、信件状态和结算界面属于本章拟制作内容，完成后再纳入验收；每个节点只负责一种主要状态变化，便于测试。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 71,
+    "text": "可选目标用于丰富重复游玩，例如收集全部晶体或在限定次数内完成，但不能阻塞第一次通关。首版先保证主目标完整，再决定是否加入星级、时间或收集评价。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 72,
+    "text": "表5-5　晨光岛任务节点",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 75,
+    "text": "图5-4　《星跃邮差》单关任务流程",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 77,
+    "text": "二、关卡难度与节奏控制",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 78,
+    "text": "难度来自操作要求、信息压力、时间压力、资源限制和失败代价。一次只提高一到两个维度，玩家才能理解失败原因。若平台更窄、风更强、镜头更近且检查点更少同时出现，就难以判断问题来源。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 79,
+    "text": "以风区为例，第一段只引入弱风并保留宽落点；第二段在玩家理解风向后增加高度差或短暂强风；第三段才组合能量管理与危险边界。每一段都应有可退回的平台，避免玩家因一次失败重复完成整段教学。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 80,
+    "text": "常用节奏单元是“介绍—练习—组合—测试—恢复”。介绍段允许观察，练习段只使用一个技能，组合段把技能与既有规则连接，测试段要求稳定完成，恢复段提供安全平台、能量和视觉远景。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 81,
+    "text": "难度曲线不必持续上升。短暂降低压力能让玩家整理信息，也能突出下一段挑战。关卡末段应检验本关核心技能，而不是突然引入未教学的新规则。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 82,
+    "text": "表5-6　关卡段落与难度变量",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 85,
+    "text": "图5-5　关卡难度与节奏曲线",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 87,
+    "text": "三、玩家引导与反馈机制",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 88,
+    "text": "引导的目标是让玩家依据环境和反馈做出正确判断，而不是不断弹出说明窗口。优先使用平台朝向、光照、运动、声音和角色视线等场景线索；只有关键规则首次出现时才使用简短文字。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 89,
+    "text": "关键动作需要形成输入—过程—结果的反馈链。玩家按下跳跃键时，角色预备与音效确认输入；腾空阶段由动画和轨迹表达过程；落地或失败时由粒子、震动、音效和状态文字说明结果。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 90,
+    "text": "引导应经过无提示试玩。观察玩家在哪里停顿、回头、误入或重复失败，再判断是空间、规则、镜头还是反馈问题。不要先假定玩家“没有认真看”。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 91,
+    "text": "表5-7　引导方式选择表",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 94,
+    "text": "图5-6　场景引导与操作反馈链",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 96,
+    "text": "任务三 AI辅助关卡优化与场景优化",
+    "style": "任务",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 97,
+    "text": "AI能够帮助整理约束、发现假设和归纳试玩记录，但不能直接感受操作手感。本任务要求把AI输出转化为明确的修改项，并通过版本对照和再次试玩判断是否有效。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 98,
+    "text": "一、AI生成关卡创意与流程方案",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 99,
+    "text": "高质量关卡提示词需要包含玩家能力、关卡目标、可用模块、禁止新增内容、目标时长、检查点数量和输出格式。只输入“设计一个有趣关卡”会得到难以实现且无法比较的概念堆叠。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 100,
+    "text": "第一轮让AI生成差异明显的路线骨架，而不是细化装饰。人工先排除违反角色能力、资源预算或已定规则的方案，再将可用片段组合成纸面路线。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 101,
+    "text": "AI方案进入Unity前必须转化为模块清单和测试问题。例如“逆风峡谷”应拆成风向触发器、可见风线、滑翔能量消耗、失败重生位置和玩家是否能提前识别风向等项目。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 102,
+    "text": "让AI审查时提供灰盒截图、玩家安全跳距、风区方向、目标路径和观察到的失败位置，要求它区分“已有证据”“可能原因”和“待验证修改”。每次只改变一个变量，例如平台宽度或能量碎片位置，再用同一批测试任务复测。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 103,
+    "text": "表5-8　AI关卡方案输入约束",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 107,
+    "text": "图5-7　AI辅助关卡创意到灰盒验证流程",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 109,
+    "text": "二、AI辅助关卡问题分析与迭代",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 110,
+    "text": "试玩记录应包含玩家位置、行为、失败次数、停顿时间、口头判断和观察者备注。提交给AI前先去除姓名等个人信息，并区分事实、推测和建议，避免让模型把观察者推测当成玩家真实原因。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 111,
+    "text": "分析时要求AI先聚类问题，再提出可以单独验证的假设。例如“风道后落点失败率高”可能来自落点不可见、能量不足或碰撞边界异常，三种原因对应不同修改，不能笼统归为难度太高。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 112,
+    "text": "每轮只修改少量变量，并保留修改前后数据。若同时改变平台位置、角色速度、镜头和能量，成功率即使提高也无法知道哪项修改有效。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 113,
+    "text": "表5-9　试玩问题记录与修改示例",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 117,
+    "text": "图5-8　基于试玩证据的关卡迭代闭环",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 119,
+    "text": "三、AI辅助场景性能诊断与优化策略",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 120,
+    "text": "场景优化应先测量再处理。编辑器中的卡顿可能来自编辑器本身，最终判断要结合目标平台运行数据。常见检查对象包括活跃对象数量、Sprite图集与纹理尺寸、透明重叠、物理碰撞、频繁实例化和脚本每帧开销。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 121,
+    "text": "2D项目中，减少不可见装饰、合并可合并的Tilemap碰撞、复用对象、限制粒子数量和合理设置纹理压缩，通常比盲目降低所有图片质量更有效。优化不能破坏关键轮廓、碰撞准确性和反馈时机。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 122,
+    "text": "AI可以根据Profiler截图说明排查顺序，但截图必须包含平台、场景、采样区间和复现步骤。输出只作为假设清单，实际原因仍需通过关闭对象、替换资源或对比构建验证。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 123,
+    "text": "表5-10　场景性能排查表",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 126,
+    "text": "图5-9　场景性能诊断与验证流程",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 128,
+    "text": "【项目实训】",
+    "style": "任务",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 129,
+    "text": "Unity关卡搭建与AI辅助体验优化",
+    "style": "任务",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 130,
+    "text": "以3～5人为一组，先复制现有SampleScene作为参考，再另建Level05_Practice场景，使用项目已有素材制作一段教学路线和一段风区挑战路线。成果须包含可运行场景、关卡流程、至少一次匿名试玩、问题分析、修改前后对照和性能检查记录。新增检查点或结算逻辑应标为独立扩展项。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 131,
+    "text": "表5-11　项目实训任务书",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 133,
+    "text": "步骤1. 建立角色能力测试场景，记录安全跳距、极限跳距、滑翔距离和摄像机范围。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 134,
+    "text": "步骤2. 用灰盒搭建主路线，完成起点、教学、练习、组合、测试、恢复和投递节点。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 135,
+    "text": "步骤3. 替换正式资源，设置Tilemap、背景分层、Sorting Layer、碰撞和Prefab。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 136,
+    "text": "步骤4. 加入能量碎片、风区、危险装置和邮箱；如设计需要，再制作检查点与结算状态，并逐节点自测。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 137,
+    "text": "步骤5. 组织匿名试玩，记录失败位置、停顿和口头判断，形成问题优先级。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 138,
+    "text": "步骤6. 完成一轮单变量修改和复测；使用Profiler进行基础性能检查并归档版本。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 140,
+    "text": "图5-10　项目实训成果包结构",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 142,
+    "text": "表5-12　项目实训提交材料清单",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 144,
+    "text": "表5-13　项目实训评价建议",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 146,
+    "text": "【拓展练习】",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 147,
+    "text": "风区路线的第二种解法",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 148,
+    "text": "在Level05_Practice主路线可通关的基础上，为风区设计一条风险不同的支线。支线应使用现有平台Tile、能量碎片与风区组件，保持同一投递终点，并让玩家能从画面中理解两条路线的差别。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 149,
+    "text": "练习要求：",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 150,
+    "text": "1.复制一份已验证的关卡场景，记录原场景名与版本，标出主路线、支线入口和汇合点。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 151,
+    "text": "2.让主路线保持宽平台与稳定补给；支线增加一处需要利用风力的捷径，并给出可见落点。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 152,
+    "text": "3.用角色能力实测两条路线的完成时间、失败次数和能量消耗，不凭编辑器中的距离直接判断难度。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 153,
+    "text": "4.邀请至少3名未参与搭建的同学试玩，记录他们是否发现支线、在哪一处停顿及其判断依据。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 154,
+    "text": "5.将试玩记录交给AI归纳可能的问题，再自行选择一项修改并复测，说明采纳或拒绝建议的理由。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 155,
+    "text": "成果要求：",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 156,
+    "text": "提交关卡场景、两条路线标注图、角色能力记录、试玩观察表和修改前后对照。说明支线是否形成真实选择，以及它是否影响主路线的清晰度。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 157,
+    "text": "【课后思考】",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": true
+  },
+  {
+    "index": 158,
+    "text": "1. 为什么关卡画面精美并不等于动线清楚？请从角色能力、镜头和信息层级说明。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 159,
+    "text": "2. 同一位置失败率高时，怎样区分是空间难度、反馈不足还是碰撞错误？",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 160,
+    "text": "3. 为什么一次修改多个变量会削弱试玩结论？怎样设计单变量复测？",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 161,
+    "text": "4. 如果AI提出增加新机制解决关卡单调，你应先检查哪些边界和成本？",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 162,
+    "text": "5. 场景优化为什么必须在目标平台或构建版本中复测？",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  }
+]

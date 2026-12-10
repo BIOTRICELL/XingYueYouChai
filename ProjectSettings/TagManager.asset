@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Collectable
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - Ground
+  - Player
+  - Collectable
+  - Enemy
+  - Hazard
+  - NPC
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 1388936335
+    locked: 0
+  - name: Platform
+    uniqueID: 1388466025
+    locked: 0
+  - name: Enemy
+    uniqueID: 40004219
+    locked: 0
+  - name: Foreground
+    uniqueID: 3926692637
+    locked: 0
+  - name: NPC
+    uniqueID: 2767631367
+    locked: 0
+  - name: Collectable
+    uniqueID: 2169206143
+    locked: 0
+  - name: Player
+    uniqueID: 1835572701
+    locked: 0

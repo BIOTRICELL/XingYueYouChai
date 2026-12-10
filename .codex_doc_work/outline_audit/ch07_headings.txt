@@ -1,0 +1,57 @@
+001 [项目] 项目七 游戏角色控制与智能行为设计
+002 [Normal] 【项目导读】
+003 [Normal] 项目六已经完成《星跃邮差》的移动、跳跃、滑翔、能量收集和E键互动。本项目继续使用当前SampleScene，在不改动角色基础控制规则的前提下，为关卡补充能够追踪玩家的机械鸟、按时间循环的机关、具有方向性的吹风装置、可对话的向导、随机游走的背景居民和一次性邮箱投递。
+007 [Normal] 【学习目标】
+009 [Normal] 1. 理解有限状态机、感知范围、丢失目标计时、攻击锁定位置与冷却时间之间的关系。
+010 [Normal] 2. 理解协程、Animator状态和Collider启用时机如何共同组成周期机关。
+011 [Normal] 3. 理解IInteractable、PlayerInteractor、PlayerMotor与Animator之间的交互协作。
+013 [Normal] 1. 能从空对象开始配置Automaton Bird，并完成巡逻、警觉、追逐、攻击和返回巡逻。
+014 [Normal] 2. 能配置Spike、vent、Fan和BlowMachine，完成危险窗口与方向风力测试。
+015 [Normal] 3. 能实现Guide对话、Citizen随机游走和Mailbox一次性投递。
+017 [Normal] 1. 形成先画状态表、再连Animator、最后按边界路径验证的开发习惯。
+018 [Normal] 2. 形成区分视觉表现、检测区域和最终结算接口的系统意识。
+019 [Normal] 3. 形成不重复造轮子、优先复用接口与共享组件的代码维护意识。
+020 [Normal] 【课时建议】
+024 [任务] 任务一 实现Automaton Bird基础敌人AI
+026 [三级一、] 一、搭建机械鸟对象与物理组件
+037 [三级一、] 二、规划四种状态与优先级
+044 [三级一、] 三、实现巡逻、警觉和追逐
+052 [三级一、] 四、实现锁定位置攻击与冷却
+059 [三级一、] 五、连接机械鸟Animator
+068 [三级一、] 六、按状态序列测试机械鸟
+072 [任务] 任务二 实现周期陷阱与方向吹风机制
+074 [三级一、] 一、理解周期机关的通用结构
+078 [三级一、] 二、配置Spike地刺
+087 [三级一、] 三、配置vent喷气口
+097 [三级一、] 四、说明Fan当前实现边界
+102 [三级一、] 五、搭建BlowMachine对象
+111 [三级一、] 六、实现弱风强风切换与方向风力
+121 [三级一、] 七、使用Gizmo预览风区并完成测试
+127 [任务] 任务三 实现NPC交互与邮箱投递
+129 [三级一、] 一、复用IInteractable与PlayerInteractor
+136 [三级一、] 二、搭建Guide并配置Animator
+144 [三级一、] 三、实现朝向、打招呼与逐句对话
+154 [三级一、] 四、让三种Citizen随机待机与游走
+168 [三级一、] 五、实现Mailbox一次性投递
+179 [三级一、] 六、完成NPC与投递测试
+183 [三级一、] 七、整理当前系统边界与常见错误
+186 [任务] 【项目实训】
+204 [Normal] 【拓展练习】
+208 [Normal] 1.复制现有场景，先画出玩家路线、机械鸟巡逻范围和一个机关的安全窗口，标出可以等待的位置。
+209 [Normal] 2.放置机械鸟与机关，核对Collider2D、Trigger、Animator状态和脚本引用，确认没有将装饰物误设为伤害区。
+210 [Normal] 3.测试Patrol、Alert、Chase、Attack及返回Patrol的状态序列，同时记录机关启动、保持和停止的时点。
+211 [Normal] 4.邀请至少3名同学试玩，记录他们首次发现危险提示的时刻、失败位置和是否理解下一步动作。
+212 [Normal] 5.依据观察只调整一项提示或参数，复测后说明挑战是否更清楚，以及是否产生新的无解路径。
+215 [Normal] 【课后思考】
+216 [Normal] 1. 为什么机械鸟在Alert期间停止移动，却仍要更新lastKnownPlayerPosition？
+217 [Normal] 2. 玩家离开警觉范围后，为什么要先计时再返回Patrol，而不是立刻返回？
+218 [Normal] 3. Attack为什么锁定触发瞬间的位置，而不是每帧继续追踪Player？
+219 [Normal] 4. 为什么Attack动画需要保持最后一帧到位移结束？
+220 [Normal] 5. Spike与vent为什么把Active独立成状态，而不是暂停Extend中的某一帧？
+221 [Normal] 6. Fan与BlowMachine在当前工程中分别负责什么，为什么不能把动画变化当成物理风力？
+222 [Normal] 7. transform.up如何让BlowMachine在旋转后仍沿正确方向吹动玩家？
+223 [Normal] 8. 为什么三个Citizen更适合共享同一组件，而不是建立一个没有差异的父类？
+224 [Normal] 9. Guide为什么使用HashSet记录进入范围的Collider？
+225 [Normal] 10. Mailbox为什么通过PlayerInteractor通知PlayerAnimation，而不是直接控制Player对象？
+226 [Normal] 11. DamageArea已经能检测Player，为什么仍不能说明受伤系统已经完成？
+227 [Normal] 12. AI生成的状态机代码能够编译，为什么还必须执行完整状态序列测试？

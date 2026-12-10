@@ -1,0 +1,44 @@
+{
+    "name": "UIInputActions",
+    "maps": [
+        {
+            "name": "UI",
+            "id": "9f383b62-9acf-4634-b4d7-ce0606ae83fc",
+            "actions": [
+                { "name": "Navigate", "type": "PassThrough", "id": "ce75f65c-e5a5-4da3-8051-842fff6b130c", "expectedControlType": "Vector2", "processors": "", "interactions": "", "initialStateCheck": true },
+                { "name": "Submit", "type": "Button", "id": "36bb8505-dcf7-46dd-95a2-426c2a1d0e19", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "Cancel", "type": "Button", "id": "35948ba4-c704-45a2-9e9f-926b295e36fc", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "Point", "type": "PassThrough", "id": "1bfba095-62dc-460a-ac1c-7cf9b8cd3b69", "expectedControlType": "Vector2", "processors": "", "interactions": "", "initialStateCheck": true },
+                { "name": "Click", "type": "PassThrough", "id": "72815aee-c6c6-4c5c-a3a0-88b659e6ed7b", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": true },
+                { "name": "ScrollWheel", "type": "PassThrough", "id": "24504266-7dc7-43e1-a674-f654f66babd6", "expectedControlType": "Vector2", "processors": "", "interactions": "", "initialStateCheck": true },
+                { "name": "MiddleClick", "type": "PassThrough", "id": "ca29cab6-a975-4899-8747-b95ca8e0929a", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": true },
+                { "name": "RightClick", "type": "PassThrough", "id": "d12a56c1-141b-4be3-b990-bf002512caa0", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": true }
+            ],
+            "bindings": [
+                { "name": "Keyboard", "id": "e6a802ed-b11b-4637-96f4-34e629e06e72", "path": "2DVector", "interactions": "", "processors": "", "groups": "Keyboard&Mouse", "action": "Navigate", "isComposite": true, "isPartOfComposite": false },
+                { "name": "up", "id": "4c4748c4-b7fa-4449-a890-5ba65ab10854", "path": "<Keyboard>/upArrow", "interactions": "", "processors": "", "groups": "Keyboard&Mouse", "action": "Navigate", "isComposite": false, "isPartOfComposite": true },
+                { "name": "down", "id": "b4f3d977-b75c-4aef-b35a-f0f2c8b7ecde", "path": "<Keyboard>/downArrow", "interactions": "", "processors": "", "groups": "Keyboard&Mouse", "action": "Navigate", "isComposite": false, "isPartOfComposite": true },
+                { "name": "left", "id": "24e42012-bab9-41bd-8990-16d0b27d95b6", "path": "<Keyboard>/leftArrow", "interactions": "", "processors": "", "groups": "Keyboard&Mouse", "action": "Navigate", "isComposite": false, "isPartOfComposite": true },
+                { "name": "right", "id": "3ef96046-e790-4a97-92df-97704067b69f", "path": "<Keyboard>/rightArrow", "interactions": "", "processors": "", "groups": "Keyboard&Mouse", "action": "Navigate", "isComposite": false, "isPartOfComposite": true },
+                { "name": "", "id": "2ae939b1-2aeb-4811-84c2-95855a11ddd5", "path": "<Keyboard>/enter", "interactions": "", "processors": "", "groups": "Keyboard&Mouse", "action": "Submit", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "88c27eb0-676f-439a-9018-e08044bb5903", "path": "<Keyboard>/space", "interactions": "", "processors": "", "groups": "Keyboard&Mouse", "action": "Submit", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "c83c2172-84ed-4d3b-bfbe-e56044c17eca", "path": "<Keyboard>/escape", "interactions": "", "processors": "", "groups": "Keyboard&Mouse", "action": "Cancel", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "89b21f8a-fee2-4a0b-bf9f-093b84a9f822", "path": "<Mouse>/position", "interactions": "", "processors": "", "groups": "Keyboard&Mouse", "action": "Point", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "1f76f432-5993-4c20-8291-e3fc1caa4658", "path": "<Mouse>/leftButton", "interactions": "", "processors": "", "groups": "Keyboard&Mouse", "action": "Click", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "9a20e7a1-3ba7-48e7-8324-f6d4aa2d14d8", "path": "<Mouse>/scroll", "interactions": "", "processors": "", "groups": "Keyboard&Mouse", "action": "ScrollWheel", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "32eaa03a-5530-459b-912a-37d7ec2af912", "path": "<Mouse>/middleButton", "interactions": "", "processors": "", "groups": "Keyboard&Mouse", "action": "MiddleClick", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "0feb5dce-20f0-4b75-a11b-a0e07df5ec04", "path": "<Mouse>/rightButton", "interactions": "", "processors": "", "groups": "Keyboard&Mouse", "action": "RightClick", "isComposite": false, "isPartOfComposite": false }
+            ]
+        }
+    ],
+    "controlSchemes": [
+        {
+            "name": "Keyboard&Mouse",
+            "bindingGroup": "Keyboard&Mouse",
+            "devices": [
+                { "devicePath": "<Keyboard>", "isOptional": false, "isOR": false },
+                { "devicePath": "<Mouse>", "isOptional": false, "isOR": false }
+            ]
+        }
+    ]
+}

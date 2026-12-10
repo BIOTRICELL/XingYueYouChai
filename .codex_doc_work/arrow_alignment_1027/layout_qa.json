@@ -1,0 +1,52 @@
+[
+  {
+    "chapter": 1,
+    "pages": 13,
+    "identical_text_positions": true
+  },
+  {
+    "chapter": 3,
+    "pages": 31,
+    "identical_text_positions": true
+  },
+  {
+    "chapter": 4,
+    "pages": 23,
+    "identical_text_positions": true
+  },
+  {
+    "chapter": 5,
+    "pages": 15,
+    "identical_text_positions": true
+  },
+  {
+    "chapter": 6,
+    "pages": 21,
+    "identical_text_positions": true
+  },
+  {
+    "chapter": 7,
+    "pages": 25,
+    "identical_text_positions": true
+  },
+  {
+    "chapter": 8,
+    "pages": 24,
+    "identical_text_positions": true
+  },
+  {
+    "chapter": 9,
+    "pages": 25,
+    "identical_text_positions": true
+  },
+  {
+    "chapter": 10,
+    "pages": 13,
+    "identical_text_positions": true
+  },
+  {
+    "chapter": 11,
+    "pages": 15,
+    "identical_text_positions": true
+  }
+]

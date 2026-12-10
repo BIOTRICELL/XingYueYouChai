@@ -1,0 +1,1192 @@
+[
+  {
+    "index": 0,
+    "text": "AI+Unity游戏设计开发实战",
+    "style": "_Style 13"
+  },
+  {
+    "index": 2,
+    "text": "PART01 基础认知篇",
+    "style": "_Style 13"
+  },
+  {
+    "index": 3,
+    "text": "项目一 AI时代游戏设计开发概述",
+    "style": "_Style 13"
+  },
+  {
+    "index": 4,
+    "text": "【项目导读】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 5,
+    "text": "【学习目标】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 6,
+    "text": "【课时建议】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 7,
+    "text": "任务一 AI与游戏产业发展认知",
+    "style": "_Style 13"
+  },
+  {
+    "index": 8,
+    "text": "一、人工智能技术发展与游戏产业变革",
+    "style": "_Style 13"
+  },
+  {
+    "index": 9,
+    "text": "二、AI工具对游戏设计开发流程的影响",
+    "style": "_Style 13"
+  },
+  {
+    "index": 10,
+    "text": "三、AI时代游戏开发岗位能力要求",
+    "style": "_Style 13"
+  },
+  {
+    "index": 11,
+    "text": "任务二 Unity引擎与AI协同开发基础",
+    "style": "_Style 13"
+  },
+  {
+    "index": 12,
+    "text": "一、Unity引擎发展与核心优势",
+    "style": "_Style 13"
+  },
+  {
+    "index": 13,
+    "text": "二、Unity游戏开发基本流程",
+    "style": "_Style 13"
+  },
+  {
+    "index": 14,
+    "text": "三、Unity与AI工具协同开发思路",
+    "style": "_Style 13"
+  },
+  {
+    "index": 15,
+    "text": "任务三 AI辅助游戏创意初探",
+    "style": "_Style 13"
+  },
+  {
+    "index": 16,
+    "text": "一、结构化提示词设计",
+    "style": "_Style 13"
+  },
+  {
+    "index": 17,
+    "text": "二、小型2D游戏概念方案生成",
+    "style": "_Style 13"
+  },
+  {
+    "index": 18,
+    "text": "三、方案评价、迭代与提交",
+    "style": "_Style 13"
+  },
+  {
+    "index": 19,
+    "text": "【项目实训】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 20,
+    "text": "AI辅助游戏创意生成与提示词优化",
+    "style": "_Style 13"
+  },
+  {
+    "index": 21,
+    "text": "【拓展练习】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 22,
+    "text": "小型游戏创意的可行性预演",
+    "style": "_Style 13"
+  },
+  {
+    "index": 23,
+    "text": "【课后思考】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 25,
+    "text": "项目二 Unity游戏开发基础",
+    "style": "_Style 13"
+  },
+  {
+    "index": 26,
+    "text": "【项目导读】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 27,
+    "text": "【学习目标】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 28,
+    "text": "【课时建议】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 29,
+    "text": "任务一 开发环境搭建与工程配置",
+    "style": "_Style 13"
+  },
+  {
+    "index": 30,
+    "text": "一、Unity Hub安装与版本配置",
+    "style": "_Style 13"
+  },
+  {
+    "index": 31,
+    "text": "二、Unity项目创建与基础配置",
+    "style": "_Style 13"
+  },
+  {
+    "index": 32,
+    "text": "三、脚本编辑器配置与VS Code应用",
+    "style": "_Style 13"
+  },
+  {
+    "index": 33,
+    "text": "任务二 编辑器核心操作与资源管理",
+    "style": "_Style 13"
+  },
+  {
+    "index": 34,
+    "text": "一、Unity界面布局与场景视图操作",
+    "style": "_Style 13"
+  },
+  {
+    "index": 35,
+    "text": "二、资源导入与项目组织规范",
+    "style": "_Style 13"
+  },
+  {
+    "index": 36,
+    "text": "任务三 游戏对象与组件系统",
+    "style": "_Style 13"
+  },
+  {
+    "index": 37,
+    "text": "一、GameObject与场景层级组织",
+    "style": "_Style 13"
+  },
+  {
+    "index": 38,
+    "text": "二、Transform组件与空间关系",
+    "style": "_Style 13"
+  },
+  {
+    "index": 39,
+    "text": "三、常用核心组件的添加与配置",
+    "style": "_Style 13"
+  },
+  {
+    "index": 40,
+    "text": "任务四 场景基础元素与开发规范",
+    "style": "_Style 13"
+  },
+  {
+    "index": 41,
+    "text": "一、2D场景元素与摄像机设置",
+    "style": "_Style 13"
+  },
+  {
+    "index": 42,
+    "text": "二、预制体创建与资源复用",
+    "style": "_Style 13"
+  },
+  {
+    "index": 43,
+    "text": "三、项目开发规范与过程记录",
+    "style": "_Style 13"
+  },
+  {
+    "index": 44,
+    "text": "【项目实训】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 45,
+    "text": "Unity 2D基础场景搭建与项目规范实践",
+    "style": "_Style 13"
+  },
+  {
+    "index": 46,
+    "text": "【拓展练习】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 47,
+    "text": "建立个人游戏项目标准工程",
+    "style": "_Style 13"
+  },
+  {
+    "index": 48,
+    "text": "【课后思考】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 50,
+    "text": "PART02 核心技能篇",
+    "style": "_Style 13"
+  },
+  {
+    "index": 51,
+    "text": "项目三 AI辅助游戏创意策划",
+    "style": "_Style 13"
+  },
+  {
+    "index": 52,
+    "text": "【项目导读】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 53,
+    "text": "【学习目标】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 54,
+    "text": "【课时建议】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 55,
+    "text": "任务一 游戏策划核心基础",
+    "style": "_Style 13"
+  },
+  {
+    "index": 56,
+    "text": "一、游戏类型与核心玩法设计",
+    "style": "_Style 13"
+  },
+  {
+    "index": 57,
+    "text": "二、目标用户与体验定位",
+    "style": "_Style 13"
+  },
+  {
+    "index": 58,
+    "text": "三、游戏规则与反馈机制",
+    "style": "_Style 13"
+  },
+  {
+    "index": 59,
+    "text": "任务二 AI辅助创意与叙事设计",
+    "style": "_Style 13"
+  },
+  {
+    "index": 60,
+    "text": "一、AI生成游戏主题与世界观",
+    "style": "_Style 13"
+  },
+  {
+    "index": 61,
+    "text": "二、AI辅助玩法机制与角色设定",
+    "style": "_Style 13"
+  },
+  {
+    "index": 62,
+    "text": "三、任务系统与剧情结构设计",
+    "style": "_Style 13"
+  },
+  {
+    "index": 63,
+    "text": "任务三 策划文档与原型验证",
+    "style": "_Style 13"
+  },
+  {
+    "index": 64,
+    "text": "一、游戏策划案的核心结构",
+    "style": "_Style 13"
+  },
+  {
+    "index": 65,
+    "text": "二、AI辅助策划文档撰写与优化",
+    "style": "_Style 13"
+  },
+  {
+    "index": 66,
+    "text": "三、低保真原型设计与玩法验证",
+    "style": "_Style 13"
+  },
+  {
+    "index": 67,
+    "text": "【项目实训】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 68,
+    "text": "AI辅助小型平台跳跃游戏策划案撰写",
+    "style": "_Style 13"
+  },
+  {
+    "index": 69,
+    "text": "【拓展练习】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 70,
+    "text": "将游戏概念扩展为可验证的核心玩法原型方案",
+    "style": "_Style 13"
+  },
+  {
+    "index": 71,
+    "text": "【课后思考】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 73,
+    "text": "项目四 AI辅助游戏美术资源设计",
+    "style": "_Style 13"
+  },
+  {
+    "index": 74,
+    "text": "【项目导读】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 75,
+    "text": "【学习目标】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 76,
+    "text": "【课时建议】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 77,
+    "text": "任务一 游戏美术风格设计",
+    "style": "_Style 13"
+  },
+  {
+    "index": 78,
+    "text": "一、主流游戏美术风格类型",
+    "style": "_Style 13"
+  },
+  {
+    "index": 79,
+    "text": "二、游戏美术风格设计的原则",
+    "style": "_Style 13"
+  },
+  {
+    "index": 80,
+    "text": "三、色彩与构图设计要点",
+    "style": "_Style 13"
+  },
+  {
+    "index": 81,
+    "text": "任务二 AI辅助核心资源生成",
+    "style": "_Style 13"
+  },
+  {
+    "index": 82,
+    "text": "一、AI生成角色原画与动作设定",
+    "style": "_Style 13"
+  },
+  {
+    "index": 83,
+    "text": "二、AI生成2D场景概念与道具资源",
+    "style": "_Style 13"
+  },
+  {
+    "index": 84,
+    "text": "三、AI生成UI界面与图标资源",
+    "style": "_Style 13"
+  },
+  {
+    "index": 85,
+    "text": "任务三 资源规范与导入优化",
+    "style": "_Style 13"
+  },
+  {
+    "index": 86,
+    "text": "一、AI生成资源的版权规范",
+    "style": "_Style 13"
+  },
+  {
+    "index": 87,
+    "text": "二、素材审核与风格修正",
+    "style": "_Style 13"
+  },
+  {
+    "index": 88,
+    "text": "三、Unity资源导入技术要求",
+    "style": "_Style 13"
+  },
+  {
+    "index": 89,
+    "text": "【项目实训】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 90,
+    "text": "AI游戏美术资源生成与Unity导入实践",
+    "style": "_Style 13"
+  },
+  {
+    "index": 91,
+    "text": "【拓展练习】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 92,
+    "text": "场景资源复用与状态变体设计",
+    "style": "_Style 13"
+  },
+  {
+    "index": 93,
+    "text": "【课后思考】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 95,
+    "text": "项目五 Unity场景搭建与关卡设计",
+    "style": "_Style 13"
+  },
+  {
+    "index": 96,
+    "text": "【项目导读】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 97,
+    "text": "【学习目标】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 98,
+    "text": "【课时建议】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 99,
+    "text": "任务一 场景设计基础与环境搭建",
+    "style": "_Style 13"
+  },
+  {
+    "index": 100,
+    "text": "一、游戏场景的功能与类型",
+    "style": "_Style 13"
+  },
+  {
+    "index": 101,
+    "text": "二、2D Tilemap、背景分层与环境元素",
+    "style": "_Style 13"
+  },
+  {
+    "index": 102,
+    "text": "三、空间布局与玩家动线设计",
+    "style": "_Style 13"
+  },
+  {
+    "index": 103,
+    "text": "任务二 关卡流程与玩家体验设计",
+    "style": "_Style 13"
+  },
+  {
+    "index": 104,
+    "text": "一、关卡目标与任务结构",
+    "style": "_Style 13"
+  },
+  {
+    "index": 105,
+    "text": "二、关卡难度与节奏控制",
+    "style": "_Style 13"
+  },
+  {
+    "index": 106,
+    "text": "三、玩家引导与反馈机制",
+    "style": "_Style 13"
+  },
+  {
+    "index": 107,
+    "text": "任务三 AI辅助关卡优化与场景优化",
+    "style": "_Style 13"
+  },
+  {
+    "index": 108,
+    "text": "一、AI生成关卡创意与流程方案",
+    "style": "_Style 13"
+  },
+  {
+    "index": 109,
+    "text": "二、AI辅助关卡问题分析与迭代",
+    "style": "_Style 13"
+  },
+  {
+    "index": 110,
+    "text": "三、AI辅助场景性能诊断与优化策略",
+    "style": "_Style 13"
+  },
+  {
+    "index": 111,
+    "text": "【项目实训】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 112,
+    "text": "Unity关卡搭建与AI辅助体验优化",
+    "style": "_Style 13"
+  },
+  {
+    "index": 113,
+    "text": "【拓展练习】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 114,
+    "text": "风区路线的第二种解法",
+    "style": "_Style 13"
+  },
+  {
+    "index": 115,
+    "text": "【课后思考】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 117,
+    "text": "项目六 AI辅助游戏交互逻辑开发",
+    "style": "_Style 13"
+  },
+  {
+    "index": 118,
+    "text": "【项目导读】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 119,
+    "text": "【学习目标】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 120,
+    "text": "【课时建议】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 121,
+    "text": "任务一 Unity脚本基础与交互环境配置",
+    "style": "_Style 13"
+  },
+  {
+    "index": 122,
+    "text": "一、工程配置与脚本应用基础",
+    "style": "_Style 13"
+  },
+  {
+    "index": 123,
+    "text": "二、游戏对象与交互组件配置",
+    "style": "_Style 13"
+  },
+  {
+    "index": 124,
+    "text": "三、输入系统与操作映射",
+    "style": "_Style 13"
+  },
+  {
+    "index": 125,
+    "text": "任务二 核心交互逻辑与角色动画实现",
+    "style": "_Style 13"
+  },
+  {
+    "index": 126,
+    "text": "一、输入读取与角色移动控制",
+    "style": "_Style 13"
+  },
+  {
+    "index": 127,
+    "text": "二、碰撞检测与跳跃滑翔实现",
+    "style": "_Style 13"
+  },
+  {
+    "index": 128,
+    "text": "三、Animator动画状态与交互反馈",
+    "style": "_Style 13"
+  },
+  {
+    "index": 129,
+    "text": "任务三 物体交互与程序调试",
+    "style": "_Style 13"
+  },
+  {
+    "index": 130,
+    "text": "一、能量收集与对象状态管理",
+    "style": "_Style 13"
+  },
+  {
+    "index": 131,
+    "text": "二、通用交互接口与场景互动",
+    "style": "_Style 13"
+  },
+  {
+    "index": 132,
+    "text": "三、程序调试与交互功能验证",
+    "style": "_Style 13"
+  },
+  {
+    "index": 133,
+    "text": "【项目实训】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 134,
+    "text": "AI辅助玩家核心交互逻辑开发",
+    "style": "_Style 13"
+  },
+  {
+    "index": 135,
+    "text": "【拓展练习】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 136,
+    "text": "输入与交互的异常路径复测",
+    "style": "_Style 13"
+  },
+  {
+    "index": 137,
+    "text": "【课后思考】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 139,
+    "text": "项目七 游戏角色控制与智能行为设计",
+    "style": "_Style 13"
+  },
+  {
+    "index": 140,
+    "text": "【项目导读】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 141,
+    "text": "【学习目标】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 142,
+    "text": "【课时建议】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 143,
+    "text": "任务一 角色行为控制与动画系统",
+    "style": "_Style 13"
+  },
+  {
+    "index": 144,
+    "text": "一、敌人行为类型与状态规划",
+    "style": "_Style 13"
+  },
+  {
+    "index": 145,
+    "text": "二、巡逻追踪与攻击行为实现",
+    "style": "_Style 13"
+  },
+  {
+    "index": 146,
+    "text": "三、Animator状态机连接与行为测试",
+    "style": "_Style 13"
+  },
+  {
+    "index": 147,
+    "text": "任务二 场景环境要素状态与交互机制",
+    "style": "_Style 13"
+  },
+  {
+    "index": 148,
+    "text": "一、周期机关结构与状态控制",
+    "style": "_Style 13"
+  },
+  {
+    "index": 149,
+    "text": "二、方向风力与辅助机关实现",
+    "style": "_Style 13"
+  },
+  {
+    "index": 150,
+    "text": "三、机关范围预览与运行验证",
+    "style": "_Style 13"
+  },
+  {
+    "index": 151,
+    "text": "任务三 NPC基础行为与交互拓展",
+    "style": "_Style 13"
+  },
+  {
+    "index": 152,
+    "text": "一、NPC功能定位与交互接口",
+    "style": "_Style 13"
+  },
+  {
+    "index": 153,
+    "text": "二、NPC对话与随机游走行为",
+    "style": "_Style 13"
+  },
+  {
+    "index": 154,
+    "text": "三、邮箱投递与交互状态验证",
+    "style": "_Style 13"
+  },
+  {
+    "index": 155,
+    "text": "【项目实训】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 156,
+    "text": "角色动画与智能行为综合实践",
+    "style": "_Style 13"
+  },
+  {
+    "index": 157,
+    "text": "【拓展练习】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 158,
+    "text": "敌人与环境要素的组合挑战",
+    "style": "_Style 13"
+  },
+  {
+    "index": 159,
+    "text": "【课后思考】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 161,
+    "text": "项目八 AI辅助游戏声音设计与Unity音频实现",
+    "style": "_Style 13"
+  },
+  {
+    "index": 162,
+    "text": "【项目导读】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 163,
+    "text": "【学习目标】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 164,
+    "text": "【课时建议】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 165,
+    "text": "任务一 游戏声音设计基础与AI辅助创意",
+    "style": "_Style 13"
+  },
+  {
+    "index": 166,
+    "text": "一、游戏音效、配乐与环境声的功能",
+    "style": "_Style 13"
+  },
+  {
+    "index": 167,
+    "text": "二、声音反馈与场景听觉设计",
+    "style": "_Style 13"
+  },
+  {
+    "index": 168,
+    "text": "三、AI声音提示词与素材筛选",
+    "style": "_Style 13"
+  },
+  {
+    "index": 169,
+    "text": "任务二 声音资源制作与导入规范",
+    "style": "_Style 13"
+  },
+  {
+    "index": 170,
+    "text": "一、声音资源的格式与命名规范",
+    "style": "_Style 13"
+  },
+  {
+    "index": 171,
+    "text": "二、Unity声音资源导入与试听检查",
+    "style": "_Style 13"
+  },
+  {
+    "index": 172,
+    "text": "三、声音素材来源与版本管理",
+    "style": "_Style 13"
+  },
+  {
+    "index": 173,
+    "text": "任务三 Unity音频系统与交互声音实现",
+    "style": "_Style 13"
+  },
+  {
+    "index": 174,
+    "text": "一、Audio Source、Audio Listener与声音控制结构",
+    "style": "_Style 13"
+  },
+  {
+    "index": 175,
+    "text": "二、音效触发、循环播放与空间参数",
+    "style": "_Style 13"
+  },
+  {
+    "index": 176,
+    "text": "三、音量控制与场景声音验证",
+    "style": "_Style 13"
+  },
+  {
+    "index": 177,
+    "text": "【项目实训】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 178,
+    "text": "AI辅助游戏声音方案设计与Unity声音反馈实现",
+    "style": "_Style 13"
+  },
+  {
+    "index": 179,
+    "text": "【拓展练习】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 180,
+    "text": "交互音效的优先级与停播验证",
+    "style": "_Style 13"
+  },
+  {
+    "index": 181,
+    "text": "【课后思考】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 183,
+    "text": "项目九 游戏UI交互与用户界面设计",
+    "style": "_Style 13"
+  },
+  {
+    "index": 184,
+    "text": "【项目导读】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 185,
+    "text": "【学习目标】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 186,
+    "text": "【课时建议】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 187,
+    "text": "任务一 交互反馈与UI系统基础",
+    "style": "_Style 13"
+  },
+  {
+    "index": 188,
+    "text": "一、Canvas类型与界面层级",
+    "style": "_Style 13"
+  },
+  {
+    "index": 189,
+    "text": "二、核心UI组件与游戏状态反馈",
+    "style": "_Style 13"
+  },
+  {
+    "index": 190,
+    "text": "三、UI布局与状态显示验证",
+    "style": "_Style 13"
+  },
+  {
+    "index": 191,
+    "text": "任务二 交互提示与核心功能界面实现",
+    "style": "_Style 13"
+  },
+  {
+    "index": 192,
+    "text": "一、通用交互信息与按键提示",
+    "style": "_Style 13"
+  },
+  {
+    "index": 193,
+    "text": "二、NPC交互信息界面",
+    "style": "_Style 13"
+  },
+  {
+    "index": 194,
+    "text": "三、世界空间UI与显示适配",
+    "style": "_Style 13"
+  },
+  {
+    "index": 195,
+    "text": "任务三 系统界面实现与AI辅助适配优化",
+    "style": "_Style 13"
+  },
+  {
+    "index": 196,
+    "text": "一、主菜单、暂停菜单与系统设置",
+    "style": "_Style 13"
+  },
+  {
+    "index": 197,
+    "text": "二、UI输入与界面适配测试",
+    "style": "_Style 13"
+  },
+  {
+    "index": 198,
+    "text": "三、AI辅助交互问题分析与优化",
+    "style": "_Style 13"
+  },
+  {
+    "index": 199,
+    "text": "【项目实训】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 200,
+    "text": "游戏UI系统设计与界面适配实践",
+    "style": "_Style 13"
+  },
+  {
+    "index": 201,
+    "text": "【拓展练习】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 202,
+    "text": "多屏幕比例下的界面复核",
+    "style": "_Style 13"
+  },
+  {
+    "index": 203,
+    "text": "【课后思考】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 205,
+    "text": "项目十 游戏测试、发布与项目复盘",
+    "style": "_Style 13"
+  },
+  {
+    "index": 206,
+    "text": "【项目导读】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 207,
+    "text": "【学习目标】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 208,
+    "text": "【课时建议】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 209,
+    "text": "任务一 游戏测试与性能优化",
+    "style": "_Style 13"
+  },
+  {
+    "index": 210,
+    "text": "一、游戏功能测试与全流程验证",
+    "style": "_Style 13"
+  },
+  {
+    "index": 211,
+    "text": "二、Unity Profiler性能分析与优化",
+    "style": "_Style 13"
+  },
+  {
+    "index": 212,
+    "text": "三、AI辅助测试用例生成与Bug分析",
+    "style": "_Style 13"
+  },
+  {
+    "index": 213,
+    "text": "任务二 游戏打包与发布维护",
+    "style": "_Style 13"
+  },
+  {
+    "index": 214,
+    "text": "一、Unity项目打包设置",
+    "style": "_Style 13"
+  },
+  {
+    "index": 215,
+    "text": "二、线上平台发布流程",
+    "style": "_Style 13"
+  },
+  {
+    "index": 216,
+    "text": "三、版本更新与后期维护",
+    "style": "_Style 13"
+  },
+  {
+    "index": 217,
+    "text": "任务三 游戏项目全流程复盘与作品集建设",
+    "style": "_Style 13"
+  },
+  {
+    "index": 218,
+    "text": "一、项目开发全流程复盘与经验总结",
+    "style": "_Style 13"
+  },
+  {
+    "index": 219,
+    "text": "二、个人作品集整理与展示",
+    "style": "_Style 13"
+  },
+  {
+    "index": 220,
+    "text": "三、团队协作与项目管理基础",
+    "style": "_Style 13"
+  },
+  {
+    "index": 221,
+    "text": "【项目实训】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 222,
+    "text": "游戏测试优化与PC端打包发布",
+    "style": "_Style 13"
+  },
+  {
+    "index": 223,
+    "text": "【拓展练习】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 224,
+    "text": "发布候选的独立复测",
+    "style": "_Style 13"
+  },
+  {
+    "index": 225,
+    "text": "【课后思考】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 227,
+    "text": "PART03 综合实战篇",
+    "style": "_Style 13"
+  },
+  {
+    "index": 228,
+    "text": "项目十一 休闲益智游戏项目综合开发实践",
+    "style": "_Style 13"
+  },
+  {
+    "index": 229,
+    "text": "【项目导读】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 230,
+    "text": "【学习目标】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 231,
+    "text": "【课时建议】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 232,
+    "text": "任务一 项目规划与需求分析",
+    "style": "_Style 13"
+  },
+  {
+    "index": 233,
+    "text": "一、项目主题与开发目标",
+    "style": "_Style 13"
+  },
+  {
+    "index": 234,
+    "text": "二、功能模块划分与任务分工",
+    "style": "_Style 13"
+  },
+  {
+    "index": 235,
+    "text": "三、项目开发流程与进度管理",
+    "style": "_Style 13"
+  },
+  {
+    "index": 236,
+    "text": "任务二 核心系统开发与资源整合",
+    "style": "_Style 13"
+  },
+  {
+    "index": 237,
+    "text": "一、玩家与关卡系统实现",
+    "style": "_Style 13"
+  },
+  {
+    "index": 238,
+    "text": "二、道具与胜负判定系统",
+    "style": "_Style 13"
+  },
+  {
+    "index": 239,
+    "text": "三、美术音效资源整合",
+    "style": "_Style 13"
+  },
+  {
+    "index": 240,
+    "text": "任务三 AI辅助迭代与项目交付",
+    "style": "_Style 13"
+  },
+  {
+    "index": 241,
+    "text": "一、AI辅助功能优化与Bug修复",
+    "style": "_Style 13"
+  },
+  {
+    "index": 242,
+    "text": "二、AI辅助项目文档整理",
+    "style": "_Style 13"
+  },
+  {
+    "index": 243,
+    "text": "三、完整游戏案例开发与展示",
+    "style": "_Style 13"
+  },
+  {
+    "index": 244,
+    "text": "【项目实训】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 245,
+    "text": "小组综合休闲益智游戏开发",
+    "style": "_Style 13"
+  },
+  {
+    "index": 246,
+    "text": "【拓展练习】",
+    "style": "_Style 13"
+  },
+  {
+    "index": 247,
+    "text": "风与能量的益智关卡改编",
+    "style": "_Style 13"
+  },
+  {
+    "index": 248,
+    "text": "【课后思考】",
+    "style": "_Style 13"
+  }
+]

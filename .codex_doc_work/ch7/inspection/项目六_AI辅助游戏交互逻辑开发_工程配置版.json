@@ -1,0 +1,3728 @@
+{
+  "path": "E:\\unitywork\\XingYueYouChai\\教材输出\\项目六_AI辅助游戏交互逻辑开发_工程配置版.docx",
+  "sha256": "8657f5798a1937f5a9303bc4b1809c09776c603fa53f246a158185c6bfc055bd",
+  "paragraph_count": 161,
+  "table_count": 30,
+  "inline_shape_count": 0,
+  "sections": [
+    {
+      "index": 0,
+      "width_cm": 21.001,
+      "height_cm": 29.7,
+      "top_cm": 2.54,
+      "bottom_cm": 2.54,
+      "left_cm": 2.434,
+      "right_cm": 1.88,
+      "header_cm": 1.501,
+      "footer_cm": 1.75,
+      "start_type": "NEW_PAGE (2)"
+    }
+  ],
+  "styles": [
+    {
+      "name": "Normal",
+      "font": "Times New Roman",
+      "size_pt": 10.5,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.711
+    },
+    {
+      "name": "Heading 1",
+      "font": null,
+      "size_pt": 22.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "2.4",
+      "left_indent_cm": 0.75,
+      "first_line_indent_cm": -0.75
+    },
+    {
+      "name": "Heading 2",
+      "font": "Arial",
+      "size_pt": 16.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 13.0,
+      "space_after_pt": 13.0,
+      "line_spacing": "1.7291666666666667",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Heading 3",
+      "font": "Arial",
+      "size_pt": 14.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "LEFT (0)",
+      "space_before_pt": 6.0,
+      "space_after_pt": 6.0,
+      "line_spacing": "215900",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "Heading 4",
+      "font": "Arial",
+      "size_pt": 14.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "1.55",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Heading 6",
+      "font": "Arial",
+      "size_pt": 12.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 12.0,
+      "space_after_pt": 3.2,
+      "line_spacing": "1.3208333333333333",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Heading 7",
+      "font": null,
+      "size_pt": 12.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 12.0,
+      "space_after_pt": 3.2,
+      "line_spacing": "1.3208333333333333",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Heading 8",
+      "font": "Arial",
+      "size_pt": 12.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 12.0,
+      "space_after_pt": 3.2,
+      "line_spacing": "1.3208333333333333",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Heading 9",
+      "font": "Arial",
+      "size_pt": 10.5,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 12.0,
+      "space_after_pt": 3.2,
+      "line_spacing": "1.3208333333333333",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Caption",
+      "font": null,
+      "size_pt": 12.0,
+      "bold": null,
+      "italic": true,
+      "alignment": null,
+      "space_before_pt": 6.0,
+      "space_after_pt": 6.0,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Body Text",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 0.0,
+      "space_after_pt": 7.0,
+      "line_spacing": "1.15",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "toc 3",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "Footer",
+      "font": null,
+      "size_pt": 9.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "LEFT (0)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Header",
+      "font": null,
+      "size_pt": 9.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "toc 1",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "List",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "toc 2",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "Normal (Web)",
+      "font": null,
+      "size_pt": 12.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 0.0,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Title",
+      "font": "Calibri",
+      "size_pt": 15.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Heading",
+      "font": "Liberation Sans",
+      "size_pt": 14.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 12.0,
+      "space_after_pt": 6.0,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Index",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "文档结构图1",
+      "font": "宋体",
+      "size_pt": 9.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "批注文字1",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": "LEFT (0)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "批注框文本1",
+      "font": null,
+      "size_pt": 9.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Header and Footer",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "普通(网站)1",
+      "font": "宋体",
+      "size_pt": 12.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "LEFT (0)",
+      "space_before_pt": 5.0,
+      "space_after_pt": 5.0,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "批注主题1",
+      "font": null,
+      "size_pt": null,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "图注",
+      "font": null,
+      "size_pt": 11.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": 3.0,
+      "space_after_pt": 6.0,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "本章导读",
+      "font": "Arial",
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "152400",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "目录项目一",
+      "font": "方正兰亭黑简体;黑体",
+      "size_pt": 14.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 11.35,
+      "space_after_pt": 11.35,
+      "line_spacing": "228600",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "目录任务1.1",
+      "font": null,
+      "size_pt": 12.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 5.65,
+      "space_after_pt": 5.65,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.4
+    },
+    {
+      "name": "List Paragraph",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.741
+    },
+    {
+      "name": "扉页项目",
+      "font": "方正大黑简体;黑体",
+      "size_pt": 10.5,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式9",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 5.0,
+      "space_after_pt": 5.0,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "教材正文",
+      "font": "方正兰亭中黑简体;黑体",
+      "size_pt": 12.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 3.5,
+      "space_after_pt": 1.5,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式7",
+      "font": "方正博雅刊宋简体;宋体",
+      "size_pt": 9.5,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式12",
+      "font": "Arial",
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "1.5",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式17",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式8",
+      "font": "Arial",
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "101600",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "图题",
+      "font": null,
+      "size_pt": 9.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 6.0,
+      "line_spacing": "194310",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "图片",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式10",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 2.5,
+      "space_after_pt": 1.5,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式1",
+      "font": null,
+      "size_pt": 9.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "RIGHT (2)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "215900",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.75
+    },
+    {
+      "name": "样式11",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 0.0,
+      "space_after_pt": 5.0,
+      "line_spacing": "1.0",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式26",
+      "font": "方正黑体简体;微软雅黑",
+      "size_pt": 8.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 0.0,
+      "space_after_pt": 8.0,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "项目",
+      "font": "Times New Roman",
+      "size_pt": 16.0,
+      "bold": true,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "任务",
+      "font": "Arial",
+      "size_pt": 15.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.67
+    },
+    {
+      "name": "四级1.",
+      "font": "Arial",
+      "size_pt": 9.5,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "1.5",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "三级一、",
+      "font": "Times New Roman",
+      "size_pt": 12.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "2.0",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "WPSOffice手动目录 1",
+      "font": "Times New Roman",
+      "size_pt": 10.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "WPSOffice手动目录 2",
+      "font": "Times New Roman",
+      "size_pt": 10.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "WPSOffice手动目录 3",
+      "font": "Times New Roman",
+      "size_pt": 10.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "项目导入",
+      "font": "新宋体",
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "1.5",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "图样式",
+      "font": "Times New Roman",
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "五级内容",
+      "font": "Times New Roman",
+      "size_pt": 10.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": 0.711,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "步骤",
+      "font": "Times New Roman",
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Table Contents",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Table Heading",
+      "font": null,
+      "size_pt": null,
+      "bold": true,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Frame Contents",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    }
+  ],
+  "paragraphs": [
+    {
+      "index": 0,
+      "style": "项目",
+      "text": "PART02核心技能篇",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "PART02核心技能篇",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "style": "项目",
+      "text": "项目六 AI辅助游戏交互逻辑开发",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "项目六 AI辅助游戏交互逻辑开发",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "style": "Normal",
+      "text": "【项目导读】",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "【项目导读】",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "style": "Normal",
+      "text": "项目五已经完成《星跃邮差》的基础场景搭建。本项目在当前SampleScene中继续实现角色移动、跳跃、滑翔、能量收集和场景互动，使玩家能够操作角色穿越平台，并通过收集EnergyShard补充滑翔能量。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "项目五已经完成《星跃邮差》的基础场景搭建。本项目在当前SampleScene中继续实现角色移动、跳跃、滑翔、能量收集和场景互动，使玩家能够操作角色穿越平台，并通过收集EnergyShard补充滑翔能量。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "style": "Normal",
+      "text": "本项目严格使用当前工程配置。工程版本为Unity 2022.3.62f3c1，输入方案使用Input System 1.14.2。角色由PlayerInputReader、PlayerPhysicsCheck、PlayerMotor和PlayerAnimation协作完成控制；InteractionSensor负责寻找可交互对象；EnergyShard负责碰撞收集和动画反馈。本章不加入战斗、UI、信件、检查点和关卡结算等尚未实现的系统。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "本项目严格使用当前工程配置。工程版本为Unity 2022.3.62f3c1，输入方案使用Input System 1.14.2。角色由PlayerInputReader、PlayerPhysicsCheck、PlayerMotor和PlayerAnimation协作完成控制；InteractionSensor负责寻找可交互对象；EnergyShard负责碰撞收集和动画反馈。本章不加入战斗、UI、信件、检查点和关卡结算等尚未实现的系统。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "style": "Normal",
+      "text": "AI可以辅助解释API、整理脚本职责、检查Animator条件和定位Console错误，但每一段代码都要经过人工理解、编译和场景验证。教程中的对象名称、参数和代码关系均以当前工程为准。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "AI可以辅助解释API、整理脚本职责、检查Animator条件和定位Console错误，但每一段代码都要经过人工理解、编译和场景验证。教程中的对象名称、参数和代码关系均以当前工程为准。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "style": "Normal",
+      "text": "【学习目标】",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "【学习目标】",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "style": "Normal",
+      "text": "知识目标",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "知识目标",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "style": "Normal",
+      "text": "1. 理解Input Action、事件回调、Rigidbody2D速度和地面检测之间的关系。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "1. 理解Input Action、事件回调、Rigidbody2D速度和地面检测之间的关系。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "style": "Normal",
+      "text": "2. 理解移动、跳跃、下落、滑翔、收集和场景互动的状态条件。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "2. 理解移动、跳跃、下落、滑翔、收集和场景互动的状态条件。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "style": "Normal",
+      "text": "3. 理解Animator参数、状态和Transition与代码状态之间的对应关系。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "3. 理解Animator参数、状态和Transition与代码状态之间的对应关系。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "style": "Normal",
+      "text": "技能目标",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "技能目标",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "style": "Normal",
+      "text": "1. 能按照现有Hierarchy添加Player、InteractionSensor、EnergyShard和InteractionDemo。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "1. 能按照现有Hierarchy添加Player、InteractionSensor、EnergyShard和InteractionDemo。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "style": "Normal",
+      "text": "2. 能使用C#脚本实现A、D移动，Space跳跃与滑翔，以及E键互动。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "2. 能使用C#脚本实现A、D移动，Space跳跃与滑翔，以及E键互动。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "style": "Normal",
+      "text": "3. 能完成EnergyShard收集、能量恢复、Collected动画和延时销毁。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "3. 能完成EnergyShard收集、能量恢复、Collected动画和延时销毁。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "style": "Normal",
+      "text": "素养目标",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "素养目标",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "style": "Normal",
+      "text": "1. 形成先配置场景、再编写单一职责脚本、最后验证状态转换的工程习惯。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "1. 形成先配置场景、再编写单一职责脚本、最后验证状态转换的工程习惯。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "style": "Normal",
+      "text": "2. 形成不盲目复制AI代码、能够说明关键变量和分支作用的审慎意识。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "2. 形成不盲目复制AI代码、能够说明关键变量和分支作用的审慎意识。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "style": "Normal",
+      "text": "3. 形成命名统一、注释必要、Console无未解释错误的代码规范。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "3. 形成命名统一、注释必要、Console无未解释错误的代码规范。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "style": "Normal",
+      "text": "【课时建议】",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "【课时建议】",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "style": "Normal",
+      "text": "本项目的教学环节、建议课时和主要内容如表6-1所示。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "本项目的教学环节、建议课时和主要内容如表6-1所示。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "style": "图样式",
+      "text": "表6-1  课时建议",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表6-1  课时建议",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "style": "任务",
+      "text": "任务一 搭建角色交互场景与输入系统",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "任务一 搭建角色交互场景与输入系统",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "style": "Normal",
+      "text": "本任务先建立代码运行所需的场景结构。对象名称、Layer、碰撞体和输入资源必须一致，否则脚本即使能够编译，也可能无法收到输入或物理回调。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "本任务先建立代码运行所需的场景结构。对象名称、Layer、碰撞体和输入资源必须一致，否则脚本即使能够编译，也可能无法收到输入或物理回调。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "style": "三级一、",
+      "text": "一、确认工程版本和目录",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "一、确认工程版本和目录",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "style": "Normal",
+      "text": "步骤1  打开工程。在Unity Hub中打开《星跃邮差》工程，确认编辑器版本为2022.3.62f3c1。打开Assets/Scenes/SampleScene。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤1  打开工程。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "在Unity Hub中打开",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "《",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "星",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "跃邮差",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "》",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "工程，确认编辑器版本为2022.3.62f3c1。打开Assets/Scenes/SampleScene。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "style": "Normal",
+      "text": "步骤2  确认Input System。打开Window→Package Manager，在已安装列表中确认Input System版本为1.14.2。当前工程已经启用该输入方案，不需要同时编写旧Input Manager代码。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤2  确认Input System。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "打开Window→Package Manager，在已安装列表中确认Input System版本为1.14.2。当前工程已经启用该输入方案，不需要同时编写旧Input Manager代码。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "style": "Normal",
+      "text": "步骤3  检查脚本目录。在Assets/Scripts下保留Input、Player和Interaction三个文件夹。输入读取脚本放在Input，角色运动与动画脚本放在Player，收集与场景互动脚本放在Interaction。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤3  检查脚本目录。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "在Assets/Scripts下保留Input、Player和Interaction三个文件夹。输入读取脚本放在Input，角色运动与动画脚本放在Player，收集与场景互动脚本放在Interaction。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "style": "图样式",
+      "text": "表6-2  当前脚本职责",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表6-2  当前脚本职责",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "style": "三级一、",
+      "text": "二、建立Layer和Tag",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "二、建立Layer和Tag",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "style": "Normal",
+      "text": "选择Edit→Project Settings→Tags and Layers，按照表6-3检查当前工程的Layer与Tag。数字编号会参与LayerMask计算，不要随意移动已有Layer。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "选择Edit→Project Settings→Tags and Layers，按照表6-3检查当前工程的Layer与Tag。数字编号会参与LayerMask计算，不要随意移动已有Layer。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "style": "图样式",
+      "text": "表6-3  当前Layer与Tag配置",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表6-3  当前Layer与Tag配置",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "style": "Normal",
+      "text": "PlayerPhysicsCheck中的Ground Layers只勾选Ground。当前序列化值为256，即第8层对应的位掩码。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "PlayerPhysicsCheck中的Ground Layers只勾选Ground。当前序列化值为256，即第8层对应的位掩码。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "style": "三级一、",
+      "text": "三、搭建平台和玩家对象",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "三、搭建平台和玩家对象",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "style": "Normal",
+      "text": "步骤1  建立平台。在Hierarchy创建Grid，并在其下创建名为Platform的Tilemap。将Platform设置到Ground层，添加TilemapCollider2D、Rigidbody2D和CompositeCollider2D。TilemapCollider2D启用Used By Composite，Rigidbody2D设为Kinematic，CompositeCollider2D保持非Trigger。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤1  建立平台。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "在Hierarchy创建Grid，并在其下创建名为Platform的Tilemap。将Platform设置到Ground层，添加TilemapCollider2D、Rigidbody2D和CompositeCollider2D。TilemapCollider2D启用Used By Composite，Rigidbody2D设为Kinematic，CompositeCollider2D保持非Trigger。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "style": "Normal",
+      "text": "步骤2  建立Player。创建名为Player的GameObject并设置到Player层。依次添加SpriteRenderer、Animator、Rigidbody2D、CapsuleCollider2D、PlayerInputReader、PlayerPhysicsCheck、PlayerMotor和PlayerAnimation。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤2  建立Player。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "创建名为Player的GameObject并设置到Player层。依次添加SpriteRenderer、Animator、Rigidbody2D、CapsuleCollider2D、PlayerInputReader、PlayerPhysicsCheck、PlayerMotor和PlayerAnimation。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "style": "Normal",
+      "text": "步骤3  配置刚体和碰撞体。Rigidbody2D使用Dynamic，勾选Freeze Rotation Z，Interpolation设为Interpolate，Collision Detection设为Continuous。CapsuleCollider2D的Size约为(0.59, 1.49)，Offset约为(0.11, 0.78)，Is Trigger保持关闭。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤3  配置刚体和碰撞体。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "Rigidbody2D使用Dynamic，勾选Freeze Rotation Z，Interpolation设为Interpolate，Collision Detection设为Continuous。CapsuleCollider2D的Size约为(0.59, 1.49)，Offset约为(0.11, 0.78)，Is Trigger保持关闭。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "style": "Normal",
+      "text": "步骤4  配置角色动画资源。在Player的Animator组件中指定Assets/Art/Characters/Lumi/Animations/Lumi.controller。SpriteRenderer使用Lumi角色图集中的角色Sprite。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤4  配置角色动画资源。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "在Player的Animator组件中指定Assets/Art/Characters/Lumi/Animations/Lumi.controller。SpriteRenderer使用Lumi角色图集中的角色Sprite。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "style": "图样式",
+      "text": "表6-4  Player对象组件检查",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表6-4  Player对象组件检查",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "style": "三级一、",
+      "text": "四、添加互动感应子对象",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "四、添加互动感应子对象",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "style": "Normal",
+      "text": "步骤1  创建InteractionSensor。在Player下创建空子对象并命名为InteractionSensor，Local Position保持(0,0,0)。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤1  创建InteractionSensor。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "在Player下创建空子对象并命名为InteractionSensor，Local Position保持(0,0,0)。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "style": "Normal",
+      "text": "步骤2  添加感应碰撞体。添加CircleCollider2D并勾选Is Trigger。当前场景Radius约为1.09，Offset约为(0.09,0.28)。该范围只负责寻找互动对象，不承担角色实体碰撞。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤2  添加感应碰撞体。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "添加CircleCollider2D并勾选Is Trigger。当前场景Radius约为1.09，Offset约为(0.09,0.28)。该范围只负责寻找互动对象，不承担角色实体碰撞。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "style": "Normal",
+      "text": "步骤3  添加PlayerInteractor。将PlayerInteractor挂载到InteractionSensor。脚本会从父对象取得PlayerInputReader和PlayerAnimation，并确保感应碰撞体是Trigger。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤3  添加PlayerInteractor。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "将PlayerInteractor挂载到InteractionSensor。脚本会从父对象取得PlayerInputReader和PlayerAnimation，并确保感应碰撞体是Trigger。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "style": "三级一、",
+      "text": "五、配置Input Action Asset",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "五、配置Input Action Asset",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "style": "Normal",
+      "text": "步骤1  打开输入资源。在Assets/Settings/Input中选择XingYueInputActions.inputactions，双击进入Input Actions编辑器。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤1  打开输入资源。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "在Assets/Settings/Input中选择XingYueInputActions.inputactions，双击进入Input Actions编辑器。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "style": "Normal",
+      "text": "步骤2  建立Gameplay Action Map。确认存在名为Gameplay的Action Map，并包含Move、Jump和Interact三个Action。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤2  建立Gameplay Action Map。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "确认存在名为Gameplay的Action Map，并包含Move、Jump和Interact三个Action。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "style": "Normal",
+      "text": "步骤3  配置Move。将Action Type设为Value，Control Type设为Axis。添加1D Axis Composite，Negative绑定A，Positive绑定D；手柄绑定Left Stick X。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤3  配置Move。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "将Action Type设为Value，Control Type设为Axis。添加1D Axis Composite，Negative绑定A，Positive绑定D；手柄绑定Left Stick X。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "style": "Normal",
+      "text": "步骤4  配置Jump。将Action Type设为Button，键盘绑定Space，手柄绑定Button South。跳跃和滑翔共用Jump动作，代码通过按下、松开和持续按住三个阶段区分行为。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤4  配置Jump。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "将Action Type设为Button，键盘绑定Space，手柄绑定Button South。跳跃和滑翔共用Jump动作，代码通过按下、松开和持续按住三个阶段区分行为。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "style": "Normal",
+      "text": "步骤5  配置Interact。将Action Type设为Button，键盘绑定E，手柄绑定Button West。保存输入资源。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤5  配置Interact。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "将Action Type设为Button，键盘绑定E，手柄绑定Button West。保存输入资源。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "style": "图样式",
+      "text": "表6-5  Gameplay动作配置",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表6-5  Gameplay动作配置",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "style": "任务",
+      "text": "任务二 实现移动跳跃滑翔与角色动画",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "任务二 实现移动跳跃滑翔与角色动画",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "style": "Normal",
+      "text": "本任务按照输入事件、地面检测、物理运动和动画反馈的顺序实现Player。输入事件先记录请求，Rigidbody2D的速度和重力统一在FixedUpdate中更新。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "本任务按照输入事件、地面检测、物理运动和动画反馈的顺序实现Player。输入事件先记录请求，Rigidbody2D的速度和重力统一在FixedUpdate中更新。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "style": "三级一、",
+      "text": "一、读取Gameplay输入",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "一、读取Gameplay输入",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "style": "Normal",
+      "text": "创建PlayerInputReader.cs并挂载到Player。脚本通过InputActionAsset查找Gameplay、Move、Jump和Interact。Move持续读取数值，Jump和Interact使用事件通知其他组件。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "创建PlayerInputReader.cs并挂载到Player。脚本通过InputActionAsset查找Gameplay、Move、Jump和Interact。Move持续读取数值，Jump和Interact使用事件通知其他组件。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "style": "图样式",
+      "text": "代码6-1  PlayerInputReader的输入接口",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "代码6-1  PlayerInputReader的输入接口",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "style": "Normal",
+      "text": "started表示本次按下的开始，canceled表示松开。取消订阅与订阅成对出现，可以防止对象禁用后继续响应输入。JumpHeld用于滑翔期间确认Space是否仍被按住。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "started表示本次按下的开始，canceled表示松开。取消订阅与订阅成对出现，可以防止对象禁用后继续响应输入。JumpHeld用于滑翔期间确认Space是否仍被按住。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "style": "三级一、",
+      "text": "二、检测角色是否落地",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "二、检测角色是否落地",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "style": "Normal",
+      "text": "创建PlayerPhysicsCheck.cs并挂载到Player。每个物理步在角色脚下建立一个小圆形检测区，只检查Ground层。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "创建PlayerPhysicsCheck.cs并挂载到Player。每个物理步在角色脚下建立一个小圆形检测区，只检查Ground层。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "style": "图样式",
+      "text": "代码6-2  地面检测",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "代码6-2  地面检测",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "style": "Normal",
+      "text": "在Scene窗口选中Player时，OnDrawGizmosSelected会画出检测圆。若角色站在平台上仍显示未落地，先检查Platform是否在Ground层，再调整Offset和Radius，不要先修改跳跃代码。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "在Scene窗口选中Player时，OnDrawGizmosSelected会画出检测圆。若角色站在平台上仍显示未落地，先检查Platform是否在Ground层，再调整Offset和Radius，不要先修改跳跃代码。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "style": "三级一、",
+      "text": "三、配置PlayerMotor参数",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "三、配置PlayerMotor参数",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "style": "Normal",
+      "text": "创建PlayerMotor.cs并挂载到Player。脚本字段的初始值用于新组件，场景对象还可以保存覆盖值。当前脚本中的jumpVelocity初始值为9，但SampleScene中的Player已将Jump Velocity设置为12，运行时以场景序列化值为准。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "创建PlayerMotor.cs并挂载到Player。脚本字段的初始值用于新组件，场景对象还可以保存覆盖值。当前脚本中的jumpVelocity初始值为9，但SampleScene中的Player已将Jump Velocity设置为12，运行时以场景序列化值为准。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "style": "图样式",
+      "text": "表6-6  SampleScene中的PlayerMotor参数",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表6-6  SampleScene中的PlayerMotor参数",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "style": "三级一、",
+      "text": "四、实现水平移动和朝向",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "四、实现水平移动和朝向",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "style": "Normal",
+      "text": "FixedUpdate首先读取MoveInput，将输入值乘以moveSpeed后写入Rigidbody2D的x速度，同时保留原来的y速度。输入为负时翻转Transform的x缩放，输入为正时恢复正向。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "FixedUpdate首先读取MoveInput，将输入值乘以moveSpeed后写入Rigidbody2D的x速度，同时保留原来的y速度。输入为负时翻转Transform的x缩放，输入为正时恢复正向。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "style": "图样式",
+      "text": "代码6-3  水平移动与角色朝向",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "代码6-3  水平移动与角色朝向",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "style": "Normal",
+      "text": "运行测试时，A应向左移动，D应向右移动。松开按键后水平速度归零；左右切换时只改变角色朝向，不改变y速度。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "运行测试时，A应向左移动，D应向右移动。松开按键后水平速度归零；左右切换时只改变角色朝向，不改变y速度。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "style": "三级一、",
+      "text": "五、实现跳跃与滑翔输入规则",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "五、实现跳跃与滑翔输入规则",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "style": "Normal",
+      "text": "Space同时承担跳跃和滑翔，但两者不能由同一次持续按住自动串联。当前规则如下。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "Space同时承担跳跃和滑翔，但两者不能由同一次持续按住自动串联。当前规则如下。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "style": "图样式",
+      "text": "表6-7  Space输入状态规则",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表6-7  Space输入状态规则",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "style": "图样式",
+      "text": "代码6-4  区分地面跳跃与空中滑翔",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "代码6-4  区分地面跳跃与空中滑翔",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "style": "图样式",
+      "text": "代码6-5  跳跃后的松开限制",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "代码6-5  跳跃后的松开限制",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "style": "Normal",
+      "text": "jumpRequested只在收到新的JumpPressed事件时为true。持续长按Space不会重复产生started事件，因此不会从跳跃自动进入滑翔。走出平台时没有等待松开的标记，空中第一次按下Space即可提出滑翔请求。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "jumpRequested只在收到新的JumpPressed事件时为true。持续长按Space不会重复产生started事件，因此不会从跳跃自动进入滑翔。走出平台时没有等待松开的标记，空中第一次按下Space即可提出滑翔请求。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "style": "三级一、",
+      "text": "六、更新滑翔物理和能量",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "六、更新滑翔物理和能量",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "style": "图样式",
+      "text": "代码6-6  滑翔状态更新",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "代码6-6  滑翔状态更新",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "style": "Normal",
+      "text": "SetGliding根据状态切换gravityScale，并通过GlideStateChanged事件通知其他系统。所有能量变化最终进入SetEnergy，使用Mathf.Clamp把数值限制在0到maximumGlideEnergy之间。角色落地时停止滑翔并以每秒35点恢复能量。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "SetGliding根据状态切换gravityScale，并通过GlideStateChanged事件通知其他系统。所有能量变化最终进入SetEnergy，使用Mathf.Clamp把数值限制在0到maximumGlideEnergy之间。角色落地时停止滑翔并以每秒35点恢复能量。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "style": "三级一、",
+      "text": "七、配置角色Animator",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "七、配置角色Animator",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "style": "Normal",
+      "text": "打开Lumi.controller。Base Layer包含Idle、Move、Jump、Fall、Glide和Interact六个状态。Idle为默认状态。不要建立Any State到Jump、Fall或Glide的连线；这些状态必须由角色运动条件进入。Any State只连接Interact。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "打开Lumi.controller。Base Layer包含Idle、Move、Jump、Fall、Glide和Interact六个状态。Idle为默认状态。不要建立Any State到Jump、Fall或Glide的连线；这些状态必须由角色运动条件进入。Any State只连接Interact。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "style": "图样式",
+      "text": "表6-8  Lumi Animator参数",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表6-8  Lumi Animator参数",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "style": "图样式",
+      "text": "表6-9  角色Animator主要连线",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表6-9  角色Animator主要连线",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "style": "Normal",
+      "text": "当前状态机没有Jump→Idle，因为正常跳跃会先由Jump进入Fall，再由Fall进入Idle；也没有Fall→Move。角色落地后先进入Idle，如果仍有水平速度，再通过Idle→Move切换。Glide→Idle保留，因为滑翔可以直接接触地面。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "当前状态机没有Jump→Idle，因为正常跳跃会先由Jump进入Fall，再由Fall进入Idle；也没有Fall→Move。角色落地后先进入Idle，如果仍有水平速度，再通过Idle→Move切换。Glide→Idle保留，因为滑翔可以直接接触地面。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "style": "图样式",
+      "text": "代码6-7  PlayerAnimation同步Animator参数",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "代码6-7  PlayerAnimation同步Animator参数",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "style": "任务",
+      "text": "任务三 实现能量收集与场景互动",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "任务三 实现能量收集与场景互动",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "style": "Normal",
+      "text": "本任务完成两种交互。EnergyShard使用碰撞触发自动收集；InteractionDemo进入感应范围后，需要玩家按E主动互动。两种行为分别使用独立脚本，避免把所有逻辑集中在PlayerMotor中。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "本任务完成两种交互。EnergyShard使用碰撞触发自动收集；InteractionDemo进入感应范围后，需要玩家按E主动互动。两种行为分别使用独立脚本，避免把所有逻辑集中在PlayerMotor中。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "style": "三级一、",
+      "text": "一、添加EnergyShard游戏对象",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "一、添加EnergyShard游戏对象",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "style": "Normal",
+      "text": "步骤1  创建收集物父对象。在Hierarchy创建空对象Collectable，用于整理场景中的全部可收集物。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤1  创建收集物父对象。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "在Hierarchy创建空对象Collectable，用于整理场景中的全部可收集物。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "style": "Normal",
+      "text": "步骤2  创建EnergyShard。在Collectable下创建EnergyShard，设置Tag为Collectable、Layer为Collectable，Scale设为(0.25,0.25,0.25)。SpriteRenderer使用PRP_EnergyShard_SpriteSheet中的Idle Sprite。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤2  创建EnergyShard。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "在Collectable下创建EnergyShard，设置Tag为Collectable、Layer为Collectable，Scale设为(0.25,0.25,0.25)。SpriteRenderer使用PRP_EnergyShard_SpriteSheet中的Idle Sprite。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "style": "Normal",
+      "text": "步骤3  配置物理组件。添加Rigidbody2D并设为Kinematic；添加PolygonCollider2D和CompositeCollider2D。两个Collider都勾选Is Trigger，PolygonCollider2D启用Used By Composite。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤3  配置物理组件。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "添加Rigidbody2D并设为Kinematic；添加PolygonCollider2D和CompositeCollider2D。两个Collider都勾选Is Trigger，PolygonCollider2D启用Used By Composite。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "style": "Normal",
+      "text": "步骤4  配置Animator。指定EnergyShard.controller。创建Idle和Collected两个状态，Idle为默认状态；添加Trigger参数Collect，建立Idle→Collected，条件为Collect，关闭Has Exit Time并把Transition Duration设为0。Collected动画关闭Loop Time。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤4  配置Animator。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "指定EnergyShard.controller。创建Idle和Collected两个状态，Idle为默认状态；添加Trigger参数Collect，建立Idle→Collected，条件为Collect，关闭Has Exit Time并把Transition Duration设为0。Collected动画关闭Loop Time。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "style": "Normal",
+      "text": "步骤5  挂载EnergyShard脚本。Energy Amount设为25，Collected Animation Duration设为0.5。需要多个晶体时复制对象并调整位置；当前SampleScene中共有5个EnergyShard。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤5  挂载EnergyShard脚本。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "Energy Amount设为25，Collected Animation Duration设为0.5。需要多个晶体时复制对象并调整位置；当前SampleScene中共有5个EnergyShard。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "style": "图样式",
+      "text": "表6-10  EnergyShard组件配置",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表6-10  EnergyShard组件配置",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "style": "三级一、",
+      "text": "二、开放能量恢复接口",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "二、开放能量恢复接口",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "style": "Normal",
+      "text": "EnergyShard不能直接修改PlayerMotor的私有字段，因此PlayerMotor提供RestoreGlideEnergy方法。方法拒绝非正数，并继续通过SetEnergy执行范围限制和事件通知。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "EnergyShard不能直接修改PlayerMotor的私有字段，因此PlayerMotor提供RestoreGlideEnergy方法。方法拒绝非正数，并继续通过SetEnergy执行范围限制和事件通知。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 113,
+      "style": "图样式",
+      "text": "代码6-8  恢复滑翔能量",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "代码6-8  恢复滑翔能量",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 115,
+      "style": "三级一、",
+      "text": "三、实现EnergyShard收集流程",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "三、实现EnergyShard收集流程",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 116,
+      "style": "Normal",
+      "text": "EnergyShard在OnTriggerEnter2D中向碰撞体的父级查找PlayerMotor。找到玩家后只执行一次Collect：恢复能量、关闭全部Collider、触发Collected动画，并在0.5秒后销毁原物体。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "EnergyShard在OnTriggerEnter2D中向碰撞体的父级查找PlayerMotor。找到玩家后只执行一次Collect：恢复能量、关闭全部Collider、触发Collected动画，并在0.5秒后销毁原物体。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 117,
+      "style": "图样式",
+      "text": "代码6-9  EnergyShard的关键收集逻辑",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "代码6-9  EnergyShard的关键收集逻辑",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 119,
+      "style": "Normal",
+      "text": "先把hasBeenCollected设为true，再关闭碰撞体，可以同时防止同一物品在动画播放期间被重复结算。延时销毁使Collected动画能够在原物体上完整播放。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "先把hasBeenCollected设为true，再关闭碰撞体，可以同时防止同一物品在动画播放期间被重复结算。延时销毁使Collected动画能够在原物体上完整播放。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 120,
+      "style": "三级一、",
+      "text": "四、建立通用场景互动",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "四、建立通用场景互动",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 121,
+      "style": "Normal",
+      "text": "自动收集和按键互动的规则不同。可交互对象实现IInteractable，PlayerInteractor只负责寻找目标并调用接口，因此以后可以在不修改PlayerMotor的情况下添加机关、对话点或投递点。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "自动收集和按键互动的规则不同。可交互对象实现IInteractable，PlayerInteractor只负责寻找目标并调用接口，因此以后可以在不修改PlayerMotor的情况下添加机关、对话点或投递点。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 122,
+      "style": "图样式",
+      "text": "代码6-10  IInteractable接口",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "代码6-10  IInteractable接口",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 124,
+      "style": "Normal",
+      "text": "步骤1  创建InteractionDemo。在场景根节点创建InteractionDemo，位置约为(-2.8,0.8,0)。添加BoxCollider2D，Size设为(0.8,1.2)，勾选Is Trigger。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤1  创建InteractionDemo。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "在场景根节点创建InteractionDemo，位置约为(-2.8,0.8,0)。添加BoxCollider2D，Size设为(0.8,1.2)，勾选Is Trigger。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 125,
+      "style": "Normal",
+      "text": "步骤2  添加BasicInteractable。将BasicInteractable挂载到InteractionDemo。One Shot关闭时可以重复互动；打开后只允许成功一次。On Interact是UnityEvent，可在Inspector中添加需要执行的方法。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤2  添加BasicInteractable。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "将BasicInteractable挂载到InteractionDemo。One Shot关闭时可以重复互动；打开后只允许成功一次。On Interact是UnityEvent，可在Inspector中添加需要执行的方法。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 126,
+      "style": "Normal",
+      "text": "步骤3  测试感应范围。运行场景，把Player移动到InteractionDemo附近。InteractionSensor进入其Trigger后，PlayerInteractor把目标加入nearbyTargets；离开范围时移除。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤3  测试感应范围。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "运行场景，把Player移动到InteractionDemo附近。InteractionSensor进入其Trigger后，PlayerInteractor把目标加入nearbyTargets；离开范围时移除。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 127,
+      "style": "Normal",
+      "text": "步骤4  按E互动。按E触发InteractPressed。PlayerInteractor遍历有效目标，计算平方距离并选择最近对象，调用Interact后再通过PlayerAnimation播放Interact动画。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤4  按E互动。",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        },
+        {
+          "text": "按E触发InteractPressed。PlayerInteractor遍历有效目标，计算平方距离并选择最近对象，调用Interact后再通过PlayerAnimation播放Interact动画。",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 128,
+      "style": "图样式",
+      "text": "代码6-11  选择最近的可交互对象",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "代码6-11  选择最近的可交互对象",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 130,
+      "style": "三级一、",
+      "text": "五、按照验收路径测试",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "五、按照验收路径测试",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 131,
+      "style": "图样式",
+      "text": "表6-11  核心交互测试用例",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表6-11  核心交互测试用例",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 133,
+      "style": "Normal",
+      "text": "每次修改后先等待Unity完成编译，再检查Console。验收版本应没有脚本编译错误、Missing Script和损坏的Prefab引用。若出现多个错误，先处理最早出现且可以稳定复现的错误。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "每次修改后先等待Unity完成编译，再检查Console。验收版本应没有脚本编译错误、Missing Script和损坏的Prefab引用。若出现多个错误，先处理最早出现且可以稳定复现的错误。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 136,
+      "style": "任务",
+      "text": "【项目实训】",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "【项目实训】",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 137,
+      "style": "任务",
+      "text": "AI辅助角色基础交互功能搭建",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "AI辅助角色基础交互功能搭建",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 138,
+      "style": "Normal",
+      "text": "以当前SampleScene为目标，从空场景或工程副本中独立复现移动、跳跃、滑翔、能量收集和E键互动。实训只覆盖本章已经实现的系统，不增加战斗、UI或关卡结算。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "以当前SampleScene为目标，从空场景或工程副本中独立复现移动、跳跃、滑翔、能量收集和E键互动。实训只覆盖本章已经实现的系统，不增加战斗、UI或关卡结算。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 139,
+      "style": "图样式",
+      "text": "表6-12  项目实训任务书",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表6-12  项目实训任务书",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 141,
+      "style": "Normal",
+      "text": "步骤1. 检查Unity版本、Input System版本、Layer和Tag。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤1. 检查Unity版本、Input System版本、Layer和Tag。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 142,
+      "style": "Normal",
+      "text": "步骤2. 搭建Grid/Platform与Player，并完成刚体和碰撞体配置。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤2. 搭建Grid/Platform与Player，并完成刚体和碰撞体配置。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 143,
+      "style": "Normal",
+      "text": "步骤3. 建立XingYueInputActions，完成A、D、Space和E绑定。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤3. 建立XingYueInputActions，完成A、D、Space和E绑定。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 144,
+      "style": "Normal",
+      "text": "步骤4. 依次实现PlayerInputReader、PlayerPhysicsCheck、PlayerMotor和PlayerAnimation。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤4. 依次实现PlayerInputReader、PlayerPhysicsCheck、PlayerMotor和PlayerAnimation。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 145,
+      "style": "Normal",
+      "text": "步骤5. 整理Lumi Animator状态和连线，确认Any State只进入Interact。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤5. 整理Lumi Animator状态和连线，确认Any State只进入Interact。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 146,
+      "style": "Normal",
+      "text": "步骤6. 制作EnergyShard收集物和InteractionDemo互动对象。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤6. 制作EnergyShard收集物和InteractionDemo互动对象。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 147,
+      "style": "Normal",
+      "text": "步骤7. 执行表6-11全部测试，并保存Console和关键Inspector证据。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤7. 执行表6-11全部测试，并保存Console和关键Inspector证据。",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 148,
+      "style": "图样式",
+      "text": "表6-13  项目实训提交材料清单",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表6-13  项目实训提交材料清单",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 150,
+      "style": "图样式",
+      "text": "表6-14  项目实训评价建议",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表6-14  项目实训评价建议",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 152,
+      "style": "Normal",
+      "text": "【课后思考】",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "【课后思考】",
+          "bold": true,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 153,
+      "style": "Normal",
+      "text": "1. 为什么输入事件先记录请求，再在FixedUpdate中修改Rigidbody2D？",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "1. 为什么输入事件先记录请求，再在FixedUpdate中修改Rigidbody2D？",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 154,
+      "style": "Normal",
+      "text": "2. 为什么起跳使用的Space必须先松开，才能在空中再次触发滑翔？",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "2. 为什么起跳使用的Space必须先松开，才能在空中再次触发滑翔？",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 155,
+      "style": "Normal",
+      "text": "3. 为什么从平台落下时不需要先经历一次跳跃，也可以滑翔？",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "3. 为什么从平台落下时不需要先经历一次跳跃，也可以滑翔？",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 156,
+      "style": "Normal",
+      "text": "4. 为什么Jump不直接连接Idle，而Glide仍保留到Idle的连线？",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "4. 为什么Jump不直接连接Idle，而Glide仍保留到Idle的连线？",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 157,
+      "style": "Normal",
+      "text": "5. EnergyShard为什么既使用hasBeenCollected，又在收集后关闭Collider？",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "5. EnergyShard为什么既使用hasBeenCollected，又在收集后关闭Collider？",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 158,
+      "style": "Normal",
+      "text": "6. PlayerInteractor为什么选择最近目标，而不是发现第一个对象就立即互动？",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "6. PlayerInteractor为什么选择最近目标，而不是发现第一个对象就立即互动？",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 159,
+      "style": "Normal",
+      "text": "7. 脚本初始值与场景Inspector覆盖值不同时，运行时使用哪一个？",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "7. 脚本初始值与场景Inspector覆盖值不同时，运行时使用哪一个？",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 160,
+      "style": "Normal",
+      "text": "8. AI生成代码能够编译，为什么仍不能证明输入时序和Animator转换正确？",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "8. AI生成代码能够编译，为什么仍不能证明输入时序和Animator转换正确？",
+          "bold": false,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "index": 0,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "教学环节",
+          "建议课时",
+          "主要内容"
+        ],
+        [
+          "任务一",
+          "4",
+          "场景对象、Layer、输入资源与脚本职责"
+        ],
+        [
+          "任务二",
+          "8",
+          "移动、跳跃、滑翔、地面检测与角色Animator"
+        ],
+        [
+          "任务三",
+          "4",
+          "EnergyShard收集、场景互动与调试验证"
+        ],
+        [
+          "项目实训",
+          "2",
+          "独立复现核心交互并提交测试记录"
+        ],
+        [
+          "合计",
+          "18",
+          "配置、编码、动画、测试与汇报"
+        ]
+      ]
+    },
+    {
+      "index": 1,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "目录",
+          "脚本",
+          "主要职责"
+        ],
+        [
+          "Input",
+          "PlayerInputReader",
+          "读取Gameplay动作并发送按下、松开和互动事件"
+        ],
+        [
+          "Player",
+          "PlayerPhysicsCheck",
+          "检测角色脚下是否接触Ground层"
+        ],
+        [
+          "Player",
+          "PlayerMotor",
+          "处理水平移动、跳跃、滑翔和能量"
+        ],
+        [
+          "Player",
+          "PlayerAnimation",
+          "把速度和角色状态写入Animator参数"
+        ],
+        [
+          "Interaction",
+          "IInteractable",
+          "规定可交互对象必须提供的接口"
+        ],
+        [
+          "Interaction",
+          "PlayerInteractor",
+          "记录感应范围内的对象并选择最近目标"
+        ],
+        [
+          "Interaction",
+          "BasicInteractable",
+          "提供可在Inspector配置的基础互动行为"
+        ],
+        [
+          "Interaction",
+          "EnergyShard",
+          "处理触碰收集、能量恢复和收集动画"
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "类型",
+          "名称",
+          "编号或用途",
+          "使用对象"
+        ],
+        [
+          "Layer",
+          "Ground",
+          "8",
+          "Grid/Platform"
+        ],
+        [
+          "Layer",
+          "Player",
+          "9",
+          "Player"
+        ],
+        [
+          "Layer",
+          "Collectable",
+          "10",
+          "EnergyShard"
+        ],
+        [
+          "Tag",
+          "Collectable",
+          "标记可收集物",
+          "EnergyShard"
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "组件",
+          "关键配置",
+          "用途"
+        ],
+        [
+          "Rigidbody2D",
+          "Dynamic；Freeze Rotation Z；Interpolate；Continuous",
+          "执行角色物理运动"
+        ],
+        [
+          "CapsuleCollider2D",
+          "Size约0.59×1.49；非Trigger",
+          "与平台产生实体碰撞"
+        ],
+        [
+          "PlayerInputReader",
+          "Input Actions指定XingYueInputActions",
+          "读取Move、Jump和Interact"
+        ],
+        [
+          "PlayerPhysicsCheck",
+          "Offset(0.1,0.02)；Radius 0.16；Ground",
+          "检测角色是否落地"
+        ],
+        [
+          "PlayerMotor",
+          "按当前场景参数填写",
+          "控制移动、跳跃、滑翔与能量"
+        ],
+        [
+          "PlayerAnimation",
+          "无需Inspector字段",
+          "同步Animator参数"
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n展示SampleScene中的Main Camera、InteractionDemo、Player/InteractionSensor、Grid/Platform以及Collectable下的5个EnergyShard，并在右侧列出主要组件。\n制作建议：使用Unity Hierarchy与Inspector截图组合；用箭头标出Player父子关系以及Ground、Player、Collectable三个Layer。"
+        ],
+        [
+          "图6-1  当前角色交互场景层级"
+        ]
+      ]
+    },
+    {
+      "index": 5,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "Action",
+          "类型",
+          "键盘",
+          "手柄",
+          "代码用途"
+        ],
+        [
+          "Move",
+          "Value / Axis",
+          "A、D",
+          "Left Stick X",
+          "输出-1到1的水平值"
+        ],
+        [
+          "Jump",
+          "Button",
+          "Space",
+          "Button South",
+          "地面跳跃或空中滑翔"
+        ],
+        [
+          "Interact",
+          "Button",
+          "E",
+          "Button West",
+          "与最近的可交互对象互动"
+        ]
+      ]
+    },
+    {
+      "index": 6,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "提示词示例：检查Input Action配置\n环境：Unity 2022.3.62f3c1，Input System 1.14.2。Gameplay包含Move、Jump、Interact。Move使用A/D的一维轴，Jump使用Space，Interact使用E。请检查动作类型、Control Type、事件阶段和代码读取方式是否一致，只指出与该配置直接相关的问题。"
+        ]
+      ]
+    },
+    {
+      "index": 7,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "public event Action JumpPressed;\npublic event Action JumpReleased;\npublic event Action InteractPressed;\n\npublic float MoveInput =>\n    moveAction == null ? 0f : moveAction.ReadValue<float>();\n\npublic bool JumpHeld =>\n    jumpAction != null && jumpAction.IsPressed();\n\nprivate void OnEnable()\n{\n    jumpAction.started += OnJumpStarted;\n    jumpAction.canceled += OnJumpCanceled;\n    interactAction.started += OnInteractStarted;\n    gameplayMap.Enable();\n}\n\nprivate void OnDisable()\n{\n    jumpAction.started -= OnJumpStarted;\n    jumpAction.canceled -= OnJumpCanceled;\n    interactAction.started -= OnInteractStarted;\n    gameplayMap.Disable();\n}"
+        ]
+      ]
+    },
+    {
+      "index": 8,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "[SerializeField]\nprivate Vector2 groundOffset = new Vector2(0.1f, 0.02f);\n\n[SerializeField]\nprivate float groundRadius = 0.16f;\n\n[SerializeField]\nprivate LayerMask groundLayers;\n\npublic bool IsGrounded { get; private set; }\n\nprivate void FixedUpdate()\n{\n    Vector2 point = (Vector2)transform.position + groundOffset;\n    IsGrounded = Physics2D.OverlapCircle(\n        point,\n        groundRadius,\n        groundLayers) != null;\n}"
+        ]
+      ]
+    },
+    {
+      "index": 9,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "Inspector字段",
+          "当前值",
+          "作用"
+        ],
+        [
+          "Move Speed",
+          "5",
+          "水平移动速度"
+        ],
+        [
+          "Jump Velocity",
+          "12",
+          "起跳时写入的垂直速度"
+        ],
+        [
+          "Normal Gravity Scale",
+          "3",
+          "普通跳跃和下落重力"
+        ],
+        [
+          "Glide Gravity Scale",
+          "0.65",
+          "滑翔时减小重力"
+        ],
+        [
+          "Maximum Glide Fall Speed",
+          "2",
+          "滑翔最大下落速度"
+        ],
+        [
+          "Maximum Glide Energy",
+          "100",
+          "滑翔能量上限"
+        ],
+        [
+          "Glide Energy Per Second",
+          "25",
+          "每秒滑翔消耗"
+        ],
+        [
+          "Grounded Recharge Per Second",
+          "35",
+          "落地后每秒恢复"
+        ]
+      ]
+    },
+    {
+      "index": 10,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "private void MoveHorizontally(float inputValue)\n{\n    body.velocity = new Vector2(\n        inputValue * moveSpeed,\n        body.velocity.y);\n\n    if (Mathf.Abs(inputValue) <= 0.01f)\n    {\n        return;\n    }\n\n    Vector3 scale = transform.localScale;\n    scale.x = Mathf.Abs(scale.x)\n        * (inputValue < 0f ? -1f : 1f);\n    transform.localScale = scale;\n}"
+        ]
+      ]
+    },
+    {
+      "index": 11,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "角色状态",
+          "玩家操作",
+          "结果"
+        ],
+        [
+          "地面",
+          "按下Space",
+          "只执行跳跃，并等待本次Space松开"
+        ],
+        [
+          "起跳后仍长按",
+          "不松开Space",
+          "保持普通跳跃，不进入滑翔"
+        ],
+        [
+          "跳跃进入空中",
+          "松开后再次按住Space",
+          "能量大于0时进入滑翔"
+        ],
+        [
+          "从平台直接落下",
+          "在空中按住Space",
+          "能量大于0时进入滑翔"
+        ],
+        [
+          "滑翔中",
+          "松开Space",
+          "立即退出滑翔"
+        ],
+        [
+          "滑翔中",
+          "能量耗尽或落地",
+          "退出滑翔"
+        ]
+      ]
+    },
+    {
+      "index": 12,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "private bool jumpRequested;\nprivate bool waitingForJumpRelease;\nprivate bool glideRequested;\n\nprivate void FixedUpdate()\n{\n    bool grounded = physicsCheck.IsGrounded;\n    MoveHorizontally(input.MoveInput);\n\n    if (jumpRequested)\n    {\n        if (grounded)\n        {\n            StartJump();\n            grounded = false;\n        }\n        else\n        {\n            TryStartGlide();\n        }\n    }\n\n    jumpRequested = false;\n\n    if (grounded)\n        UpdateGroundedState();\n    else\n        UpdateAirborneState();\n}"
+        ]
+      ]
+    },
+    {
+      "index": 13,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "private void StartJump()\n{\n    body.velocity = new Vector2(body.velocity.x, jumpVelocity);\n\n    // 起跳使用的按键不能同时触发滑翔。\n    waitingForJumpRelease = input.JumpHeld;\n    glideRequested = false;\n}\n\nprivate void ReleaseJump()\n{\n    waitingForJumpRelease = false;\n    glideRequested = false;\n    SetGliding(false);\n}\n\nprivate void TryStartGlide()\n{\n    bool hasEnergy = currentGlideEnergy > 0f;\n\n    if (!waitingForJumpRelease && hasEnergy)\n    {\n        glideRequested = true;\n    }\n}"
+        ]
+      ]
+    },
+    {
+      "index": 14,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "private void UpdateAirborneState()\n{\n    bool hasEnergy = currentGlideEnergy > 0f;\n    bool canGlide = glideRequested\n        && input.JumpHeld\n        && hasEnergy;\n\n    if (!canGlide)\n    {\n        SetGliding(false);\n        return;\n    }\n\n    SetGliding(true);\n    ConsumeEnergy(glideEnergyPerSecond * Time.fixedDeltaTime);\n\n    if (body.velocity.y < -maximumGlideFallSpeed)\n    {\n        body.velocity = new Vector2(\n            body.velocity.x,\n            -maximumGlideFallSpeed);\n    }\n\n    if (currentGlideEnergy <= 0f)\n    {\n        glideRequested = false;\n        SetGliding(false);\n    }\n}"
+        ]
+      ]
+    },
+    {
+      "index": 15,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "参数",
+          "类型",
+          "代码写入值",
+          "用途"
+        ],
+        [
+          "VelocityX",
+          "Float",
+          "abs(body.velocity.x)",
+          "区分Idle与Move"
+        ],
+        [
+          "VelocityY",
+          "Float",
+          "body.velocity.y",
+          "区分Jump与Fall"
+        ],
+        [
+          "IsGrounded",
+          "Bool",
+          "physicsCheck.IsGrounded",
+          "判断地面与空中"
+        ],
+        [
+          "IsGliding",
+          "Bool",
+          "motor.IsGliding",
+          "进入或退出Glide"
+        ],
+        [
+          "Interact",
+          "Trigger",
+          "PlayInteraction触发",
+          "播放Interact"
+        ]
+      ]
+    },
+    {
+      "index": 16,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "起点",
+          "终点",
+          "条件"
+        ],
+        [
+          "Idle",
+          "Move",
+          "IsGrounded=true；VelocityX>0.05"
+        ],
+        [
+          "Move",
+          "Idle",
+          "IsGrounded=true；VelocityX<0.05"
+        ],
+        [
+          "Idle或Move",
+          "Jump",
+          "IsGrounded=false；VelocityY>0.05"
+        ],
+        [
+          "Idle或Move",
+          "Fall",
+          "IsGrounded=false；VelocityY<0.05"
+        ],
+        [
+          "Jump",
+          "Fall",
+          "IsGrounded=false；IsGliding=false；VelocityY<0.05"
+        ],
+        [
+          "Jump或Fall",
+          "Glide",
+          "IsGrounded=false；IsGliding=true"
+        ],
+        [
+          "Glide",
+          "Fall",
+          "IsGrounded=false；IsGliding=false"
+        ],
+        [
+          "Fall或Glide",
+          "Idle",
+          "IsGrounded=true"
+        ],
+        [
+          "Any State",
+          "Interact",
+          "Interact Trigger"
+        ]
+      ]
+    },
+    {
+      "index": 17,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "private void Update()\n{\n    animator.SetFloat(\n        VelocityX,\n        Mathf.Abs(body.velocity.x));\n\n    animator.SetFloat(VelocityY, body.velocity.y);\n    animator.SetBool(IsGrounded, physicsCheck.IsGrounded);\n    animator.SetBool(IsGliding, motor.IsGliding);\n}\n\npublic void PlayInteraction()\n{\n    animator.SetTrigger(Interact);\n}"
+        ]
+      ]
+    },
+    {
+      "index": 18,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n从XingYueInputActions开始，依次连接PlayerInputReader、PlayerPhysicsCheck、PlayerMotor、Rigidbody2D和PlayerAnimation，并标出VelocityX、VelocityY、IsGrounded、IsGliding参数。\n制作建议：绘制职责流程图；按输入、物理、状态、动画四层排列，突出Space按下、松开和持续按住三个阶段。"
+        ],
+        [
+          "图6-2  角色输入物理与动画的数据流"
+        ]
+      ]
+    },
+    {
+      "index": 19,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "组件",
+          "关键配置",
+          "作用"
+        ],
+        [
+          "SpriteRenderer",
+          "EnergyShard Sprite；Scale 0.25",
+          "显示晶体"
+        ],
+        [
+          "Animator",
+          "EnergyShard.controller",
+          "播放Idle和Collected"
+        ],
+        [
+          "Rigidbody2D",
+          "Kinematic",
+          "参与2D触发回调"
+        ],
+        [
+          "PolygonCollider2D",
+          "Trigger；Used By Composite",
+          "生成晶体轮廓"
+        ],
+        [
+          "CompositeCollider2D",
+          "Trigger",
+          "提供最终触发范围"
+        ],
+        [
+          "EnergyShard",
+          "Energy 25；Duration 0.5",
+          "恢复能量并处理销毁"
+        ]
+      ]
+    },
+    {
+      "index": 20,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "public void RestoreGlideEnergy(float amount)\n{\n    if (amount <= 0f)\n    {\n        return;\n    }\n\n    SetEnergy(currentGlideEnergy + amount);\n}\n\nprivate void SetEnergy(float value)\n{\n    float clamped = Mathf.Clamp(\n        value,\n        0f,\n        maximumGlideEnergy);\n\n    if (Mathf.Approximately(clamped, currentGlideEnergy))\n    {\n        return;\n    }\n\n    currentGlideEnergy = clamped;\n    GlideEnergyChanged?.Invoke(\n        currentGlideEnergy,\n        maximumGlideEnergy);\n}"
+        ]
+      ]
+    },
+    {
+      "index": 21,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "private void OnTriggerEnter2D(Collider2D other)\n{\n    if (hasBeenCollected)\n    {\n        return;\n    }\n\n    PlayerMotor player =\n        other.GetComponentInParent<PlayerMotor>();\n\n    if (player == null)\n    {\n        return;\n    }\n\n    Collect(player);\n}\n\nprivate void Collect(PlayerMotor player)\n{\n    hasBeenCollected = true;\n    player.RestoreGlideEnergy(energyAmount);\n\n    Collider2D[] colliders = GetComponents<Collider2D>();\n    foreach (Collider2D itemCollider in colliders)\n    {\n        itemCollider.enabled = false;\n    }\n\n    animator.SetTrigger(CollectTrigger);\n    Destroy(gameObject, collectedAnimationDuration);\n}"
+        ]
+      ]
+    },
+    {
+      "index": 22,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "public interface IInteractable\n{\n    bool CanInteract { get; }\n\n    void Interact(PlayerInteractor interactor);\n}"
+        ]
+      ]
+    },
+    {
+      "index": 23,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "private void InteractWithNearest()\n{\n    IInteractable nearest = null;\n    float nearestDistance = float.PositiveInfinity;\n\n    for (int i = nearbyTargets.Count - 1; i >= 0; i--)\n    {\n        IInteractable target = nearbyTargets[i];\n\n        if (!(target is MonoBehaviour behaviour)\n            || behaviour == null)\n        {\n            nearbyTargets.RemoveAt(i);\n            continue;\n        }\n\n        if (!target.CanInteract)\n        {\n            continue;\n        }\n\n        float distance =\n            (behaviour.transform.position\n            - transform.position).sqrMagnitude;\n\n        if (distance < nearestDistance)\n        {\n            nearestDistance = distance;\n            nearest = target;\n        }\n    }\n\n    if (nearest == null) return;\n\n    nearest.Interact(this);\n    playerAnimation?.PlayInteraction();\n}"
+        ]
+      ]
+    },
+    {
+      "index": 24,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "编号",
+          "操作",
+          "预期结果"
+        ],
+        [
+          "1",
+          "按A或D",
+          "分别向左或向右移动，角色朝向正确"
+        ],
+        [
+          "2",
+          "地面按住Space不松开",
+          "角色跳起，但不会自动进入Glide"
+        ],
+        [
+          "3",
+          "跳起后松开Space，再在空中按住",
+          "进入Glide并持续消耗能量"
+        ],
+        [
+          "4",
+          "直接走出平台后按住Space",
+          "只要有能量即可进入Glide"
+        ],
+        [
+          "5",
+          "滑翔时松开Space",
+          "立即退出Glide并恢复普通重力"
+        ],
+        [
+          "6",
+          "滑翔能量耗尽",
+          "退出Glide，能量保持0"
+        ],
+        [
+          "7",
+          "滑翔接触地面",
+          "进入Idle，停止滑翔并开始恢复能量"
+        ],
+        [
+          "8",
+          "能量未满时触碰EnergyShard",
+          "增加25点但不超过100，播放Collected后消失"
+        ],
+        [
+          "9",
+          "Collected播放期间再次接触",
+          "不重复增加能量"
+        ],
+        [
+          "10",
+          "进入InteractionDemo范围后按E",
+          "调用最近目标并播放Interact"
+        ],
+        [
+          "11",
+          "离开互动范围后按E",
+          "不触发InteractionDemo"
+        ]
+      ]
+    },
+    {
+      "index": 25,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "提示词示例：检查滑翔误触发\n环境：Unity 2022.3.62f3c1，Jump由Space驱动。规则：地面按下只跳跃；必须松开后在空中再次按住才滑翔；走出平台后空中第一次按住可以滑翔。请根据PlayerInputReader和PlayerMotor现有代码定位为什么长按起跳会自动滑翔，只给出最小修改，并列出上述三条回归路径。"
+        ]
+      ]
+    },
+    {
+      "index": 26,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n左侧绘制Player碰到EnergyShard后恢复能量、禁用Collider、播放Collected和延时销毁；右侧绘制InteractionSensor记录目标、按E选择最近目标、调用IInteractable和播放Interact。\n制作建议：使用并列流程图；自动触发与主动按键使用不同箭头样式，并标出防重复位置。"
+        ],
+        [
+          "图6-3  收集与按键互动的两条流程"
+        ]
+      ]
+    },
+    {
+      "index": 27,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "任务模块",
+          "主要任务",
+          "必备成果"
+        ],
+        [
+          "场景配置",
+          "建立Platform、Player、InteractionSensor和Collectable",
+          "Hierarchy与Inspector记录"
+        ],
+        [
+          "输入与运动",
+          "配置Gameplay并实现移动、跳跃和滑翔",
+          "4个角色脚本"
+        ],
+        [
+          "角色动画",
+          "配置6个状态、5个参数和转换条件",
+          "Lumi.controller截图"
+        ],
+        [
+          "能量收集",
+          "制作EnergyShard并验证防重复",
+          "收集脚本与动画配置"
+        ],
+        [
+          "场景互动",
+          "实现接口、感应范围和最近目标互动",
+          "3个Interaction脚本"
+        ],
+        [
+          "AI协作",
+          "完成一次小范围审查并人工验证",
+          "提示词、差异与测试结论"
+        ]
+      ]
+    },
+    {
+      "index": 28,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "材料",
+          "最低要求",
+          "自检"
+        ],
+        [
+          "Unity工程",
+          "核心交互可运行，Console无未解释错误",
+          "□"
+        ],
+        [
+          "场景配置",
+          "对象、Layer、Tag、Collider和Animator完整",
+          "□"
+        ],
+        [
+          "脚本",
+          "职责清楚，命名与教程一致",
+          "□"
+        ],
+        [
+          "Animator",
+          "参数和连线符合表6-8、表6-9",
+          "□"
+        ],
+        [
+          "测试记录",
+          "表6-11每条路径均有实际结果",
+          "□"
+        ],
+        [
+          "AI协作记录",
+          "说明输入、输出、人工修改和验证",
+          "□"
+        ]
+      ]
+    },
+    {
+      "index": 29,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "评价维度",
+          "权重",
+          "优秀表现"
+        ],
+        [
+          "功能正确性",
+          "35%",
+          "移动、跳跃、滑翔、收集和互动均符合规则"
+        ],
+        [
+          "场景与Animator配置",
+          "20%",
+          "组件、参数和状态转换完整且无冗余"
+        ],
+        [
+          "代码结构",
+          "20%",
+          "职责清楚，关键状态命名准确，注释适量"
+        ],
+        [
+          "调试与测试",
+          "15%",
+          "问题可复现，边界和回归证据充分"
+        ],
+        [
+          "AI协作质量",
+          "10%",
+          "请求范围明确，能够解释并验证建议"
+        ]
+      ]
+    }
+  ]
+}

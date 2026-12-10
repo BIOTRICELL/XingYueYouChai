@@ -1,0 +1,20 @@
+Assets/Scenes/SampleScene.unity camera=(0.08, 0.12, -10.00) ortho=8.81009
+Player=(0.08, 0.12, 0.00) active=True
+Guide=(1.40, -0.19, 0.00) active=True
+NPC=(0.00, 0.00, 0.00) active=True
+WeakWind=(-10.48, -4.40, 0.00) active=True
+HeavyWind=(-10.48, -4.40, 0.00) active=False
+EnergyShard=(4.04, 3.38, 0.00) active=True
+Spike=(8.71, -0.13, 0.00) active=True
+Fan=(7.56, -2.40, 0.00) active=True
+BlowMachine=(-10.50, -5.46, 0.00) active=True
+Automaton Bird=(34.87, 7.97, 0.00) active=True
+Mailbox=(2.95, 1.08, 0.00) active=True
+Platform=(0.00, 0.00, 0.00) active=True
+Grid=(0.00, 0.00, 0.00) active=True
+Assets/Scenes/StartMenu.unity camera=(0.00, 0.00, 0.00) ortho=5
+MainMenuPanel=(960.00, 480.00, 0.00) active=True
+GameTitle=(960.00, 895.00, 0.00) active=True
+StartGameButton=(960.00, 570.00, 0.00) active=True
+SettingsButton=(960.00, 480.00, 0.00) active=True
+DONE

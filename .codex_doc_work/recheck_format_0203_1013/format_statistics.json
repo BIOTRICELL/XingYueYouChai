@@ -1,0 +1,4884 @@
+[
+  {
+    "chapter": 4,
+    "sha256": "bcc7dd8a3e024c1109043061d5a628f485eafdd1449f1a1ae5b77d3b62f15430",
+    "sections": [
+      {
+        "page": {
+          "w": "11906",
+          "h": "16838"
+        },
+        "margins": {
+          "top": "1440",
+          "right": "1066",
+          "bottom": "1440",
+          "left": "1380",
+          "header": "851",
+          "footer": "992",
+          "gutter": "0"
+        },
+        "columns": {
+          "space": "720",
+          "num": "1"
+        },
+        "grid": {
+          "type": "lines",
+          "linePitch": "312",
+          "charSpace": "0"
+        }
+      }
+    ],
+    "roles": {
+      "篇标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 16.0
+            },
+            "count": 12
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 16.0
+            },
+            "count": 12
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "项目标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 16.0
+            },
+            "count": 16
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 16.0
+            },
+            "count": 16
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "栏目标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 30
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 6
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 4
+          },
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "200",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": "0",
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "正文": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 5719
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 2352
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 469
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 64
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "420",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 107
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "both",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "420",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 3
+          }
+        ]
+      },
+      "图表题注": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 565
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 219
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "80",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 32
+          }
+        ]
+      },
+      "任务及实训标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 15.0
+            },
+            "count": 59
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 15.0
+            },
+            "count": 34
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "200",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 4
+          }
+        ]
+      },
+      "三级标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 12.0
+            },
+            "count": 122
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 12.0
+            },
+            "count": 75
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "120",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "480",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 9
+          }
+        ]
+      },
+      "表头文字": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 322
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 91
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 6
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 80
+          },
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 2
+          }
+        ]
+      },
+      "表体文字": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 3434
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 1115
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 307
+          },
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 91
+          }
+        ]
+      },
+      "页脚": {
+        "fonts": [],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "360",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 3
+          }
+        ]
+      }
+    },
+    "fills": [
+      {
+        "value": {
+          "color": "auto",
+          "fill": "FFFFFF",
+          "row": "表体",
+          "val": "clear"
+        },
+        "count": 398
+      },
+      {
+        "value": {
+          "color": "auto",
+          "fill": "D9D9D9",
+          "row": "表头",
+          "val": "clear"
+        },
+        "count": 80
+      },
+      {
+        "value": {
+          "color": "auto",
+          "fill": "FFFFFF",
+          "row": "表头",
+          "val": "clear"
+        },
+        "count": 1
+      }
+    ],
+    "borders": [
+      {
+        "value": {
+          "bottom": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "insideH": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "insideV": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "left": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "right": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "top": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          }
+        },
+        "count": 19
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "sha256": "093cbf5ce06388ecc4e2de4d40995cf6c37f332d4bfccae4059710a516e9ad9d",
+    "sections": [
+      {
+        "page": {
+          "w": "11906",
+          "h": "16838"
+        },
+        "margins": {
+          "top": "1440",
+          "right": "1066",
+          "bottom": "1440",
+          "left": "1380",
+          "header": "851",
+          "footer": "992",
+          "gutter": "0"
+        },
+        "columns": {
+          "space": "720",
+          "num": "1"
+        },
+        "grid": {
+          "type": "lines",
+          "linePitch": "312",
+          "charSpace": "0"
+        }
+      }
+    ],
+    "roles": {
+      "篇标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 16.0
+            },
+            "count": 12
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 16.0
+            },
+            "count": 12
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "项目标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 16.0
+            },
+            "count": 18
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 16.0
+            },
+            "count": 18
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "栏目标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 24
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 6
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 4
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": "0",
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "正文": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 5377
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 2866
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 12
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "420",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 78
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "both",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "420",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 3
+          }
+        ]
+      },
+      "图表题注": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 353
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 76
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "80",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 23
+          }
+        ]
+      },
+      "任务及实训标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 15.0
+            },
+            "count": 71
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 15.0
+            },
+            "count": 35
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "200",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 5
+          }
+        ]
+      },
+      "三级标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 12.0
+            },
+            "count": 127
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 12.0
+            },
+            "count": 69
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "120",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "480",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 9
+          }
+        ]
+      },
+      "表头文字": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 488
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 150
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 50
+          }
+        ]
+      },
+      "表体文字": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 1755
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 459
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 153
+          },
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 58
+          }
+        ]
+      },
+      "页脚": {
+        "fonts": [],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "403",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      }
+    },
+    "fills": [
+      {
+        "value": {
+          "color": "auto",
+          "fill": "FFFFFF",
+          "row": "表体",
+          "val": "clear"
+        },
+        "count": 211
+      },
+      {
+        "value": {
+          "color": "auto",
+          "fill": "D9D9D9",
+          "row": "表头",
+          "val": "clear"
+        },
+        "count": 48
+      },
+      {
+        "value": {
+          "color": "auto",
+          "fill": "FFFFFF",
+          "row": "表头",
+          "val": "clear"
+        },
+        "count": 2
+      }
+    ],
+    "borders": [
+      {
+        "value": {
+          "bottom": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "insideH": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "insideV": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "left": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "right": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "top": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          }
+        },
+        "count": 15
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "sha256": "f05e3f02bbbc9043442d5a6392048f74c340810e1891c1e73587ee17f8938e11",
+    "sections": [
+      {
+        "page": {
+          "w": "11906",
+          "h": "16838"
+        },
+        "margins": {
+          "top": "1440",
+          "right": "1066",
+          "bottom": "1440",
+          "left": "1380",
+          "header": "851",
+          "footer": "992",
+          "gutter": "0"
+        },
+        "columns": {
+          "space": "720",
+          "num": "1"
+        },
+        "grid": {
+          "type": "lines",
+          "linePitch": "312",
+          "charSpace": "0"
+        }
+      }
+    ],
+    "roles": {
+      "篇标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 16.0
+            },
+            "count": 12
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 16.0
+            },
+            "count": 12
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "项目标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 16.0
+            },
+            "count": 16
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 16.0
+            },
+            "count": 16
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "栏目标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 24
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 6
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 4
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": "0",
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "正文": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 7148
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 6749
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 82
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 58
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "420",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 96
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "both",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "420",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 3
+          }
+        ]
+      },
+      "图表题注": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 303
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 182
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "80",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 17
+          }
+        ]
+      },
+      "任务及实训标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 15.0
+            },
+            "count": 70
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 15.0
+            },
+            "count": 34
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "200",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 5
+          }
+        ]
+      },
+      "三级标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 12.0
+            },
+            "count": 121
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 12.0
+            },
+            "count": 19
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "120",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "480",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 9
+          }
+        ]
+      },
+      "四级标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "仿宋",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 171
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 87
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "360",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 12
+          }
+        ]
+      },
+      "表头文字": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "Consolas",
+              "script": "西文",
+              "size": 9.5
+            },
+            "count": 4911
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 313
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 313
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 175
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 39
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 9.5
+            },
+            "count": 23
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 46
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "240",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 11
+          },
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 2
+          }
+        ]
+      },
+      "表体文字": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 2307
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 1593
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 151
+          },
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 128
+          }
+        ]
+      },
+      "页脚": {
+        "fonts": [],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "403",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      }
+    },
+    "fills": [
+      {
+        "value": {
+          "color": "auto",
+          "fill": "FFFFFF",
+          "row": "表体",
+          "val": "clear"
+        },
+        "count": 279
+      },
+      {
+        "value": {
+          "color": "auto",
+          "fill": "D9D9D9",
+          "row": "表头",
+          "val": "clear"
+        },
+        "count": 46
+      },
+      {
+        "value": {
+          "color": "auto",
+          "fill": "FFFFFF",
+          "row": "表头",
+          "val": "clear"
+        },
+        "count": 13
+      }
+    ],
+    "borders": [
+      {
+        "value": {
+          "bottom": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "insideH": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "insideV": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "left": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "right": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "top": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          }
+        },
+        "count": 27
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "sha256": "a9a544a5eb97ebce494decf961a76363bc730791654ddaf5840483b93b355e29",
+    "sections": [
+      {
+        "page": {
+          "w": "11906",
+          "h": "16838"
+        },
+        "margins": {
+          "top": "1440",
+          "right": "1066",
+          "bottom": "1440",
+          "left": "1380",
+          "header": "851",
+          "footer": "992",
+          "gutter": "0"
+        },
+        "columns": {
+          "space": "720",
+          "num": "1"
+        },
+        "grid": {
+          "type": "lines",
+          "linePitch": "312",
+          "charSpace": "0"
+        }
+      }
+    ],
+    "roles": {
+      "篇标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 16.0
+            },
+            "count": 12
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 16.0
+            },
+            "count": 12
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "项目标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 16.0
+            },
+            "count": 17
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "栏目标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 24
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 6
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 4
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": "0",
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "正文": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 10727
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 10215
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 237
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "420",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 128
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "both",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "420",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 3
+          }
+        ]
+      },
+      "图表题注": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 493
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 350
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "80",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 24
+          }
+        ]
+      },
+      "任务及实训标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 15.0
+            },
+            "count": 67
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 15.0
+            },
+            "count": 16
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "200",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 5
+          }
+        ]
+      },
+      "三级标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 12.0
+            },
+            "count": 126
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 12.0
+            },
+            "count": 48
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "120",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "480",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 9
+          }
+        ]
+      },
+      "四级标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "仿宋",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 308
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 178
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "360",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 19
+          }
+        ]
+      },
+      "表头文字": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "Consolas",
+              "script": "西文",
+              "size": 9.5
+            },
+            "count": 5003
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 700
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 205
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 49
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 60
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "240",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 13
+          },
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 2
+          }
+        ]
+      },
+      "表体文字": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 2545
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 2273
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 232
+          },
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 105
+          }
+        ]
+      },
+      "页脚": {
+        "fonts": [],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "403",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      }
+    },
+    "fills": [
+      {
+        "value": {
+          "color": "auto",
+          "fill": "FFFFFF",
+          "row": "表体",
+          "val": "clear"
+        },
+        "count": 337
+      },
+      {
+        "value": {
+          "color": "auto",
+          "fill": "D9D9D9",
+          "row": "表头",
+          "val": "clear"
+        },
+        "count": 60
+      },
+      {
+        "value": {
+          "color": "auto",
+          "fill": "FFFFFF",
+          "row": "表头",
+          "val": "clear"
+        },
+        "count": 15
+      }
+    ],
+    "borders": [
+      {
+        "value": {
+          "bottom": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "insideH": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "insideV": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "left": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "right": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "top": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          }
+        },
+        "count": 33
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "sha256": "3f8f9b1da73a2cb5f4866c17324459a298bac14b183cefb33c0a74a4ad7537e4",
+    "sections": [
+      {
+        "page": {
+          "w": "11906",
+          "h": "16838"
+        },
+        "margins": {
+          "top": "1440",
+          "right": "1066",
+          "bottom": "1440",
+          "left": "1380",
+          "header": "851",
+          "footer": "992",
+          "gutter": "0"
+        },
+        "columns": {
+          "space": "720",
+          "num": "1"
+        },
+        "grid": {
+          "type": "lines",
+          "linePitch": "312",
+          "charSpace": "0"
+        }
+      }
+    ],
+    "roles": {
+      "篇标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 16.0
+            },
+            "count": 12
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 16.0
+            },
+            "count": 12
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "项目标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 16.0
+            },
+            "count": 24
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 16.0
+            },
+            "count": 24
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "栏目标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 24
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 6
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 4
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": "0",
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "正文": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 8804
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 7479
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 137
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "420",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 105
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "both",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "420",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 3
+          }
+        ]
+      },
+      "图表题注": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 435
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 134
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "80",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 25
+          }
+        ]
+      },
+      "任务及实训标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 15.0
+            },
+            "count": 84
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 15.0
+            },
+            "count": 63
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "200",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 5
+          }
+        ]
+      },
+      "三级标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 12.0
+            },
+            "count": 153
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 12.0
+            },
+            "count": 68
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "120",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "480",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 9
+          }
+        ]
+      },
+      "四级标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "仿宋",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 360
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 142
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "360",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 22
+          }
+        ]
+      },
+      "表头文字": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "Consolas",
+              "script": "西文",
+              "size": 9.5
+            },
+            "count": 1645
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 888
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 259
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 185
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 23
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 73
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "240",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 5
+          },
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 4
+          }
+        ]
+      },
+      "表体文字": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 3722
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 3003
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 320
+          },
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 127
+          }
+        ]
+      },
+      "页脚": {
+        "fonts": [],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "403",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      }
+    },
+    "fills": [
+      {
+        "value": {
+          "color": "auto",
+          "fill": "FFFFFF",
+          "row": "表体",
+          "val": "clear"
+        },
+        "count": 447
+      },
+      {
+        "value": {
+          "color": "auto",
+          "fill": "D9D9D9",
+          "row": "表头",
+          "val": "clear"
+        },
+        "count": 73
+      },
+      {
+        "value": {
+          "color": "auto",
+          "fill": "FFFFFF",
+          "row": "表头",
+          "val": "clear"
+        },
+        "count": 9
+      }
+    ],
+    "borders": [
+      {
+        "value": {
+          "bottom": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "insideH": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "insideV": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "left": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "right": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "top": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          }
+        },
+        "count": 30
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "sha256": "8920cf105f6ab495c03890b0b127d41eae9f2cec81f5923363e6b10f18a78911",
+    "sections": [
+      {
+        "page": {
+          "w": "11906",
+          "h": "16838"
+        },
+        "margins": {
+          "top": "1440",
+          "right": "1066",
+          "bottom": "1440",
+          "left": "1380",
+          "header": "851",
+          "footer": "992",
+          "gutter": "0"
+        },
+        "columns": {
+          "space": "720",
+          "num": "1"
+        },
+        "grid": {
+          "type": "lines",
+          "linePitch": "312",
+          "charSpace": "0"
+        }
+      }
+    ],
+    "roles": {
+      "篇标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 16.0
+            },
+            "count": 12
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 16.0
+            },
+            "count": 12
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "项目标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 16.0
+            },
+            "count": 17
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 16.0
+            },
+            "count": 17
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "栏目标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 24
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 6
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 4
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": "0",
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "正文": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 10174
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 9825
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 267
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "420",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 119
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "both",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "420",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 3
+          }
+        ]
+      },
+      "图表题注": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 500
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 334
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "80",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 26
+          }
+        ]
+      },
+      "任务及实训标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 15.0
+            },
+            "count": 72
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 15.0
+            },
+            "count": 49
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "200",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 5
+          }
+        ]
+      },
+      "三级标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 12.0
+            },
+            "count": 123
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 12.0
+            },
+            "count": 95
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "120",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "480",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 9
+          }
+        ]
+      },
+      "四级标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "仿宋",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 257
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 190
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "360",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 16
+          }
+        ]
+      },
+      "表头文字": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "Consolas",
+              "script": "西文",
+              "size": 9.5
+            },
+            "count": 4018
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 589
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 525
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 264
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 44
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 58
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "240",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 13
+          },
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 6
+          }
+        ]
+      },
+      "表体文字": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 2065
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 2037
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 194
+          },
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 81
+          }
+        ]
+      },
+      "页脚": {
+        "fonts": [],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "403",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      }
+    },
+    "fills": [
+      {
+        "value": {
+          "color": "auto",
+          "fill": "FFFFFF",
+          "row": "表体",
+          "val": "clear"
+        },
+        "count": 275
+      },
+      {
+        "value": {
+          "color": "auto",
+          "fill": "D9D9D9",
+          "row": "表头",
+          "val": "clear"
+        },
+        "count": 58
+      },
+      {
+        "value": {
+          "color": "auto",
+          "fill": "FFFFFF",
+          "row": "表头",
+          "val": "clear"
+        },
+        "count": 19
+      }
+    ],
+    "borders": [
+      {
+        "value": {
+          "bottom": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "insideH": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "insideV": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "left": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "right": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "top": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          }
+        },
+        "count": 36
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "sha256": "56f84f9d38161b180be3500b692008eb76d60490c42301e6297184cad620a23b",
+    "sections": [
+      {
+        "page": {
+          "w": "11906",
+          "h": "16838"
+        },
+        "margins": {
+          "top": "1440",
+          "right": "1066",
+          "bottom": "1440",
+          "left": "1380",
+          "header": "851",
+          "footer": "992",
+          "gutter": "0"
+        },
+        "columns": {
+          "space": "720",
+          "num": "1"
+        },
+        "grid": {
+          "type": "lines",
+          "linePitch": "312",
+          "charSpace": "0"
+        }
+      }
+    ],
+    "roles": {
+      "篇标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 16.0
+            },
+            "count": 12
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 16.0
+            },
+            "count": 12
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "项目标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 16.0
+            },
+            "count": 16
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "栏目标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 24
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 6
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 4
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": "0",
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "正文": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 4688
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 2588
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 12
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "420",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 79
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "both",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "420",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 3
+          }
+        ]
+      },
+      "图表题注": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 370
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 111
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "80",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 23
+          }
+        ]
+      },
+      "任务及实训标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 15.0
+            },
+            "count": 65
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 15.0
+            },
+            "count": 14
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "200",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 5
+          }
+        ]
+      },
+      "三级标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 12.0
+            },
+            "count": 130
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 12.0
+            },
+            "count": 54
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "120",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "480",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 9
+          }
+        ]
+      },
+      "表头文字": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 312
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 145
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 49
+          }
+        ]
+      },
+      "表体文字": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 1529
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 308
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 160
+          },
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 60
+          }
+        ]
+      },
+      "页脚": {
+        "fonts": [],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "403",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      }
+    },
+    "fills": [
+      {
+        "value": {
+          "color": "auto",
+          "fill": "FFFFFF",
+          "row": "表体",
+          "val": "clear"
+        },
+        "count": 220
+      },
+      {
+        "value": {
+          "color": "auto",
+          "fill": "D9D9D9",
+          "row": "表头",
+          "val": "clear"
+        },
+        "count": 48
+      },
+      {
+        "value": {
+          "color": "auto",
+          "fill": "FFFFFF",
+          "row": "表头",
+          "val": "clear"
+        },
+        "count": 1
+      }
+    ],
+    "borders": [
+      {
+        "value": {
+          "bottom": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "insideH": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "insideV": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "left": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "right": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "top": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          }
+        },
+        "count": 14
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "sha256": "f9da4629ae62c49fd7919c456877da66a749fffe4af3cc319fb28947357e4014",
+    "sections": [
+      {
+        "page": {
+          "w": "11906",
+          "h": "16838"
+        },
+        "margins": {
+          "top": "1440",
+          "right": "1066",
+          "bottom": "1440",
+          "left": "1380",
+          "header": "851",
+          "footer": "992",
+          "gutter": "0"
+        },
+        "columns": {
+          "space": "720",
+          "num": "1"
+        },
+        "grid": {
+          "type": "lines",
+          "linePitch": "312",
+          "charSpace": "0"
+        }
+      }
+    ],
+    "roles": {
+      "篇标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 16.0
+            },
+            "count": 12
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 16.0
+            },
+            "count": 12
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "项目标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 16.0
+            },
+            "count": 19
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "栏目标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 24
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 6
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 4
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": "0",
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      },
+      "正文": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 4787
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 2703
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 12
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "420",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 73
+          },
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "both",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "420",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 3
+          }
+        ]
+      },
+      "图表题注": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 345
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 35
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "80",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 23
+          }
+        ]
+      },
+      "任务及实训标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 15.0
+            },
+            "count": 61
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 15.0
+            },
+            "count": 15
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "200",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 5
+          }
+        ]
+      },
+      "三级标题": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 12.0
+            },
+            "count": 110
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 12.0
+            },
+            "count": 28
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "120",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "480",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 9
+          }
+        ]
+      },
+      "表头文字": {
+        "fonts": [
+          {
+            "value": {
+              "bold": true,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 446
+          },
+          {
+            "value": {
+              "bold": true,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 112
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 50
+          }
+        ]
+      },
+      "表体文字": {
+        "fonts": [
+          {
+            "value": {
+              "bold": false,
+              "font": "宋体",
+              "script": "中文",
+              "size": 10.5
+            },
+            "count": 1713
+          },
+          {
+            "value": {
+              "bold": false,
+              "font": "Times New Roman",
+              "script": "西文",
+              "size": 10.5
+            },
+            "count": 449
+          }
+        ],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "left",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 187
+          },
+          {
+            "value": {
+              "after": "60",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "60",
+              "beforeLines": null,
+              "firstLine": "0",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": "300",
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 70
+          }
+        ]
+      },
+      "页脚": {
+        "fonts": [],
+        "paragraphs": [
+          {
+            "value": {
+              "after": "0",
+              "afterLines": null,
+              "alignment": "center",
+              "before": "0",
+              "beforeLines": null,
+              "firstLine": "403",
+              "firstLineChars": null,
+              "hanging": null,
+              "left": "0",
+              "line": null,
+              "lineRule": "auto",
+              "right": "0"
+            },
+            "count": 1
+          }
+        ]
+      }
+    },
+    "fills": [
+      {
+        "value": {
+          "color": "auto",
+          "fill": "FFFFFF",
+          "row": "表体",
+          "val": "clear"
+        },
+        "count": 257
+      },
+      {
+        "value": {
+          "color": "auto",
+          "fill": "D9D9D9",
+          "row": "表头",
+          "val": "clear"
+        },
+        "count": 48
+      },
+      {
+        "value": {
+          "color": "auto",
+          "fill": "FFFFFF",
+          "row": "表头",
+          "val": "clear"
+        },
+        "count": 2
+      }
+    ],
+    "borders": [
+      {
+        "value": {
+          "bottom": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "insideH": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "insideV": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "left": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "right": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          },
+          "top": {
+            "color": "7F7F7F",
+            "space": "0",
+            "sz": "6",
+            "val": "single"
+          }
+        },
+        "count": 15
+      }
+    ]
+  }
+]

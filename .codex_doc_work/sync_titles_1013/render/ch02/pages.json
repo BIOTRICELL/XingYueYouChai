@@ -1,0 +1,97 @@
+{
+  "Chapter": 2,
+  "Pages": 32,
+  "Pdf": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\sync_titles_1013\\render\\ch02\\document.pdf",
+  "Headings": [
+    {
+      "Kind": "project",
+      "Text": "项目二 Unity游戏开发基础",
+      "Page": 1
+    },
+    {
+      "Kind": "part",
+      "Text": "PART01 基础认知篇",
+      "Page": 1
+    },
+    {
+      "Kind": "section",
+      "Text": "一、Unity Hub安装与版本配置",
+      "Page": 2
+    },
+    {
+      "Kind": "section",
+      "Text": "三、脚本编辑器配置与VS Code应用",
+      "Page": 6
+    },
+    {
+      "Kind": "section",
+      "Text": "一、Unity界面布局与场景视图操作",
+      "Page": 9
+    },
+    {
+      "Kind": "section",
+      "Text": "二、资源导入与项目组织规范",
+      "Page": 13
+    },
+    {
+      "Kind": "section",
+      "Text": "一、GameObject与场景层级组织",
+      "Page": 16
+    },
+    {
+      "Kind": "section",
+      "Text": "三、常用核心组件的添加与配置",
+      "Page": 19
+    },
+    {
+      "Kind": "section",
+      "Text": "一、2D场景元素与摄像机设置",
+      "Page": 22
+    },
+    {
+      "Kind": "section",
+      "Text": "二、预制体创建与资源复用",
+      "Page": 25
+    },
+    {
+      "Kind": "new_training_title",
+      "Text": "Unity 2D基础场景搭建与项目规范实践",
+      "Page": 30
+    },
+    {
+      "Kind": "example_log_level",
+      "Text": "一、项目基本信息",
+      "Page": 28
+    },
+    {
+      "Kind": "example_log_level",
+      "Text": "二、资源目录与命名记录",
+      "Page": 28
+    },
+    {
+      "Kind": "example_log_level",
+      "Text": "三、Level01场景结构记录",
+      "Page": 29
+    },
+    {
+      "Kind": "example_log_level",
+      "Text": "四、核心对象与组件记录",
+      "Page": 29
+    },
+    {
+      "Kind": "example_log_level",
+      "Text": "五、Prefab创建与复用记录",
+      "Page": 29
+    },
+    {
+      "Kind": "example_log_level",
+      "Text": "六、2D URP检查与问题处理记录",
+      "Page": 30
+    },
+    {
+      "Kind": "example_log_level",
+      "Text": "七、AI辅助记录",
+      "Page": 30
+    }
+  ]
+}

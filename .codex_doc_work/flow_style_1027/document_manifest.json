@@ -1,0 +1,1007 @@
+[
+  {
+    "chapter": 1,
+    "source": "E:\\写教材\\1013样章\\样章01.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\documents\\样章01.docx",
+    "original_sha256": "3ebfcd79d79bd8d587d424b66729905d75adffc095fc308c7518d754d6a75d73",
+    "sha256": "39ee00101ee8f4941ba021f1642d05626d13df09fd72aca209d8a74ff32d9dc0",
+    "figures": [
+      {
+        "figure": "1-1",
+        "part": "word/media/image1.png",
+        "caption": "图1-1 传统游戏AI与生成式AI作用关系示意",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章01-图\\图1-1 传统游戏AI与生成式AI作用关系示意.png",
+        "dimensions": [
+          3000,
+          1130
+        ],
+        "mode": "redraw"
+      },
+      {
+        "figure": "1-4",
+        "part": "word/media/image6.png",
+        "caption": "图1-4 Unity游戏项目开发流程",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章01-图\\图1-4 Unity游戏项目开发流程.png",
+        "dimensions": [
+          3000,
+          4170
+        ],
+        "mode": "redraw"
+      },
+      {
+        "figure": "1-5",
+        "part": "word/media/image7.png",
+        "caption": "图1-5 Unity与AI协同开发闭环",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章01-图\\图1-5 Unity与AI协同开发闭环.png",
+        "dimensions": [
+          3000,
+          858
+        ],
+        "mode": "redraw"
+      }
+    ],
+    "changed_parts": [
+      "word/document.xml",
+      "word/media/image1.png",
+      "word/media/image6.png",
+      "word/media/image7.png",
+      "word/settings.xml"
+    ],
+    "changed": true
+  },
+  {
+    "chapter": 3,
+    "source": "E:\\写教材\\1013样章\\样章03.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\documents\\样章03.docx",
+    "original_sha256": "ababdc447ce3bbfec1103e377ccd2a1a939823307a6065709f99656fd63fa6c0",
+    "sha256": "06f177d06c1fef33c12d9c212116c3f0850aa25590ef55de217d2dd7746d33f2",
+    "figures": [
+      {
+        "figure": "3-1",
+        "part": "word/media/image1.png",
+        "caption": "图3-1游戏类型、玩家动词与核心玩法的关系",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章03-图\\图3-01.png",
+        "dimensions": [
+          3833,
+          2566
+        ],
+        "mode": "redraw"
+      },
+      {
+        "figure": "3-2",
+        "part": "word/media/image2.png",
+        "caption": "图3-2 《星跃邮差》核心玩法循环",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章03-图\\图3-02.png",
+        "dimensions": [
+          3833,
+          2250
+        ],
+        "mode": "redraw"
+      },
+      {
+        "figure": "3-3",
+        "part": "word/media/image3.png",
+        "caption": "图3-3目标用户画像卡示例",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章03-图\\图3-03.png",
+        "dimensions": [
+          3833,
+          2016
+        ],
+        "mode": "redraw"
+      },
+      {
+        "figure": "3-4",
+        "part": "word/media/image4.png",
+        "caption": "图3-4输入—规则—状态—反馈闭环",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章03-图\\图3-04.png",
+        "dimensions": [
+          3833,
+          2041
+        ],
+        "mode": "redraw"
+      },
+      {
+        "figure": "3-5",
+        "part": "word/media/image5.png",
+        "caption": "图3-5 AI辅助主题与世界观设计流程",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章03-图\\图3-05.png",
+        "dimensions": [
+          3833,
+          2041
+        ],
+        "mode": "redraw"
+      },
+      {
+        "figure": "3-6",
+        "part": "word/media/image6.png",
+        "caption": "图3-6 AI生成主题候选与人工批注示例",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章03-图\\图3-06.png",
+        "dimensions": [
+          3833,
+          3291
+        ],
+        "mode": "redraw"
+      },
+      {
+        "figure": "3-7",
+        "part": "word/media/image7.png",
+        "caption": "图3-7玩法机制—角色能力—关卡元素映射",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章03-图\\图3-07.png",
+        "dimensions": [
+          3833,
+          2566
+        ],
+        "mode": "redraw"
+      },
+      {
+        "figure": "3-8",
+        "part": "word/media/image8.png",
+        "caption": "图3-8 《星跃邮差》角色关系与功能图",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章03-图\\图3-08.png",
+        "dimensions": [
+          3833,
+          2833
+        ],
+        "mode": "redraw"
+      },
+      {
+        "figure": "3-9",
+        "part": "word/media/image9.png",
+        "caption": "图3-9任务流程与剧情信息并行结构",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章03-图\\图3-09.png",
+        "dimensions": [
+          3833,
+          3116
+        ],
+        "mode": "redraw"
+      },
+      {
+        "figure": "3-10",
+        "part": "word/media/image10.png",
+        "caption": "图3-10轻量级游戏策划案结构",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章03-图\\图3-10.png",
+        "dimensions": [
+          3833,
+          2566
+        ],
+        "mode": "redraw"
+      },
+      {
+        "figure": "3-11",
+        "part": "word/media/image11.png",
+        "caption": "图3-11 AI辅助策划文档撰写与人工审核闭环",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章03-图\\图3-11.png",
+        "dimensions": [
+          3833,
+          2875
+        ],
+        "mode": "redraw"
+      },
+      {
+        "figure": "3-12",
+        "part": "word/media/image12.png",
+        "caption": "图3-12 《星跃邮差》低保真原型四格流程",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章03-图\\图3-12.png",
+        "dimensions": [
+          3833,
+          3833
+        ],
+        "mode": "redraw"
+      },
+      {
+        "figure": "3-13",
+        "part": "word/media/image13.png",
+        "caption": "图3-13低保真原型验证闭环",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章03-图\\图3-13.png",
+        "dimensions": [
+          3833,
+          2875
+        ],
+        "mode": "redraw"
+      },
+      {
+        "figure": "3-14",
+        "part": "word/media/image14.png",
+        "caption": "图3-14项目实训成果包结构",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章03-图\\图3-14.png",
+        "dimensions": [
+          3833,
+          3633
+        ],
+        "mode": "redraw"
+      }
+    ],
+    "changed_parts": [
+      "word/document.xml",
+      "word/media/image1.png",
+      "word/media/image10.png",
+      "word/media/image11.png",
+      "word/media/image12.png",
+      "word/media/image13.png",
+      "word/media/image14.png",
+      "word/media/image2.png",
+      "word/media/image3.png",
+      "word/media/image4.png",
+      "word/media/image5.png",
+      "word/media/image6.png",
+      "word/media/image7.png",
+      "word/media/image8.png",
+      "word/media/image9.png",
+      "word/settings.xml"
+    ],
+    "changed": true
+  },
+  {
+    "chapter": 4,
+    "source": "E:\\写教材\\1013样章\\样章04.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\documents\\样章04.docx",
+    "original_sha256": "bcc7dd8a3e024c1109043061d5a628f485eafdd1449f1a1ae5b77d3b62f15430",
+    "sha256": "007132dbf9324eb990b5779a7c738a26826290436e348f780cb53d36ed20d407",
+    "figures": [
+      {
+        "figure": "4-1",
+        "part": "word/media/image1.png",
+        "caption": "图4-1　体验关键词与美术风格要素映射",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章04-图\\图4-1 体验关键词与美术风格要素映射.png",
+        "dimensions": [
+          3000,
+          1580
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "4-10",
+        "part": "word/media/image10.png",
+        "caption": "图4-10　UI图标的状态变化",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章04-图\\图4-10 UI图标的状态变化.png",
+        "dimensions": [
+          3000,
+          1910
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "4-11",
+        "part": "word/media/image11.png",
+        "caption": "图4-11　AI生成美术资源的来源与审核证据链",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章04-图\\图4-11 AI生成美术资源的来源与审核证据链.png",
+        "dimensions": [
+          3000,
+          1680
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "4-12",
+        "part": "word/media/image12.png",
+        "caption": "图4-12　AI美术素材审核与风格修正闭环",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章04-图\\图4-12 AI美术素材审核与风格修正闭环.png",
+        "dimensions": [
+          3000,
+          1680
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "4-13",
+        "part": "word/media/image13.png",
+        "caption": "图4-13　2D美术资源导入Unity的工作流程",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章04-图\\图4-13 2D美术资源导入Unity的工作流程.png",
+        "dimensions": [
+          3000,
+          1680
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "4-14",
+        "part": "word/media/image14.png",
+        "caption": "图4-14　项目四实训成果包结构",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章04-图\\图4-14 项目四实训成果包结构.png",
+        "dimensions": [
+          3000,
+          1750
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "4-2",
+        "part": "word/media/image2.png",
+        "caption": "图4-2　游戏美术风格规范的约束层级",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章04-图\\图4-2 游戏美术风格规范的约束层级.png",
+        "dimensions": [
+          3000,
+          1730
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "4-3",
+        "part": "word/media/image3.png",
+        "caption": "图4-3　《星跃邮差》功能色与信息层级",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章04-图\\图4-3 星跃邮差功能色与信息层级.png",
+        "dimensions": [
+          3000,
+          1670
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "4-4",
+        "part": "word/media/image4.png",
+        "caption": "图4-4　平台跳跃场景的构图与视线引导",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章04-图\\图4-4 平台跳跃场景的构图与视线引导.png",
+        "dimensions": [
+          3000,
+          1900
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "4-5",
+        "part": "word/media/image5.png",
+        "caption": "图4-5　AI辅助角色原画生成与审核流程",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章04-图\\图4-5 AI辅助角色原画生成与审核流程.png",
+        "dimensions": [
+          3000,
+          1680
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "4-6",
+        "part": "word/media/image6.png",
+        "caption": "图4-6　角色动作关键帧设定",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章04-图\\图4-6 角色动作关键帧设定.png",
+        "dimensions": [
+          3000,
+          1800
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "4-8",
+        "part": "word/media/image8.png",
+        "caption": "图4-8　道具功能族与状态变体设计",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章04-图\\图4-8 道具功能族与状态变体设计.png",
+        "dimensions": [
+          3000,
+          1740
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "4-9",
+        "part": "word/media/image9.png",
+        "caption": "图4-9　《星跃邮差》游戏界面信息层级",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章04-图\\图4-9 星跃邮差游戏界面信息层级.png",
+        "dimensions": [
+          3000,
+          1800
+        ],
+        "mode": "matching_master"
+      }
+    ],
+    "changed_parts": [
+      "word/media/image1.png",
+      "word/media/image10.png",
+      "word/media/image11.png",
+      "word/media/image12.png",
+      "word/media/image13.png",
+      "word/media/image14.png",
+      "word/media/image2.png",
+      "word/media/image3.png",
+      "word/media/image4.png",
+      "word/media/image6.png",
+      "word/media/image8.png",
+      "word/media/image9.png",
+      "word/settings.xml"
+    ],
+    "changed": true
+  },
+  {
+    "chapter": 5,
+    "source": "E:\\写教材\\1013样章\\样章05.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\documents\\样章05.docx",
+    "original_sha256": "093cbf5ce06388ecc4e2de4d40995cf6c37f332d4bfccae4059710a516e9ad9d",
+    "sha256": "e61b81ea9210b06bf78af5a8b85db3d57a620bd60dfb4f83280b062a97e33f70",
+    "figures": [
+      {
+        "figure": "5-10",
+        "part": "word/media/image10.png",
+        "caption": "图5-10　项目实训成果包结构",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章05-图\\图5-10　项目实训成果包结构.png",
+        "dimensions": [
+          3000,
+          1500
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "5-1",
+        "part": "word/media/image1.png",
+        "caption": "图5-1　2D游戏场景的功能分层",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章05-图\\图5-1　2D游戏场景的功能分层.png",
+        "dimensions": [
+          3000,
+          1490
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "5-2",
+        "part": "word/media/image2.png",
+        "caption": "图5-2　《星跃邮差》场景层级与Tilemap组织",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章05-图\\图5-2　《星跃邮差》场景层级与Tilemap组织.png",
+        "dimensions": [
+          3000,
+          1610
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "5-3",
+        "part": "word/media/image3.png",
+        "caption": "图5-3　关卡动线与角色能力范围",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章05-图\\图5-3　关卡动线与角色能力范围.png",
+        "dimensions": [
+          3000,
+          1520
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "5-4",
+        "part": "word/media/image4.png",
+        "caption": "图5-4　《星跃邮差》单关任务流程",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章05-图\\图5-4　《星跃邮差》单关任务流程.png",
+        "dimensions": [
+          3000,
+          1140
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "5-6",
+        "part": "word/media/image6.png",
+        "caption": "图5-6　场景引导与操作反馈链",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章05-图\\图5-6　场景引导与操作反馈链.png",
+        "dimensions": [
+          3000,
+          1520
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "5-7",
+        "part": "word/media/image7.png",
+        "caption": "图5-7　AI辅助关卡创意到灰盒验证流程",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章05-图\\图5-7　AI辅助关卡创意到灰盒验证流程.png",
+        "dimensions": [
+          3000,
+          1140
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "5-8",
+        "part": "word/media/image8.png",
+        "caption": "图5-8　基于试玩证据的关卡迭代闭环",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章05-图\\图5-8　基于试玩证据的关卡迭代闭环.png",
+        "dimensions": [
+          3000,
+          1570
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "5-9",
+        "part": "word/media/image9.png",
+        "caption": "图5-9　场景性能诊断与验证流程",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章05-图\\图5-9　场景性能诊断与验证流程.png",
+        "dimensions": [
+          3000,
+          1140
+        ],
+        "mode": "matching_master"
+      }
+    ],
+    "changed_parts": [
+      "word/media/image1.png",
+      "word/media/image10.png",
+      "word/media/image2.png",
+      "word/media/image3.png",
+      "word/media/image4.png",
+      "word/media/image6.png",
+      "word/media/image7.png",
+      "word/media/image8.png",
+      "word/media/image9.png",
+      "word/settings.xml"
+    ],
+    "changed": true
+  },
+  {
+    "chapter": 6,
+    "source": "E:\\写教材\\1013样章\\样章06.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\documents\\样章06.docx",
+    "original_sha256": "f05e3f02bbbc9043442d5a6392048f74c340810e1891c1e73587ee17f8938e11",
+    "sha256": "99fee5b177ca34b26eb5732add39f94d134b33a1361d16f63fcb1bacc46aeb4c",
+    "figures": [
+      {
+        "figure": "6-3",
+        "part": "word/media/image3.png",
+        "caption": "图6-3  收集与按键互动的两条流程",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章06-图\\图6-3 收集与按键互动的两条流程.png",
+        "dimensions": [
+          3000,
+          2460
+        ],
+        "mode": "matching_master"
+      }
+    ],
+    "changed_parts": [
+      "word/media/image3.png",
+      "word/settings.xml"
+    ],
+    "changed": true
+  },
+  {
+    "chapter": 7,
+    "source": "E:\\写教材\\1013样章\\样章07.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\documents\\样章07.docx",
+    "original_sha256": "a9a544a5eb97ebce494decf961a76363bc730791654ddaf5840483b93b355e29",
+    "sha256": "7e06169ac59c0898a7920f75ffba07bf4b0121dd08dbf88836d540823eec9355",
+    "figures": [
+      {
+        "figure": "7-5",
+        "part": "word/media/image5.png",
+        "caption": "图7-5 Guide与Citizens对象配置",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章07-图\\图7-5 Guide与Citizens对象配置.png",
+        "dimensions": [
+          3000,
+          2460
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "7-6",
+        "part": "word/media/image6.png",
+        "caption": "图7-6  第七章实训成果结构",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章07-图\\图7-6 第七章实训成果结构.png",
+        "dimensions": [
+          3000,
+          2180
+        ],
+        "mode": "matching_master"
+      }
+    ],
+    "changed_parts": [
+      "word/media/image5.png",
+      "word/media/image6.png",
+      "word/settings.xml"
+    ],
+    "changed": true
+  },
+  {
+    "chapter": 8,
+    "source": "E:\\写教材\\1013样章\\样章08.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\documents\\样章08.docx",
+    "original_sha256": "3f8f9b1da73a2cb5f4866c17324459a298bac14b183cefb33c0a74a4ad7537e4",
+    "sha256": "f47eda2bfa410b0e1e37650704fb97c507df847d01fe44c9920bfef03a29b5e0",
+    "figures": [
+      {
+        "figure": "8-1",
+        "part": "word/media/image1.png",
+        "caption": "图8-1  动作事件与声音时间对齐",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章08-图\\图8-1 动作事件与声音时间对齐.png",
+        "dimensions": [
+          3000,
+          2310
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "8-4",
+        "part": "word/media/image4.png",
+        "caption": "图8-4  项目实训成果包结构",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章08-图\\图8-4 项目实训成果包结构.png",
+        "dimensions": [
+          3000,
+          2400
+        ],
+        "mode": "matching_master"
+      }
+    ],
+    "changed_parts": [
+      "word/media/image1.png",
+      "word/media/image4.png",
+      "word/settings.xml"
+    ],
+    "changed": true
+  },
+  {
+    "chapter": 9,
+    "source": "E:\\写教材\\1013样章\\样章09.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\documents\\样章09.docx",
+    "original_sha256": "8920cf105f6ab495c03890b0b127d41eae9f2cec81f5923363e6b10f18a78911",
+    "sha256": "0fd2899c2bfadee64cb14350f0edf4ab0f94e940c2b3f8434a8f8a97023cd6ed",
+    "figures": [
+      {
+        "figure": "9-1",
+        "part": "word/media/image1.png",
+        "caption": "图9-1  当前项目Canvas分层与数据流",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章09-图\\图9-1 当前项目Canvas分层与数据流.png",
+        "dimensions": [
+          3000,
+          2220
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "9-2",
+        "part": "word/media/image2.png",
+        "caption": "图9-2  生命值爱心与GameOverPanel的Inspector绑定",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章09-图\\图9-2 五颗爱心与GameOverPanel的Inspector绑定.png",
+        "dimensions": [
+          3000,
+          1960
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "9-3",
+        "part": "word/media/image3.png",
+        "caption": "图9-3  E键提示对象层级与屏幕跟随",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章09-图\\图9-3 E键提示对象层级与屏幕跟随.png",
+        "dimensions": [
+          3000,
+          2480
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "9-4",
+        "part": "word/media/image4.png",
+        "caption": "图9-4  Guide对话框与机械鸟警觉图标",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章09-图\\图9-4 Guide对话框与机械鸟警觉图标.png",
+        "dimensions": [
+          3000,
+          2020
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "9-5",
+        "part": "word/media/image5.png",
+        "caption": "图9-5  StartMenu场景层级与主菜单",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章09-图\\图9-5 StartMenu场景层级与主菜单.png",
+        "dimensions": [
+          3000,
+          2290
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "9-6",
+        "part": "word/media/image6.png",
+        "caption": "图9-6  PauseMenuCanvas层级与覆盖关系",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章09-图\\图9-6 PauseMenuCanvas层级与覆盖关系.png",
+        "dimensions": [
+          3000,
+          2340
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "9-7",
+        "part": "word/media/image7.png",
+        "caption": "图9-7  设置面板的分辨率与音量绑定",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章09-图\\图9-7 设置面板的分辨率与音量绑定.png",
+        "dimensions": [
+          3000,
+          2440
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "9-8",
+        "part": "word/media/image8.png",
+        "caption": "图9-8  主菜单与暂停菜单完整导航流程",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章09-图\\图9-8 主菜单与暂停菜单完整导航流程.png",
+        "dimensions": [
+          3000,
+          2320
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "9-9",
+        "part": "word/media/image9.png",
+        "caption": "图9-9  项目实训成果包结构",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章09-图\\图9-9 项目实训成果包结构.png",
+        "dimensions": [
+          3000,
+          2300
+        ],
+        "mode": "matching_master"
+      }
+    ],
+    "changed_parts": [
+      "word/media/image1.png",
+      "word/media/image2.png",
+      "word/media/image3.png",
+      "word/media/image4.png",
+      "word/media/image5.png",
+      "word/media/image6.png",
+      "word/media/image7.png",
+      "word/media/image8.png",
+      "word/media/image9.png",
+      "word/settings.xml"
+    ],
+    "changed": true
+  },
+  {
+    "chapter": 10,
+    "source": "E:\\写教材\\1013样章\\样章10.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\documents\\样章10.docx",
+    "original_sha256": "56f84f9d38161b180be3500b692008eb76d60490c42301e6297184cad620a23b",
+    "sha256": "cbc60215b45d2286c9fca3b4fcc8626b9a880e54210b545685a897c5a933c188",
+    "figures": [
+      {
+        "figure": "10-10",
+        "part": "word/media/image10.png",
+        "caption": "图10-10　项目实训成果包结构",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章10-图\\图10-10　项目实训成果包结构.png",
+        "dimensions": [
+          3000,
+          1500
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "10-1",
+        "part": "word/media/image1.png",
+        "caption": "图10-1　《星跃邮差》全流程测试路径",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章10-图\\图10-1　《星跃邮差》全流程测试路径.png",
+        "dimensions": [
+          3000,
+          1140
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "10-2",
+        "part": "word/media/image2.png",
+        "caption": "图10-2　Unity性能分析与优化闭环",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章10-图\\图10-2　Unity性能分析与优化闭环.png",
+        "dimensions": [
+          3000,
+          1570
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "10-3",
+        "part": "word/media/image3.png",
+        "caption": "图10-3　AI辅助测试与缺陷分析流程",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章10-图\\图10-3　AI辅助测试与缺陷分析流程.png",
+        "dimensions": [
+          3000,
+          1140
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "10-4",
+        "part": "word/media/image4.png",
+        "caption": "图10-4　Unity PC构建与验证流程",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章10-图\\图10-4　Unity PC构建与验证流程.png",
+        "dimensions": [
+          3000,
+          1140
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "10-5",
+        "part": "word/media/image5.png",
+        "caption": "图10-5　线上平台发布工作流",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章10-图\\图10-5　线上平台发布工作流.png",
+        "dimensions": [
+          3000,
+          1140
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "10-6",
+        "part": "word/media/image6.png",
+        "caption": "图10-6　版本更新与维护闭环",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章10-图\\图10-6　版本更新与维护闭环.png",
+        "dimensions": [
+          3000,
+          1570
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "10-7",
+        "part": "word/media/image7.png",
+        "caption": "图10-7　《星跃邮差》开发全流程复盘",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章10-图\\图10-7　《星跃邮差》开发全流程复盘.png",
+        "dimensions": [
+          3000,
+          1390
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "10-8",
+        "part": "word/media/image8.png",
+        "caption": "图10-8　《星跃邮差》作品集项目页结构",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章10-图\\图10-8　《星跃邮差》作品集项目页结构.png",
+        "dimensions": [
+          3000,
+          1520
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "10-9",
+        "part": "word/media/image9.png",
+        "caption": "图10-9　小型游戏项目协作看板",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章10-图\\图10-9　小型游戏项目协作看板.png",
+        "dimensions": [
+          3000,
+          1550
+        ],
+        "mode": "matching_master"
+      }
+    ],
+    "changed_parts": [
+      "word/media/image10.png",
+      "word/media/image2.png",
+      "word/media/image3.png",
+      "word/media/image4.png",
+      "word/media/image5.png",
+      "word/media/image6.png",
+      "word/media/image7.png",
+      "word/media/image8.png",
+      "word/settings.xml"
+    ],
+    "changed": true
+  },
+  {
+    "chapter": 11,
+    "source": "E:\\写教材\\1013样章\\样章11.docx",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\documents\\样章11.docx",
+    "original_sha256": "f9da4629ae62c49fd7919c456877da66a749fffe4af3cc319fb28947357e4014",
+    "sha256": "4eee10ce8945d9f2209ab37a9bf2a13aeac60b08f022d377984e2af9cc9fff71",
+    "figures": [
+      {
+        "figure": "11-10",
+        "part": "word/media/image10.png",
+        "caption": "图11-10　项目实训成果包结构",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章11-图\\图11-10　项目实训成果包结构.png",
+        "dimensions": [
+          3000,
+          1500
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "11-1",
+        "part": "word/media/image1.png",
+        "caption": "图11-1　综合项目一页项目简报",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章11-图\\图11-1　综合项目一页项目简报.png",
+        "dimensions": [
+          3000,
+          1520
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "11-2",
+        "part": "word/media/image2.png",
+        "caption": "图11-2　综合项目模块依赖与责任分工",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章11-图\\图11-2　综合项目模块依赖与责任分工.png",
+        "dimensions": [
+          3000,
+          1640
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "11-3",
+        "part": "word/media/image3.png",
+        "caption": "图11-3　综合项目进度与关键路径",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章11-图\\图11-3　综合项目进度与关键路径.png",
+        "dimensions": [
+          3000,
+          1390
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "11-4",
+        "part": "word/media/image4.png",
+        "caption": "图11-4　综合项目垂直切片结构",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章11-图\\图11-4　综合项目垂直切片结构.png",
+        "dimensions": [
+          3000,
+          1140
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "11-5",
+        "part": "word/media/image5.png",
+        "caption": "图11-5　道具事件与胜负判定中心",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章11-图\\图11-5　道具事件与胜负判定中心.png",
+        "dimensions": [
+          3000,
+          1460
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "11-6",
+        "part": "word/media/image6.png",
+        "caption": "图11-6　美术音效资源整合流程",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章11-图\\图11-6　美术音效资源整合流程.png",
+        "dimensions": [
+          3000,
+          1140
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "11-7",
+        "part": "word/media/image7.png",
+        "caption": "图11-7　AI辅助优化的变更控制流程",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章11-图\\图11-7　AI辅助优化的变更控制流程.png",
+        "dimensions": [
+          3000,
+          1140
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "11-8",
+        "part": "word/media/image8.png",
+        "caption": "图11-8　综合项目交付文档关系",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章11-图\\图11-8　综合项目交付文档关系.png",
+        "dimensions": [
+          3000,
+          1500
+        ],
+        "mode": "matching_master"
+      },
+      {
+        "figure": "11-9",
+        "part": "word/media/image9.png",
+        "caption": "图11-9　综合项目最终展示与答辩结构",
+        "png": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\flow_style_1027\\images\\样章11-图\\图11-9　综合项目最终展示与答辩结构.png",
+        "dimensions": [
+          3000,
+          1390
+        ],
+        "mode": "matching_master"
+      }
+    ],
+    "changed_parts": [
+      "word/media/image1.png",
+      "word/media/image10.png",
+      "word/media/image2.png",
+      "word/media/image3.png",
+      "word/media/image4.png",
+      "word/media/image5.png",
+      "word/media/image6.png",
+      "word/media/image7.png",
+      "word/media/image8.png",
+      "word/media/image9.png",
+      "word/settings.xml"
+    ],
+    "changed": true
+  }
+]

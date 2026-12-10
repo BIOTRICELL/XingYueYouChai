@@ -1,0 +1,182 @@
+{
+  "Chapter": 8,
+  "Pages": 20,
+  "Pdf": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\sync_titles_1013\\render\\ch08\\document.pdf",
+  "Headings": [
+    {
+      "Kind": "task",
+      "Text": "任务一 游戏声音设计基础与AI辅助创意",
+      "Page": 2
+    },
+    {
+      "Kind": "new_section",
+      "Text": "一、游戏音效、配乐与环境声的功能",
+      "Page": 2
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 从玩法事件建立声音优先级",
+      "Page": 2
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 建立幻想蒸汽朋克声音母题",
+      "Page": 2
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "3. 设计两首背景音乐的功能差异",
+      "Page": 3
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "4. 为每种功能选择一首代表音效",
+      "Page": 3
+    },
+    {
+      "Kind": "section",
+      "Text": "二、声音反馈与场景听觉设计",
+      "Page": 5
+    },
+    {
+      "Kind": "new_section",
+      "Text": "三、AI声音提示词与素材筛选",
+      "Page": 5
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 编写AI声音提示词并进行人工筛选",
+      "Page": 5
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 记录原创、来源与发布边界",
+      "Page": 6
+    },
+    {
+      "Kind": "task",
+      "Text": "任务二 声音资源制作与导入规范",
+      "Page": 7
+    },
+    {
+      "Kind": "new_section",
+      "Text": "一、声音资源的格式与命名规范",
+      "Page": 7
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 规划音频目录与命名规则",
+      "Page": 7
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 统一导出规格并检查文件时长",
+      "Page": 7
+    },
+    {
+      "Kind": "new_section",
+      "Text": "二、Unity声音资源导入与试听检查",
+      "Page": 8
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 把工作副本放入Unity工程",
+      "Page": 8
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 检查Unity音频导入设置",
+      "Page": 9
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "3. 试听循环边界与相对响度",
+      "Page": 9
+    },
+    {
+      "Kind": "section",
+      "Text": "三、声音素材来源与版本管理",
+      "Page": 10
+    },
+    {
+      "Kind": "task",
+      "Text": "任务三 Unity音频系统与交互声音实现",
+      "Page": 10
+    },
+    {
+      "Kind": "new_section",
+      "Text": "一、Audio Source、Audio Listener与声音控制结构",
+      "Page": 10
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 理解集中式声音控制结构",
+      "Page": 10
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 创建GameAudioController并配置声源",
+      "Page": 10
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "3. 在两个场景中指定背景音乐与音效",
+      "Page": 11
+    },
+    {
+      "Kind": "new_section",
+      "Text": "二、音效触发、循环播放与空间参数",
+      "Page": 12
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 通过事件播放玩家与UI声音",
+      "Page": 12
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 为交互对象广播声音事件",
+      "Page": 13
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "3. 播放一次性空间音效",
+      "Page": 14
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "4. 控制vent、BlowMachine与Fan循环声",
+      "Page": 14
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "5. 理解2D声音与空间声音的参数",
+      "Page": 15
+    },
+    {
+      "Kind": "new_section",
+      "Text": "三、音量控制与场景声音验证",
+      "Page": 16
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 连接设置界面的全局音量",
+      "Page": 16
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 取消订阅并完成运行测试",
+      "Page": 16
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "3. 排查常见声音问题",
+      "Page": 17
+    },
+    {
+      "Kind": "training",
+      "Text": "AI辅助游戏声音方案设计与Unity声音反馈实现",
+      "Page": 18
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "path": "[Content_Types].xml",
+    "size": 1689,
+    "sha256": "e90ca394d9f5bf4d62ea461ae2b1953616a435bf0096644dfa863c89d3b0f293"
+  },
+  {
+    "path": "_rels/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "_rels/.rels",
+    "size": 737,
+    "sha256": "514e1846381cb6bcfff105a4b0a17d666cf0ed1f0c120bff73b82226ab7ed977"
+  },
+  {
+    "path": "docProps/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "docProps/app.xml",
+    "size": 565,
+    "sha256": "bf3312bcd4e15dd42d544cfa7b5dd2e14c7c51b2952086c1c6ae64c69f1af7b8"
+  },
+  {
+    "path": "docProps/core.xml",
+    "size": 851,
+    "sha256": "d30e9fc7a32e54aef40763573a4ca81fd81bf11dca2d422a569d7808202a0198"
+  },
+  {
+    "path": "docProps/custom.xml",
+    "size": 750,
+    "sha256": "8e96ecfbf91333fd25b78f58d4623273ba0291475df3eff7457e5dd55a7a4b22"
+  },
+  {
+    "path": "word/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "word/_rels/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "word/_rels/document.xml.rels",
+    "size": 1069,
+    "sha256": "4e015530d0dc70fe8279c2684b2ccc6a2f7759977753206559307c03f3633768"
+  },
+  {
+    "path": "word/document.xml",
+    "size": 286368,
+    "sha256": "bf047f5f2091e748afa214df97d1a846a614b3eeef1401c9c19b879e6f9ee0ff"
+  },
+  {
+    "path": "word/fontTable.xml",
+    "size": 9399,
+    "sha256": "1a74b1aea23b815e576b53eaea0987de66cb964a89b4f842a4add18a666a0fa0"
+  },
+  {
+    "path": "word/footer1.xml",
+    "size": 1300,
+    "sha256": "ef8104a60b0764e624cee9500c680a151358b27c1eee9236b14a719f3f367dcf"
+  },
+  {
+    "path": "word/header1.xml",
+    "size": 1300,
+    "sha256": "ae0e224175c08722660fa2a142d7ebdf1b25f63f86064e2f5622fcdf7ceec7b4"
+  },
+  {
+    "path": "word/numbering.xml",
+    "size": 8605,
+    "sha256": "cc081bc887243dd760196daa33ba209deee861d5e65ccb73771c59162ab4276c"
+  },
+  {
+    "path": "word/settings.xml",
+    "size": 3107,
+    "sha256": "f31cf0aa4a8d09b2c1c7a8e14e8b628efc91e34e5103e6b19b9648c5f68e49cc"
+  },
+  {
+    "path": "word/styles.xml",
+    "size": 57269,
+    "sha256": "6ed3dcee92e14992ca13fa7e32c88cb46ba717519bba4336f41f2379531668bd"
+  },
+  {
+    "path": "word/theme/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "word/theme/theme1.xml",
+    "size": 1961,
+    "sha256": "3437b81270720250a6528716ff830f3a2bb95a3f145c37901c1f9a5e2baa06b9"
+  }
+]

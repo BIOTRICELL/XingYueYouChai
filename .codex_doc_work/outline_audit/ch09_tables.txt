@@ -1,0 +1,322 @@
+教学环节 | 建议课时 | 主要内容
+任务一 | 7 | GameCanvas、生命UI、滑翔能量条与晶体计数
+任务二 | 5 | 交互提示、NPC对话框与敌人警觉提示
+任务三 | 8 | 开始菜单、暂停菜单、设置与UI输入
+项目实训 | 4 | 界面复现、适配测试与问题记录
+合计 | 24 | 布局、编码、绑定、调试与验收
+
+Canvas | 场景/对象 | 渲染模式 | 主要内容
+GameCanvas | SampleScene | Screen Space - Overlay | 生命、能量、晶体、E键提示、GameOverPanel
+PauseMenuCanvas | SampleScene | Screen Space - Overlay | 暂停主面板与设置面板
+StartMenuCanvas | StartMenu | Screen Space - Overlay | 标题、开始、设置、退出
+GuideDialogueCanvas | Guide子对象 | World Space | NPC头顶对话框
+AlertCanvas | Automaton Bird子对象 | World Space | 警觉图标
+
+模块 | 推荐锚点 | 当前位置关系 | 缩放时目标
+HealthPanel | 左上 | 距左、上边缘固定 | 始终可见且不漂向中央
+GlideEnergyPanel | 左上 | 位于生命值下方 | 与爱心整体保持间距
+EnergyShardCounter | 左上或其下 | 图标与数字水平排列 | 计数不被裁切
+InteractionPrompt | 屏幕空间动态定位 | 跟随当前互动对象的屏幕坐标 | 不依赖固定角落
+PausePanel | 四向拉伸 | 全屏遮罩与居中卡片 | 覆盖不同宽高比
+
+命名规则：Canvas表示渲染空间，Panel表示布局容器，Icon表示静态图标，Fill表示可变化填充图，Text表示文字。命名与脚本字段保持一致，能显著降低Inspector拖错引用的概率。
+
+private void Start()
+{
+    HealthChanged?.Invoke(CurrentHealth, maximumHealth);
+}
+
+public void TakeDamage(int amount)
+{
+    if (amount <= 0 || IsDead || Time.time < nextDamageTime)
+        return;
+
+    CurrentHealth = Mathf.Max(0, CurrentHealth - amount);
+    nextDamageTime = Time.time + damageInterval;
+    HealthChanged?.Invoke(CurrentHealth, maximumHealth);
+
+    if (IsDead) Die();
+}
+
+private void OnEnable()
+{
+    playerHealth.HealthChanged += UpdateHearts;
+    playerHealth.Died += ShowGameOver;
+    UpdateHearts(
+        playerHealth.CurrentHealth,
+        playerHealth.MaximumHealth);
+    gameOverPanel.SetActive(false);
+}
+
+private void UpdateHearts(int currentHealth, int maximumHealth)
+{
+    for (int i = 0; i < heartImages.Length; i++)
+        heartImages[i].enabled = i < currentHealth;
+}
+
+private void OnEnable()
+{
+    player.GlideEnergyChanged += UpdateEnergy;
+    UpdateEnergy(
+        player.CurrentGlideEnergy,
+        player.MaximumGlideEnergy);
+}
+
+private void UpdateEnergy(float current, float maximum)
+{
+    energyFill.fillAmount =
+        maximum <= 0f ? 0f : current / maximum;
+}
+
+常见故障：若能量条进入游戏时为空、第一次滑翔后才出现，先检查PlayerMotor.Start是否广播初始值，再检查GlideEnergyUI.OnEnable是否主动调用UpdateEnergy。不要用每帧读取fillAmount来掩盖初始化顺序问题。
+
+private void OnEnable()
+{
+    playerCollectibles.EnergyShardCountChanged += UpdateCount;
+    UpdateCount(playerCollectibles.EnergyShardCount);
+}
+
+private void UpdateCount(int count)
+{
+    countText.text = "× " + count;
+}
+
+数据来源 | 事件/属性 | 显示脚本 | 可视结果
+PlayerHealth | HealthChanged、Died | PlayerHealthUI | 五颗爱心与GameOverPanel
+PlayerMotor | GlideEnergyChanged | GlideEnergyUI | 横向填充能量条
+PlayerCollectibles | EnergyShardCountChanged | EnergyShardCounterUI | 晶体数量文字
+
+编号 | 操作 | 预期结果 | 排查重点
+1 | 直接运行SampleScene，不做任何操作 | 5颗爱心、满能量、晶体0立即显示 | Start广播与OnEnable主动刷新
+2 | 进入机械鸟Attack或陷阱DamageArea | 一次伤害隐藏1颗爱心 | PlayerHealth引用与无敌间隔
+3 | 空中重新按住Space滑翔 | 能量条持续下降 | Fill类型与PlayerMotor事件
+4 | 落地等待 | 能量条逐步恢复 | Grounded判定与事件触发
+5 | 收集EnergyShard | 数量+1且能量增加 | PlayerCollectibles与两个UI模块
+6 | 生命降为0 | GameOverPanel显示并暂停时间 | Died事件与Time.timeScale
+
+public interface IInteractable
+{
+    bool CanInteract { get; }
+    string InteractionPrompt { get; }
+    void Interact(PlayerInteractor interactor);
+}
+
+public event Action<IInteractable> TargetChanged;
+public IInteractable CurrentTarget { get; private set; }
+
+private void ShowTarget(IInteractable target)
+{
+    currentTarget = target;
+    bool shouldShow = target != null && target.CanInteract;
+    promptPanel.gameObject.SetActive(shouldShow);
+
+    if (shouldShow && promptText != null)
+        promptText.text = target.InteractionPrompt;
+}
+
+private void LateUpdate()
+{
+    if (!(currentTarget is MonoBehaviour target) ||
+        target == null || Camera.main == null)
+        return;
+
+    Vector3 worldPosition =
+        target.transform.position + Vector3.up * heightOffset;
+    promptPanel.position =
+        Camera.main.WorldToScreenPoint(worldPosition);
+}
+
+对象 | 出现条件 | 提示作用 | 按E结果
+Guide | 进入对话检测范围且可对话 | 提示与NPC交谈 | 锁定移动并逐句对话
+Mailbox | 进入范围且尚未投递 | 提示执行投递 | Player播放Deliver，邮箱进入Delivered
+
+private void OnEnable()
+{
+    guide.DialogueLineChanged += ShowLine;
+    guide.DialogueEnded += HideDialogue;
+    HideDialogue();
+}
+
+private void ShowLine(string line)
+{
+    dialogueText.text = line;
+    dialoguePanel.SetActive(true);
+}
+
+private void HideDialogue()
+{
+    dialoguePanel.SetActive(false);
+}
+
+世界空间缩放：World Space Canvas的RectTransform尺寸仍以UI像素为单位，放进2D场景后通常需要把Transform Scale调得很小。若气泡巨大，不要先把文字字号改成1，应先检查Canvas缩放。
+
+private void OnEnable()
+{
+    enemy.AlertChanged += ShowAlert;
+    ShowAlert(enemy.IsAlerted);
+}
+
+private void ShowAlert(bool shouldShow)
+{
+    alertIcon.SetActive(shouldShow);
+}
+
+项目 | Guide对话框 | 机械鸟警觉
+父对象 | Guide | Automaton Bird
+局部高度 | 约Y=3.1 | 约Y=2.15
+Sorting Order | 200 | 210
+显示事件 | DialogueLineChanged / DialogueEnded | AlertChanged
+初始状态 | DialoguePanel隐藏 | AlertIcon按IsAlerted同步
+
+现象 | 原因 | 处理方法
+气泡被平台盖住 | Canvas排序低于Platform | 提高Sorting Order或选择前景Sorting Layer
+文字左右镜像 | 翻转了父对象Transform | 只翻转SpriteRenderer.flipX
+提示跑到屏幕外 | 目标接近摄像机边缘 | 后续可对屏幕坐标Clamp；当前先记录为扩展项
+警觉图标一直显示 | 未在状态切换时广播false | 检查AlertChanged与OnDisable
+对话开始时看不到面板 | Panel初始/事件引用错误 | 核对DialogueLineChanged订阅与字段拖拽
+
+父对象 | 子对象 | 组件/职责
+StartMenuCanvas | GameTitle、EnglishTitle | 显示游戏标题
+StartMenuCanvas | MainMenuPanel | 开始、设置、退出按钮容器
+StartMenuCanvas | SettingsPanel | 分辨率、音量与返回
+场景根节点 | EventSystem | InputSystemUIInputModule接收UI输入
+
+public void StartGame()
+{
+    Time.timeScale = 1f;
+    SceneManager.LoadScene(gameSceneName);
+}
+
+public void QuitGame()
+{
+    Application.Quit();
+#if UNITY_EDITOR
+    UnityEditor.EditorApplication.isPlaying = false;
+#endif
+}
+
+按钮 | On Click方法 | 结果
+StartGameButton | MainMenuController.StartGame | 加载SampleScene
+SettingsButton | SettingsMenu.OpenSettings | 主菜单隐藏，设置面板显示
+QuitButton | MainMenuController.QuitGame | 退出构建或停止编辑器运行
+BackButton | SettingsMenu.CloseSettings | 返回MainMenuPanel
+
+构建入口：直接运行SampleScene只能测试关卡HUD与暂停菜单；验证完整流程时，应从Build Settings索引0的StartMenu进入。
+
+private void Update()
+{
+    if (Keyboard.current == null ||
+        !Keyboard.current.escapeKey.wasPressedThisFrame)
+        return;
+
+    if (settingsPanel.activeSelf)
+        settingsMenu.CloseSettings();
+    else if (IsPaused)
+        ResumeGame();
+    else
+        PauseGame();
+}
+
+public void PauseGame()
+{
+    IsPaused = true;
+    pausePanel.SetActive(true);
+    Time.timeScale = 0f;
+}
+
+public void ResumeGame()
+{
+    IsPaused = false;
+    pausePanel.SetActive(false);
+    settingsPanel.SetActive(false);
+    Time.timeScale = 1f;
+}
+
+private void OnDisable()
+{
+    if (IsPaused)
+        Time.timeScale = 1f;
+}
+
+foreach (Resolution resolution in Screen.resolutions)
+{
+    bool alreadyAdded = resolutions.Exists(item =>
+        item.width == resolution.width &&
+        item.height == resolution.height);
+
+    if (alreadyAdded) continue;
+
+    resolutions.Add(resolution);
+    optionNames.Add(
+        resolution.width + " × " + resolution.height);
+}
+
+resolutionDropdown.AddOptions(optionNames);
+resolutionDropdown.SetValueWithoutNotify(selectedIndex);
+resolutionDropdown.RefreshShownValue();
+
+public void SetMusicVolume(float volume)
+{
+    volume = Mathf.Clamp01(volume);
+    AudioListener.volume = volume;
+    volumeValueText.text =
+        Mathf.RoundToInt(volume * 100f) + "%";
+
+    PlayerPrefs.SetFloat("MusicVolume", volume);
+    PlayerPrefs.Save();
+}
+
+设置项 | PlayerPrefs键 | 写入对象 | 当前作用范围
+音量 | MusicVolume | AudioListener.volume | 全局音频
+分辨率宽 | ResolutionWidth | Screen.SetResolution | 显示宽度
+分辨率高 | ResolutionHeight | Screen.SetResolution | 显示高度
+
+动作 | 当前主要输入 | 用途
+Navigate | 键盘方向键 | 在按钮与控件间移动选择
+Submit | Enter、Space | 确认当前按钮或控件
+Cancel | Esc | 取消/返回；暂停逻辑另由脚本读取Esc
+Point | 鼠标位置 | 指针定位
+Click | 鼠标左键 | 点击按钮、Dropdown和Slider
+ScrollWheel | 鼠标滚轮 | 滚动可滚动控件
+
+编号 | 测试路径 | 预期结果 | 失败时检查
+1 | StartMenu→开始游戏 | 进入SampleScene且timeScale=1 | Build Settings与场景名
+2 | StartMenu→设置→返回 | 只在两个面板间切换 | previousPanel引用
+3 | 游戏中按Esc | 暂停面板显示、角色与机关停止 | PausePanel与timeScale
+4 | 暂停→设置→Esc | 回到暂停主面板，仍保持暂停 | Esc分层判断顺序
+5 | 拖动音量后重新运行 | 滑块和百分比读取保存值 | PlayerPrefs与Awake
+6 | 切换分辨率 | Dropdown选中并保存宽高 | SetResolution绑定
+7 | 窗口改为4:3或超宽 | HUD不漂移，中央菜单不裁切 | 锚点、拉伸与Canvas Scaler
+8 | 生命耗尽后停止运行 | 下次运行时间恢复正常 | OnDestroy/OnDisable清理
+
+测试原则：截图只能证明某一帧的外观，不能证明按钮流程、事件订阅和时间恢复正确。每个界面都要沿“进入—操作—返回—再次进入”的完整路径验证。
+
+AI任务 | 应提供的工程信息 | 必须人工验证
+检查HUD信息层级 | Canvas层级、数值变化规则、截图 | 是否遮挡玩法与首次显示
+检查菜单流程 | 按钮清单、返回规则、场景顺序 | 每条按钮路径可操作
+生成测试矩阵 | 分辨率、输入设备、关键状态 | 逐项复测并记录证据
+优化提示文案 | 触发条件、玩家下一步、字符限制 | 实际Text是否换行或裁切
+
+提示词示例：请依据《星跃邮差》当前Canvas层级与事件列表，检查首次进入场景、受伤、滑翔、收集、靠近Guide、机械鸟警觉、打开暂停与返回设置八条路径。只报告可由给定Hierarchy、Inspector和运行记录支持的问题，不虚构未实现的手柄、AudioMixer或结算界面。
+
+任务模块 | 主要任务 | 必备成果
+HUD | 制作生命、滑翔能量与晶体数量 | GameCanvas层级与事件绑定
+场景提示 | 制作E键提示、Guide对话和敌人警觉 | 屏幕/世界空间UI
+开始菜单 | 完成开始、设置与退出 | StartMenu场景与按钮事件
+暂停与设置 | 完成Esc、返回、分辨率与音量 | PauseMenuCanvas与SettingsMenu
+测试 | 验证首次显示、导航、宽高比和时间恢复 | 测试矩阵、截图与问题记录
+
+材料 | 最低要求 | 自检
+界面层级 | 五类Canvas名称与父子关系清晰 | □
+HUD绑定 | 首次显示正确，三类数值变化正常 | □
+空间UI | 交互、对话、警觉出现与隐藏时机正确 | □
+菜单流程 | 开始、暂停、设置、返回、退出可复现 | □
+适配证据 | 至少三种宽高比与键盘/鼠标路径 | □
+问题记录 | 包含修复前后与复测结论 | □
+
+评价维度 | 权重 | 优秀表现
+信息与层级 | 20% | Canvas职责清晰，命名与锚点一致
+技术实现 | 30% | 事件订阅、首次刷新、引用与返回稳定
+交互流程 | 20% | 主菜单、暂停和设置路径完整
+适配与可读性 | 20% | 多宽高比下无关键遮挡与裁切
+文档与证据 | 10% | 工程事实、截图、测试记录可追溯

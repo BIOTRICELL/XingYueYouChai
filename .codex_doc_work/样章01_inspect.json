@@ -1,0 +1,2581 @@
+{
+  "path": "E:\\写教材\\0831样章\\样章01.docx",
+  "sections": 1,
+  "page": {
+    "width": 21.00086111111111,
+    "height": 29.70036111111111,
+    "top": 2.54,
+    "bottom": 2.54,
+    "left": 2.4341666666666666,
+    "right": 1.8803055555555555
+  },
+  "styles": {
+    "Normal": {
+      "font": "Times New Roman",
+      "size": 10.5,
+      "bold": null
+    },
+    "Heading 1": {
+      "font": null,
+      "size": 22.0,
+      "bold": true
+    },
+    "Heading 2": {
+      "font": "Arial",
+      "size": 16.0,
+      "bold": true
+    },
+    "Heading 3": {
+      "font": "Arial",
+      "size": 14.0,
+      "bold": null
+    }
+  },
+  "paragraphs": 105,
+  "tables": 11,
+  "images": 0,
+  "items": [
+    {
+      "kind": "p",
+      "i": 0,
+      "style": "项目",
+      "text": "PART01 基础认知篇",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "PART01 基础认知篇",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 1,
+      "style": "项目",
+      "text": "项目一 AI时代游戏设计开发概述",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "项目一 AI时代游戏设计开发概述",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 2,
+      "style": "Normal",
+      "text": "【项目导读】",
+      "align": "None",
+      "runs": [
+        {
+          "text": "【项目导读】",
+          "font": "宋体",
+          "size": null,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 3,
+      "style": "Normal",
+      "text": "游戏开发是一项综合性较强的数字媒体实践活动，通常经历创意策划、原型验证、美术资源制作、脚本开发、交互调试、测试优化和打包发布等环节。AI工具可以辅助生成文本、图像、代码和方案，但这些结果是否适合项目目标、能否在Unity中运行、是否存在版权和伦理风险，都需要开发者判断。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "游戏开发是一项综合性较强的数字媒体实践活动，通常经历创意策划",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 4,
+      "style": "Normal",
+      "text": "本项目作为后续综合作品的前置准备，将从产业认知、工具认知和创意方案三方面建立学习支架。学习者将在理解游戏开发流程的基础上，尝试使用结构化提示词生成一个适合后续Unity实践的小型游戏概念方案，为后续项目中的美术资源、脚本开发、声音设计、UI制作和综合实战奠定基础。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "本项目作为后续综合作品的前置准备，将从产业认知、工具认知和创",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 5,
+      "style": "Normal",
+      "text": "【学习目标】",
+      "align": "None",
+      "runs": [
+        {
+          "text": "【学习目标】",
+          "font": "宋体",
+          "size": null,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 6,
+      "style": "Normal",
+      "text": "知识目标",
+      "align": "None",
+      "runs": [
+        {
+          "text": "知识目标",
+          "font": "宋体",
+          "size": 11.0,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 7,
+      "style": "Normal",
+      "text": "1.了解传统游戏AI与生成式AI的区别。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "1.了解传统游戏AI与生成式AI的区别。",
+          "font": "宋体",
+          "size": 11.0,
+          "bold": false,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 8,
+      "style": "Normal",
+      "text": "2.理解AI参与游戏开发的主要环节。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "2.理解AI参与游戏开发的主要环节。",
+          "font": "宋体",
+          "size": 11.0,
+          "bold": false,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 9,
+      "style": "Normal",
+      "text": "3.认识Unity与AI协同开发的基本逻辑。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "3.认识Unity与AI协同开发的基本逻辑。",
+          "font": "宋体",
+          "size": 11.0,
+          "bold": false,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 10,
+      "style": "Normal",
+      "text": "技能目标",
+      "align": "None",
+      "runs": [
+        {
+          "text": "技能目标",
+          "font": "宋体",
+          "size": 11.0,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 11,
+      "style": "Normal",
+      "text": "1.能判断AI输出的适用范围。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "1.能判断AI输出的适用范围。",
+          "font": "宋体",
+          "size": 11.0,
+          "bold": false,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 12,
+      "style": "Normal",
+      "text": "2.能用提示词生成小型2D游戏方案。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "2.能用提示词生成小型2D游戏方案。",
+          "font": "宋体",
+          "size": 11.0,
+          "bold": false,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 13,
+      "style": "Normal",
+      "text": "3.能完成方案筛选与迭代优化。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "3.能完成方案筛选与迭代优化。",
+          "font": "宋体",
+          "size": 11.0,
+          "bold": false,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 14,
+      "style": "Normal",
+      "text": "素养目标",
+      "align": "None",
+      "runs": [
+        {
+          "text": "素养目标",
+          "font": "宋体",
+          "size": 11.0,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 15,
+      "style": "Normal",
+      "text": "1.树立技术更新与版权合规意识。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "1.树立技术更新与版权合规意识。",
+          "font": "宋体",
+          "size": 11.0,
+          "bold": false,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 16,
+      "style": "Normal",
+      "text": "2.养成过程记录与协作沟通习惯。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "2.养成过程记录与协作沟通习惯。",
+          "font": "宋体",
+          "size": 11.0,
+          "bold": false,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 17,
+      "style": "Normal",
+      "text": "3.建立验证、修改与反思意识。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "3.建立验证、修改与反思意识。",
+          "font": "宋体",
+          "size": 11.0,
+          "bold": false,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 18,
+      "style": "Normal",
+      "text": "【课时建议】",
+      "align": "None",
+      "runs": [
+        {
+          "text": "【课时建议】",
+          "font": "宋体",
+          "size": null,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 19,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "教学环节",
+          "建议课时",
+          "主要内容"
+        ],
+        [
+          "AI与游戏产业认知",
+          "1课时",
+          "理解传统游戏AI、生成式AI及其对游戏开发流程的影响。"
+        ],
+        [
+          "Unity与AI协同开发基础",
+          "1课时",
+          "认识Unity开发流程，理解AI工具与Unity工程验证之间的关系。"
+        ],
+        [
+          "AI辅助创意初探",
+          "1课时",
+          "使用结构化提示词生成小型2D游戏概念方案，并完成方案评价与迭代。"
+        ]
+      ],
+      "row_count": 5,
+      "col_count": 3,
+      "fills": [
+        [
+          [
+            "BEBEBE"
+          ],
+          [
+            "BEBEBE"
+          ],
+          [
+            "BEBEBE"
+          ]
+        ],
+        [
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 21,
+      "style": "任务",
+      "text": "任务一 AI与游戏产业发展认知",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "任务一 AI与游戏产业发展认知",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 22,
+      "style": "Normal",
+      "text": "人工智能与游戏的关系并不是近几年才出现。早期游戏中的敌人巡逻、路径搜索、状态切换、难度调节等内容，已经体现出传统游戏AI思想。传统游戏AI主要服务于游戏运行过程，让非玩家角色、关卡系统或对战系统表现出一定的智能行为；生成式AI则更多参与游戏生产过程，帮助开发者生成文本、图像、音频、代码、测试用例和分析报告。两类AI并不互相替代，而是在游戏开发的不同阶段承担不同任务（见图1-1）。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "人工智能与游戏的关系并不是近几年才出现。早期游戏中的敌人巡逻",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "（",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "见图1-1）",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 24,
+      "style": "图样式",
+      "text": "图1-1 传统游戏AI与生成式AI作用关系示意",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "图1",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "-",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "1",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 25,
+      "style": "三级一、",
+      "text": "一、人工智能技术发展与游戏产业变革",
+      "align": "None",
+      "runs": [
+        {
+          "text": "一、人工智能技术发展与游戏产业变革",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 26,
+      "style": "Normal",
+      "text": "从产业角度看，AI正在改变游戏项目前期探索和中期制作的工作方式。过去，一个角色设定或关卡方案往往需要策划、美术和程序人员多轮沟通后才能形成初稿；现在，学习者可以先使用大语言模型生成主题方向、角色能力和关卡目标，再利用图像生成工具探索美术风格（见图1-2），用代码助手理解Unity API或定位错误信息。这种方式能够降低创意试错成本，使小团队更快进入原型阶段。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "从产业角度看，AI正在改变游戏项目前期探索和中期制作的工作方",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "（",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "见图1-2",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 28,
+      "style": "Normal",
+      "text": "图1-2 人物美术风格探索案例",
+      "align": "None",
+      "runs": [
+        {
+          "text": "图1-2 人物",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "美术风格",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "探索案例",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 30,
+      "style": "Normal",
+      "text": "AI带来的效率提升并不意味着开发门槛消失。AI生成的内容常常存在三个问题：其一，表达看似完整，但缺少真实工程约束；其二，代码可能与Unity版本、包管理方式或项目结构不匹配；其三，图像、音乐和文本可能涉及版权归属、训练数据来源和平台规范等问题。因此，AI时代的学习重点是让AI帮助设计者更快形成可评估的初稿，再由设计者完成判断、修改和验证。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "AI带来的效率提升并不意味着开发门槛消失。AI生成的内容常常",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "设计",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "者更快形成可评估的初稿，再由",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 31,
+      "style": "三级一、",
+      "text": "二、AI工具对游戏设计开发流程的影响",
+      "align": "None",
+      "runs": [
+        {
+          "text": "二、AI工具对游戏设计开发流程的影响",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 32,
+      "style": "Normal",
+      "text": "在游戏开发流程中，AI工具的主要价值不是替代完整流程，而是为每个阶段提供可讨论、可修改、可验证的初始材料。在开发过程中，我们可以把AI看作一个协作对象：它可以帮助设计者扩展思路、形成草案、解释代码、整理文档，但设计者必须对最终方案负责。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "在游戏开发流程中，AI工具的主要价值不是替代完整流程，而是为",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "在开发过程中，我们",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "可以把AI看作一个协作对象：它可以帮助",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 33,
+      "style": "Normal",
+      "text": "AI工具的有效使用依赖明确的任务边界。对于初学者而言，越是接近Unity工程实现的内容，越不能只看AI回答是否“像答案”，而要看它是否能在当前项目中被正确放置、运行和调试（见表1-1）。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "AI工具的有效使用依赖明确的任务边界。对于初学者而言，越是接",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "“",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "像答案",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 34,
+      "style": "图样式",
+      "text": "表1-1 AI工具对游戏开发流程的辅助作用",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "表1",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "-",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "1 AI工具对游戏开发流程的辅助作用",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 35,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "开发阶段",
+          "AI可辅助内容",
+          "设计者需要完成的判断"
+        ],
+        [
+          "创意策划",
+          "生成主题方向、玩法循环、角色设定、关卡目标。",
+          "判断主题是否明确、玩法是否适合课程周期、目标玩家是否清晰。"
+        ],
+        [
+          "资源设计",
+          "生成美术风格提示词、角色概念说明、UI草图方向、音效描述。",
+          "判断风格是否统一、资源数量是否可控、素材来源是否合规。"
+        ],
+        [
+          "程序开发",
+          "解释Unity API、生成脚本框架、分析报错信息、提出调试思路。",
+          "判断代码是否匹配项目结构，是否能挂载到正确对象并通过运行验证。"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 3,
+      "fills": [
+        [
+          [
+            "BEBEBE"
+          ],
+          [
+            "BEBEBE"
+          ],
+          [
+            "BEBEBE"
+          ]
+        ],
+        [
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 36,
+      "style": "三级一、",
+      "text": "三、AI时代游戏开发岗位能力要求",
+      "align": "None",
+      "runs": [
+        {
+          "text": "三、AI时代游戏开发岗位能力要求",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 37,
+      "style": "Normal",
+      "text": "当AI能够完成部分重复性工作后，游戏开发岗位并不会降低能力要求，而是更加重视综合判断能力。设计者不仅要会提出创意，还要能判断创意是否可玩；不仅要会生成代码，还要能解释代码、调试代码并承担运行结果；不仅要会获取素材，还要能判断素材风格是否统一、版权是否清晰、导入Unity后是否符合规范（见表1-2）。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "当AI能够完成部分重复性工作后，游戏开发岗位并不会降低能力要",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "设计",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "者不仅要会提出创意，还要能判断创意是否可玩；不仅要会生成代码",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 38,
+      "style": "图样式",
+      "text": "表1-2 AI时代游戏开发者能力维度",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "表1",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "-",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "2 AI时代游戏开发者能力维度",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 39,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "能力维度",
+          "具体表现",
+          "训练建议"
+        ],
+        [
+          "创意设计能力",
+          "能够提出清晰主题、核心玩法、玩家目标和反馈机制。",
+          "先写一句话玩法，再扩展角色、关卡、资源和胜负条件。"
+        ],
+        [
+          "提示词设计能力",
+          "能够将任务、背景、约束和输出格式写清楚。",
+          "避免只写“帮我设计游戏”，要给出平台、周期、难度和交付格式。"
+        ],
+        [
+          "AI结果审核能力",
+          "能够识别AI输出中的空泛表述、技术错误和合规风险。",
+          "对AI生成内容进行标注、删改和二次追问。"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 3,
+      "fills": [
+        [
+          [
+            "BEBEBE"
+          ],
+          [
+            "BEBEBE"
+          ],
+          [
+            "BEBEBE"
+          ]
+        ],
+        [
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 40,
+      "style": "Normal",
+      "text": "当前AI与游戏结合较活跃的方向包括智能NPC与动态对话、AI辅助开发工具链、AI生成内容合规治理、数字文旅互动展示、自动化测试与玩家行为分析等。对于初学者而言，最适合从辅助理解、辅助生成初稿、辅助排错和辅助整理文档入手，不宜一开始就追求复杂的运行期AI系统。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "当前AI与游戏结合较活跃的方向包括智能NPC与动态对话、AI",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 41,
+      "style": "Normal",
+      "text": "在后续学习中，学生可以持续关注Unity官方文档、AI编程助手、AIGC素材平台和游戏发布平台的规范变化。若在项目中使用AI生成图像、音乐、文本或代码，应保留生成过程和修改记录，避免将未经审核的内容直接用于公开发布。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "在后续学习中，学生可以持续关注Unity官方文档、AI编程助",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 42,
+      "style": "任务",
+      "text": "任务二 Unity引擎与AI协同开发基础",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "任务二 Unity引擎与AI协同开发基础",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 43,
+      "style": "Normal",
+      "text": "Unity是一款面向实时交互内容开发的综合性游戏引擎，适合把设计、资源、脚本和交互效果整合到同一个工程中。Unity不仅是游戏开发工具，也是理解交互媒体作品结构的重要平台。AI工具可以辅助生成方案和代码，但这些内容最终都要回到Unity项目中接受运行验证。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "Unity是一款面向实时交互内容开发的综合性游戏引擎，适合把",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 44,
+      "style": "三级一、",
+      "text": "一、Unity引擎发展与核心优势",
+      "align": "None",
+      "runs": [
+        {
+          "text": "一、Unity引擎发展与核心优势",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 45,
+      "style": "Normal",
+      "text": "Unity由丹麦三人团队于2004年研发，2005年在苹果WWDC推出初代引擎，初期仅适配Mac系统，主打轻量化可视化开发。2.0版本拓展Windows、网页平台，奠定跨平台基础；3.0上线资源商店搭建开发者生态；4.0搭载Mecanim动画系统，适配移动端，支撑大批爆款手游诞生。Unity5完善PBR物理渲染、全局光照，推出免费个人版大幅降低入门门槛，同时改用WebGL替代旧网页插件。后续引擎改为年份迭代模式，拆分URP轻量化、HDRP高清两套可编程渲染管线，新增光追、ShaderGraph等可视化工具，突破游戏领域限制，广泛应用于虚拟制片、数字孪生、工业仿真、建筑可视化等全品类实时3D创作，成为兼顾易用性与工业化能力的主流实时引擎。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "Unity由丹麦三人团队于2004年研发，2005年在苹果W",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 46,
+      "style": "Normal",
+      "text": "Unity的核心优势体现在组件化开发、可视化编辑、跨平台发布和资源整合能力等方面。在Unity中，一个角色并不是一段孤立代码，而是由Transform、Sprite Renderer、Collider、Rigidbody、Animator和自定义脚本等组件共同构成。学习者只有理解对象与组件的关系，才能判断AI生成的脚本应该挂载到哪个对象、需要哪些引用、怎样触发运行（见图1-3）。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "Unity的核心优势体现在组件化开发、可视化编辑、跨平台发布",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "（",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "见图1-3）",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 48,
+      "style": "图样式",
+      "text": "图1-3 Unity编辑器核心区域示意",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "图1",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "-3 ",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "Unity编辑器核心区域示意",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 49,
+      "style": "Normal",
+      "text": "以开发小型2D平台跳跃游戏为例，Unity可以将角色移动、跳跃检测、平台碰撞、道具收集、关卡终点、UI提示和音效反馈整合在同一场景中。AI工具可以帮助学习者生成脚本框架或解释报错信息，但自动完成对象绑定、参数调试和关卡体验优化。因此，Unity学习的重点是把抽象的创意方案转化为可见、可操作、可测试的工程结构。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "以开发",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "小型2D平台跳跃游戏",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "为例",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 50,
+      "style": "三级一、",
+      "text": "二、Unity游戏开发基本流程",
+      "align": "None",
+      "runs": [
+        {
+          "text": "二、Unity游戏开发基本流程",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 51,
+      "style": "Normal",
+      "text": "规范的Unity游戏项目通常经历需求分析、创意策划、原型设计、资源制作、脚本开发、交互调试、测试优化和打包发布等环节。流程之间并不是线性完成的，而是需要反复迭代。例如，创意方案提出后，需要先通过低保真原型验证核心玩法；如果玩法不成立，应及时调整关卡目标、角色能力或操作方式。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "规范的Unity游戏项目通常经历需求分析、创意策划、原型设计",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 52,
+      "style": "Normal",
+      "text": "在教学项目中，建议把复杂游戏拆分为多个可验证的小功能。以2D平台跳跃游戏为例，可以先验证角色左右移动和跳跃，再加入平台碰撞、收集道具、计分显示、失败重来和关卡终点。每完成一个功能，都应记录当前状态、存在问题和下一步修改方向（见图1-4）。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "在教学项目中，建议把复杂游戏拆分为多个可验证的小功能。以2D",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "（",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "见图1-4）",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 54,
+      "style": "图样式",
+      "text": "图1-4 Unity游戏项目开发流程",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "图1",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "-4 ",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "Unity游戏项目开发流程",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 55,
+      "style": "三级一、",
+      "text": "三、Unity与AI工具协同开发思路",
+      "align": "None",
+      "runs": [
+        {
+          "text": "三、Unity与AI工具协同开发思路",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 56,
+      "style": "Normal",
+      "text": "Unity与AI工具协同开发的关键，是建立“白盒协作”意识。所谓白盒协作，是指学习者不仅看到AI给出的结果，还要理解结果的结构、依据和适用条件。以AI生成C＃脚本为例，学生不应直接复制整段代码，而应要求AI解释变量含义、生命周期函数、输入检测方式、碰撞触发逻辑和可能的版本差异。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "Unity与AI工具协同开发的关键，是建立",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "“",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "白盒协作",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 57,
+      "style": "Normal",
+      "text": "在实际学习中，可采用“明确任务—结构化提示—生成初稿—人工评审—Unity验证—继续迭代”的闭环方式。AI负责提供初稿和解释，学习者负责约束任务、判断结果、落地验证和记录过程。只有经过Unity运行测试的结果，才能作为项目成果的一部分（见图1-5）。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "在实际学习中，可采用",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "“",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "明确任务—结构化提示—生成初稿—人工评审—Unity验证—继",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 59,
+      "style": "图样式",
+      "text": "图1-5 Unity与AI协同开发闭环",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "图1",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "-5",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": " Unity与AI协同开发闭环",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 60,
+      "style": "任务",
+      "text": "任务三 AI辅助游戏创意初探",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "任务三 AI辅助游戏创意初探",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 61,
+      "style": "Normal",
+      "text": "完成游戏创意方案是项目开发的基石。对于初学者而言，创意方案不宜过大，应围绕“可实现、可测试、可展示”的原则展开。本任务要求学习者使用结构化提示词，借助AI生成一个小型2D游戏概念方案，并通过追问、筛选和修改形成适合Unity后续开发的一页式文档。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "完成游戏创意方案是项目开发的",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "基石",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "。对于初学者而言，创意方案不宜过大，应围绕",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 62,
+      "style": "三级一、",
+      "text": "一、结构化提示词设计",
+      "align": "None",
+      "runs": [
+        {
+          "text": "一、结构化提示词设计",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 63,
+      "style": "Normal",
+      "text": "提示词是人与AI协同工作的任务说明书。初学者常见的问题是提示词过于笼统，例如只输入“帮我设计一个小型2D游戏”。这样的提示词会导致AI输出范围过大，内容看似丰富，却难以直接用于游戏设计。更有效的方式是使用结构化提示词，使用RTCCF框架把Role（角色）、Task（任务）、Context（背景）、Constraint（约束）和Format（输出）格式写清楚（见表1-3）。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "提示词是人与AI协同工作的任务说明书。初学者常见的问题是提示",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "“",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "帮我设计一个",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 64,
+      "style": "图样式",
+      "text": "表1-3 RTCCF结构化提示词框架",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "表1",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "-3 ",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "RTCCF结构化提示词框架",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 65,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "要素",
+          "含义",
+          "项目一写法示例"
+        ],
+        [
+          "Role / 角色",
+          "指定AI扮演的专业身份。",
+          "你是一名具有Unity 2D游戏开发经验的游戏策划教师。"
+        ],
+        [
+          "Task /  任务",
+          "说明需要AI完成的具体工作。",
+          "请设计一个适合初学者完成的小型2D平台跳跃游戏概念方案。"
+        ],
+        [
+          "Context /  背景",
+          "交代学习阶段、项目周期和教学目标。",
+          "学习者正在学习AI＋Unity游戏开发，项目周期为2~3周。"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 3,
+      "fills": [
+        [
+          [
+            "BEBEBE"
+          ],
+          [
+            "BEBEBE"
+          ],
+          [
+            "BEBEBE"
+          ]
+        ],
+        [
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 66,
+      "style": "Normal",
+      "text": "RTTCCF框架提示词示例：你是一名具有Unity 2D游戏开发经验的游戏策划教师。请为数字媒体技术专业初学者设计一个2~3周可完成的小型2D平台跳跃游戏方案。方案应避免复杂联网和大型开放世界设定，场景不超过3个，核心脚本控制在初学者可理解范围内。请输出游戏主题、目标玩家、核心玩法循环、角色能力、3个关卡目标、主要障碍物、胜负条件、资源清单和技术可行性说明。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "RTTCCF",
+          "font": "宋体",
+          "size": null,
+          "bold": true,
+          "color": null
+        },
+        {
+          "text": "框架",
+          "font": "宋体",
+          "size": null,
+          "bold": true,
+          "color": null
+        },
+        {
+          "text": "提示词示例：",
+          "font": "宋体",
+          "size": null,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 67,
+      "style": "三级一、",
+      "text": "二、小型2D游戏概念方案生成",
+      "align": "None",
+      "runs": [
+        {
+          "text": "二、小型2D游戏概念方案生成",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 68,
+      "style": "Normal",
+      "text": "获得AI初稿后，学习者需要把结果整理成一页式游戏概念文档。该文档不是简单复制AI回答，而是经过人工筛选、压缩和修改后的项目说明。游戏主题要用一句话说明作品想表达什么；目标玩家要说明适合的年龄、经验和平台；核心玩法循环要描述玩家反复执行的动作；角色能力要对应Unity中可实现的输入和脚本逻辑；关卡结构要体现难度递进（见表1-4）。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "获得AI初稿后，学习者需要把结果整理成一页式游戏概念文档。该",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "（",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "见表1-4）",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 69,
+      "style": "图样式",
+      "text": "表1-4 一页式游戏概念文档栏目",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "表1",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "-",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "4 一页式游戏概念文档栏目",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 70,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "文档栏目",
+          "填写要求"
+        ],
+        [
+          "游戏主题",
+          "用一句话说明游戏概念，避免过大叙事和难以实现的世界观。"
+        ],
+        [
+          "目标玩家",
+          "说明适合的年龄、操作经验、平台和游玩时长。"
+        ],
+        [
+          "核心玩法",
+          "说明玩家反复执行的动作循环，以及胜利和失败条件。"
+        ]
+      ],
+      "row_count": 8,
+      "col_count": 2,
+      "fills": [
+        [
+          [
+            "BEBEBE"
+          ],
+          [
+            "BEBEBE"
+          ]
+        ],
+        [
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 71,
+      "style": "三级一、",
+      "text": "三、方案评价、迭代与提交",
+      "align": "None",
+      "runs": [
+        {
+          "text": "三、方案评价、迭代与提交",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 72,
+      "style": "Normal",
+      "text": "方案生成后，应至少进行两轮定向追问。第一轮追问可聚焦玩法可行性，例如要求AI把第二关障碍具体化，并限制只能使用Unity 2D中容易实现的移动平台、触发器和碰撞检测机制。第二轮追问可聚焦资源规范，例如要求AI为像素风角色、平台、道具和UI图标分别生成风格统一的提示词方向。必要时还可以进行第三轮追问，让AI检查方案是否存在版权风险、开发周期过长或功能过于复杂的问题。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "方案生成后，应至少进行两轮定向追问。第一轮追问可聚焦玩法可行",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 73,
+      "style": "Normal",
+      "text": "步骤1：确定创意主题与项目范围。本步骤的作用是帮助学习者控制项目边界，避免AI生成过于庞大的开放世界、联网系统或复杂战斗系统。学习者可以从“校园节能行动”“非遗文化探险”“太空垃圾回收”等主题中选择一个，并说明目标玩家、开发周期、场景数量和平台限制（见表1-5）。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "1：",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "确定创意主题与项目范围。本步骤的作用是帮助学习者控制项目边界",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 74,
+      "style": "Normal",
+      "text": "表1-5 主题选择与项目范围记录示例",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "表1-5",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": " ",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "主题选择与项目范围记录示例",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 75,
+      "style": "Table Grid",
+      "cells": [
+        [
+          "项目字段",
+          "填写示例"
+        ],
+        [
+          "创意主题",
+          "太空垃圾回收。玩家驾驶小型清理机器人，在近地轨道收集漂浮垃圾并安全返回。"
+        ],
+        [
+          "暂定游戏名称",
+          "轨道清洁员（Orbit Cleaner）"
+        ],
+        [
+          "游戏类型",
+          "2D横版平台跳跃与道具收集。"
+        ]
+      ],
+      "row_count": 11,
+      "col_count": 2,
+      "fills": [
+        [
+          [
+            "BEBEBE"
+          ],
+          [
+            "BEBEBE"
+          ]
+        ],
+        [
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 76,
+      "style": "Normal",
+      "text": "步骤2：输入结构化提示词并生成初稿。本步骤的作用是让AI在明确条件下输出可评价的方案，而不是给出泛泛的创意列表。将RTCCF五个要素整理成一段完整提示词，要求AI按固定栏目输出，并保存第一次输出结果（见表1-6）。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "2：",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "输入结构化提示词并生成初稿。本步骤的作用是让AI在明确条件下",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 77,
+      "style": "Normal",
+      "text": "表1-6 结构化提示词与游戏概念初稿记录示例",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "表1-6",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": " ",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "结构化提示词与游戏概念初稿记录示例",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 78,
+      "style": "Table Grid",
+      "cells": [
+        [
+          "RTCCF要素",
+          "填写内容",
+          "要求AI输出的初稿内容"
+        ],
+        [
+          "Role（角色）",
+          "你是一名熟悉Unity 2D教学项目的游戏策划与技术顾问。",
+          "以课程项目的可实现性为优先原则给出建议。"
+        ],
+        [
+          "Task（任务）",
+          "为“轨道清洁员（Orbit Cleaner）”生成一页式游戏概念方案。",
+          "输出游戏概述、核心玩法、角色能力、关卡结构和资源清单。"
+        ],
+        [
+          "Context（背景）",
+          "项目面向数字媒体技术专业初学者，使用Unity 2022.3制作小型2D平台跳跃游戏。",
+          "方案应能在2周内由1~2名学习者完成基础版本。"
+        ]
+      ],
+      "row_count": 7,
+      "col_count": 3,
+      "fills": [
+        [
+          [
+            "BEBEBE"
+          ],
+          [
+            "BEBEBE"
+          ],
+          [
+            "BEBEBE"
+          ]
+        ],
+        [
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 79,
+      "style": "Normal",
+      "text": "步骤3：围绕可行性进行追问。本步骤的作用是把AI给出的创意转化为Unity可以验证的功能清单。要求AI说明每个关卡需要哪些对象、组件和脚本，例如PlayerController、ItemCollector、LevelManager等，并要求指出实现难点（见表1-7）。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "3",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "：",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 80,
+      "style": "Normal",
+      "text": "表1-7 AI辅助拆解Unity功能模块与可行性记录示例",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "表1-7",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": " ",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "AI辅助拆解Unity功能模块与可行性记录示例",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 81,
+      "style": "Table Grid",
+      "cells": [
+        [
+          "功能模块",
+          "主要游戏对象",
+          "Unity组件与建议脚本",
+          "可行性判断与处理方式"
+        ],
+        [
+          "角色移动与跳跃",
+          "Player。",
+          "Rigidbody2D、BoxCollider2D；PlayerController。",
+          "可实现。先完成左右移动与跳跃，再加入冲刺；冻结Z轴旋转。"
+        ],
+        [
+          "垃圾收集",
+          "SpaceTrash、Player。",
+          "CircleCollider2D（Is Trigger）；ItemCollector。",
+          "可实现。垃圾物体只需Sprite和触发器，收集后更新计数并销毁对象。"
+        ],
+        [
+          "漂浮障碍",
+          "MeteorFragment、Player。",
+          "BoxCollider2D或PolygonCollider2D；HazardController可后续添加。",
+          "可实现。基础版本使用静态障碍；移动障碍仅在完成基础关卡后加入。"
+        ]
+      ],
+      "row_count": 8,
+      "col_count": 4,
+      "fills": [
+        [
+          [
+            "BEBEBE"
+          ],
+          [
+            "BEBEBE"
+          ],
+          [
+            "BEBEBE"
+          ],
+          [
+            "BEBEBE"
+          ]
+        ],
+        [
+          [],
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 82,
+      "style": "Normal",
+      "text": "使用说明：学习者可将表中的示例内容替换为自己的主题与方案。完成以上三张表后，应保留AI原始输出、人工修改记录和最终功能清单，作为后续Unity工程实施与评价的依据。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "使用说明：学习者可将表中的示例内容替换为自己的主题与方案。完",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "以上",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "三张表后，应保留AI原始输出、人工修改记录和最终功能清单，作",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 84,
+      "style": "Normal",
+      "text": "步骤4：整理一页式游戏概念文档。本步骤的作用是训练学生从AI长文本中提取关键信息，并形成便于后续开发使用的项目说明。按照栏目重新整理内容，删除过大、过难或不适合课程周期的设定，补充资源清单和风险说明（见表1-8）。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "4：",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "整理一页式游戏概念文档。本步骤的作用是训练学生从AI长文本中",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 85,
+      "style": "Normal",
+      "text": "表1-8 一页式游戏概念文档示例",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "表1-",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "8 ",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "一页式游戏概念文档示例",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 86,
+      "style": "Table Grid",
+      "cells": [
+        [
+          "栏目",
+          "概念文档内容",
+          "开发约束与说明"
+        ],
+        [
+          "项目名称与主题",
+          "轨道清洁员（Orbit Cleaner）。玩家操控清理机器人完成太空垃圾回收任务。",
+          "主题聚焦“太空环保”，不扩展为宇宙探索或开放世界。"
+        ],
+        [
+          "目标玩家与平台",
+          "12~18岁学生及初学者玩家；Windows PC；键盘操作。",
+          "面向课程展示，单局时长控制在5~8分钟。"
+        ],
+        [
+          "核心目标与循环",
+          "在关卡内收集指定数量垃圾，躲避障碍，到达返航舱完成任务。",
+          "循环为“观察路线—移动跳跃—收集—规避—通关”。"
+        ]
+      ],
+      "row_count": 12,
+      "col_count": 3,
+      "fills": [
+        [
+          [
+            "BEBEBE"
+          ],
+          [
+            "BEBEBE"
+          ],
+          [
+            "BEBEBE"
+          ]
+        ],
+        [
+          [],
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 88,
+      "style": "Normal",
+      "text": "步骤5：提交过程记录并进行评价。本步骤的作用是保留AI参与开发的过程证据，便于教师评价学生是否真正完成判断、修改和迭代。提交提示词迭代记录、AI输出摘要、人工修改说明、一页式概念文档和风险检查表（见表1-9）。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "步骤",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "5：",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "提交过程记录并进行评价。本步骤的作用是保留AI参与开发的过程",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 89,
+      "style": "图样式",
+      "text": "表1-9 项目一提交材料要求",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "表1",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "-9 ",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "项目一提交材料要求",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 90,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "提交材料",
+          "具体要求"
+        ],
+        [
+          "提示词迭代记录",
+          "至少包含3轮提示词、AI输出摘要、人工评价和修改方向。"
+        ],
+        [
+          "游戏概念方案",
+          "包含主题、目标玩家、核心玩法、角色能力、关卡结构、资源清单和技术可行性说明。"
+        ],
+        [
+          "AI使用说明",
+          "说明使用了哪些AI工具、生成了哪些内容、人工做了哪些筛选和修改。"
+        ]
+      ],
+      "row_count": 5,
+      "col_count": 2,
+      "fills": [
+        [
+          [
+            "BEBEBE"
+          ],
+          [
+            "BEBEBE"
+          ]
+        ],
+        [
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 93,
+      "style": "任务",
+      "text": "【项目实训】",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "【项目实训】",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 94,
+      "style": "Normal",
+      "text": "项目内容：本项目实训要求围绕后续Unity 2D游戏原型开发，借助AI工具完成一个范围可控、能够继续实施的小型游戏创意方案。学习者需要依据下方任务单进行主题选择、提示词设计、方案迭代和可行性分析，并保留完整的AI协同记录（见表1-10）。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "项目内容：",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "本项目实训要求围绕后续Unity 2D游戏原型开发，借助AI",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "（",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 95,
+      "style": "Normal",
+      "text": "表1-10 项目实训要求",
+      "align": "CENTER (1)",
+      "runs": [
+        {
+          "text": "表1-10 项目实训要求",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "i": 96,
+      "style": "Normal Table",
+      "cells": [
+        [
+          "项目名称",
+          "AI辅助游戏创意生成与提示词优化"
+        ],
+        [
+          "项目背景",
+          "数字媒体技术专业学习者将进入Unity游戏项目开发阶段。为避免在后续制作中出现主题不清、功能过多、资源失控或技术难度超出课程周期等问题，需要先借助AI工具形成游戏概念初稿，再由学习者从玩法、工程实现、"
+        ],
+        [
+          "应用软件",
+          "网页版聊天大模型工具（如豆包、Deepseek、ChatGPT等）"
+        ],
+        [
+          "格式要求",
+          "docx格式；必要的PNG截图"
+        ]
+      ],
+      "row_count": 9,
+      "col_count": 2,
+      "fills": [
+        [
+          [],
+          []
+        ],
+        [
+          [],
+          []
+        ]
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 98,
+      "style": "Normal",
+      "text": "【拓展练习】",
+      "align": "None",
+      "runs": [
+        {
+          "text": "【拓展练习】",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 99,
+      "style": "Normal",
+      "text": "小型游戏创意的可行性预演",
+      "align": "None",
+      "runs": [
+        {
+          "text": "小型游戏创意的可行性预演",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 100,
+      "style": "Normal",
+      "text": "在项目实训形成游戏概念方案的基础上，对游戏创意进行一次简要的开发可行性分析。学习者需要进一步明确游戏的核心玩法、主要内容和项目范围，并借助AI检查方案中是否存在规模过大、玩法过于复杂或目标不清晰等问题，为后续Unity项目创建和游戏原型开发做好准备。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "在项目实训形成游戏概念方案的基础上，对游戏创意进行一次简要的",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 101,
+      "style": "Normal",
+      "text": "练习要求：",
+      "align": "None",
+      "runs": [
+        {
+          "text": "练习要求：",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 102,
+      "style": "Normal",
+      "text": "1.从自己的游戏概念方案中提炼一个最核心的玩法，用一句话说明“玩家需要做什么，以及最终达到什么目标”。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "1.",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "从自己的游戏概念方案中提炼一个最核心的玩法，用一句话说明“玩",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 103,
+      "style": "Normal",
+      "text": "2.列出游戏中计划包含的主要内容，包括玩家角色、游戏场景、障碍或敌人、可交互物体、游戏目标等，并说明它们与核心玩法之间的关系。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "2.",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "列出游戏中计划包含的主要内容，包括玩家角色、游戏场景、障碍或",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 104,
+      "style": "Normal",
+      "text": "3.根据课程项目规模，对游戏方案进行范围控制，初步确定场景数量、核心玩法数量、主要角色数量以及预计需要制作的主要素材。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "3.",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "根据课程项目规模，对游戏方案进行范围控制，初步确定场景数量、",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 105,
+      "style": "Normal",
+      "text": "4.绘制一张简单的“玩家行为—游戏反馈—游戏目标”关系图，说明玩家进行操作后，游戏将产生怎样的反馈，并最终如何推动游戏目标完成。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "4.",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "绘制一张简单的“玩家行为—游戏反馈—游戏目标”关系图，说明玩",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 106,
+      "style": "Normal",
+      "text": "5.将游戏方案提交给AI，从“玩法是否清晰、项目规模是否合理、实现难度是否适合初学者、是否存在不必要功能”四个方面进行检查，并根据AI建议至少完成一处人工调整，同时说明是否采纳该建议及理由。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "5.",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "将游戏方案提交给AI，从“玩法是否清晰、项目规模是否合理、实",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 107,
+      "style": "Normal",
+      "text": "成果要求：",
+      "align": "None",
+      "runs": [
+        {
+          "text": "成果要求：",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 108,
+      "style": "Normal",
+      "text": "提交“游戏创意可行性分析表”1份，其中包括核心玩法描述、主要游戏内容、项目范围、“玩家行为—游戏反馈—游戏目标”关系图以及AI检查与人工修改记录。该成果将在后续项目中继续用于Unity工程规划、场景搭建和核心玩法开发。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "提交“游戏创意可行性分析表”1份，其中包括核心玩法描述、主要",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 110,
+      "style": "Normal",
+      "text": "【课后思考】",
+      "align": "None",
+      "runs": [
+        {
+          "text": "【课后思考】",
+          "font": "宋体",
+          "size": null,
+          "bold": true,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 111,
+      "style": "Normal",
+      "text": "1.在AI能够辅助生成文本、图像和代码的背景下，未来游戏开发者的不可替代性主要体现在哪些方面？",
+      "align": "None",
+      "runs": [
+        {
+          "text": "1.",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "在AI能够辅助生成文本、图像和代码的背景下，未来游戏开发者的",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "？",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 112,
+      "style": "Normal",
+      "text": "2.什么AI生成的C＃脚本不能直接复制到Unity项目中使用？请结合版本兼容、组件绑定和调试责任说明原因。",
+      "align": "None",
+      "runs": [
+        {
+          "text": "2.",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "什么AI生成的C＃脚本不能直接复制到Unity项目中使用？请",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 113,
+      "style": "Normal",
+      "text": "3.如果你使用AI生成角色设定、UI图标或背景音乐，并计划公开发布作品，需要提前检查哪些合规问题？",
+      "align": "None",
+      "runs": [
+        {
+          "text": "3.",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "如果你使用AI生成角色设定、UI图标或背景音乐，并计划公开发",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 114,
+      "style": "Normal",
+      "text": "4.请回顾本项目实训中的提示词迭代过程：哪一次追问最有效？它为什么能让AI输出变得更具体？",
+      "align": "None",
+      "runs": [
+        {
+          "text": "4.",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "请回顾本项目实训中的提示词迭代过程：哪一次追问最有效？它为什",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "kind": "p",
+      "i": 115,
+      "style": "Normal",
+      "text": "5.如果后续要把本项目概念方案做成Unity原型，你认为最先应该验证哪三个功能？",
+      "align": "None",
+      "runs": [
+        {
+          "text": "5.",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        },
+        {
+          "text": "如果后续要把本项目概念方案做成Unity原型，你认为最先应该",
+          "font": "宋体",
+          "size": null,
+          "bold": null,
+          "color": null
+        }
+      ]
+    }
+  ]
+}

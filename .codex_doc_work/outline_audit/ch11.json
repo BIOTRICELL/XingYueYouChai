@@ -1,0 +1,1002 @@
+[
+  {
+    "index": 0,
+    "text": "PART03 综合实战篇",
+    "style": "项目",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 1,
+    "text": "项目十一 休闲益智游戏项目综合开发实践",
+    "style": "项目",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 2,
+    "text": "【项目导读】",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": true
+  },
+  {
+    "index": 3,
+    "text": "前十个项目以《星跃邮差》为主线，依次学习创意、资源、关卡、交互、角色、声音、UI、测试与发布。本项目以当前工程的StartMenu和SampleScene为起点，完成一个具备明确目标、状态反馈和结算的可交付关卡；也可经教师批准制作同等规模的休闲益智改编作品。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 4,
+    "text": "综合项目强调范围控制、模块接口、版本节奏和证据交付。团队需要从项目简报出发，确定目标用户、核心循环、最小可玩版本、任务分工和里程碑；随后完成核心系统、资源整合、测试优化和最终展示。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 5,
+    "text": "AI在综合项目中可辅助需求澄清、任务拆分、代码审查、资源候选、测试用例和文档整理，但每一项输出都必须标记来源、由负责人审核并通过项目证据验证。最终成绩以可运行成果、设计判断、协作过程和交付完整性为主。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 6,
+    "text": "【学习目标】",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": true
+  },
+  {
+    "index": 7,
+    "text": "知识目标",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": true
+  },
+  {
+    "index": 8,
+    "text": "1. 理解小型游戏从需求、原型、制作、测试到交付的完整生命周期。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 9,
+    "text": "2. 理解功能模块、数据接口、资源依赖和里程碑之间的关系。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 10,
+    "text": "3. 理解AI协作记录、资源许可、测试证据和项目文档的交付价值。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 11,
+    "text": "技能目标",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": true
+  },
+  {
+    "index": 12,
+    "text": "1. 能编写项目简报、功能清单、任务分工、风险表和迭代计划。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 13,
+    "text": "2. 能整合玩家、关卡、道具、UI、声音和胜负判定形成完整循环。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 14,
+    "text": "3. 能完成候选构建、测试修复、项目文档、展示视频和现场答辩。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 15,
+    "text": "素养目标",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": true
+  },
+  {
+    "index": 16,
+    "text": "1. 形成以可交付结果和真实证据为基础的项目责任意识。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 17,
+    "text": "2. 形成尊重团队贡献、资源权利、玩家隐私和工具边界的职业意识。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 18,
+    "text": "3. 形成主动沟通、及时暴露风险、控制范围和持续复盘的协作意识。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 19,
+    "text": "【课时建议】",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": true
+  },
+  {
+    "index": 20,
+    "text": "本项目的教学环节、建议课时和主要内容如表11-1所示。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 21,
+    "text": "表11-1　课时建议",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 23,
+    "text": "任务一 项目规划与需求分析",
+    "style": "任务",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 24,
+    "text": "综合项目最常见的失败不是技术不会，而是目标过大、接口不清和后期才发现关键依赖。本任务用一页项目简报和可验收清单把范围固定下来。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 25,
+    "text": "一、项目主题与开发目标",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 26,
+    "text": "项目主题必须与核心玩法相互支持。《星跃邮差》的漂浮群岛、风道与投递主题解释了跳跃、滑翔、收集和终点；若团队改编主题，也要保留同等规模的核心循环，而不是只替换美术。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 27,
+    "text": "开发目标用玩家可观察结果描述，例如“玩家能从StartMenu进入关卡，通过跳跃与滑翔跨越风区，拾取能量碎片并抵达邮箱，看到明确的完成反馈”。失败恢复与结算是本项目需要补充并验证的功能，不能以“程序完成”“美术完成”代替可玩的验收结果。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 28,
+    "text": "最小可玩版本只保留验证核心体验所需内容。延伸功能进入愿望清单，只有所有必须项通过测试且仍有时间时才进入迭代。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 29,
+    "text": "基线盘点先分“已有”和“待制作”：已有StartMenu、SampleScene、Player.prefab、平台Tile与背景素材，场景里可观察到风区、碎片、尖刺、NPC、邮箱和UI；待制作的最小交付能力是关卡目标状态、完成界面、失败恢复和从发布构建重复游玩的稳定路径。盘点表中的“已有”也要在运行中逐项确认。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 30,
+    "text": "休闲益智定位可通过路线选择体现：玩家要判断何时借助风力、何时拾取能量、选择安全路径还是短路径。若团队只增加高难跳跃而没有可观察的判断与反馈，应重新检查主题与玩法定位。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 31,
+    "text": "表11-2　综合项目一页简报",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 34,
+    "text": "图11-1　综合项目一页项目简报",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 36,
+    "text": "二、功能模块划分与任务分工",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 37,
+    "text": "模块划分应围绕职责与接口。玩家模块输出位置、动作和状态事件；关卡模块管理目标、检查点和胜负；UI和声音订阅状态；资源模块提供符合规范的Sprite、动画与AudioClip。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 38,
+    "text": "分工既要明确负责人，也要明确协作者和验收人。负责人对结果负责，协作者提供输入，验收人依据标准检查。关键模块至少有一名成员能够接手，避免单点依赖。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 39,
+    "text": "模块接口在开发前先写成简表，包括输入、输出、依赖和错误处理。接口变化要通知相关成员并更新文档，不能只在聊天中临时说明。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 40,
+    "text": "对照实际脚本定义接口：PlayerMotor公开滑翔能量变化事件，PlayerHealth公开生命变化和死亡事件，PlayerCollectibles公开碎片计数事件，Mailbox公开Delivered事件。关卡流程只订阅这些明确事件，UI只订阅需要展示的数据；新增接口由模块负责人在代码、说明和测试用例中同步更新。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 41,
+    "text": "表11-3　模块职责与接口",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 44,
+    "text": "图11-2　综合项目模块依赖与责任分工",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 46,
+    "text": "三、项目开发流程与进度管理",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 47,
+    "text": "综合项目按里程碑推进：需求冻结、灰盒可玩、核心循环完成、内容完成、功能冻结、发布候选和最终交付。每个里程碑都要有可运行成果和退出条件。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 48,
+    "text": "任务拆到1～2个工作日可验证的粒度，并标记依赖、风险和验收。每日短会只回答已完成、下一步和阻塞；阻塞超过约定时间应立即升级，不隐藏到截止日。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 49,
+    "text": "风险表关注高影响且可能发生的问题，例如成员缺席、资源许可不清、核心脚本不稳定、范围持续增加和合并冲突。每项风险提前定义预防、触发条件和应对。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 50,
+    "text": "表11-4　综合项目里程碑",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 53,
+    "text": "图11-3　综合项目进度与关键路径",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 55,
+    "text": "任务二 核心系统开发与资源整合",
+    "style": "任务",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 56,
+    "text": "核心系统以可玩的垂直切片为中心：先让一小段关卡具备完整输入、状态、反馈和结算，再扩展内容。资源整合遵循接口与规范，不在最后一周集中替换。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 57,
+    "text": "一、玩家与关卡系统实现",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 58,
+    "text": "玩家系统复用项目六、七的移动、跳跃、滑翔、能量和动画组件；关卡系统复用项目五的场景模块和项目六的状态机。综合阶段重点是接口稳定与异常恢复，不重复开发已验证功能。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 59,
+    "text": "首先建立垂直切片：一个开始点、一段跳跃教学、一处风区、一枚能量碎片、一个危险点和一个邮箱。先完成从进入到投递的最短路径及完成反馈，再新增检查点、失败恢复和第二段挑战；每增加一个状态都要重新跑通主循环。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 60,
+    "text": "场景切换、暂停、重生和完成时要统一输入锁定、时间、音频快照和UI。系统之间通过事件或明确服务协调，避免每个脚本分别修改全局状态。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 61,
+    "text": "状态图至少包括Ready、Playing、Paused、Failed、Completed。进入Paused时保留关卡进度，恢复后继续；进入Failed或Completed后锁定重复输入与结算事件。重生时明确重置位置、生命、滑翔能量和未完成收集项的规则，并用同一场景的重复测试验证。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 62,
+    "text": "表11-5　垂直切片验收",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 65,
+    "text": "图11-4　综合项目垂直切片结构",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 67,
+    "text": "二、道具与胜负判定系统",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 68,
+    "text": "道具按功能分类：资源补充、任务目标、环境开关、风险与可选奖励。每类道具有统一接口和状态，Prefab只通过参数表达变体，不复制多份近似脚本。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 69,
+    "text": "制作时先复用现有能量碎片：触发后应补充PlayerMotor滑翔能量并更新PlayerCollectibles计数。邮箱只负责交互与Delivered通知，完成条件由LevelFlow统一判断。若加入风机开关或额外谜题道具，先写“玩家动作—世界状态—反馈—失败恢复”四项，再制作组件。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 70,
+    "text": "胜负判定必须集中。现有Mailbox提供Delivered事件、PlayerHealth提供Died事件、PlayerCollectibles记录碎片数量；学习者可新增LevelFlow统一订阅这些事件，并决定“投递成功”“生命耗尽”“越界”等状态的优先级，避免同一帧重复结算。信件完整度若作为扩展玩法，须单独设计数据、UI和测试用例。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 71,
+    "text": "结算数据只展示真实记录，例如用时、失败次数和能量碎片数量。若尚未实现计时或信件完整度，就不在结算界面展示虚构数值；评价规则在测试前固定，不能因试玩结果临时改变。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 72,
+    "text": "表11-6　道具与判定接口",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 75,
+    "text": "图11-5　道具事件与胜负判定中心",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 77,
+    "text": "三、美术音效资源整合",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 78,
+    "text": "资源整合从清单与占位符开始。每个占位资源有负责人、规格、截止和替换状态；正式资源导入后保持Prefab接口、Pivot、PPU、Animator参数和音频路由不变。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 79,
+    "text": "美术替换后重新检查碰撞、可读性、排序、透明边缘和性能；声音替换后检查触发、循环、Mixer分组和响度。资源“看起来/听起来正确”仍需在实际玩法中验证。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 80,
+    "text": "视觉与声音验收要回到实际场景：平台边缘应与Tilemap碰撞相符，风区可视方向与推力方向一致，危险物与装饰物能够区分；音频在暂停、结算与重复进入场景时不应持续叠加。用截图、短录屏和问题单证明判断。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 81,
+    "text": "第三方与AI生成资源的来源证据随资源一同进入项目。无法确认许可的内容只能存在于非发布占位目录，并在功能冻结前替换或删除。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 82,
+    "text": "表11-7　资源整合门槛",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 85,
+    "text": "图11-6　美术音效资源整合流程",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 87,
+    "text": "任务三 AI辅助迭代与项目交付",
+    "style": "任务",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 88,
+    "text": "综合阶段的AI使用以减少遗漏和整理证据为主，不在功能冻结后引入大规模自动重写。任何建议都进入问题单、评审和测试流程。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 89,
+    "text": "一、AI辅助功能优化与Bug修复",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 90,
+    "text": "AI输入应限定在可分享范围，并包含版本、复现、日志、相关代码或配置和近期变更。要求先解释现有行为、列原因假设和最小排查步骤，不直接接受整套重构。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 91,
+    "text": "优化建议按风险分级：参数调整可快速验证，小范围代码修改需回归，模块重构只在阻塞交付且有回退时间时进行。功能冻结后拒绝与交付无关的新功能建议。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 92,
+    "text": "AI可根据缺陷库补充受影响用例和回归范围。负责人必须记录采纳、修改或拒绝的原因，确保团队能解释最终实现。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 93,
+    "text": "表11-8　综合阶段AI建议分级",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 97,
+    "text": "图11-7　AI辅助优化的变更控制流程",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 99,
+    "text": "二、AI辅助项目文档整理",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 100,
+    "text": "项目文档包括简报、需求清单、接口、资源来源、AI协作、测试、缺陷、构建、变更日志、操作说明和复盘。AI可以把结构化记录整理成草稿，但不能补造缺失事实。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 101,
+    "text": "整理时要求建立原始记录到文档表述的对应关系。版本、指标、负责人和完成状态必须从项目事实读取；不确定内容标记待确认，由相关负责人签字。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 102,
+    "text": "文档发布前进行一致性检查：名称与术语统一，截图对应最终构建，操作键位与实际一致，许可与署名无遗漏，个人信息和内部路径已清理。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 103,
+    "text": "交付材料应从最终候选构建反推：操作说明的键位来自Input Actions与实测，场景列表来自Build Settings，运行截图来自同一构建编号，已知问题与缺陷库一致。作品集图文标注个人负责的脚本、关卡或资源，避免把团队成果写成个人独立完成。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 104,
+    "text": "表11-9　项目交付文档",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 108,
+    "text": "图11-8　综合项目交付文档关系",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 110,
+    "text": "三、完整游戏案例开发与展示",
+    "style": "三级一、",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 111,
+    "text": "最终展示围绕玩家体验与开发证据展开。先用60～90秒演示核心循环，再说明一个关键设计问题、一个技术问题、一次AI协作和一次测试优化，最后展示构建与成果包。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 112,
+    "text": "建议演示路径与验收路径一致：主菜单进入、展示一处风区判断、拾取碎片、受到一次危险反馈、恢复并投递，然后展示完成界面。讲解时指出现有工程中复用的组件以及本项目新增的状态与界面，让观众能分辨已有基础与综合开发成果。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 113,
+    "text": "现场演示准备稳定路径、备用录屏和离线构建。不要依赖临时网络服务；若演示失败，能够根据日志或备用材料继续说明。每位成员说明本人职责和与其他模块的接口。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 114,
+    "text": "答辩重点是选择依据与证据：为什么控制范围、为什么使用该状态机、如何确认优化有效、AI建议如何被审查。承认已知限制比虚构完成度更专业。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 115,
+    "text": "表11-10　最终展示结构",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 118,
+    "text": "图11-9　综合项目最终展示与答辩结构",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 120,
+    "text": "【项目实训】",
+    "style": "任务",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 121,
+    "text": "小组综合休闲益智游戏开发",
+    "style": "任务",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 122,
+    "text": "以4～6人为一组，优先基于《星跃邮差》现有素材与交互制作完整交付版；也可在教师批准后开发同等规模的休闲益智改编作品。必备内容为明确的“进入—行动—反馈—投递—结算”循环、至少一个完整关卡、菜单与HUD、声音反馈、失败恢复、测试记录和PC候选构建。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 123,
+    "text": "表11-11　项目实训任务书",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 125,
+    "text": "步骤1. 召开启动会，确定主题、目标、必须项、禁止项、分工、里程碑和风险。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 126,
+    "text": "步骤2. 制作垂直切片，先验证核心循环、状态、失败恢复和结算。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 127,
+    "text": "步骤3. 按接口并行制作关卡、资源、声音和UI，每次整合后运行冒烟测试。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 128,
+    "text": "步骤4. 到达内容完成后停止扩张，清理缺项并进入功能冻结。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 129,
+    "text": "步骤5. 执行全流程、边界、性能、兼容和许可检查，形成发布候选。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 130,
+    "text": "步骤6. 整理交付文档、AI协作记录、展示视频和个人贡献说明，完成答辩与复盘。",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 132,
+    "text": "图11-10　项目实训成果包结构",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 134,
+    "text": "表11-12　项目实训提交材料清单",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 136,
+    "text": "表11-13　项目实训评价建议",
+    "style": "图样式",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 138,
+    "text": "【拓展练习】",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 139,
+    "text": "风与能量的益智关卡改编",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 140,
+    "text": "在综合项目候选版可以稳定完成一关的基础上，设计一个只使用现有风区、平台Tile、能量碎片和邮箱构成的短关卡。通过资源与路线的先后选择产生益智性，并控制在一个场景内完成。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 141,
+    "text": "练习要求：",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 142,
+    "text": "1.画出两条可见路线：安全路线距离较长，捷径需要先获得足够滑翔能量并利用风区。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 143,
+    "text": "2.在新场景中搭建灰盒，复用Player.prefab、平台Tile、WeakWind或HeavyWind、EnergyShard和Mailbox，逐项检查组件引用。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 144,
+    "text": "3.写明谜题状态与提示：玩家在哪里观察风向、何时知道能量不足、错误选择后如何返回。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 145,
+    "text": "4.让至少3名同学独立试玩，记录首次理解目标所需时间、路线选择、失败点和提示是否有效。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 146,
+    "text": "5.依据试玩修改一项空间或提示变量，复测并记录修改依据；用最终候选构建完成一次完整通关。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 147,
+    "text": "成果要求：",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 148,
+    "text": "提交关卡设计图、Unity场景、状态与反馈说明、试玩记录、修改前后对照及构建运行证据。说明该关卡的思考点是什么，以及如何避免玩家因信息不足而盲试。",
+    "style": "Normal",
+    "size": [],
+    "bold": false
+  },
+  {
+    "index": 149,
+    "text": "【课后思考】",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": true
+  },
+  {
+    "index": 150,
+    "text": "1. 为什么综合项目应先完成垂直切片，而不是先把所有关卡和资源铺开？",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 151,
+    "text": "2. 功能冻结后哪些修改仍可接受？如何评估风险？",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 152,
+    "text": "3. 怎样避免模块负责人各自保存一份状态导致系统不一致？",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 153,
+    "text": "4. AI整理项目文档时，怎样防止它补造未完成的功能和数据？",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  },
+  {
+    "index": 154,
+    "text": "5. 团队成果在个人作品集中应怎样准确标注贡献与授权？",
+    "style": "Normal",
+    "size": [
+      10.5
+    ],
+    "bold": false
+  }
+]

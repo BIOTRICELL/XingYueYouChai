@@ -1,0 +1,2352 @@
+[
+  {
+    "text": "系统层",
+    "size": 76,
+    "requested": 76
+  },
+  {
+    "text": "状态管理、触发器与边界",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "操作层",
+    "size": 76,
+    "requested": 76
+  },
+  {
+    "text": "角色、平台、危险与邮箱",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "信息层",
+    "size": 76,
+    "requested": 76
+  },
+  {
+    "text": "目标提示、风线与能量HUD",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "氛围层",
+    "size": 76,
+    "requested": 76
+  },
+  {
+    "text": "天空、远岛与装饰元素",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "Hierarchy",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "Scene 视图对应",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "Environment / Grid",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "平台Tilemap与碰撞",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "Background",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "远景、中景、前景",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "Gameplay",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "Player、风区、碎片、邮箱",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "Systems / UI",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "镜头、HUD与关卡状态",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "风区／滑翔",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "镜头可见范围",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "出生点",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "宽平台教学",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "风区与补给",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "投递终点",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "能量补给",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "平台间距须根据 PlayerMotor 实测，而非凭图推定",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "01 进入关卡",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "02 移动教学",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "03 穿过风区",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "04 拾取能量",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "05 邮箱投递",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "06 完成反馈",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "检查点与结算界面为教学扩展模块",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "操\n作\n压\n力",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "教学",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "练习",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "组合",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "测试",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "恢复",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "关卡进程 →",
+    "size": 64,
+    "requested": 64
+  },
+  {
+    "text": "风区／滑翔",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "镜头可见范围",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "起点提示",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "可见落点",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "风线与能量",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "邮箱目标",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "能量补给",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "平台边缘、风向与HUD分别回答“去哪、怎么走、还能走多久”",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "01 输入约束",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "02 生成候选",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "03 人工筛选",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "04 灰盒搭建",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "05 试玩验证",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "06 版本归档",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "未通过则回到约束或灰盒阶段",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "事实记录",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "原因假设",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "单项修改",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "同条件复测",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "保留或撤销",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "问题卡与证据链",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "01 复现问题",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "02 Profiler采样",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "03 锁定模块",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "04 单变量修改",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "05 构建复测",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "06 记录结论",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "AI建议只能形成假设，不能跳过测量",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "角色能力数据",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "Tilemap与Prefab",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "关卡流程图",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "试玩记录",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "AI分析记录",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "前后对照",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "Profiler证据",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "版本日志",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "Level05_Practice",
+    "size": 78,
+    "requested": 78
+  },
+  {
+    "text": "01 StartMenu",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "02 SampleScene",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "03 移动与滑翔",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "04 碎片与风区",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "05 受损与暂停",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "06 邮箱与退出",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "检查点、重生和结算按实际实现单列测试",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "固定路径",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "采样基线",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "定位异常帧",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "提出假设",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "单项修改",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "同条件复测",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "保留或撤销",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "01 输入功能规格",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "02 补充用例草案",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "03 人工去重",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "04 执行与复现",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "05 修复与回归",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "06 归档证据",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "日志、版本和真实功能是AI分析的前提",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "01 冻结工程",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "02 Player Settings",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "03 场景列表",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "04 输出构建",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "05 独立路径冒烟",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "06 候选归档",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "StartMenu 与 SampleScene 是当前启用的构建场景",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "01 候选构建",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "02 文案与截图",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "03 许可审核",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "04 平台配置",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "05 上传审核",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "06 上线监控",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "发布规则以目标平台当时的官方要求为准",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "接收反馈",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "稳定复现",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "风险分级",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "修复回归",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "候选发布",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "监控回滚",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "版本与证据",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "策划",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "美术",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "关卡",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "逻辑",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "UI与声音",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "测试发布",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "在里程碑旁记录决策、返工与证据链接",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "项目概览 · 本人职责 · 核心玩法",
+    "size": 76,
+    "requested": 76
+  },
+  {
+    "text": "关键问题",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "设计与技术过程",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "运行成果",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "测试与性能证据",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "AI协作与反思",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "待办",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "关卡灰盒",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "负责人／版本",
+    "size": 52,
+    "requested": 52
+  },
+  {
+    "text": "验收与依赖",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "证据／AI 标记",
+    "size": 52,
+    "requested": 52
+  },
+  {
+    "text": "进行",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "音量设置",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "负责人／版本",
+    "size": 52,
+    "requested": 52
+  },
+  {
+    "text": "验收与依赖",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "证据／AI 标记",
+    "size": 52,
+    "requested": 52
+  },
+  {
+    "text": "评审",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "构建验收",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "负责人／版本",
+    "size": 52,
+    "requested": 52
+  },
+  {
+    "text": "验收与依赖",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "证据／AI 标记",
+    "size": 52,
+    "requested": 52
+  },
+  {
+    "text": "完成",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "复盘归档",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "负责人／版本",
+    "size": 52,
+    "requested": 52
+  },
+  {
+    "text": "验收与依赖",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "证据／AI 标记",
+    "size": 52,
+    "requested": 52
+  },
+  {
+    "text": "阻塞",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "素材许可",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "负责人／版本",
+    "size": 52,
+    "requested": 52
+  },
+  {
+    "text": "验收与依赖",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "证据／AI 标记",
+    "size": 52,
+    "requested": 52
+  },
+  {
+    "text": "测试计划",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "缺陷库",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "Profiler",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "构建设置",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "发布材料",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "资源许可",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "项目复盘",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "作品集",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "PC发布候选包",
+    "size": 78,
+    "requested": 78
+  },
+  {
+    "text": "项目主题 · 目标用户 · 核心循环",
+    "size": 76,
+    "requested": 76
+  },
+  {
+    "text": "体验关键词",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "单关流程",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "目标平台",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "必须项与禁止项",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "成功指标与证据",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "PlayerMotor",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "PlayerHealth",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "PlayerCollectibles",
+    "size": 61,
+    "requested": 61
+  },
+  {
+    "text": "Mailbox.Delivered",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "UI显示",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "声音反馈",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "资源整合",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "构建与测试",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "LevelFlow / 关卡状态",
+    "size": 78,
+    "requested": 78
+  },
+  {
+    "text": "LevelFlow 关卡流程为教学扩展，外围为已有组件与协作模块。",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "需求冻结",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "灰盒可玩",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "核心循环",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "内容完成",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "功能冻结",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "发布交付",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "每个里程碑以可运行成果和退出条件验收",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "01 菜单进入",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "02 跳跃教学",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "03 风区与碎片",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "04 危险反馈",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "05 邮箱投递",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "06 结算恢复",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "UI与声音在每个节点接收真实状态",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "LevelFlow（拟新增）",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "统一判定／防重复",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "碎片收集",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "成功 / 失败",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "PlayerHealth.Died",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "UI与声音反馈",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "Mailbox.Delivered",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "重生或锁定",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "01 占位资源",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "02 候选审核",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "03 规格导入",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "04 Prefab绑定",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "05 场景验证",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "06 冻结发布",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "不通过则返回审核或替换",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "01 AI建议",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "02 问题单",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "03 风险分级",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "04 负责人审查",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "05 分支修改",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "06 回归与合并",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "未经验证的建议不得进入发布候选",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "操作说明",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "技术接口",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "资源许可",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "测试缺陷",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "AI协作",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "变更日志",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "项目复盘",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "审核签核",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "最终候选构建",
+    "size": 78,
+    "requested": 78
+  },
+  {
+    "text": "核心玩法",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "设计依据",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "技术结构",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "测试优化",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "交付证据",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "问答复盘",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "现场构建与备用录屏均指向同一候选版本",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "Unity工程",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "源资源",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "资源许可",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "测试与Profiler",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "AI协作记录",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "操作说明",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "展示视频",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "个人贡献",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "最终PC候选",
+    "size": 78,
+    "requested": 78
+  },
+  {
+    "text": "EnergyShard 工程场景",
+    "size": 56,
+    "requested": 62
+  },
+  {
+    "text": "Guide／Mailbox 工程场景",
+    "size": 56,
+    "requested": 62
+  },
+  {
+    "text": "自动收集 · 无需按键",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "主动交互 · 按 E 触发",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "01 进入触发区",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "Player 接触 EnergyShard 的 Trigger",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "02 防重复并恢复",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "hasBeenCollected = true\n能量 +25，上限 100",
+    "size": 48,
+    "requested": 48
+  },
+  {
+    "text": "03 关闭碰撞体",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "禁用所有 Collider2D，阻止二次触发",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "04 播放与移除",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "Animator Collect\n0.5 秒后 Destroy",
+    "size": 48,
+    "requested": 48
+  },
+  {
+    "text": "01 记录候选",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "InteractionSensor 内的\nPlayerInteractor 收集目标",
+    "size": 48,
+    "requested": 48
+  },
+  {
+    "text": "02 按下 E",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "PlayerInputReader\n发出 InteractPressed",
+    "size": 48,
+    "requested": 48
+  },
+  {
+    "text": "03 选择最近目标",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "跳过失效对象与\nCanInteract = false 的目标",
+    "size": 48,
+    "requested": 48
+  },
+  {
+    "text": "04 调用交互",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "CurrentTarget.Interact(this)\n由目标处理动画",
+    "size": 48,
+    "requested": 48
+  },
+  {
+    "text": "防重复：EnergyShard 使用 hasBeenCollected 并关闭 Collider；交互目标检查 CanInteract。",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "Guide 与 Player",
+    "size": 56,
+    "requested": 62
+  },
+  {
+    "text": "Citizen1／2／3",
+    "size": 56,
+    "requested": 62
+  },
+  {
+    "text": "Guide · 可交互 NPC",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "CircleCollider2D：Is Trigger\nGuideInteraction → IInteractable\nAnimator：Greet／Speak（Trigger）",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "Dialogue Lines（4 句）",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "1 你好，年轻的邮差！欢迎来到星跃驿站。\n2 这封信要送到山坡另一侧那座亮着蓝灯的邮箱。\n3 前面的平台很高，可以借助喷气口和滑翔能力通过。\n4 沿着星屑指引前进吧，祝你投递顺利！",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "Citizens · 共用脚本",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "Citizen1／Citizen2／Citizen3\nCitizenWanderController",
+    "size": 48,
+    "requested": 48
+  },
+  {
+    "text": "动画",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "各自 Controller\nBool：IsWandering",
+    "size": 48,
+    "requested": 48
+  },
+  {
+    "text": "游走范围",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "出生点左右各 2.5\n青色 Gizmo 线",
+    "size": 48,
+    "requested": 48
+  },
+  {
+    "text": "物理",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "Kinematic · Gravity 0\nCollider 禁用",
+    "size": 48,
+    "requested": 48
+  },
+  {
+    "text": "显示",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "SpriteRenderer\nSorting Order = -5",
+    "size": 48,
+    "requested": 48
+  },
+  {
+    "text": "组件与参数来自现有场景和脚本；完整对话与 Citizen 动作可在 Unity 中复查。",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "机械鸟",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "AutomatonBirdController\nAnimator：State 整数\nAttackArea／Attack Collider",
+    "size": 48,
+    "requested": 48
+  },
+  {
+    "text": "危险机关",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "SpikeTrap／VentTrap\nDamageArea：有效期启用\nFan：Active／Shutdown",
+    "size": 50,
+    "requested": 50
+  },
+  {
+    "text": "辅助机关",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "BlowMachineController\nCapsuleCollider2D：Trigger\nWeak／Heavy 风区",
+    "size": 48,
+    "requested": 48
+  },
+  {
+    "text": "NPC 与投递",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "Guide：IInteractable\nCitizen1／2／3 游走\nMailbox：Deliver",
+    "size": 52,
+    "requested": 52
+  },
+  {
+    "text": "SampleScene · 可运行场景",
+    "size": 78,
+    "requested": 78
+  },
+  {
+    "text": "场景复核顺序",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "1 组件与 Collider 引用\n2 Animator 参数与状态切换\n3 触发范围、伤害窗口与风向",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "PlayerMotor",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "移动／跳跃／滑翔状态\n接收风力、伤害与能量恢复",
+    "size": 58,
+    "requested": 58
+  },
+  {
+    "text": "PlayerInteractor",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "感应目标并选择最近对象\n调用 Guide／Mailbox 的 Interact()",
+    "size": 58,
+    "requested": 58
+  },
+  {
+    "text": "游戏事件",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "共同时间轴（事件顺序示意）",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "t0",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "t1",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "t2",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "t3",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "t4",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "t5",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "t6",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "t7",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "t8",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "Jumped",
+    "size": 61,
+    "requested": 61
+  },
+  {
+    "text": "跳跃：单次动作",
+    "size": 54,
+    "requested": 54
+  },
+  {
+    "text": "触发",
+    "size": 51,
+    "requested": 51
+  },
+  {
+    "text": "PlayOneShot",
+    "size": 50,
+    "requested": 50
+  },
+  {
+    "text": "GlideStateChanged",
+    "size": 61,
+    "requested": 61
+  },
+  {
+    "text": "滑翔：进入 → 离开",
+    "size": 54,
+    "requested": 54
+  },
+  {
+    "text": "true",
+    "size": 51,
+    "requested": 51
+  },
+  {
+    "text": "Play",
+    "size": 50,
+    "requested": 50
+  },
+  {
+    "text": "false",
+    "size": 51,
+    "requested": 51
+  },
+  {
+    "text": "Stop",
+    "size": 50,
+    "requested": 50
+  },
+  {
+    "text": "HealthChanged",
+    "size": 61,
+    "requested": 61
+  },
+  {
+    "text": "受伤：生命值下降",
+    "size": 54,
+    "requested": 54
+  },
+  {
+    "text": "生命下降",
+    "size": 51,
+    "requested": 51
+  },
+  {
+    "text": "PlayOneShot",
+    "size": 50,
+    "requested": 50
+  },
+  {
+    "text": "AlertChanged",
+    "size": 61,
+    "requested": 61
+  },
+  {
+    "text": "机械鸟：进入警觉",
+    "size": 54,
+    "requested": 54
+  },
+  {
+    "text": "触发",
+    "size": 51,
+    "requested": 51
+  },
+  {
+    "text": "Play",
+    "size": 50,
+    "requested": 50
+  },
+  {
+    "text": "ActiveChanged",
+    "size": 61,
+    "requested": 61
+  },
+  {
+    "text": "vent：有效 → 结束",
+    "size": 54,
+    "requested": 54
+  },
+  {
+    "text": "true",
+    "size": 51,
+    "requested": 51
+  },
+  {
+    "text": "Play",
+    "size": 50,
+    "requested": 50
+  },
+  {
+    "text": "false",
+    "size": 51,
+    "requested": 51
+  },
+  {
+    "text": "Stop",
+    "size": 50,
+    "requested": 50
+  },
+  {
+    "text": "事件短音",
+    "size": 62,
+    "requested": 62
+  },
+  {
+    "text": "PlayOneShot",
+    "size": 54,
+    "requested": 54
+  },
+  {
+    "text": "空间短音",
+    "size": 62,
+    "requested": 62
+  },
+  {
+    "text": "Play 后销毁",
+    "size": 54,
+    "requested": 54
+  },
+  {
+    "text": "状态循环",
+    "size": 62,
+    "requested": 62
+  },
+  {
+    "text": "Play → Stop",
+    "size": 54,
+    "requested": 54
+  },
+  {
+    "text": "时间点仅说明事件顺序，并非实测秒数。",
+    "size": 52,
+    "requested": 52
+  },
+  {
+    "text": "声音需求表",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "玩法事件 · 优先级 · 循环",
+    "size": 54,
+    "requested": 54
+  },
+  {
+    "text": "AI 提示词",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "事件 · 材质 · 时长 · 禁止项",
+    "size": 54,
+    "requested": 54
+  },
+  {
+    "text": "WAV 原始副本",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "素材来源与授权记录",
+    "size": 54,
+    "requested": 54
+  },
+  {
+    "text": "Unity 工程工作副本",
+    "size": 67,
+    "requested": 67
+  },
+  {
+    "text": "可运行场景",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "事件与播放逻辑",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "Assets/Art/Audio/",
+    "size": 64,
+    "requested": 64
+  },
+  {
+    "text": "BGM／SFX\nAudio_Catalog.csv",
+    "size": 58,
+    "requested": 58
+  },
+  {
+    "text": "Unity AudioClip",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "导入后的声音资源",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "StartMenu",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "菜单 BGM 与界面反馈",
+    "size": 58,
+    "requested": 58
+  },
+  {
+    "text": "SampleScene",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "玩家、交互、机械鸟与机关",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "GameAudioController",
+    "size": 65,
+    "requested": 65
+  },
+  {
+    "text": "AudioSource\nPlay／Stop",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "事件脚本",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "PlayerMotor／VentTrap 等",
+    "size": 54,
+    "requested": 54
+  },
+  {
+    "text": "运行证据",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "测试记录",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "13 条运行路径",
+    "size": 54,
+    "requested": 54
+  },
+  {
+    "text": "截图与试听",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "触发 · 空间 · 停止",
+    "size": 54,
+    "requested": 54
+  },
+  {
+    "text": "问题复测",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "音量与重叠修正",
+    "size": 54,
+    "requested": 54
+  },
+  {
+    "text": "Screen Space · Overlay",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "World Space · 跟随对象",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "StartMenu／StartMenuCanvas",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "标题 · MainMenuPanel · SettingsPanel\nSorting Order 100",
+    "size": 58,
+    "requested": 58
+  },
+  {
+    "text": "SampleScene／GameCanvas",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "HealthPanel（五颗爱心）· 滑翔能量 · 碎片\nInteractionPromptController · GameOverPanel\nScreen Space Overlay\nSorting Order 100",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "SampleScene／PauseMenuCanvas",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "PausePanel · SettingsPanel\nScreen Space Overlay\nSorting Order 1000",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "GuideDialogueCanvas",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "NPCDialogueUI → DialoguePanel／DialogueText\nWorld Space · Sorting Order 200",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "AlertCanvas",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "EnemyAlertUI → AlertIcon\nWorld Space · Sorting Order 210",
+    "size": 58,
+    "requested": 58
+  },
+  {
+    "text": "数据与事件来源",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "PlayerHealth → PlayerHealthUI\nPlayerMotor → GlideEnergyUI\nPlayerCollectibles → EnergyShardCounterUI\nPlayerInteractor → InteractionPromptUI",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "屏幕界面固定显示；世界空间 UI 随 Guide 和机械鸟移动。字段引用按对象逐项绑定。",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "工程运行截图：左上 HUD",
+    "size": 56,
+    "requested": 62
+  },
+  {
+    "text": "工程运行截图：GameOver",
+    "size": 56,
+    "requested": 62
+  },
+  {
+    "text": "Hierarchy（配置示意）",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "GameCanvas\nHealthPanel · 左上角锚点\nHeart1 · Heart2 · Heart3 · Heart4 · Heart5",
+    "size": 58,
+    "requested": 58
+  },
+  {
+    "text": "PlayerHealthUI（绑定示意）",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "Player Health → Player／PlayerHealth\nHeart Images [0..4] → Heart1…Heart5\nGame Over Panel → GameOverPanel\nGameOverPanel 初始关闭\n生命归零时显示",
+    "size": 58,
+    "requested": 58
+  },
+  {
+    "text": "验证要点：五颗爱心同步变化；游戏结束面板默认隐藏。",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "工程场景：Guide 附近",
+    "size": 56,
+    "requested": 62
+  },
+  {
+    "text": "工程场景：Mailbox 附近",
+    "size": 56,
+    "requested": 62
+  },
+  {
+    "text": "Hierarchy 与字段",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "GameCanvas／InteractionPromptController\nPromptPanel：E 图标 + PromptText\nInteractor → PlayerInteractor\nPrompt Panel → PromptPanel\nPrompt Text → PromptText",
+    "size": 62,
+    "requested": 62
+  },
+  {
+    "text": "01 当前可交互目标",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "Guide：交谈／Mailbox：投递",
+    "size": 58,
+    "requested": 58
+  },
+  {
+    "text": "02 世界坐标与高度偏移",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "target.position + Vector3.up × 1.6",
+    "size": 58,
+    "requested": 58
+  },
+  {
+    "text": "03 主摄像机转换",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "Camera.main.WorldToScreenPoint",
+    "size": 58,
+    "requested": 58
+  },
+  {
+    "text": "04 更新提示位置",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "promptPanel.position = 屏幕坐标",
+    "size": 58,
+    "requested": 58
+  },
+  {
+    "text": "TargetChanged 判定目标可交互时显示提示；工程场景截图仅用于说明对象位置。",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "工程场景：Guide",
+    "size": 56,
+    "requested": 62
+  },
+  {
+    "text": "工程场景：机械鸟",
+    "size": 56,
+    "requested": 62
+  },
+  {
+    "text": "GuideDialogueCanvas（配置示意）",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "Guide 头顶 · World Space\nScale 0.01／Sorting Order 200\nNPCDialogueUI → GuideInteraction\nDialoguePanel 默认隐藏\n交谈时显示气泡",
+    "size": 58,
+    "requested": 58
+  },
+  {
+    "text": "AlertCanvas（配置示意）",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "机械鸟头顶 · World Space\nSorting Order 210\nEnemyAlertUI → AutomatonBirdController\nAlertIcon 随警觉状态启用／隐藏",
+    "size": 58,
+    "requested": 58
+  },
+  {
+    "text": "对话气泡",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "警觉图标",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "两种头顶 UI 均使用 World Space Canvas；项目图标在此放大展示。",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "工程运行截图：开始菜单",
+    "size": 56,
+    "requested": 62
+  },
+  {
+    "text": "Hierarchy（配置示意）",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "StartMenuCanvas\nGameTitle\nMainMenuPanel\nStartGameButton · SettingsButton\nQuitGameButton\nSettingsPanel（初始关闭）",
+    "size": 62,
+    "requested": 62
+  },
+  {
+    "text": "场景设置",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "Screen Space Overlay\nSorting Order 100\nEventSystem：\nInputSystemUIInputModule",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "开始游戏",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "→ SampleScene",
+    "size": 48,
+    "requested": 48
+  },
+  {
+    "text": "设置",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "→ SettingsPanel",
+    "size": 48,
+    "requested": 48
+  },
+  {
+    "text": "退出游戏",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "→ QuitGame()",
+    "size": 48,
+    "requested": 48
+  },
+  {
+    "text": "工程运行截图：暂停状态",
+    "size": 56,
+    "requested": 62
+  },
+  {
+    "text": "Hierarchy（配置示意）",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "PauseMenuCanvas\nPausePanel：全屏半透明遮罩\nPauseCard\nResumeButton · SettingsButton · QuitButton\nSettingsPanel（初始关闭）",
+    "size": 62,
+    "requested": 62
+  },
+  {
+    "text": "控制器引用（配置示意）",
+    "size": 68,
+    "requested": 68
+  },
+  {
+    "text": "Pause Panel → PausePanel\nSettings Panel → SettingsPanel\nSettings Menu → SettingsMenu\nEsc／继续：Time.timeScale 0 ↔ 1",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "覆盖顺序",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "GameCanvas 100 → PauseMenuCanvas 1000\nPauseMenuCanvas 显示在上层",
+    "size": 48,
+    "requested": 48
+  },
+  {
+    "text": "工程运行截图：设置面板",
+    "size": 56,
+    "requested": 62
+  },
+  {
+    "text": "控件与回调（绑定示意）",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "ResolutionDropdown\nOn Value Changed(int) → SetResolution\nMusicVolumeSlider + VolumeValue\nOn Value Changed(float) → SetMusicVolume\nBackButton → CloseSettings()",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "SettingsMenu 字段",
+    "size": 72,
+    "requested": 72
+  },
+  {
+    "text": "Previous Panel：MainMenuPanel／PausePanel\nSettings Panel：当前场景的 SettingsPanel\n音量值：AudioListener.volume + PlayerPrefs",
+    "size": 60,
+    "requested": 60
+  },
+  {
+    "text": "两个入口，共用 SettingsMenu 脚本",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "开始菜单入口",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "开始菜单 → 设置 → 返回开始菜单",
+    "size": 58,
+    "requested": 58
+  },
+  {
+    "text": "暂停菜单入口",
+    "size": 70,
+    "requested": 70
+  },
+  {
+    "text": "暂停菜单 → 设置 → 返回暂停菜单",
+    "size": 58,
+    "requested": 58
+  },
+  {
+    "text": "StartMenu",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "主菜单 · timeScale = 1",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "SampleScene",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "游戏 HUD 与交互",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "PausePanel",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "Esc 暂停 · timeScale = 0",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "开始",
+    "size": 50,
+    "requested": 50
+  },
+  {
+    "text": "Esc",
+    "size": 52,
+    "requested": 52
+  },
+  {
+    "text": "SettingsPanel",
+    "size": 69,
+    "requested": 69
+  },
+  {
+    "text": "主菜单设置 · Back 返回",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "SettingsPanel",
+    "size": 69,
+    "requested": 69
+  },
+  {
+    "text": "暂停设置 · Back 返回\n保持 timeScale = 0",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "设置\n返回",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "设置\n返回",
+    "size": 56,
+    "requested": 56
+  },
+  {
+    "text": "继续游戏",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "ResumeGame()\ntimeScale = 1",
+    "size": 58,
+    "requested": 58
+  },
+  {
+    "text": "异常清理与时间恢复",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "退出暂停对象／切换场景时\nOnDisable 将 timeScale 恢复为 1",
+    "size": 62,
+    "requested": 62
+  },
+  {
+    "text": "导航复测",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "进入 → 操作 → 返回 → 再次进入\n检查面板可见性、按钮响应与时间状态",
+    "size": 62,
+    "requested": 62
+  },
+  {
+    "text": "01 层级与绑定",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "Hierarchy 截图\nInspector 字段清单",
+    "size": 62,
+    "requested": 62
+  },
+  {
+    "text": "02 逻辑与流程",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "脚本事件与按钮导航\ntimeScale 状态记录",
+    "size": 62,
+    "requested": 62
+  },
+  {
+    "text": "03 运行与适配",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "16:9／4:3／超宽\nHUD 与世界空间提示",
+    "size": 62,
+    "requested": 62
+  },
+  {
+    "text": "04 测试与问题",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "测试矩阵与复现步骤\n修正内容与复测结论",
+    "size": 62,
+    "requested": 62
+  },
+  {
+    "text": "可运行的 UI 场景",
+    "size": 80,
+    "requested": 80
+  },
+  {
+    "text": "StartMenuCanvas\nGameCanvas\nPauseMenuCanvas\nGuideDialogueCanvas + AlertCanvas",
+    "size": 66,
+    "requested": 66
+  },
+  {
+    "text": "05 复核与回退",
+    "size": 74,
+    "requested": 74
+  },
+  {
+    "text": "工程副本 → 对照截图核对配置 → 修复后复测 → 保留可回退版本\n目录：层级绑定／脚本流程／运行截图／测试记录／复核回退",
+    "size": 56,
+    "requested": 56
+  }
+]

@@ -1,0 +1,442 @@
+[
+  {
+    "id": "5-1",
+    "name": "图5-1　2D游戏场景的功能分层.png",
+    "width": 3000,
+    "height": 1490,
+    "source": "E:\\写教材\\1007样章\\样章05-图\\图5-1　2D游戏场景的功能分层.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章05-图\\图5-1　2D游戏场景的功能分层.png",
+    "original_sha256": "ec3cc2d7121b2b1ea8dbe4f25e63785d35a7b56fe9299284558ce65bf0826ee8",
+    "new_sha256": "b23a8c33f22651f85725b23bb41d723abef5e51600df36380d8489599565a2ea"
+  },
+  {
+    "id": "5-2",
+    "name": "图5-2　《星跃邮差》场景层级与Tilemap组织.png",
+    "width": 3000,
+    "height": 1610,
+    "source": "E:\\写教材\\1007样章\\样章05-图\\图5-2　《星跃邮差》场景层级与Tilemap组织.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章05-图\\图5-2　《星跃邮差》场景层级与Tilemap组织.png",
+    "original_sha256": "a2cc608048671972aff4f3d4eb0f600489c52840d698094e83e56f95cf8e488b",
+    "new_sha256": "57b53c66a1a781e9cc973ad75e0632580622ccef33c9948f9defa8cd7374cd97"
+  },
+  {
+    "id": "5-3",
+    "name": "图5-3　关卡动线与角色能力范围.png",
+    "width": 3000,
+    "height": 1520,
+    "source": "E:\\写教材\\1007样章\\样章05-图\\图5-3　关卡动线与角色能力范围.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章05-图\\图5-3　关卡动线与角色能力范围.png",
+    "original_sha256": "cc147da5d84554edba119a863ce9ac4551a39335f60a1bb00b5337a06cf3a769",
+    "new_sha256": "365c3d71096e9a1e1224dde798c9d42fa1c4ea4aa5d941aaa855efb1f346a17e"
+  },
+  {
+    "id": "5-4",
+    "name": "图5-4　《星跃邮差》单关任务流程.png",
+    "width": 3000,
+    "height": 1140,
+    "source": "E:\\写教材\\1007样章\\样章05-图\\图5-4　《星跃邮差》单关任务流程.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章05-图\\图5-4　《星跃邮差》单关任务流程.png",
+    "original_sha256": "9d571c27257e748a85994af02b6824c4c604032d6b57e2f60c033162249d26b9",
+    "new_sha256": "fa3074c7974aa4f583756baede5748d1a3287dfe96f8d3424f20594813299a26"
+  },
+  {
+    "id": "5-5",
+    "name": "图5-5　关卡难度与节奏曲线.png",
+    "width": 3000,
+    "height": 1470,
+    "source": "E:\\写教材\\1007样章\\样章05-图\\图5-5　关卡难度与节奏曲线.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章05-图\\图5-5　关卡难度与节奏曲线.png",
+    "original_sha256": "d25a4caca0c62d257e8f7e09c3a3d36d321d0a1b3e4ce10c82da12b23f2a5317",
+    "new_sha256": "8788043d964b7225f57e03ed494fedc233b829c35b3e0c6c6cadccc5c2cb1a13"
+  },
+  {
+    "id": "5-6",
+    "name": "图5-6　场景引导与操作反馈链.png",
+    "width": 3000,
+    "height": 1520,
+    "source": "E:\\写教材\\1007样章\\样章05-图\\图5-6　场景引导与操作反馈链.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章05-图\\图5-6　场景引导与操作反馈链.png",
+    "original_sha256": "32de9e67b603390ecfe4aa6ae3ff4c58e0d7ec1116b9c20916a4176c06f5fe8c",
+    "new_sha256": "0d024e0010c6a0db791381dd9a18d87a22f7ac76fbd01365193a4ad0c90f53af"
+  },
+  {
+    "id": "5-7",
+    "name": "图5-7　AI辅助关卡创意到灰盒验证流程.png",
+    "width": 3000,
+    "height": 1140,
+    "source": "E:\\写教材\\1007样章\\样章05-图\\图5-7　AI辅助关卡创意到灰盒验证流程.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章05-图\\图5-7　AI辅助关卡创意到灰盒验证流程.png",
+    "original_sha256": "1f9cbdb940500b0409d3cd2ceeed1f67e0c03836dcba9d49c7c2698849e5e63c",
+    "new_sha256": "2616950042f6e55ed2e45e07e1b2970491dfa2534d3a13a821144adb3ca89eca"
+  },
+  {
+    "id": "5-8",
+    "name": "图5-8　基于试玩证据的关卡迭代闭环.png",
+    "width": 3000,
+    "height": 1570,
+    "source": "E:\\写教材\\1007样章\\样章05-图\\图5-8　基于试玩证据的关卡迭代闭环.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章05-图\\图5-8　基于试玩证据的关卡迭代闭环.png",
+    "original_sha256": "b0e89e74b907f106c0953c855b159f10209dd3c76f7a05ac200659c7aa676612",
+    "new_sha256": "0e0b751c71b3e82684222c61163a91bc13529693867fc05ffb3d86372632daa3"
+  },
+  {
+    "id": "5-9",
+    "name": "图5-9　场景性能诊断与验证流程.png",
+    "width": 3000,
+    "height": 1140,
+    "source": "E:\\写教材\\1007样章\\样章05-图\\图5-9　场景性能诊断与验证流程.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章05-图\\图5-9　场景性能诊断与验证流程.png",
+    "original_sha256": "693aec5d4f1b3bc3efbaa885d8fac7bb06dfd0e1a8553265cda8a9957d569f8f",
+    "new_sha256": "2f09df0cc549415484ef149b21dfc6744c0498ef0fe1423e21bbc1bfb48fdd07"
+  },
+  {
+    "id": "5-10",
+    "name": "图5-10　项目实训成果包结构.png",
+    "width": 3000,
+    "height": 1500,
+    "source": "E:\\写教材\\1007样章\\样章05-图\\图5-10　项目实训成果包结构.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章05-图\\图5-10　项目实训成果包结构.png",
+    "original_sha256": "405be628f4301f159571a7b65ed3b4315e4000f19d194fcd03db42ffc52b83f6",
+    "new_sha256": "c4426a02ed4fbd60ea90a300fa5fe5e3e3c57b3d078e4a22aaadde16deebb982"
+  },
+  {
+    "id": "10-1",
+    "name": "图10-1　《星跃邮差》全流程测试路径.png",
+    "width": 3000,
+    "height": 1140,
+    "source": "E:\\写教材\\1007样章\\样章10-图\\图10-1　《星跃邮差》全流程测试路径.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章10-图\\图10-1　《星跃邮差》全流程测试路径.png",
+    "original_sha256": "bfb4bf40df78ec0840106fb4b42fe5052def42e6c65f6fd4442d418d1ef1b535",
+    "new_sha256": "f0761e83553adfb74154a8bc69b7c04cd57d74f5cf3cc0332722c6e438277068"
+  },
+  {
+    "id": "10-2",
+    "name": "图10-2　Unity性能分析与优化闭环.png",
+    "width": 3000,
+    "height": 1570,
+    "source": "E:\\写教材\\1007样章\\样章10-图\\图10-2　Unity性能分析与优化闭环.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章10-图\\图10-2　Unity性能分析与优化闭环.png",
+    "original_sha256": "f531da58b5d5c500eb17486bdb78abdf5964f1d67e007ddf3a35abf2cca668fe",
+    "new_sha256": "83c0a50c1c4606f1946db7b7457f1fe1c53f41b8bb7f14f41a649bbb5461a9d9"
+  },
+  {
+    "id": "10-3",
+    "name": "图10-3　AI辅助测试与缺陷分析流程.png",
+    "width": 3000,
+    "height": 1140,
+    "source": "E:\\写教材\\1007样章\\样章10-图\\图10-3　AI辅助测试与缺陷分析流程.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章10-图\\图10-3　AI辅助测试与缺陷分析流程.png",
+    "original_sha256": "3398011b7cb6745175abe11e46c3708965628bcd36d516ce3fb8d6675e95c245",
+    "new_sha256": "0441a06cbbaf207b3169051b2d169359daad817b2fd166c93597b51afc384353"
+  },
+  {
+    "id": "10-4",
+    "name": "图10-4　Unity PC构建与验证流程.png",
+    "width": 3000,
+    "height": 1140,
+    "source": "E:\\写教材\\1007样章\\样章10-图\\图10-4　Unity PC构建与验证流程.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章10-图\\图10-4　Unity PC构建与验证流程.png",
+    "original_sha256": "b50bae34b6d3e61783ce485f2857e1ea55d157f6433fae1718118911f72c2061",
+    "new_sha256": "5f208f24be5835602f7bf866870b3498497fa2edbba9a2b3d9000c23d0840c90"
+  },
+  {
+    "id": "10-5",
+    "name": "图10-5　线上平台发布工作流.png",
+    "width": 3000,
+    "height": 1140,
+    "source": "E:\\写教材\\1007样章\\样章10-图\\图10-5　线上平台发布工作流.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章10-图\\图10-5　线上平台发布工作流.png",
+    "original_sha256": "d750b5d7dfb67e710b100abf2053beb8ace4bfd9488351b04fc5dcb02c1374a8",
+    "new_sha256": "607457eea734f64e9e947536d323d033d7e10a909de8aa7829669d1aaaf147d1"
+  },
+  {
+    "id": "10-6",
+    "name": "图10-6　版本更新与维护闭环.png",
+    "width": 3000,
+    "height": 1570,
+    "source": "E:\\写教材\\1007样章\\样章10-图\\图10-6　版本更新与维护闭环.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章10-图\\图10-6　版本更新与维护闭环.png",
+    "original_sha256": "f75ce76f49edb9ec1964a080a14792d275fa8f4fe67e20be9b342f9a145e529b",
+    "new_sha256": "27329394c680e7bcc564109181c93fc24d5aeffcccea9f0ccb2a6e658cf8d77b"
+  },
+  {
+    "id": "10-7",
+    "name": "图10-7　《星跃邮差》开发全流程复盘.png",
+    "width": 3000,
+    "height": 1390,
+    "source": "E:\\写教材\\1007样章\\样章10-图\\图10-7　《星跃邮差》开发全流程复盘.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章10-图\\图10-7　《星跃邮差》开发全流程复盘.png",
+    "original_sha256": "88d0450828703a1fbc4d59575b514153cb8f5b5af9524f7e1046b0dc0003c5ba",
+    "new_sha256": "48c36bce06571841abf3778f51f9bd1cbc96d912d28d0ccd0d93f375a7e3e14e"
+  },
+  {
+    "id": "10-8",
+    "name": "图10-8　《星跃邮差》作品集项目页结构.png",
+    "width": 3000,
+    "height": 1520,
+    "source": "E:\\写教材\\1007样章\\样章10-图\\图10-8　《星跃邮差》作品集项目页结构.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章10-图\\图10-8　《星跃邮差》作品集项目页结构.png",
+    "original_sha256": "1c1c7ea7267aadcd70c754e51b9d9f5dcbc9607bcfc8365a0cb4cb5b99bec147",
+    "new_sha256": "4158860607fdbeee6e283fcc2d9472d0dcd22abe655dea2e245275e34085087d"
+  },
+  {
+    "id": "10-9",
+    "name": "图10-9　小型游戏项目协作看板.png",
+    "width": 3000,
+    "height": 1550,
+    "source": "E:\\写教材\\1007样章\\样章10-图\\图10-9　小型游戏项目协作看板.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章10-图\\图10-9　小型游戏项目协作看板.png",
+    "original_sha256": "ff328842233dc9fdab3c4d105d9831b85bdc49f811f15f78f5a77245a7c05979",
+    "new_sha256": "d9aee4ccd5b775de0f65460412e32922d6d4bb0b79f7091c11c18abc4dc7d1f4"
+  },
+  {
+    "id": "10-10",
+    "name": "图10-10　项目实训成果包结构.png",
+    "width": 3000,
+    "height": 1500,
+    "source": "E:\\写教材\\1007样章\\样章10-图\\图10-10　项目实训成果包结构.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章10-图\\图10-10　项目实训成果包结构.png",
+    "original_sha256": "b7a2b20831599ec133d2e3cb33e5d7d5587d8cd2e817927e9bea8006eb024fdb",
+    "new_sha256": "accbec167f5aaac0540862bab0c10b8863e7aa7d3fa738991671c4011a253725"
+  },
+  {
+    "id": "11-1",
+    "name": "图11-1　综合项目一页项目简报.png",
+    "width": 3000,
+    "height": 1520,
+    "source": "E:\\写教材\\1007样章\\样章11-图\\图11-1　综合项目一页项目简报.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章11-图\\图11-1　综合项目一页项目简报.png",
+    "original_sha256": "d053b55abd144f66574763be4f185f41f2c6e3f4f928a337d643e807e37f28d1",
+    "new_sha256": "ebe3f56a88f1226d41dccb5c1d2b71d24d712af18029a4951371a8e3f629b40e"
+  },
+  {
+    "id": "11-2",
+    "name": "图11-2　综合项目模块依赖与责任分工.png",
+    "width": 3000,
+    "height": 1640,
+    "source": "E:\\写教材\\1007样章\\样章11-图\\图11-2　综合项目模块依赖与责任分工.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章11-图\\图11-2　综合项目模块依赖与责任分工.png",
+    "original_sha256": "1644d29b244b8669944bdc0f7b62f20918c3305049fd852779ff5affbd4e9563",
+    "new_sha256": "861621de4985d052569def9359c88cafaf22c41783bdd5051d9e9227eeb53aa1"
+  },
+  {
+    "id": "11-3",
+    "name": "图11-3　综合项目进度与关键路径.png",
+    "width": 3000,
+    "height": 1390,
+    "source": "E:\\写教材\\1007样章\\样章11-图\\图11-3　综合项目进度与关键路径.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章11-图\\图11-3　综合项目进度与关键路径.png",
+    "original_sha256": "27b415c77c3675641e1524c36852e462c0bf1a838c05d61caa99e4b1d8f0e845",
+    "new_sha256": "b359cefc14ac291870f819d2fdaccb0a6d70f9466c56c3b87d9cdca469f335e2"
+  },
+  {
+    "id": "11-4",
+    "name": "图11-4　综合项目垂直切片结构.png",
+    "width": 3000,
+    "height": 1140,
+    "source": "E:\\写教材\\1007样章\\样章11-图\\图11-4　综合项目垂直切片结构.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章11-图\\图11-4　综合项目垂直切片结构.png",
+    "original_sha256": "aefe68a39142139295a2bdad7867ec80e19f8030497adc99cbe5593ba48e3e5e",
+    "new_sha256": "a505a9de10e341dc872850f3532ec823958a89e7c53662c3fb1c6b27ccfb8f6b"
+  },
+  {
+    "id": "11-5",
+    "name": "图11-5　道具事件与胜负判定中心.png",
+    "width": 3000,
+    "height": 1460,
+    "source": "E:\\写教材\\1007样章\\样章11-图\\图11-5　道具事件与胜负判定中心.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章11-图\\图11-5　道具事件与胜负判定中心.png",
+    "original_sha256": "6d9dc73a8b0373ebcbfb06965da30defe9b3fbb72e0aee7fcb22215bfd11d664",
+    "new_sha256": "dbff38ab0fa179191bd5075ee441f34d9a7b4e2cd06a225693e7a7a55368efca"
+  },
+  {
+    "id": "11-6",
+    "name": "图11-6　美术音效资源整合流程.png",
+    "width": 3000,
+    "height": 1140,
+    "source": "E:\\写教材\\1007样章\\样章11-图\\图11-6　美术音效资源整合流程.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章11-图\\图11-6　美术音效资源整合流程.png",
+    "original_sha256": "50764c4712792cc0d0eb70ef2b29ba0c2107086185158a4d032c26a76959ddea",
+    "new_sha256": "4e2abf24e760baed1c6dfd0530e459524c0fdc2fe2683b00f931871ba636b555"
+  },
+  {
+    "id": "11-7",
+    "name": "图11-7　AI辅助优化的变更控制流程.png",
+    "width": 3000,
+    "height": 1140,
+    "source": "E:\\写教材\\1007样章\\样章11-图\\图11-7　AI辅助优化的变更控制流程.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章11-图\\图11-7　AI辅助优化的变更控制流程.png",
+    "original_sha256": "b144310263ad7ce6605a270fe7a458ae50b8b211da55330e6b561ec8d699a115",
+    "new_sha256": "db310b38db9fa5dfb290b5f28ddd7b739684a7b7363a27bc016765a039b2de8c"
+  },
+  {
+    "id": "11-8",
+    "name": "图11-8　综合项目交付文档关系.png",
+    "width": 3000,
+    "height": 1500,
+    "source": "E:\\写教材\\1007样章\\样章11-图\\图11-8　综合项目交付文档关系.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章11-图\\图11-8　综合项目交付文档关系.png",
+    "original_sha256": "5c472f5e092d0a724dbf1cf4c4b4aaf85dee85651b97f25026ed42231e90cb75",
+    "new_sha256": "d3d07b891aa9d8662cebc979aa856eb52ba530da8348e35636929133767815ac"
+  },
+  {
+    "id": "11-9",
+    "name": "图11-9　综合项目最终展示与答辩结构.png",
+    "width": 3000,
+    "height": 1390,
+    "source": "E:\\写教材\\1007样章\\样章11-图\\图11-9　综合项目最终展示与答辩结构.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章11-图\\图11-9　综合项目最终展示与答辩结构.png",
+    "original_sha256": "2e332cf469398578a37983b3a63f511d71237681bc7432e55aa0305932e484b6",
+    "new_sha256": "deeb53b13f103d2136a5f3e5ef666a101a364f0faeae1c011791861694cb31a8"
+  },
+  {
+    "id": "11-10",
+    "name": "图11-10　项目实训成果包结构.png",
+    "width": 3000,
+    "height": 1500,
+    "source": "E:\\写教材\\1007样章\\样章11-图\\图11-10　项目实训成果包结构.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章11-图\\图11-10　项目实训成果包结构.png",
+    "original_sha256": "0211e8aedc5b555843ee62fa628cea068800e2cd7ecbf15f0eec424db52b3d6e",
+    "new_sha256": "c99e5ef54772d9375e07507b16e7e05dde03ffbef50d472b8768264d39132205"
+  },
+  {
+    "id": "6-3",
+    "name": "图6-3 收集与按键互动的两条流程.png",
+    "width": 3000,
+    "height": 2460,
+    "source": "E:\\写教材\\1007样章\\样章06-图\\图6-3 收集与按键互动的两条流程.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章06-图\\图6-3 收集与按键互动的两条流程.png",
+    "original_sha256": "049f3f22b1fa01574ddea2b0d9fc57d8d0d2e31232309ec05e2c53df846f51ef",
+    "new_sha256": "e047835c5540f3db0da531a9e71550efd36d720d1000c082b27d103ce055529a"
+  },
+  {
+    "id": "7-5",
+    "name": "图7-5 Guide与Citizens对象配置.png",
+    "width": 3000,
+    "height": 2460,
+    "source": "E:\\写教材\\1007样章\\样章07-图\\图7-5 Guide与Citizens对象配置.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章07-图\\图7-5 Guide与Citizens对象配置.png",
+    "original_sha256": "4096162e6beb7a970964971e33d9f15791c26786b0a9e8fd463e3352cbfee038",
+    "new_sha256": "6e6a0dc166126296bc95b60d22c84e48ba7db338b6558825bd94368c526898f5"
+  },
+  {
+    "id": "7-6",
+    "name": "图7-6 第七章实训成果结构.png",
+    "width": 3000,
+    "height": 2180,
+    "source": "E:\\写教材\\1007样章\\样章07-图\\图7-6 第七章实训成果结构.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章07-图\\图7-6 第七章实训成果结构.png",
+    "original_sha256": "dd2b52964d0617754bcdc44c809b691f70c47c78bba668fb2df87f090695efb6",
+    "new_sha256": "9f6fec2f94cfc386ce010ba58e03a69fe890208a6f4d88c8b59a216f49444f32"
+  },
+  {
+    "id": "8-1",
+    "name": "图8-1 动作事件与声音时间对齐.png",
+    "width": 3000,
+    "height": 2310,
+    "source": "E:\\写教材\\1007样章\\样章08-图\\图8-1 动作事件与声音时间对齐.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章08-图\\图8-1 动作事件与声音时间对齐.png",
+    "original_sha256": "cf8562d655b3da727f0cd796e07a39eebf2f341a78b596a1ffaea93b42120545",
+    "new_sha256": "94eaa8e80e395621e7c410230013714e678fc85bc75684991f402d1f7c330dd3"
+  },
+  {
+    "id": "8-4",
+    "name": "图8-4 项目实训成果包结构.png",
+    "width": 3000,
+    "height": 2400,
+    "source": "E:\\写教材\\1007样章\\样章08-图\\图8-4 项目实训成果包结构.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章08-图\\图8-4 项目实训成果包结构.png",
+    "original_sha256": "61a90a8cc6aec449417bc9449fd3c9b316a651d75b7b9240cf0df0feba841424",
+    "new_sha256": "bc600dc9dbff71adcdc10aa1a3105abce440fce2d545aabb6261925189ea6919"
+  },
+  {
+    "id": "9-1",
+    "name": "图9-1 当前项目Canvas分层与数据流.png",
+    "width": 3000,
+    "height": 2220,
+    "source": "E:\\写教材\\1007样章\\样章09-图\\图9-1 当前项目Canvas分层与数据流.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章09-图\\图9-1 当前项目Canvas分层与数据流.png",
+    "original_sha256": "a7b6c073e5672d46d20be76c011d15ffeaf226fa0c335b37c9971b81c974e6ef",
+    "new_sha256": "64fd4dc9ae5c72a5b63be79f4c6e68d085eb094c4934d3ac1b24cefa2f411344"
+  },
+  {
+    "id": "9-2",
+    "name": "图9-2 五颗爱心与GameOverPanel的Inspector绑定.png",
+    "width": 3000,
+    "height": 1960,
+    "source": "E:\\写教材\\1007样章\\样章09-图\\图9-2 五颗爱心与GameOverPanel的Inspector绑定.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章09-图\\图9-2 五颗爱心与GameOverPanel的Inspector绑定.png",
+    "original_sha256": "94b114a1ebb498934fbf1105109fa769b9cb7e6e9665cf9439935e60591cc25a",
+    "new_sha256": "0a4bf9076373abc1732e1a9878d0db5bd5704f6b09faea1548f6785989f441c1"
+  },
+  {
+    "id": "9-3",
+    "name": "图9-3 E键提示对象层级与屏幕跟随.png",
+    "width": 3000,
+    "height": 2480,
+    "source": "E:\\写教材\\1007样章\\样章09-图\\图9-3 E键提示对象层级与屏幕跟随.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章09-图\\图9-3 E键提示对象层级与屏幕跟随.png",
+    "original_sha256": "2a09206f007a3e5cdf648c87ac09c684413beddff65f3ca32c807b3d56bd3e59",
+    "new_sha256": "7a334ffdc9115bbf0213e95d5048413adeb890f9011587532abc40f696558d88"
+  },
+  {
+    "id": "9-4",
+    "name": "图9-4 Guide对话框与机械鸟警觉图标.png",
+    "width": 3000,
+    "height": 2020,
+    "source": "E:\\写教材\\1007样章\\样章09-图\\图9-4 Guide对话框与机械鸟警觉图标.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章09-图\\图9-4 Guide对话框与机械鸟警觉图标.png",
+    "original_sha256": "6b1441ecbfa016591f451963bcd50b1e4422e310de19992c8d154367d8ecb3a3",
+    "new_sha256": "c083e0c97b470aaad4e46c6cd95671c739cd24439ba17d3e723340ffe91c8016"
+  },
+  {
+    "id": "9-5",
+    "name": "图9-5 StartMenu场景层级与主菜单.png",
+    "width": 3000,
+    "height": 2290,
+    "source": "E:\\写教材\\1007样章\\样章09-图\\图9-5 StartMenu场景层级与主菜单.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章09-图\\图9-5 StartMenu场景层级与主菜单.png",
+    "original_sha256": "0311b56ab6d18d142afe15a933d6b22d9159b6e0178d420aea487adbe94a2aff",
+    "new_sha256": "857cadee9bd2385f8c30e314b28ec3f2b519d9ae81f70a006e2b66c50d5390f0"
+  },
+  {
+    "id": "9-6",
+    "name": "图9-6 PauseMenuCanvas层级与覆盖关系.png",
+    "width": 3000,
+    "height": 2340,
+    "source": "E:\\写教材\\1007样章\\样章09-图\\图9-6 PauseMenuCanvas层级与覆盖关系.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章09-图\\图9-6 PauseMenuCanvas层级与覆盖关系.png",
+    "original_sha256": "a469f7b5c8abc89c30c3d9810733bdfa04475cf5f954cc561cbed8f72110b529",
+    "new_sha256": "c7114f92feaee2a6fe7ae9280da8addd3dc97b0e65b8b84e264e8bf1342c8e23"
+  },
+  {
+    "id": "9-7",
+    "name": "图9-7 设置面板的分辨率与音量绑定.png",
+    "width": 3000,
+    "height": 2440,
+    "source": "E:\\写教材\\1007样章\\样章09-图\\图9-7 设置面板的分辨率与音量绑定.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章09-图\\图9-7 设置面板的分辨率与音量绑定.png",
+    "original_sha256": "3707346f5b00e010074ae957181d28bb4787de4a19709e8bce90f300b93817b3",
+    "new_sha256": "566b6ac37f7176867200050ef5baa2da951b85d764a20a124d5b6a1c67b27724"
+  },
+  {
+    "id": "9-8",
+    "name": "图9-8 主菜单与暂停菜单完整导航流程.png",
+    "width": 3000,
+    "height": 2320,
+    "source": "E:\\写教材\\1007样章\\样章09-图\\图9-8 主菜单与暂停菜单完整导航流程.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章09-图\\图9-8 主菜单与暂停菜单完整导航流程.png",
+    "original_sha256": "74e4586602667955d2ebdd01cac5119b1b0e173ec5b19b875156bfbea7f58ac5",
+    "new_sha256": "3ce174e0f5c8c05a8d5969d71d7274ee576c178e017a814fe0a15d4aa3f0b39c"
+  },
+  {
+    "id": "9-9",
+    "name": "图9-9 项目实训成果包结构.png",
+    "width": 3000,
+    "height": 2300,
+    "source": "E:\\写教材\\1007样章\\样章09-图\\图9-9 项目实训成果包结构.png",
+    "new": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\restyle_05_11\\output\\样章09-图\\图9-9 项目实训成果包结构.png",
+    "original_sha256": "832c5954d23e92ceb1a240dca8f3676ee44ede0ea62624802aa82131122fb606",
+    "new_sha256": "f9bd7585f39e309419b640da7b0bcefc3f305bf601395b07f4d01140fbd6d7d2"
+  }
+]

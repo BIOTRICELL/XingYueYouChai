@@ -1,0 +1,179 @@
+000 [项目] PART02 核心技能篇
+001 [项目] 项目九 游戏UI交互与用户界面设计
+002 [Normal] 【项目导读】
+003 [Normal] 前面各项目已经为《星跃邮差》建立了角色移动、滑翔能量、生命值、晶体收集、NPC对话、邮箱投递、敌人警觉与场景机关。本项目把这些运行状态转化为玩家能够直接理解的界面反馈，并完成开始菜单、暂停菜单和设置面板。
+004 [Normal] 本章严格依据当前Unity工程编写。SampleScene中的GameCanvas负责生命、滑翔能量、EnergyShard数量和E键提示；Guide与Automaton Bird分别使用World Space Canvas显示对话框和警觉图标；StartMenu场景负责开始、设置与退出；独立的PauseMenuCanvas负责运行中的暂停、继续和设置。
+005 [Normal] 当前工程使用UGUI的Image、Text、Button、Dropdown和Slider组件，不使用TextMeshPro。设置面板的“音乐音量”滑块实际修改AudioListener.volume，即全局监听器音量；项目尚未配置AudioMixer分组。EventSystem使用InputSystemUIInputModule，已验证鼠标、方向键、Enter/Space与Esc，尚未把手柄导航写成完成项。
+006 [Normal] UI代码采用事件驱动：数据组件在数值变化时广播事件，显示组件在OnEnable订阅、OnDisable取消订阅，并在启用时立即刷新一次。这样既减少Update中的重复查询，也解决“进入游戏后必须先受伤或消耗能量，界面才出现”的初始化问题。
+007 [Normal] 【学习目标】
+008 [Normal] 知识目标
+009 [Normal] 1. 理解Screen Space与World Space Canvas的适用场景，以及Canvas Scaler、锚点、排序顺序之间的关系。
+010 [Normal] 2. 理解运行数据、事件和UI显示组件之间的解耦关系。
+011 [Normal] 3. 理解开始菜单、暂停菜单、设置面板、EventSystem和Build Settings构成的界面流程。
+012 [Normal] 技能目标
+013 [Normal] 1. 能在GameCanvas中制作五颗爱心、滑翔能量条、晶体计数和交互按键提示。
+014 [Normal] 2. 能为Guide与Automaton Bird配置跟随对象的World Space UI。
+015 [Normal] 3. 能建立StartMenu场景与暂停、分辨率、音量设置流程，并完成按钮事件绑定。
+016 [Normal] 素养目标
+017 [Normal] 1. 形成先梳理信息优先级，再搭建层级、绑定事件、验证边界的UI开发习惯。
+018 [Normal] 2. 形成不在Update中反复查找对象、及时取消事件订阅的代码维护意识。
+019 [Normal] 3. 形成以工程真实状态和可复现测试为依据，不把规划功能写成已完成功能的文档意识。
+020 [Normal] 【课时建议】
+021 [Normal] 本项目的教学环节、建议课时和主要内容如表9-1所示。
+022 [图样式] 表9-1  课时建议
+024 [任务] 任务一 搭建GameCanvas与状态HUD
+025 [Normal] HUD需要持续显示玩家最关心的状态，却不能遮挡平台跳跃的观察区域。当前项目把生命值固定在左上角，把滑翔能量条放在生命值下方，把EnergyShard数量与交互提示作为独立模块管理。
+026 [三级一、] 一、梳理Canvas类型与当前界面层级
+027 [Normal] Canvas决定UI的渲染空间。固定在屏幕上的HUD、开始菜单和暂停菜单采用Screen Space - Overlay；需要跟随Guide或机械鸟移动的提示采用World Space。两类Canvas可以同时存在，但必须分别处理缩放、排序和摄像机位置。
+028 [图样式] 表9-2  当前工程中的Canvas分工
+030 [Normal] 当前屏幕空间Canvas统一以1920×1080作为Reference Resolution，UI Scale Mode设为Scale With Screen Size，Match设为0.5。该设置在宽度和高度之间折中缩放；它不会替代锚点，因此每个面板仍需按位置选择正确Anchor Preset。
+031 [图样式] 表9-3  HUD锚点与布局策略
+034 [Normal] 图9-1  当前项目Canvas分层与数据流
+036 [三级一、] 二、创建GameCanvas并配置缩放
+037 [Normal] 步骤1  打开Assets/Scenes/SampleScene.unity。在Hierarchy中创建UI→Canvas并命名为GameCanvas；如果场景中已经存在该对象，直接核对配置，不要重复创建。
+038 [Normal] 步骤2  将Render Mode设为Screen Space - Overlay。Canvas Scaler的UI Scale Mode设为Scale With Screen Size，Reference Resolution设为1920×1080，Screen Match Mode保持Match Width Or Height，Match设为0.5。
+039 [Normal] 步骤3  确认场景中存在EventSystem，并挂载InputSystemUIInputModule。SampleScene的按钮不多，但统一保留EventSystem可保证后续GameOverPanel或其他交互控件能够接收输入。
+040 [Normal] 步骤4  在GameCanvas下分别创建HealthPanel、GlideEnergyPanel、EnergyShardCounter与InteractionPromptController。先分模块，再为每个模块创建图标、文字和填充图，避免所有对象直接堆在Canvas根节点。
+042 [三级一、] 三、制作五颗爱心生命UI
+043 [Normal] 步骤1  在HealthPanel下创建5个Image，依次命名为Heart1至Heart5。Source Image指定Assets/Art/UI/Resources/UI/HealthHeart.png，勾选Preserve Aspect，并按水平方向排列。
+044 [Normal] 步骤2  将HealthPanel锚定左上角，调整Anchored Position留出安全边距。可以手工排列，也可以添加Horizontal Layout Group统一控制Spacing；本工程最终由PlayerHealthUI持有5个Image引用。
+045 [Normal] 步骤3  在GameCanvas下创建GameOverPanel，默认取消激活。该面板是当前工程已经具备的失败提示入口；本章不把尚未制作的重新开始或结算流程写成已完成。
+046 [Normal] 步骤4  在HealthPanel或专用控制对象上挂载PlayerHealthUI。把Player拖入Player Health，把5颗爱心按从左到右的顺序拖入Heart Images，把GameOverPanel拖入对应字段。
+047 [图样式] 代码9-1  PlayerHealth广播初始值并处理受伤
+049 [Normal] Awake先把CurrentHealth设为maximumHealth，Start再主动广播一次。之所以不只等待TakeDamage，是因为UI必须在玩家尚未受伤时就显示满血。damageInterval形成短暂无敌间隔，避免敌人或陷阱的持续碰撞在同一瞬间扣掉多颗爱心。
+050 [图样式] 代码9-2  PlayerHealthUI订阅事件并刷新爱心
+052 [Normal] OnEnable既订阅事件，又立即读取当前值；两种初始化路径同时存在，是为了兼容对象启用顺序和面板重新打开。OnDisable必须取消订阅，否则重复进入场景或反复启用对象后，同一个事件可能调用多次。
+054 [Normal] 图9-2  生命值爱心与GameOverPanel的Inspector绑定
+055 [三级一、] 四、制作滑翔能量条
+056 [Normal] 步骤1  在GlideEnergyPanel下创建能量图标与条形背景。图标使用Assets/Art/UI/Gameplay/UI_GlideEnergyIcon.png；能量条再创建一个Fill Image作为前景。
+057 [Normal] 步骤2  选择Fill Image，将Image Type设为Filled，Fill Method设为Horizontal，Fill Origin设为Left，Fill Amount初始设为1。这样脚本只需写入0～1的比例。
+058 [Normal] 步骤3  在GlideEnergyPanel挂载GlideEnergyUI，把Player上的PlayerMotor拖入Player字段，把Fill Image拖入Energy Fill。将整个面板放在HealthPanel下方。
+059 [图样式] 代码9-3  将PlayerMotor能量同步到填充图
+061 [Normal] PlayerMotor在Awake中把当前能量设为最大值，在Start中主动触发GlideEnergyChanged。滑翔消耗、地面恢复和EnergyShard补充都统一调用能量更新方法，因此UI不需要知道能量为什么变化。
+063 [三级一、] 五、制作EnergyShard收集数量
+064 [Normal] 步骤1  在EnergyShardCounter下创建Image与Text。Image使用Assets/Art/UI/Gameplay/UI_EnergyShardIcon.png；Text使用UGUI的Text组件，初始内容可写为“× 0”。
+065 [Normal] 步骤2  在计数对象上挂载EnergyShardCounterUI，把PlayerCollectibles和Text拖入对应字段。运行时收集EnergyShard后，PlayerCollectibles增加数量并广播EnergyShardCountChanged。
+066 [图样式] 代码9-4  晶体数量的事件更新
+068 [Normal] 数量文本只承担显示职责。EnergyShard仍由收集脚本负责播放Collected动画、增加滑翔能量并在0.5秒后删除；UI不直接访问场景中的晶体对象。
+069 [图样式] 表9-4  HUD数据、事件与显示组件
+071 [三级一、] 六、验证HUD的初始显示与变化
+072 [图样式] 表9-5  HUD测试用例
+074 [任务] 任务二 制作交互提示与World Space UI
+075 [Normal] 并非所有UI都应固定在屏幕角落。交互按键需要指向当前可操作对象，对话内容和警觉图标更适合直接出现在角色头顶。本任务把场景对象事件转换成空间中的清晰提示。
+076 [三级一、] 一、扩展通用交互信息
+077 [Normal] IInteractable接口除CanInteract和Interact外，还提供InteractionPrompt，用于描述当前动作。PlayerInteractor维护附近对象集合，选择距离最近且允许互动的目标，并通过TargetChanged通知UI。这样Mailbox与Guide可以共用同一套E键提示。
+078 [图样式] 代码9-5  可交互对象向UI提供提示文字
+080 [Normal] CurrentTarget发生变化时才触发TargetChanged，UI不需要在Update中重复搜索所有交互对象。真正按下E后，PlayerInteractor仍调用CurrentTarget.Interact(this)，显示与行为保持分离。
+081 [三级一、] 二、制作E键交互提示
+082 [Normal] 步骤1  在GameCanvas下创建InteractionPromptController，并在其下创建PromptPanel。PromptPanel包含按键图标与Text；图标使用Assets/Art/UI/Gameplay/UI_InteractKeyE.png。
+083 [Normal] 步骤2  将PromptPanel默认设为不激活。在控制对象上挂载InteractionPromptUI，把Player的PlayerInteractor、PromptPanel和提示Text分别拖入字段。
+084 [Normal] 步骤3  若脚本提供屏幕偏移量，将其调整到可交互对象上方。运行时，脚本把目标的世界坐标通过Camera.WorldToScreenPoint换算为屏幕坐标，再设置PromptPanel位置。
+085 [图样式] 代码9-6  显示最近目标的提示并跟随位置
+087 [Normal] 使用LateUpdate可在场景对象完成本帧移动后再更新提示位置，减少跟随抖动。如果目标离开感应范围、CanInteract变为false或对象被销毁，PlayerInteractor会重新选择目标并隐藏提示。
+088 [图样式] 表9-6  当前交互提示对应关系
+091 [Normal] 图9-3  E键提示对象层级与屏幕跟随
+092 [三级一、] 三、为Guide创建头顶对话框
+093 [Normal] 步骤1  在Guide下创建Canvas，命名为GuideDialogueCanvas。Render Mode设为World Space，局部位置Y约为3.1，Scale设为(0.01,0.01,0.01)，Sorting Order设为200。
+094 [Normal] 步骤2  在Canvas下创建DialoguePanel与DialogueText。DialoguePanel使用Assets/Art/UI/Gameplay/UI_DialogueBubble.png作为背景；Text使用UGUI Text，设置适合气泡的字号、颜色、对齐和自动换行。
+095 [Normal] 步骤3  把DialoguePanel默认设为不激活。在GuideDialogueCanvas上挂载NPCDialogueUI，把GuideInteraction、DialoguePanel和DialogueText拖入字段。
+096 [图样式] 代码9-7  Guide事件驱动的对话框
+098 [Normal] GuideInteraction每按一次E触发DialogueLineChanged，并继续把同一句输出到Console，便于教学阶段同时观察逻辑和画面。最后一句显示后，再按一次E结束对话；玩家离开范围也会触发DialogueEnded并恢复移动。
+100 [三级一、] 四、为机械鸟创建警觉提示
+101 [Normal] 步骤1  在Automaton Bird下创建AlertCanvas，Render Mode设为World Space，局部位置Y约为2.15，Scale按角色尺寸缩小，Sorting Order设为210。
+102 [Normal] 步骤2  在AlertCanvas下创建AlertIcon，Source Image使用Assets/Art/UI/Gameplay/UI_AlertIcon.png，保持长宽比，并默认隐藏。
+103 [Normal] 步骤3  挂载EnemyAlertUI，把AutomatonBirdController与AlertIcon拖入字段。脚本订阅AlertChanged，并用enemy.IsAlerted完成首次同步。
+104 [图样式] 代码9-8  只在Alert状态显示图标
+106 [Normal] 机械鸟只有处于Alert状态时IsAlerted才为true，因此图标在机械鸟刚发现玩家、停止移动并播放Alert动画时显示；进入Chase后立即隐藏。该反馈用于提醒玩家“已被发现”，不应在整个追逐期间常亮。
+107 [图样式] 表9-7  两类World Space UI配置
+110 [Normal] 图9-4  Guide对话框与机械鸟警觉图标
+111 [三级一、] 五、处理遮挡、朝向与摄像机边界
+112 [Normal] World Space UI可能被场景Sprite遮挡。当前项目通过较高的Sorting Order保证对话框和警觉图标显示在主要角色与平台前方。若Canvas使用独立Sorting Layer，也应保证它在Platform之后绘制。
+113 [Normal] Guide通过SpriteRenderer.flipX朝向Player，但对话Canvas是Guide的子对象。如果直接翻转整个Guide Transform，文字也可能镜像；当前做法只翻转SpriteRenderer，因此UI方向保持正常。
+114 [图样式] 表9-8  空间UI常见问题与处理
+116 [任务] 任务三 实现开始菜单、暂停菜单与设置
+117 [Normal] 系统界面决定玩家如何进入、离开和暂停游戏。当前项目使用独立StartMenu场景作为入口，在SampleScene中用单独的PauseMenuCanvas覆盖HUD，并让两个入口共用SettingsMenu脚本。
+118 [三级一、] 一、创建StartMenu场景与主界面
+119 [Normal] 步骤1  新建场景并保存为Assets/Scenes/StartMenu.unity。在Hierarchy中创建StartMenuCanvas与EventSystem。Canvas设为Screen Space - Overlay，Canvas Scaler参考分辨率为1920×1080、Match为0.5，Sorting Order设为100。
+120 [Normal] 步骤2  在StartMenuCanvas下创建GameTitle与EnglishTitle，用于显示《星跃邮差》及英文副标题；再创建MainMenuPanel作为按钮容器。
+121 [Normal] 步骤3  在MainMenuPanel下创建StartGameButton、SettingsButton与QuitButton。三个按钮分别显示“开始游戏”“设置”“退出游戏”，并设置Normal、Highlighted、Pressed颜色，使键盘或鼠标操作时有明确反馈。
+122 [Normal] 步骤4  创建SettingsPanel，与MainMenuPanel同级，并默认隐藏。SettingsPanel包含ResolutionDropdown、MusicVolumeSlider、VolumeValue和BackButton。
+123 [Normal] 步骤5  在StartMenuCanvas或空控制对象上挂载MainMenuController与SettingsMenu，把面板、Dropdown、Slider、Text按Inspector字段逐一拖入。
+124 [图样式] 表9-9  StartMenu主要层级
+126 [图样式] 代码9-9  开始游戏与退出游戏
+128 [Normal] StartGame先把Time.timeScale恢复为1，避免从暂停或失败状态重新进入游戏时仍处于冻结状态。gameSceneName当前为SampleScene。QuitGame在正式构建中退出程序，在Unity编辑器中则停止Play Mode，便于直接测试按钮。
+130 [Normal] 图9-5  StartMenu场景层级与主菜单
+131 [三级一、] 二、绑定主菜单按钮并配置Build Settings
+132 [Normal] 步骤1  选择StartGameButton，在Button.On Click列表中添加MainMenuController所在对象，选择MainMenuController.StartGame。
+133 [Normal] 步骤2  选择SettingsButton，绑定SettingsMenu.OpenSettings；选择QuitButton，绑定MainMenuController.QuitGame。
+134 [Normal] 步骤3  选择BackButton，绑定SettingsMenu.CloseSettings。检查OpenSettings会关闭MainMenuPanel并打开SettingsPanel，CloseSettings执行相反操作。
+135 [Normal] 步骤4  打开File→Build Settings，把StartMenu与SampleScene加入Scenes In Build，并保证StartMenu索引为0、SampleScene索引为1。脚本按场景名称加载，因此名称拼写也必须一致。
+136 [图样式] 表9-10  主菜单按钮事件绑定
+139 [三级一、] 三、在SampleScene中创建暂停菜单
+140 [Normal] 步骤1  在SampleScene中新建PauseMenuCanvas，不要把暂停面板塞进GameCanvas。Render Mode设为Screen Space - Overlay，Canvas Scaler与GameCanvas一致，Sorting Order设为1000，确保暂停界面覆盖HUD。
+141 [Normal] 步骤2  在PauseMenuCanvas下创建PausePanel并四向拉伸。先放置半透明全屏遮罩，再在中央创建PauseCard。PauseCard下放ResumeButton、SettingsButton和QuitButton。
+142 [Normal] 步骤3  创建与PausePanel同级的SettingsPanel，结构与StartMenu中的设置面板一致。PausePanel与SettingsPanel初始都可在编辑器中保持激活，脚本Start会统一关闭，便于在编辑状态下调整布局。
+143 [Normal] 步骤4  在PauseMenuCanvas挂载PauseMenuController与SettingsMenu。PauseMenuController引用PausePanel、SettingsPanel和SettingsMenu；SettingsMenu的Previous Panel指向PausePanel。
+144 [Normal] 步骤5  绑定按钮：ResumeButton→ResumeGame，SettingsButton→OpenSettings，QuitButton→QuitGame，设置面板BackButton→CloseSettings。
+145 [图样式] 代码9-10  Esc切换暂停、设置与继续
+147 [Normal] Esc具有分层返回规则：设置面板打开时先返回暂停主面板；已经暂停时继续游戏；未暂停时打开暂停菜单。Time.timeScale=0会停止大多数依赖缩放时间的动画、协程和物理更新，但Update仍能读取Esc和UI输入。
+148 [图样式] 代码9-11  恢复游戏并防止时间残留
+150 [Normal] OnDisable是兜底清理：如果对象在暂停状态被销毁、场景切换或停止运行，时间缩放必须恢复。否则下一次运行可能看似“所有角色都不动”。
+152 [Normal] 图9-6  PauseMenuCanvas层级与覆盖关系
+153 [三级一、] 四、制作分辨率设置
+154 [Normal] SettingsMenu在Awake中读取Screen.resolutions，过滤相同宽高的重复项，把可用分辨率写入Dropdown，并根据PlayerPrefs中保存的宽高选择默认项。可用选项数量由当前显示器和系统决定，不应在教材中写死。
+155 [图样式] 代码9-12  构建分辨率选项
+157 [Normal] 步骤1  选择ResolutionDropdown，在On Value Changed(Int32)中添加SettingsMenu所在对象，绑定SettingsMenu.SetResolution。
+158 [Normal] 步骤2  运行后展开Dropdown，确认选项来自当前系统；切换选项后，Screen.SetResolution使用当前fullScreenMode并保存宽高。
+159 [Normal] 步骤3  停止并重新运行，确认保存的宽高能够被选中。若编辑器Game视图未改变窗口尺寸，应以构建版或显示文本为准，不把编辑器预览误判为脚本失败。
+160 [三级一、] 五、制作音量设置
+161 [Normal] 步骤1  选择MusicVolumeSlider，将Min Value设为0、Max Value设为1，Whole Numbers关闭。旁边的VolumeValue使用Text显示0%～100%。
+162 [Normal] 步骤2  在Slider.On Value Changed(Single)中绑定SettingsMenu.SetMusicVolume。Awake从PlayerPrefs读取MusicVolume并用SetValueWithoutNotify设置滑块，避免初始化时重复触发回调。
+163 [图样式] 代码9-13  保存并显示全局音量
+165 [Normal] 字段和界面名称沿用“音乐音量”，但当前实现直接修改AudioListener.volume，因此游戏中的所有AudioSource都会一起变化。若以后需要分别控制背景音乐、环境音和音效，应新增AudioMixer及暴露参数，再替换此方法；本章不把该扩展写成已完成。
+166 [图样式] 表9-11  SettingsMenu当前持久化项目
+168 [Normal] 图9-7  设置面板的分辨率与音量绑定
+169 [三级一、] 六、配置EventSystem与UI输入
+170 [Normal] StartMenu场景与SampleScene都使用EventSystem和InputSystemUIInputModule。其Actions Asset引用Assets/Settings/Input/UIInputActions.inputactions。UI Action Map包含Navigate、Submit、Cancel、Point、Click、ScrollWheel、MiddleClick与RightClick。
+171 [图样式] 表9-12  当前UI输入映射
+173 [Normal] 当前工程没有把Gamepad绑定作为已完成内容。若后续增加手柄，需要在UIInputActions中添加对应Navigate、Submit和Cancel绑定，并为菜单设置初始Selected对象与清晰的Navigation顺序。
+174 [Normal] 步骤1  分别打开StartMenu和SampleScene，选择EventSystem，确认Input System UI Input Module的Actions Asset不为空。
+175 [Normal] 步骤2  运行StartMenu，不使用鼠标，按方向键切换按钮，按Enter或Space确认；再使用鼠标打开Dropdown和拖动Slider。
+176 [Normal] 步骤3  进入SampleScene后按Esc打开暂停菜单；进入设置后再按Esc，应先回到暂停主面板；再次按Esc才恢复游戏。
+177 [三级一、] 七、完成菜单流程与适配测试
+178 [图样式] 表9-13  系统界面测试矩阵
+182 [Normal] 图9-8  主菜单与暂停菜单完整导航流程
+183 [三级一、] 八、使用AI辅助检查而不替代工程验证
+184 [Normal] AI适合根据Hierarchy和脚本清单检查命名、遗漏引用、状态文案与测试用例，也可以生成不同宽高比下的风险清单。但AI无法从一张效果图判断Button事件是否绑定、事件是否取消订阅或Time.timeScale是否恢复。
+185 [图样式] 表9-14  AI辅助UI工作的输入与人工验证
+188 [任务] 【项目实训】
+189 [任务] 《星跃邮差》UI系统复现与验收
+190 [Normal] 以当前工程为基准，独立复现GameCanvas、两类World Space UI、StartMenuCanvas与PauseMenuCanvas，并完成事件绑定、按钮流程和适配测试。不得通过在Update中持续Find对象代替事件订阅，也不得把规划中的功能写入完成清单。
+191 [图样式] 表9-15  项目实训任务书
+193 [Normal] 步骤1  绘制当前UI信息架构图，标明每个Canvas的渲染模式、场景归属、排序顺序和数据来源。
+194 [Normal] 步骤2  按左上锚点完成HealthPanel、GlideEnergyPanel和EnergyShardCounter，运行后先验证初始值，再验证受伤、滑翔与收集。
+195 [Normal] 步骤3  完成InteractionPromptController、GuideDialogueCanvas和AlertCanvas，验证目标切换、对话结束与Alert→Chase时隐藏。
+196 [Normal] 步骤4  从StartMenu创建完整入口，按Build Settings顺序进入SampleScene；验证SettingsPanel的打开、保存与返回。
+197 [Normal] 步骤5  在SampleScene中验证Esc暂停、设置返回、继续游戏和停止运行后的时间恢复。
+198 [Normal] 步骤6  至少选择16:9、4:3和超宽三种Game视图比例，检查左上HUD、中央菜单、世界空间提示和长文本。
+199 [Normal] 步骤7  整理测试证据。每条问题记录应包含复现步骤、观察结果、预期结果、修改内容和复测结论。
+202 [Normal] 图9-9  项目实训成果包结构
+204 [图样式] 表9-16  项目实训提交材料清单
+206 [图样式] 表9-17  项目实训评价建议
+208 [Normal] 【拓展练习】
+209 [Normal] 多屏幕比例下的界面复核
+210 [Normal] 使用现有StartMenu与SampleScene界面，检查菜单、HUD、世界空间提示和暂停设置在不同画面比例下是否清楚且可操作。
+211 [Normal] 练习要求：
+212 [Normal] 1.建立16:9、4:3和超宽三种Game视图比例，记录Canvas Scaler、锚点与Sorting Order的当前设置。
+213 [Normal] 2.从StartMenu进入SampleScene，依次观察生命、滑翔能量、碎片计数、交互提示、NPC对话和机械鸟警觉提示。
+214 [Normal] 3.在每种比例下打开暂停与设置界面，验证按钮焦点、返回路径、时间恢复和长文本显示。
+215 [Normal] 4.对裁切、重叠或提示偏离目标的问题保存同一状态的前后截图，并写出锚点或布局修改依据。
+216 [Normal] 5.请另一名同学按测试表复核，确认三个比例下的核心操作均可完成。
+217 [Normal] 成果要求：
+218 [Normal] 提交三种比例的界面截图、交互流程测试表、问题与修改记录，以及最终Canvas层级和关键Inspector配置。
+219 [Normal] 【课后思考】
+220 [Normal] 1. 为什么PlayerHealthUI和GlideEnergyUI既要在OnEnable中主动刷新，又要让数据组件在Start中广播初始值？
+221 [Normal] 2. Screen Space UI与World Space UI分别适合显示哪些信息？两者的排序和缩放问题有何不同？
+222 [Normal] 3. 为什么暂停菜单需要独立Canvas并把Sorting Order设得高于GameCanvas？
+223 [Normal] 4. 当前“音乐音量”为什么实际上会影响全部声音？若要分开控制BGM与SFX，需要增加哪些工程内容？
+224 [Normal] 5. 当前UI输入尚未完成手柄支持。若扩展到手柄，需要补充哪些Action绑定、默认焦点与导航测试？
+225 [Normal] 6. 如果Guide靠近屏幕边缘时对话框被裁切，应在世界空间布局或屏幕空间跟随策略中怎样改进？

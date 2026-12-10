@@ -1,0 +1,404 @@
+教学环节 | 建议课时 | 主要内容
+任务一 | 7 | Automaton Bird状态机、感知、攻击与Animator
+任务二 | 7 | Spike、vent、Fan与BlowMachine环境机制
+任务三 | 6 | Guide、Citizens、Mailbox与通用交互
+项目实训 | 4 | 独立复现、边界测试与成果整理
+合计 | 24 | 场景配置、编码、动画连线、测试与复盘
+
+组件 | 关键配置 | 作用
+SpriteRenderer | 前景排序层；Order 0 | 保证飞行时显示在Platform前
+Rigidbody2D | Kinematic；Gravity 0；Interpolate | 使用MovePosition执行飞行
+CircleCollider2D | 非Trigger | 表示机械鸟本体范围
+Animator | Automaton Bird.controller | 播放Patrol、Alert、Chase、Attack
+AutomatonBirdController | Player Layer=Player | 处理感知、移动与状态
+AttackArea | Trigger；初始禁用 | 只在攻击末尾形成判定窗口
+
+状态 | 持续行为 | 主要进入条件 | 主要退出条件
+Patrol（0） | 在出生点左右端点间往返 | 游戏开始；丢失玩家超时 | 警觉范围发现Player
+Alert（1） | 停止移动并记录玩家位置 | Patrol发现玩家 | 0.75秒后进入Chase
+Chase（2） | 以更快速度追向最后位置 | Alert结束；Attack结束 | 进入攻击范围；丢失超时
+Attack（3） | 直线冲向锁定位置 | 冷却结束且Player进入攻击半径 | 位移与判定窗口均完成
+
+private enum BirdState
+{
+    Patrol,
+    Alert,
+    Chase,
+    Attack
+}
+
+private void FixedUpdate()
+{
+    if (attackCooldownTimer > 0f)
+        attackCooldownTimer -= Time.fixedDeltaTime;
+
+    switch (currentState)
+    {
+        case BirdState.Patrol: UpdatePatrol(); break;
+        case BirdState.Alert:  UpdateAlert();  break;
+        case BirdState.Chase:  UpdateChase();  break;
+        case BirdState.Attack: UpdateAttack(); break;
+    }
+}
+
+Vector2 startPosition = transform.position;
+float halfDistance = patrolDistance * 0.5f;
+patrolLeftPoint = startPosition + Vector2.left * halfDistance;
+patrolRightPoint = startPosition + Vector2.right * halfDistance;
+patrolTarget = patrolRightPoint;
+
+private void UpdatePatrol()
+{
+    MoveTowards(patrolTarget, patrolSpeed);
+
+    if (Vector2.Distance(body.position, patrolTarget) < 0.05f)
+    {
+        patrolTarget = patrolTarget == patrolRightPoint
+            ? patrolLeftPoint
+            : patrolRightPoint;
+    }
+
+    Transform player = FindPlayer(alertRadius);
+    if (player == null) return;
+
+    lastKnownPlayerPosition = player.position;
+    ChangeState(BirdState.Alert);
+}
+
+Transform player = FindPlayer(alertRadius);
+
+if (player != null)
+{
+    lastKnownPlayerPosition = player.position;
+    lostPlayerTimer = 0f;
+}
+else
+{
+    lostPlayerTimer += Time.fixedDeltaTime;
+
+    if (lostPlayerTimer >= losePlayerDelay)
+    {
+        ChangeState(BirdState.Patrol);
+        return;
+    }
+}
+
+MoveTowards(lastKnownPlayerPosition, chaseSpeed);
+
+private void UpdateAttack()
+{
+    stateTimer += Time.fixedDeltaTime;
+
+    if (!reachedAttackTarget)
+    {
+        MoveTowards(attackTarget, attackSpeed);
+        reachedAttackTarget =
+            Vector2.Distance(body.position, attackTarget) < 0.05f;
+    }
+
+    if (stateTimer >= attackAnimationDuration)
+    {
+        attackCollider.enabled = true;
+        attackFinalFrameTimer += Time.fixedDeltaTime;
+    }
+
+    bool hitWindowFinished =
+        attackFinalFrameTimer >= attackHitDuration;
+
+    if (reachedAttackTarget && hitWindowFinished)
+        FinishAttack();
+}
+
+Inspector字段 | 当前值 | 教学解释
+Patrol Distance | 6 | 出生点左右各3个单位
+Patrol Speed | 2.5 | 巡逻速度；场景覆盖脚本默认2
+Alert Radius | 6 | 进入范围触发警觉
+Alert Duration | 0.75 | 警觉动画与停顿时间
+Chase Speed | 3.5 | 追逐速度高于巡逻
+Lose Player Delay | 3 | 离开警觉范围后的保留时间
+Attack Radius | 2.2 | 可发起攻击的距离
+Attack Speed | 8 | 直线冲刺速度
+Attack Animation Duration | 0.4 | 到达攻击末帧的时间
+Attack Hit Duration | 0.12 | 末帧碰撞判定窗口
+Attack Cooldown | 2 | 下一次攻击前的等待
+
+起点 | 终点 | 条件 | Has Exit Time
+Patrol | Alert | State = 1 | 关闭
+Alert | Chase | State = 2 | 关闭
+Chase | Patrol | State = 0 | 关闭
+Chase | Attack | State = 3 | 关闭
+Attack | Chase | State = 2 | 关闭
+
+编号 | 操作 | 预期状态序列 | 重点观察
+1 | 玩家始终在警觉范围外 | Patrol | 在原左右端点间往返
+2 | 玩家进入警觉范围并停留 | Patrol→Alert→Chase | Alert期间停止移动
+3 | 玩家在Alert期间移动 | Alert→Chase | 追向更新后的最后位置
+4 | 玩家离开警觉范围超过3秒 | Chase→Patrol | 飞回原巡逻端点，不原地循环
+5 | 追逐时进入攻击半径 | Chase→Attack→Chase | 锁定触发时位置并直线冲刺
+6 | 冷却期内仍贴近机械鸟 | Chase | 不重复进入Attack
+7 | 观察攻击末尾 | Attack | AttackArea只短暂启用
+
+阶段 | 动画表现 | Collider | 计时来源
+Default/Shutdown | 机关关闭或收起 | 关闭 | inactiveDuration或动画Exit Time
+Extend | 一次性启动过渡 | 关闭 | 等待Animator进入Active
+Active | 保持或循环有效表现 | 开启 | activeDuration
+Retract | 一次性收束过渡 | 关闭 | 等待Animator回到Default
+
+private IEnumerator Start()
+{
+    while (true)
+    {
+        yield return new WaitForSeconds(inactiveDuration);
+
+        animator.SetBool(IsActiveParameter, true);
+        yield return new WaitUntil(IsActiveAnimationPlaying);
+
+        damageArea.enabled = true;
+        yield return new WaitForSeconds(activeDuration);
+
+        damageArea.enabled = false;
+        animator.SetBool(IsActiveParameter, false);
+        yield return new WaitUntil(IsDefaultAnimationPlaying);
+    }
+}
+
+对象 | 关闭时长 | 有效时长 | Active表现 | 判定区域
+Spike | 2秒 | 1秒 | 完全伸出并保持 | 地刺尖端DamageArea
+vent | 3秒 | 1.2秒 | 循环喷气 | 喷口上方DamageArea
+
+参数 | 当前值 | 作用
+Weak Wind Duration | 3 | 小风持续3秒
+Heavy Wind Duration | 2 | 大风持续2秒
+Weak Wind Speed | 7 | 小风沿风向目标速度
+Heavy Wind Speed | 15 | 大风沿风向目标速度
+Lift Acceleration | 30 | 小风接近目标速度的加速度
+Show Wind Range | 开启 | 选中对象时显示Gizmo范围
+Preview Heavy Wind Range | 关闭 | 编辑状态下切换预览大风范围
+
+private void SetWindState(bool useHeavyWind)
+{
+    isHeavyWind = useHeavyWind;
+
+    weakWindVisual.SetActive(!isHeavyWind);
+    heavyWindVisual.SetActive(isHeavyWind);
+
+    windArea.offset = isHeavyWind
+        ? heavyAreaOffset : weakAreaOffset;
+    windArea.size = isHeavyWind
+        ? heavyAreaSize : weakAreaSize;
+
+    animator.SetBool(IsHeavyWindParameter, isHeavyWind);
+}
+
+private void OnTriggerStay2D(Collider2D other)
+{
+    if (other.isTrigger) return;
+
+    PlayerMotor player =
+        other.GetComponentInParent<PlayerMotor>();
+    if (player == null) return;
+
+    Vector2 windDirection = transform.up;
+    float targetSpeed = isHeavyWind
+        ? heavyWindSpeed : weakWindSpeed;
+
+    player.SetWind(
+        gameObject,
+        windDirection,
+        targetSpeed,
+        liftAcceleration,
+        isHeavyWind);
+}
+
+float currentWindSpeed =
+    Vector2.Dot(body.velocity, windDirection);
+
+float newWindSpeed = useImmediateWind
+    ? Mathf.Max(currentWindSpeed, windTargetSpeed)
+    : Mathf.MoveTowards(
+        currentWindSpeed,
+        windTargetSpeed,
+        windAcceleration * Time.fixedDeltaTime);
+
+float speedChange = newWindSpeed - currentWindSpeed;
+body.velocity += windDirection * speedChange;
+
+对象 | 操作 | 预期结果
+Spike | 观察一个完整周期 | DamageArea只在完全伸出后开启1秒
+vent | 观察Extend、Active、Retract | 只有Active循环期间开启DamageArea
+Fan | 不接触玩家，仅观察动画 | Active与Shutdown自动交替
+BlowMachine小风 | 玩家进入弱风区 | 沿装置朝向逐步加速
+BlowMachine大风 | 玩家进入强风区 | 立即获得较高沿风向速度
+BlowMachine旋转 | 把Z旋转改为90° | 玩家被水平吹动，不再只向上
+风区退出 | 玩家离开Capsule Trigger | 当前风源被清除
+
+public interface IInteractable
+{
+    bool CanInteract { get; }
+
+    void Interact(PlayerInteractor interactor);
+}
+
+private void InteractWithNearest()
+{
+    IInteractable nearest = null;
+    float nearestDistance = float.PositiveInfinity;
+
+    foreach (IInteractable target in nearbyTargets)
+    {
+        if (!(target is MonoBehaviour behaviour)
+            || behaviour == null
+            || !target.CanInteract)
+            continue;
+
+        float distance =
+            (behaviour.transform.position
+            - transform.position).sqrMagnitude;
+
+        if (distance < nearestDistance)
+        {
+            nearestDistance = distance;
+            nearest = target;
+        }
+    }
+
+    nearest?.Interact(this);
+}
+
+参数 | 类型 | 触发位置 | 动画结果
+Greet | Trigger | 第一个Player碰撞体进入范围 | 播放Greet一次后回Idle
+Speak | Trigger | 每次有效E键互动 | 播放Speak一次后回Idle
+
+private void FacePlayer()
+{
+    if (player == null) return;
+
+    float direction =
+        player.transform.position.x - transform.position.x;
+
+    if (Mathf.Abs(direction) > 0.01f)
+        spriteRenderer.flipX = direction < 0f;
+}
+
+public void Interact(PlayerInteractor interactor)
+{
+    if (!CanInteract || dialogueLines.Length == 0)
+        return;
+
+    if (!isTalking)
+    {
+        isTalking = true;
+        dialogueIndex = 0;
+        player.SetMovementLocked(true);
+    }
+
+    animator.SetTrigger(Speak);
+    Debug.Log("[Guide] " + dialogueLines[dialogueIndex], this);
+    dialogueIndex++;
+
+    if (dialogueIndex >= dialogueLines.Length)
+        EndDialogue();
+}
+
+次数 | Console输出
+第1次E | 你好，年轻的邮差！欢迎来到星跃驿站。
+第2次E | 这封信要送到山坡另一侧那座亮着蓝灯的邮箱。
+第3次E | 前面的平台很高，可以借助喷气口和滑翔能力通过。
+第4次E | 沿着星屑指引前进吧，祝你投递顺利！
+
+private void SetWandering(bool value)
+{
+    isWandering = value;
+    animator.SetBool(IsWandering, isWandering);
+
+    if (isWandering)
+    {
+        moveDirection = Random.value < 0.5f ? -1 : 1;
+        stateTimer = Random.Range(
+            wanderDuration.x, wanderDuration.y);
+    }
+    else
+    {
+        stateTimer = Random.Range(
+            idleDuration.x, idleDuration.y);
+    }
+}
+
+处理内容 | 当前做法 | 原因
+状态切换 | 随机Idle/Wander时长 | 避免背景动作同步
+移动范围 | 以出生点为中心左右2.5 | 不走出背景布置区
+物理 | Kinematic、Gravity 0、禁用Collider | 不坠落也不阻挡玩家
+显示 | Sorting Order=-5 | 作为背景板降低视觉干扰
+代码复用 | 三个对象挂同一组件 | 相同功能无需额外父类
+
+public void Interact(PlayerInteractor interactor)
+{
+    if (!CanInteract) return;
+
+    hasDelivered = true;
+    animator.SetTrigger(Deliver);
+    interactor.PlayDeliveryAnimation();
+}
+
+private IEnumerator PlayDeliveryRoutine()
+{
+    motor.SetMovementLocked(true);
+    animator.SetTrigger(Deliver);
+
+    while (!animator.GetCurrentAnimatorStateInfo(0)
+        .IsName("Deliver"))
+        yield return null;
+
+    while (animator.GetCurrentAnimatorStateInfo(0)
+        .IsName("Deliver"))
+        yield return null;
+
+    motor.SetMovementLocked(false);
+    deliveryRoutine = null;
+}
+
+编号 | 操作 | 预期结果
+1 | 从Guide右侧走到左侧 | Guide始终朝向Player
+2 | 第一次进入Guide范围 | 只播放一次Greet
+3 | 在Guide前连续按E四次 | 逐句输出；每次播放Speak；对话期间不能移动
+4 | 对话中途离开范围 | 立即结束对话并恢复移动
+5 | 运行并观察三个Citizen | 随机Idle/Wander，不同步且不阻挡Player
+6 | Citizen到达游走边界 | 反向并保持在出生点左右范围
+7 | 进入Mailbox范围按E | Player播放Deliver；邮箱Delivering后进入Delivered
+8 | 再次按E | 邮箱不重复触发
+
+现象 | 优先检查 | 原因或修正
+机械鸟追到最后位置后循环攻击 | 丢失超时分支是否ChangeState后return | 防止继续执行Chase剩余逻辑
+机械鸟被平台遮住 | SpriteRenderer Sorting Layer | 显示层与物理碰撞是两套规则
+Attack无法让Player扣血 | 当前是否已有受伤接口 | 现阶段只实现判定Collider窗口
+Spike/vent一开始就伤害 | DamageArea初始Enabled | Awake应关闭判定区域
+vent过渡动画循环 | Extend/Retract的Loop Time | 过渡Clip只播放一次
+风总是向上 | 是否使用transform.up | 不要写死Vector2.up
+大风仍缓慢加速 | SetWind的immediate参数 | 大风状态应传true
+Guide一次接近打招呼两次 | 是否对多Collider去重 | 使用HashSet记录进入的Collider
+Citizen阻挡玩家 | Collider是否禁用 | 背景NPC不参与实体碰撞
+Mailbox可重复投递 | hasDelivered和CanInteract | 成功后立即锁定一次性状态
+
+任务模块 | 主要任务 | 必备成果
+敌人AI | 实现巡逻、警觉、追逐、攻击和丢失返回 | 机械鸟对象、脚本、Animator与测试序列
+周期机关 | 配置Spike、vent与Fan | 状态机、DamageArea时序与运行记录
+方向风力 | 配置弱风/强风、范围与旋转方向 | BlowMachine参数与多角度测试
+NPC | 实现Guide与Citizen行为 | 对话日志、随机游走与排序证据
+投递 | 实现Mailbox与Player Deliver联动 | 一次性投递完整演示
+
+材料 | 最低要求 | 自检
+场景层级 | 对象命名、父子关系、Layer与组件完整 | □
+机械鸟 | 四状态、检测范围、攻击冷却与返航正确 | □
+周期机关 | Spike和vent判定窗口准确，Fan动画正常 | □
+吹风装置 | 弱风/强风、范围、旋转方向均可验证 | □
+NPC交互 | Guide对话、Citizen游走、Mailbox投递完成 | □
+测试记录 | 包含状态序列、边界问题、修改与复测 | □
+AI协作记录 | 保留提示词、人工判断和最终验证 | □
+
+评价维度 | 权重 | 优秀表现
+敌人状态机 | 25% | 状态可解释，攻击与丢失返回无循环卡死
+机关时序 | 20% | 动画、计时和Collider窗口严格同步
+方向风力 | 15% | 不同旋转角度均沿装置方向生效
+NPC与投递 | 20% | 交互锁定、随机游走和一次性投递完整
+代码可读性 | 10% | 脚本职责清楚，注释解释关键时序
+测试与证据 | 10% | 边界测试可重复，Console无未解释错误

@@ -1,0 +1,28 @@
+{
+  "order": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    9,
+    8,
+    5,
+    10,
+    11
+  ],
+  "catalog_tasks": 34,
+  "actual_tasks": 34,
+  "changed_task_titles": 12,
+  "catalog_subsections": 102,
+  "actual_subsections": 145,
+  "main_titles_equal": true,
+  "training_differences": [
+    2,
+    6,
+    7,
+    8,
+    9
+  ]
+}

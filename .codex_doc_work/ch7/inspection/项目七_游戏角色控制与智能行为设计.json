@@ -1,0 +1,3030 @@
+{
+  "path": "E:\\写教材\\项目七_游戏角色控制与智能行为设计.docx",
+  "sha256": "927cf9ff50f42520ce0d5d885595cf065308e77dd94a42042e86130f41185076",
+  "paragraph_count": 131,
+  "table_count": 26,
+  "inline_shape_count": 0,
+  "sections": [
+    {
+      "index": 0,
+      "width_cm": 21.001,
+      "height_cm": 29.7,
+      "top_cm": 2.54,
+      "bottom_cm": 2.54,
+      "left_cm": 2.434,
+      "right_cm": 1.88,
+      "header_cm": 1.501,
+      "footer_cm": 1.75,
+      "start_type": "NEW_PAGE (2)"
+    }
+  ],
+  "styles": [
+    {
+      "name": "Normal",
+      "font": "Times New Roman",
+      "size_pt": 10.5,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.711
+    },
+    {
+      "name": "Heading 1",
+      "font": null,
+      "size_pt": 22.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "2.4",
+      "left_indent_cm": 0.75,
+      "first_line_indent_cm": -0.75
+    },
+    {
+      "name": "Heading 2",
+      "font": "Arial",
+      "size_pt": 16.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 13.0,
+      "space_after_pt": 13.0,
+      "line_spacing": "1.7291666666666667",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Heading 3",
+      "font": "Arial",
+      "size_pt": 14.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "LEFT (0)",
+      "space_before_pt": 6.0,
+      "space_after_pt": 6.0,
+      "line_spacing": "215900",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "Heading 4",
+      "font": "Arial",
+      "size_pt": 14.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "1.55",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Heading 6",
+      "font": "Arial",
+      "size_pt": 12.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 12.0,
+      "space_after_pt": 3.2,
+      "line_spacing": "1.3208333333333333",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Heading 7",
+      "font": null,
+      "size_pt": 12.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 12.0,
+      "space_after_pt": 3.2,
+      "line_spacing": "1.3208333333333333",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Heading 8",
+      "font": "Arial",
+      "size_pt": 12.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 12.0,
+      "space_after_pt": 3.2,
+      "line_spacing": "1.3208333333333333",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Heading 9",
+      "font": "Arial",
+      "size_pt": 10.5,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 12.0,
+      "space_after_pt": 3.2,
+      "line_spacing": "1.3208333333333333",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Caption",
+      "font": null,
+      "size_pt": 12.0,
+      "bold": null,
+      "italic": true,
+      "alignment": null,
+      "space_before_pt": 6.0,
+      "space_after_pt": 6.0,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Body Text",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 0.0,
+      "space_after_pt": 7.0,
+      "line_spacing": "1.15",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "toc 3",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "Footer",
+      "font": null,
+      "size_pt": 9.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "LEFT (0)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Header",
+      "font": null,
+      "size_pt": 9.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "toc 1",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "List",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "toc 2",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "Normal (Web)",
+      "font": null,
+      "size_pt": 12.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "LEFT (0)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 0.0,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Title",
+      "font": "Calibri",
+      "size_pt": 15.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Heading",
+      "font": "Liberation Sans",
+      "size_pt": 14.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 12.0,
+      "space_after_pt": 6.0,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Index",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "文档结构图1",
+      "font": "宋体",
+      "size_pt": 9.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "批注文字1",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": "LEFT (0)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "批注框文本1",
+      "font": null,
+      "size_pt": 9.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Header and Footer",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "普通(网站)1",
+      "font": "宋体",
+      "size_pt": 12.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "LEFT (0)",
+      "space_before_pt": 5.0,
+      "space_after_pt": 5.0,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "批注主题1",
+      "font": null,
+      "size_pt": null,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "图注",
+      "font": null,
+      "size_pt": 11.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": 3.0,
+      "space_after_pt": 6.0,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "本章导读",
+      "font": "Arial",
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "152400",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "目录项目一",
+      "font": "方正兰亭黑简体;黑体",
+      "size_pt": 14.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 11.35,
+      "space_after_pt": 11.35,
+      "line_spacing": "228600",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "目录任务1.1",
+      "font": null,
+      "size_pt": 12.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 5.65,
+      "space_after_pt": 5.65,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.4
+    },
+    {
+      "name": "List Paragraph",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.741
+    },
+    {
+      "name": "扉页项目",
+      "font": "方正大黑简体;黑体",
+      "size_pt": 10.5,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式9",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 5.0,
+      "space_after_pt": 5.0,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "教材正文",
+      "font": "方正兰亭中黑简体;黑体",
+      "size_pt": 12.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 3.5,
+      "space_after_pt": 1.5,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式7",
+      "font": "方正博雅刊宋简体;宋体",
+      "size_pt": 9.5,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式12",
+      "font": "Arial",
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "1.5",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式17",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式8",
+      "font": "Arial",
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "101600",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "图题",
+      "font": null,
+      "size_pt": 9.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": 0.0,
+      "space_after_pt": 6.0,
+      "line_spacing": "194310",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "图片",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式10",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 2.5,
+      "space_after_pt": 1.5,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式1",
+      "font": null,
+      "size_pt": 9.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "RIGHT (2)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "215900",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.75
+    },
+    {
+      "name": "样式11",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 0.0,
+      "space_after_pt": 5.0,
+      "line_spacing": "1.0",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "样式26",
+      "font": "方正黑体简体;微软雅黑",
+      "size_pt": 8.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": 0.0,
+      "space_after_pt": 8.0,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "项目",
+      "font": "Times New Roman",
+      "size_pt": 16.0,
+      "bold": true,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "任务",
+      "font": "Arial",
+      "size_pt": 15.0,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.67
+    },
+    {
+      "name": "四级1.",
+      "font": "Arial",
+      "size_pt": 9.5,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "1.5",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "三级一、",
+      "font": "Times New Roman",
+      "size_pt": 12.0,
+      "bold": true,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "2.0",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "WPSOffice手动目录 1",
+      "font": "Times New Roman",
+      "size_pt": 10.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "WPSOffice手动目录 2",
+      "font": "Times New Roman",
+      "size_pt": 10.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "WPSOffice手动目录 3",
+      "font": "Times New Roman",
+      "size_pt": 10.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "项目导入",
+      "font": "新宋体",
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "1.5",
+      "left_indent_cm": 0.0,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "图样式",
+      "font": "Times New Roman",
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "五级内容",
+      "font": "Times New Roman",
+      "size_pt": 10.0,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": 0.711,
+      "first_line_indent_cm": 0.0
+    },
+    {
+      "name": "步骤",
+      "font": "Times New Roman",
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Table Contents",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Table Heading",
+      "font": null,
+      "size_pt": null,
+      "bold": true,
+      "italic": null,
+      "alignment": "CENTER (1)",
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    },
+    {
+      "name": "Frame Contents",
+      "font": null,
+      "size_pt": null,
+      "bold": null,
+      "italic": null,
+      "alignment": null,
+      "space_before_pt": null,
+      "space_after_pt": null,
+      "line_spacing": "None",
+      "left_indent_cm": null,
+      "first_line_indent_cm": null
+    }
+  ],
+  "paragraphs": [
+    {
+      "index": 0,
+      "style": "项目",
+      "text": "PART02核心技能篇",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "PART02核心技能篇",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "style": "项目",
+      "text": "项目七 游戏角色控制与智能行为设计",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "项目七 游戏角色控制与智能行为设计",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "style": "Normal",
+      "text": "【项目导读】",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "【项目导读】",
+          "bold": true,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "style": "Normal",
+      "text": "项目六完成了《星跃邮差》的基础交互闭环。本项目进一步改善角色手感、镜头表现和动画状态，并为邮站向导、巡逻机械鸟等NPC建立能够观察、判断和行动的基础行为。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "项目六完成了《星跃邮差》的基础交互闭环。本项目进一步改善角色手感、镜头表现和动画状态，并为邮站向导、巡逻机械鸟等NPC建立能够观察、判断和行动的基础行为。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "style": "Normal",
+      "text": "角色控制包含输入缓冲、地面判断、跳跃、滑翔、朝向、动画和镜头协同；NPC行为则从功能定位出发，使用有限状态机、航点或导航网格完成待机、巡逻、发现、追踪和返回。不同场景使用的寻路技术并不相同，2D平台移动不应机械套用地面NavMesh。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "角色控制包含输入缓冲、地面判断、跳跃、滑翔、朝向、动画和镜头协同；NPC行为则从功能定位出发，使用有限状态机、航点或导航网格完成待机、巡逻、发现、追踪和返回。不同场景使用的寻路技术并不相同，2D平台移动不应机械套用地面NavMesh。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "style": "Normal",
+      "text": "AI可以帮助扩展状态清单、检查遗漏转换、生成测试序列和解释异常，但行为规则必须保持可控、可解释和可停止。教学项目不把外部大模型实时控制NPC作为首版必需功能。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "AI可以帮助扩展状态清单、检查遗漏转换、生成测试序列和解释异常，但行为规则必须保持可控、可解释和可停止。教学项目不把外部大模型实时控制NPC作为首版必需功能。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "style": "Normal",
+      "text": "【学习目标】",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "【学习目标】",
+          "bold": true,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "style": "Normal",
+      "text": "知识目标",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "知识目标",
+          "bold": true,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "style": "Normal",
+      "text": "1. 理解角色移动、动画与镜头之间的状态同步关系。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "1. 理解角色移动、动画与镜头之间的状态同步关系。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "style": "Normal",
+      "text": "2. 理解有限状态机、航点巡逻、感知范围和导航网格的适用边界。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "2. 理解有限状态机、航点巡逻、感知范围和导航网格的适用边界。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "style": "Normal",
+      "text": "3. 理解游戏智能体的感知—决策—行动—反馈循环。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "3. 理解游戏智能体的感知—决策—行动—反馈循环。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "style": "Normal",
+      "text": "技能目标",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "技能目标",
+          "bold": true,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "style": "Normal",
+      "text": "1. 能实现2D角色移动、跳跃、滑翔、朝向和镜头跟随。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "1. 能实现2D角色移动、跳跃、滑翔、朝向和镜头跟随。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "style": "Normal",
+      "text": "2. 能设计Animator参数与状态转换，避免动画与物理状态冲突。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "2. 能设计Animator参数与状态转换，避免动画与物理状态冲突。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "style": "Normal",
+      "text": "3. 能使用有限状态机和合适的寻路方式实现NPC巡逻、追踪与返回。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "3. 能使用有限状态机和合适的寻路方式实现NPC巡逻、追踪与返回。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "style": "Normal",
+      "text": "素养目标",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "素养目标",
+          "bold": true,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "style": "Normal",
+      "text": "1. 形成从玩家体验与可测试状态出发调整手感的意识。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "1. 形成从玩家体验与可测试状态出发调整手感的意识。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "style": "Normal",
+      "text": "2. 形成不夸大AI能力、重视行为安全边界和可解释性的责任意识。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "2. 形成不夸大AI能力、重视行为安全边界和可解释性的责任意识。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "style": "Normal",
+      "text": "3. 形成参数集中、状态图先行、测试记录完整的协作习惯。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "3. 形成参数集中、状态图先行、测试记录完整的协作习惯。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "style": "Normal",
+      "text": "【课时建议】",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "【课时建议】",
+          "bold": true,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "style": "Normal",
+      "text": "本项目的教学环节、建议课时和主要内容如表7-1所示。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "本项目的教学环节、建议课时和主要内容如表7-1所示。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "style": "图样式",
+      "text": "表7-1　课时建议",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表7-1　课时建议",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "style": "任务",
+      "text": "任务一 角色控制与动画系统",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "任务一 角色控制与动画系统",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "style": "Normal",
+      "text": "角色手感来自物理参数、输入时机、动画反馈和镜头运动的共同作用。本任务先建立稳定的物理状态，再让视觉表现跟随真实状态。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "角色手感来自物理参数、输入时机、动画反馈和镜头运动的共同作用。本任务先建立稳定的物理状态，再让视觉表现跟随真实状态。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "style": "三级一、",
+      "text": "一、2D角色移动控制与镜头跟随",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "一、2D角色移动控制与镜头跟随",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "style": "Normal",
+      "text": "移动控制应明确速度、加速度、减速度、空中控制和转向方式。直接把输入乘速度虽然便于入门，但完整手感通常需要逐步接近目标速度，并为地面和空中设置不同响应。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "移动控制应明确速度、加速度、减速度、空中控制和转向方式。直接把输入乘速度虽然便于入门，但完整手感通常需要逐步接近目标速度，并为地面和空中设置不同响应。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "style": "Normal",
+      "text": "地面判断可以使用OverlapCircle、射线或碰撞接触信息。检测点要位于脚底且尺寸适当，LayerMask只包含可站立地面。角色在平台边缘、移动平台和斜面上都应测试，避免状态抖动。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "地面判断可以使用OverlapCircle、射线或碰撞接触信息。检测点要位于脚底且尺寸适当，LayerMask只包含可站立地面。角色在平台边缘、移动平台和斜面上都应测试，避免状态抖动。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "style": "Normal",
+      "text": "镜头跟随不等于把摄像机直接设为玩家子对象。应设置跟随偏移、缓动、前方观察空间和关卡边界。使用Cinemachine时，先确定目标与边界，再调整阻尼；项目包版本不同，组件名称和菜单可能变化，应以课程工程为准。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "镜头跟随不等于把摄像机直接设为玩家子对象。应设置跟随偏移、缓动、前方观察空间和关卡边界。使用Cinemachine时，先确定目标与边界，再调整阻尼；项目包版本不同，组件名称和菜单可能变化，应以课程工程为准。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "style": "图样式",
+      "text": "表7-2　角色移动与镜头参数",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表7-2　角色移动与镜头参数",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "style": "三级一、",
+      "text": "二、角色动作与交互实现",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "二、角色动作与交互实现",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "style": "Normal",
+      "text": "跳跃由起跳条件、初速度、重力、短按截断和落地判定共同决定。为了提高容错，可加入离开平台后的短暂宽限时间和落地前的输入缓冲，但数值要公开记录并通过试玩调整。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "跳跃由起跳条件、初速度、重力、短按截断和落地判定共同决定。为了提高容错，可加入离开平台后的短暂宽限时间和落地前的输入缓冲，但数值要公开记录并通过试玩调整。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "style": "Normal",
+      "text": "滑翔应建立明确的进入条件、持续消耗和退出条件。例如角色在空中、能量大于0且按住滑翔键时限制下降速度；触地、松键、能量耗尽或关卡结束时退出。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "滑翔应建立明确的进入条件、持续消耗和退出条件。例如角色在空中、能量大于0且按住滑翔键时限制下降速度；触地、松键、能量耗尽或关卡结束时退出。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "style": "Normal",
+      "text": "投递等交互动作应与可交互范围和状态机连接。动作开始时可短暂限制移动，动画事件只负责触发明确时点的效果，不应把全部结算规则隐藏在动画中。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "投递等交互动作应与可交互范围和状态机连接。动作开始时可短暂限制移动，动画事件只负责触发明确时点的效果，不应把全部结算规则隐藏在动画中。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "style": "图样式",
+      "text": "表7-3　角色动作状态与条件",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表7-3　角色动作状态与条件",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "style": "图样式",
+      "text": "代码7-1　带能量约束的滑翔判断",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "代码7-1　带能量约束的滑翔判断",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "style": "三级一、",
+      "text": "三、Animator动画状态机设计",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "三、Animator动画状态机设计",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "style": "Normal",
+      "text": "Animator参数应来自经过整理的游戏状态，而不是在多个脚本中随意SetBool。常用参数包括Speed、VerticalSpeed、Grounded、Gliding和Deliver触发器。参数名称、类型和更新来源要形成表格。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "Animator参数应来自经过整理的游戏状态，而不是在多个脚本中随意SetBool。常用参数包括Speed、VerticalSpeed、Grounded、Gliding和Deliver触发器。参数名称、类型和更新来源要形成表格。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "style": "Normal",
+      "text": "状态转换要避免互相抢占。Any State适合少量高优先级动作，不宜连接所有状态；退出时间用于必须播放到特定位置的动作，移动类状态通常依据物理参数即时切换。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "状态转换要避免互相抢占。Any State适合少量高优先级动作，不宜连接所有状态；退出时间用于必须播放到特定位置的动作，移动类状态通常依据物理参数即时切换。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "style": "Normal",
+      "text": "动画必须与碰撞和玩法同步。角色翻转可使用SpriteRenderer.flipX或受控缩放；动作帧的Pivot保持一致；投递完成等关键逻辑最好由游戏状态负责，动画事件只触发音效、粒子等表现。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "动画必须与碰撞和玩法同步。角色翻转可使用SpriteRenderer.flipX或受控缩放；动作帧的Pivot保持一致；投递完成等关键逻辑最好由游戏状态负责，动画事件只触发音效、粒子等表现。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "style": "图样式",
+      "text": "表7-4　Animator参数规范",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表7-4　Animator参数规范",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "style": "Normal",
+      "text": "步骤1. 导入并切分动作序列帧，统一Pivot和帧率。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤1. 导入并切分动作序列帧，统一Pivot和帧率。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "style": "Normal",
+      "text": "步骤2. 创建动画Clip并建立Animator Controller。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤2. 创建动画Clip并建立Animator Controller。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "style": "Normal",
+      "text": "步骤3. 按参数表添加Float、Bool和Trigger参数。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤3. 按参数表添加Float、Bool和Trigger参数。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "style": "Normal",
+      "text": "步骤4. 连接状态并设置转换条件，先测试Idle、Run和空中状态。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤4. 连接状态并设置转换条件，先测试Idle、Run和空中状态。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "style": "Normal",
+      "text": "步骤5. 连接PlayerAnimator脚本，运行时观察参数变化。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤5. 连接PlayerAnimator脚本，运行时观察参数变化。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "style": "Normal",
+      "text": "步骤6. 测试快速反向、连续跳跃、能量耗尽、落地和投递等边界。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤6. 测试快速反向、连续跳跃、能量耗尽、落地和投递等边界。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "style": "任务",
+      "text": "任务二 NPC基础行为与寻路",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "任务二 NPC基础行为与寻路",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "style": "Normal",
+      "text": "NPC行为先回答它在关卡中的功能，再决定技术。《星跃邮差》的邮站向导负责说明与反馈，巡逻机械鸟负责制造可预测压力，两者不需要同样复杂的决策系统。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "NPC行为先回答它在关卡中的功能，再决定技术。《星跃邮差》的邮站向导负责说明与反馈，巡逻机械鸟负责制造可预测压力，两者不需要同样复杂的决策系统。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "style": "三级一、",
+      "text": "一、NPC行为类型与功能定位",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "一、NPC行为类型与功能定位",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "style": "Normal",
+      "text": "NPC可以承担教学、叙事、服务、环境表现或挑战功能。功能越明确，状态和感知越容易控制。教学NPC应优先保证信息清楚，挑战NPC应保证预警、规则和解除条件清楚。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "NPC可以承担教学、叙事、服务、环境表现或挑战功能。功能越明确，状态和感知越容易控制。教学NPC应优先保证信息清楚，挑战NPC应保证预警、规则和解除条件清楚。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "style": "Normal",
+      "text": "感知不等于全知。视距、视角、遮挡、声音或触发范围决定NPC何时获得信息。为了公平，玩家应能从动画、音效或图标看出NPC是否发现自己。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "感知不等于全知。视距、视角、遮挡、声音或触发范围决定NPC何时获得信息。为了公平，玩家应能从动画、音效或图标看出NPC是否发现自己。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "style": "Normal",
+      "text": "首版行为从最少状态开始。邮站向导可只有Idle、Talk和Celebrate；机械鸟可使用Patrol、Alert、Chase和Return。只有当试玩证明需要时才增加Search或协作状态。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "首版行为从最少状态开始。邮站向导可只有Idle、Talk和Celebrate；机械鸟可使用Patrol、Alert、Chase和Return。只有当试玩证明需要时才增加Search或协作状态。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "style": "图样式",
+      "text": "表7-5　NPC功能与行为复杂度",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表7-5　NPC功能与行为复杂度",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "style": "三级一、",
+      "text": "二、有限状态机基础应用",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "二、有限状态机基础应用",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "style": "Normal",
+      "text": "有限状态机（Finite State Machine）由状态、进入条件、执行逻辑和退出条件组成。一个时刻只处于一个主要状态，能够清楚解释NPC为什么行动，适合教学项目和规则有限的敌人或向导。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "有限状态机",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        },
+        {
+          "text": "（",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": 10.5
+        },
+        {
+          "text": "Finite State Machine",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": 10.5
+        },
+        {
+          "text": "）",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": 10.5
+        },
+        {
+          "text": "由状态、进入条件、执行逻辑和退出条件组成。一个时刻只处于一个主要状态，能够清楚解释NPC为什么行动，适合教学项目和规则有限的敌人或向导。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "style": "Normal",
+      "text": "转换条件应有优先级。例如机械鸟在Chase中失去目标后进入Return，而不是直接随机Patrol；关卡完成或对象禁用应具有更高优先级，立即停止追踪。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "转换条件应有优先级。例如机械鸟在Chase中失去目标后进入Return，而不是直接随机Patrol；关卡完成或对象禁用应具有更高优先级，立即停止追踪。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "style": "Normal",
+      "text": "每个状态的进入和退出负责一次性工作，Update负责持续行为。调试时把当前状态显示在Inspector或Scene视图中，并记录最后一次转换原因。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "每个状态的进入和退出负责一次性工作，Update负责持续行为。调试时把当前状态显示在Inspector或Scene视图中，并记录最后一次转换原因。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "style": "图样式",
+      "text": "表7-6　机械鸟有限状态机",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表7-6　机械鸟有限状态机",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "style": "图样式",
+      "text": "代码7-2　NPC状态切换框架",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "代码7-2　NPC状态切换框架",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "style": "三级一、",
+      "text": "三、NavMesh寻路与追踪实现",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "三、NavMesh寻路与追踪实现",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "style": "Normal",
+      "text": "NavMesh适合在连续可行走表面上寻找路径。Unity 2022 LTS项目通常通过AI Navigation相关包使用NavMeshSurface、NavMeshAgent和链接组件；具体包版本应由课程工程统一并记录。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "NavMesh适合在连续可行走表面上寻找路径。Unity 2022 LTS项目通常通过AI Navigation相关包使用NavMeshSurface、NavMeshAgent和链接组件；具体包版本应由课程工程统一并记录。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "style": "Normal",
+      "text": "《星跃邮差》是2D平台游戏，角色需要跳跃、滑翔和跨越不连续平台，标准地面NavMesh不能自动解决这些动作。因此主关卡中的飞行机械鸟更适合航点、曲线或自定义2D路径；NavMesh教学可放在邮站内部的2.5D地面NPC演示场景中。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "《星跃邮差》是2D平台游戏，角色需要跳跃、滑翔和跨越不连续平台，标准地面NavMesh不能自动解决这些动作。因此主关卡中的飞行机械鸟更适合航点、曲线或自定义2D路径；NavMesh教学可放在邮站内部的2.5D地面NPC演示场景中。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "style": "Normal",
+      "text": "使用NavMesh时先定义可行走面、Agent半径高度、障碍和链接，再烘焙并检查路径。追踪目标要设置停止距离、重新寻路频率和不可达处理；目标丢失或路径无效时进入Return，而不是持续原地抖动。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "使用NavMesh时先定义可行走面、Agent半径高度、障碍和链接，再烘焙并检查路径。追踪目标要设置停止距离、重新寻路频率和不可达处理；目标丢失或路径无效时进入Return，而不是持续原地抖动。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "style": "图样式",
+      "text": "表7-7　寻路方式选择",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表7-7　寻路方式选择",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "style": "Normal",
+      "text": "步骤1. 在独立演示场景安装并记录课程指定的AI Navigation包版本。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤1. 在独立演示场景安装并记录课程指定的AI Navigation包版本。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "style": "Normal",
+      "text": "步骤2. 建立连续地面和障碍，添加NavMeshSurface并设置采集范围。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤2. 建立连续地面和障碍，添加NavMeshSurface并设置采集范围。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "style": "Normal",
+      "text": "步骤3. 配置Agent类型并烘焙，检查狭窄区域和边缘是否符合角色尺寸。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤3. 配置Agent类型并烘焙，检查狭窄区域和边缘是否符合角色尺寸。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "style": "Normal",
+      "text": "步骤4. 为NPC添加NavMeshAgent，设置速度、加速度、角速度和停止距离。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤4. 为NPC添加NavMeshAgent，设置速度、加速度、角速度和停止距离。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "style": "Normal",
+      "text": "步骤5. 编写目标更新与不可达处理，限制重新计算频率。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤5. 编写目标更新与不可达处理，限制重新计算频率。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "style": "Normal",
+      "text": "步骤6. 将结果与航点方案比较，说明为何主平台关卡选择其中一种。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤6. 将结果与航点方案比较，说明为何主平台关卡选择其中一种。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "style": "任务",
+      "text": "任务三 AI智能体设计拓展",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "任务三 AI智能体设计拓展",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "style": "Normal",
+      "text": "智能体并不等同于会聊天的角色。对游戏开发而言，智能体首先是能够接收环境信息、依据规则选择行动并把结果反馈给玩家的系统。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "智能体并不等同于会聊天的角色。对游戏开发而言，智能体首先是能够接收环境信息、依据规则选择行动并把结果反馈给玩家的系统。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "style": "三级一、",
+      "text": "一、游戏智能体核心概念",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "一、游戏智能体核心概念",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "style": "Normal",
+      "text": "智能体循环可以概括为感知、状态表示、决策、行动和评估。感知必须受范围与规则限制；状态表示只保留决策所需信息；决策可以是状态机、行为树、效用系统或规划；行动由动画和移动组件执行。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "智能体循环可以概括为感知、状态表示、决策、行动和评估。感知必须受范围与规则限制；状态表示只保留决策所需信息；决策可以是状态机、行为树、效用系统或规划；行动由动画和移动组件执行。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "style": "Normal",
+      "text": "可解释性对游戏体验很重要。玩家应能理解NPC为何发现、追踪或放弃，开发者也应能从日志看出状态转换原因。越复杂的算法越需要调试可视化和安全回退。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "可解释性对游戏体验很重要。玩家应能理解NPC为何发现、追踪或放弃，开发者也应能从日志看出状态转换原因。越复杂的算法越需要调试可视化和安全回退。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "style": "Normal",
+      "text": "教学项目选择技术时看行为规模、可预测性、调试成本和团队能力，而不是追求名称新颖。有限状态机足以支持少量稳定状态，复杂系统只有在状态组合明显失控时才值得引入。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "教学项目选择技术时看行为规模、可预测性、调试成本和团队能力，而不是追求名称新颖。有限状态机足以支持少量稳定状态，复杂系统只有在状态组合明显失控时才值得引入。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "style": "图样式",
+      "text": "表7-8　智能体循环",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表7-8　智能体循环",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "style": "三级一、",
+      "text": "二、AI辅助NPC行为优化",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "二、AI辅助NPC行为优化",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "style": "Normal",
+      "text": "AI适合根据状态表查找缺失转换、矛盾条件和无法退出的状态，也可以根据测试日志归纳NPC过早发现、追踪过久或返回失败等问题。输入材料必须来自实际状态图和运行记录。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "AI适合根据状态表查找缺失转换、矛盾条件和无法退出的状态，也可以根据测试日志归纳NPC过早发现、追踪过久或返回失败等问题。输入材料必须来自实际状态图和运行记录。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "style": "Normal",
+      "text": "要求AI输出测试序列比直接重写代码更安全。例如生成“玩家短暂进入视野后离开”“关卡完成时正在追踪”“目标在不可达区”等边界场景，再由人工执行并记录状态。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "要求AI输出测试序列比直接重写代码更安全。例如生成“玩家短暂进入视野后离开”“关卡完成时正在追踪”“目标在不可达区”等边界场景，再由人工执行并记录状态。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "style": "Normal",
+      "text": "行为优化应优先调参数和转换条件，不随意增加状态。若每个问题都通过新状态解决，状态数量和转换会迅速膨胀，反而降低可维护性。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "行为优化应优先调参数和转换条件，不随意增加状态。若每个问题都通过新状态解决，状态数量和转换会迅速膨胀，反而降低可维护性。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "style": "图样式",
+      "text": "表7-9　NPC行为测试矩阵",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表7-9　NPC行为测试矩阵",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "style": "三级一、",
+      "text": "三、智能行为发展趋势",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "三、智能行为发展趋势",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "style": "Normal",
+      "text": "行为树、效用系统、规划和学习方法能够支持更复杂的行为选择，但也带来数据、调试、性能与安全成本。教材学习重点是理解它们解决什么问题，而不是在小型项目中全部实现。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "行为树、效用系统、规划和学习方法能够支持更复杂的行为选择，但也带来数据、调试、性能与安全成本。教材学习重点是理解它们解决什么问题，而不是在小型项目中全部实现。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "style": "Normal",
+      "text": "生成式AI可用于离线生成对话草案、任务变体和测试材料；若用于运行时交互，还需处理响应延迟、成本、内容安全、隐私、离线可用性和不可预测输出。首版应准备固定内容与明确回退。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "生成式AI可用于离线生成对话草案、任务变体和测试材料；若用于运行时交互，还需处理响应延迟、成本、内容安全、隐私、离线可用性和不可预测输出。首版应准备固定内容与明确回退。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "style": "Normal",
+      "text": "未来智能行为会更加重视工具化、可观测性和人机协作。开发者仍需定义玩法边界、评价标准和玩家保护机制，并对最终行为承担责任。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "未来智能行为会更加重视工具化、可观测性和人机协作。开发者仍需定义玩法边界、评价标准和玩家保护机制，并对最终行为承担责任。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "style": "图样式",
+      "text": "表7-10　智能行为技术比较",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表7-10　智能行为技术比较",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "style": "任务",
+      "text": "【项目实训】",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "【项目实训】",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "style": "任务",
+      "text": "角色动画与NPC智能行为实现",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "角色动画与NPC智能行为实现",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "style": "Normal",
+      "text": "在《星跃邮差》关卡中完善露米的移动、跳跃、滑翔、投递动画和镜头表现，并实现一个邮站向导或机械鸟NPC。NPC必须有状态图、可见感知反馈、停止条件和边界测试。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "在《星跃邮差》关卡中完善露米的移动、跳跃、滑翔、投递动画和镜头表现，并实现一个邮站向导或机械鸟NPC。NPC必须有状态图、可见感知反馈、停止条件和边界测试。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "style": "图样式",
+      "text": "表7-11　项目实训任务书",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表7-11　项目实训任务书",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 114,
+      "style": "Normal",
+      "text": "步骤1. 记录角色能力与手感目标，调整移动和镜头基础参数。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤1. 记录角色能力与手感目标，调整移动和镜头基础参数。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 115,
+      "style": "Normal",
+      "text": "步骤2. 切分动画，建立Animator参数表和状态转换。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤2. 切分动画，建立Animator参数表和状态转换。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 116,
+      "style": "Normal",
+      "text": "步骤3. 为NPC编写功能说明、感知规则和有限状态机。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤3. 为NPC编写功能说明、感知规则和有限状态机。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 117,
+      "style": "Normal",
+      "text": "步骤4. 选择航点或NavMesh完成移动，并实现不可达、超时和返航处理。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤4. 选择航点或NavMesh完成移动，并实现不可达、超时和返航处理。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 118,
+      "style": "Normal",
+      "text": "步骤5. 让AI基于状态表生成边界测试，不让其无约束重写系统。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤5. 让AI基于状态表生成边界测试，不让其无约束重写系统。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 119,
+      "style": "Normal",
+      "text": "步骤6. 完成角色与NPC同场测试，记录状态序列、问题、修改和复测。",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "步骤6. 完成角色与NPC同场测试，记录状态序列、问题、修改和复测。",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 121,
+      "style": "图样式",
+      "text": "表7-12　项目实训提交材料清单",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表7-12　项目实训提交材料清单",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 123,
+      "style": "图样式",
+      "text": "表7-13　项目实训评价建议",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "表7-13　项目实训评价建议",
+          "bold": null,
+          "italic": null,
+          "font": null,
+          "size_pt": null
+        }
+      ]
+    },
+    {
+      "index": 125,
+      "style": "Normal",
+      "text": "【课后思考】",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "【课后思考】",
+          "bold": true,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 126,
+      "style": "Normal",
+      "text": "1. 为什么标准地面NavMesh不能自动解决2D平台跳跃和滑翔？",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "1. 为什么标准地面NavMesh不能自动解决2D平台跳跃和滑翔？",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 127,
+      "style": "Normal",
+      "text": "2. Animator参数应来自输入还是物理状态？不同参数如何选择？",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "2. Animator参数应来自输入还是物理状态？不同参数如何选择？",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 128,
+      "style": "Normal",
+      "text": "3. NPC感知为什么需要玩家可见的预警反馈？",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "3. NPC感知为什么需要玩家可见的预警反馈？",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 129,
+      "style": "Normal",
+      "text": "4. 状态不断增加时，怎样判断应重构而不是继续加分支？",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "4. 状态不断增加时，怎样判断应重构而不是继续加分支？",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    },
+    {
+      "index": 130,
+      "style": "Normal",
+      "text": "5. 运行时生成式AI控制NPC可能带来哪些体验与合规风险？",
+      "alignment": null,
+      "runs": [
+        {
+          "text": "5. 运行时生成式AI控制NPC可能带来哪些体验与合规风险？",
+          "bold": null,
+          "italic": null,
+          "font": "Times New Roman",
+          "size_pt": 10.5
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "index": 0,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "教学环节",
+          "建议课时",
+          "主要内容"
+        ],
+        [
+          "任务一",
+          "6",
+          "角色运动、镜头、动作与Animator"
+        ],
+        [
+          "任务二",
+          "6",
+          "NPC定位、有限状态机与寻路"
+        ],
+        [
+          "任务三",
+          "3",
+          "智能体概念、AI辅助优化与趋势"
+        ],
+        [
+          "项目实训",
+          "5",
+          "完成角色动画与NPC行为场景"
+        ],
+        [
+          "合计",
+          "20",
+          "讲解、编码、动画配置、测试与汇报"
+        ]
+      ]
+    },
+    {
+      "index": 1,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "参数",
+          "作用",
+          "过小表现",
+          "过大表现"
+        ],
+        [
+          "最大速度",
+          "控制水平移动上限",
+          "过程拖沓",
+          "落点难控制"
+        ],
+        [
+          "加速度",
+          "从静止到目标速度",
+          "响应迟钝",
+          "变化突兀"
+        ],
+        [
+          "空中控制",
+          "腾空时修正",
+          "失败不可挽回",
+          "缺少惯性"
+        ],
+        [
+          "镜头阻尼",
+          "平滑跟随",
+          "镜头抖动",
+          "落后于关键动作"
+        ],
+        [
+          "前视偏移",
+          "显示行动方向",
+          "下一落点不可见",
+          "反向时画面摆动"
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n左侧展示角色输入、加速度、刚体和地面检测，右侧展示摄像机跟随区、前视区、死区和关卡边界。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图7-1　2D角色控制与镜头跟随关系"
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "动作",
+          "进入条件",
+          "持续逻辑",
+          "退出条件"
+        ],
+        [
+          "Jump",
+          "接地且收到跳跃输入",
+          "应用垂直初速度",
+          "进入上升/下落"
+        ],
+        [
+          "Fall",
+          "垂直速度小于0且未接地",
+          "允许有限空中修正",
+          "接地或进入滑翔"
+        ],
+        [
+          "Glide",
+          "空中、按住、能量足够",
+          "限制下降并消耗能量",
+          "松键、耗尽或接地"
+        ],
+        [
+          "Deliver",
+          "邮箱范围内且任务有效",
+          "播放动作并锁定重复输入",
+          "结算完成或取消"
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "private void UpdateGlide()\n{\n    bool canGlide = !isGrounded && glideHeld && energy.Current > 0f;\n    if (!canGlide)\n    {\n        isGliding = false;\n        return;\n    }\n\n    isGliding = energy.Consume(glideCostPerSecond * Time.deltaTime);\n    if (isGliding && body.velocity.y < -glideFallSpeed)\n        body.velocity = new Vector2(body.velocity.x, -glideFallSpeed);\n}"
+        ]
+      ]
+    },
+    {
+      "index": 5,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n绘制Grounded、Rising、Falling、Gliding、Delivering状态及输入、能量和接地条件，标出无法直接跨越的状态。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图7-2　角色动作状态转换"
+        ]
+      ]
+    },
+    {
+      "index": 6,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "参数",
+          "类型",
+          "数据来源",
+          "驱动状态"
+        ],
+        [
+          "Speed",
+          "Float",
+          "水平速度绝对值",
+          "Idle/Run"
+        ],
+        [
+          "VerticalSpeed",
+          "Float",
+          "Rigidbody2D垂直速度",
+          "Rise/Fall"
+        ],
+        [
+          "Grounded",
+          "Bool",
+          "地面检测",
+          "空中/落地"
+        ],
+        [
+          "Gliding",
+          "Bool",
+          "角色动作状态",
+          "Glide"
+        ],
+        [
+          "Deliver",
+          "Trigger",
+          "投递流程",
+          "Deliver动画"
+        ]
+      ]
+    },
+    {
+      "index": 7,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n展示Animator中Idle、Run、Rise、Fall、Glide、Land、Deliver状态及条件；旁边放置参数面板和典型过渡设置截图位置。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图7-3　《星跃邮差》角色Animator状态机"
+        ]
+      ]
+    },
+    {
+      "index": 8,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "NPC",
+          "关卡功能",
+          "必要状态",
+          "玩家可见反馈"
+        ],
+        [
+          "邮站向导",
+          "教学与任务交付",
+          "Idle/Talk/Celebrate",
+          "对话图标、朝向、庆祝动作"
+        ],
+        [
+          "机械鸟",
+          "移动危险与路线压力",
+          "Patrol/Alert/Chase/Return",
+          "视线扇形、警示音、颜色变化"
+        ],
+        [
+          "风塔管理员",
+          "开启或关闭风道",
+          "Wait/Operate/Cooldown",
+          "开关灯、机械声、倒计时"
+        ],
+        [
+          "背景居民",
+          "世界氛围",
+          "Idle/Wander",
+          "低频动作，不干扰主路线"
+        ]
+      ]
+    },
+    {
+      "index": 9,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n把NPC分为教学、服务、挑战和氛围四类，标注每类感知输入、状态数量、输出反馈和对玩家失败的影响。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图7-4　NPC功能定位与行为规模"
+        ]
+      ]
+    },
+    {
+      "index": 10,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "状态",
+          "进入动作",
+          "持续行为",
+          "退出条件"
+        ],
+        [
+          "Patrol",
+          "选择下一航点",
+          "沿航点移动",
+          "发现玩家或到达等待点"
+        ],
+        [
+          "Alert",
+          "停止并播放预警",
+          "短时确认目标",
+          "确认进入Chase或超时Return"
+        ],
+        [
+          "Chase",
+          "提高速度",
+          "追踪玩家可达位置",
+          "丢失、超距或关卡结束"
+        ],
+        [
+          "Return",
+          "选择最近返航点",
+          "返回巡逻路径",
+          "到达后进入Patrol"
+        ]
+      ]
+    },
+    {
+      "index": 11,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "public enum BirdState { Patrol, Alert, Chase, Return }\n\nprivate BirdState state;\n\nprivate void ChangeState(BirdState next)\n{\n    if (state == next) return;\n    ExitState(state);\n    BirdState previous = state;\n    state = next;\n    EnterState(state);\n    Debug.Log($\"Bird: {previous} -> {state}\", this);\n}\n\nprivate void Update()\n{\n    switch (state)\n    {\n        case BirdState.Patrol: UpdatePatrol(); break;\n        case BirdState.Alert: UpdateAlert(); break;\n        case BirdState.Chase: UpdateChase(); break;\n        case BirdState.Return: UpdateReturn(); break;\n    }\n}"
+        ]
+      ]
+    },
+    {
+      "index": 12,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n绘制Patrol、Alert、Chase、Return状态与转换优先级，标出玩家进入感知区、丢失目标、超距和关卡结束条件。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图7-5　机械鸟NPC有限状态机"
+        ]
+      ]
+    },
+    {
+      "index": 13,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "方式",
+          "适用空间",
+          "优点",
+          "限制"
+        ],
+        [
+          "航点巡逻",
+          "固定路线与飞行单位",
+          "可控、易调试",
+          "变化有限"
+        ],
+        [
+          "简单追踪",
+          "无遮挡短距离",
+          "实现快速",
+          "易穿越障碍"
+        ],
+        [
+          "NavMesh",
+          "连续地面、2.5D或3D",
+          "自动绕障与路径查询",
+          "不直接解决平台跳跃"
+        ],
+        [
+          "自定义图/链接",
+          "离散平台与特殊动作",
+          "能表达跳跃和滑翔",
+          "开发与测试成本较高"
+        ]
+      ]
+    },
+    {
+      "index": 14,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n并列展示2D平台航点网络与2.5D地面NavMesh：前者包含空中航点，后者包含Surface、Agent、Obstacle和Link，并标注适用边界。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图7-6　平台关卡中的寻路方式选择"
+        ]
+      ]
+    },
+    {
+      "index": 15,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "环节",
+          "输入",
+          "输出",
+          "《星跃邮差》示例"
+        ],
+        [
+          "感知",
+          "距离、视线、触发区",
+          "观察事实",
+          "玩家进入机械鸟视野"
+        ],
+        [
+          "状态表示",
+          "观察与内部变量",
+          "当前情境",
+          "看见玩家且未超距"
+        ],
+        [
+          "决策",
+          "规则与优先级",
+          "下一状态",
+          "Patrol转Alert"
+        ],
+        [
+          "行动",
+          "目标与参数",
+          "移动/动画/声音",
+          "转向并播放警示"
+        ],
+        [
+          "评估",
+          "结果与时间",
+          "继续或调整",
+          "确认后追踪，丢失后返航"
+        ]
+      ]
+    },
+    {
+      "index": 16,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n环形展示感知、状态、决策、行动、反馈与评估，并在每个环节标出可记录的调试信息。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图7-7　游戏智能体的感知决策行动循环"
+        ]
+      ]
+    },
+    {
+      "index": 17,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "测试场景",
+          "预期状态序列",
+          "观察指标",
+          "异常处理"
+        ],
+        [
+          "玩家快速穿过视野",
+          "Patrol→Alert→Return",
+          "是否误入Chase",
+          "调整确认时间"
+        ],
+        [
+          "追踪中目标离场",
+          "Chase→Return→Patrol",
+          "返航时间与卡点",
+          "检查可达性"
+        ],
+        [
+          "目标处于不可达区",
+          "Alert/Chase→Return",
+          "路径无效处理",
+          "设置超时和回退"
+        ],
+        [
+          "关卡完成",
+          "任意→停止状态",
+          "是否继续伤害玩家",
+          "提高全局结束优先级"
+        ]
+      ]
+    },
+    {
+      "index": 18,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "提示词示例：检查有限状态机的边界\n以下是机械鸟NPC的状态表和4段匿名运行日志。请先列出实际出现的状态序列，再检查：不可退出状态、互相冲突条件、缺少超时、关卡结束优先级和不可达目标处理。不要新增状态，优先用现有条件修正；为每项建议给出可重复的测试步骤。"
+        ]
+      ]
+    },
+    {
+      "index": 19,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n把状态图、运行日志和测试矩阵输入AI审查，输出缺失转换与测试建议，再由人工执行、记录和决定是否修改。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图7-8　AI辅助NPC行为审查流程"
+        ]
+      ]
+    },
+    {
+      "index": 20,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "技术",
+          "适合问题",
+          "主要优势",
+          "主要风险"
+        ],
+        [
+          "有限状态机",
+          "少量明确状态",
+          "可控、易解释",
+          "状态增多后转换复杂"
+        ],
+        [
+          "行为树",
+          "分层任务与优先级",
+          "结构直观、可复用",
+          "节点过多时调试困难"
+        ],
+        [
+          "效用系统",
+          "多目标权衡",
+          "选择柔性",
+          "评分函数难验证"
+        ],
+        [
+          "生成式服务",
+          "开放文本与内容变体",
+          "表达丰富",
+          "不可预测、延迟与合规"
+        ]
+      ]
+    },
+    {
+      "index": 21,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n用二维坐标表示行为复杂度与可预测性，放置状态机、行为树、效用系统、规划和生成式服务，并标出《星跃邮差》首版选择区。\n制作建议：教材式线框或流程图；黑白灰为主，关键节点可用少量蓝色标注，后续可替换为实际Unity截图。"
+        ],
+        [
+          "图7-9　游戏智能行为技术的选择边界"
+        ]
+      ]
+    },
+    {
+      "index": 22,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "任务模块",
+          "主要任务",
+          "必备成果"
+        ],
+        [
+          "角色手感",
+          "调整移动、跳跃、滑翔和镜头参数",
+          "参数表与试玩记录"
+        ],
+        [
+          "动画系统",
+          "建立Animator参数、状态和转换",
+          "Controller与状态图"
+        ],
+        [
+          "NPC行为",
+          "实现功能明确的有限状态机",
+          "NPC Prefab与日志"
+        ],
+        [
+          "寻路对比",
+          "完成航点或NavMesh演示并说明选择",
+          "演示场景与比较表"
+        ],
+        [
+          "AI审查",
+          "生成边界测试并人工执行",
+          "提示词与测试结果"
+        ]
+      ]
+    },
+    {
+      "index": 23,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "【配图位置】\n中心为角色与NPC验证场景，周围连接运动参数、Animator、状态图、感知范围、寻路数据、运行日志、AI测试建议和版本记录。\n制作建议：成果包结构图；使用统一文件夹名称和箭头表示依赖关系，保留审核与回退节点。"
+        ],
+        [
+          "图7-10　项目实训成果包结构"
+        ]
+      ]
+    },
+    {
+      "index": 24,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "材料",
+          "最低要求",
+          "自检"
+        ],
+        [
+          "角色控制",
+          "移动、跳跃、滑翔与镜头稳定，边界情况可控",
+          "□"
+        ],
+        [
+          "动画",
+          "参数来源统一，转换无明显抖动或卡死",
+          "□"
+        ],
+        [
+          "NPC",
+          "状态、感知、反馈和回退完整",
+          "□"
+        ],
+        [
+          "寻路说明",
+          "技术选择符合空间类型，有可运行证据",
+          "□"
+        ],
+        [
+          "测试与AI记录",
+          "边界测试和人工决定完整",
+          "□"
+        ]
+      ]
+    },
+    {
+      "index": 25,
+      "style": "Normal Table",
+      "rows": [
+        [
+          "评价维度",
+          "权重",
+          "优秀表现"
+        ],
+        [
+          "角色手感与镜头",
+          "25%",
+          "操作响应一致，关键落点可见，参数有依据"
+        ],
+        [
+          "动画状态机",
+          "20%",
+          "物理与动画同步，转换清楚"
+        ],
+        [
+          "NPC行为",
+          "30%",
+          "功能明确、状态可解释、边界安全"
+        ],
+        [
+          "技术选择",
+          "15%",
+          "寻路方式符合2D平台场景边界"
+        ],
+        [
+          "证据与协作",
+          "10%",
+          "日志、AI记录、版本和分工完整"
+        ]
+      ]
+    }
+  ]
+}

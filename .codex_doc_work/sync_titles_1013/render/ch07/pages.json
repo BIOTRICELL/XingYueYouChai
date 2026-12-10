@@ -1,0 +1,172 @@
+{
+  "Chapter": 7,
+  "Pages": 24,
+  "Pdf": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\sync_titles_1013\\render\\ch07\\document.pdf",
+  "Headings": [
+    {
+      "Kind": "task",
+      "Text": "任务一 角色行为控制与动画系统",
+      "Page": 2
+    },
+    {
+      "Kind": "new_section",
+      "Text": "一、敌人行为类型与状态规划",
+      "Page": 2
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 搭建机械鸟对象与物理组件",
+      "Page": 2
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 规划四种状态与优先级",
+      "Page": 3
+    },
+    {
+      "Kind": "new_section",
+      "Text": "二、巡逻追踪与攻击行为实现",
+      "Page": 4
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 实现巡逻、警觉和追逐",
+      "Page": 4
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 实现锁定位置攻击与冷却",
+      "Page": 6
+    },
+    {
+      "Kind": "new_section",
+      "Text": "三、Animator状态机连接与行为测试",
+      "Page": 8
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 连接机械鸟Animator",
+      "Page": 8
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 按状态序列测试机械鸟",
+      "Page": 8
+    },
+    {
+      "Kind": "task",
+      "Text": "任务二 场景环境要素状态与交互机制",
+      "Page": 9
+    },
+    {
+      "Kind": "new_section",
+      "Text": "一、周期机关结构与状态控制",
+      "Page": 9
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 理解周期机关的通用结构",
+      "Page": 9
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 配置Spike地刺",
+      "Page": 10
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "3. 配置vent喷气口",
+      "Page": 10
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "4. 说明Fan当前实现边界",
+      "Page": 11
+    },
+    {
+      "Kind": "new_section",
+      "Text": "二、方向风力与辅助机关实现",
+      "Page": 11
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 搭建BlowMachine对象",
+      "Page": 11
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 实现弱风强风切换与方向风力",
+      "Page": 12
+    },
+    {
+      "Kind": "section",
+      "Text": "三、机关范围预览与运行验证",
+      "Page": 14
+    },
+    {
+      "Kind": "task",
+      "Text": "任务三 NPC基础行为与交互拓展",
+      "Page": 14
+    },
+    {
+      "Kind": "new_section",
+      "Text": "一、NPC功能定位与交互接口",
+      "Page": 15
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 复用IInteractable与PlayerInteractor",
+      "Page": 15
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 搭建Guide并配置Animator",
+      "Page": 16
+    },
+    {
+      "Kind": "new_section",
+      "Text": "二、NPC对话与随机游走行为",
+      "Page": 16
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 实现朝向、打招呼与逐句对话",
+      "Page": 16
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 让三种Citizen随机待机与游走",
+      "Page": 17
+    },
+    {
+      "Kind": "new_section",
+      "Text": "三、邮箱投递与交互状态验证",
+      "Page": 19
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 实现Mailbox一次性投递",
+      "Page": 19
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 完成NPC与投递测试",
+      "Page": 20
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "3. 整理当前系统边界与常见错误",
+      "Page": 21
+    },
+    {
+      "Kind": "training",
+      "Text": "角色动画与智能行为综合实践",
+      "Page": 21
+    },
+    {
+      "Kind": "extension",
+      "Text": "敌人与环境要素的组合挑战",
+      "Page": 23
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "name": "图3-01.png",
+    "arrows": 4,
+    "changed_pixels": 2707,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图3-02.png",
+    "arrows": 6,
+    "changed_pixels": 5686,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图3-03.png",
+    "arrows": 6,
+    "changed_pixels": 3956,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图3-04.png",
+    "arrows": 5,
+    "changed_pixels": 4376,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图3-05.png",
+    "arrows": 5,
+    "changed_pixels": 4376,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图3-06.png",
+    "arrows": 4,
+    "changed_pixels": 2630,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图3-07.png",
+    "arrows": 8,
+    "changed_pixels": 5329,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图3-08.png",
+    "arrows": 5,
+    "changed_pixels": 4763,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图3-09.png",
+    "arrows": 5,
+    "changed_pixels": 3385,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图3-10.png",
+    "arrows": 4,
+    "changed_pixels": 2640,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图3-11.png",
+    "arrows": 7,
+    "changed_pixels": 6686,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图3-12.png",
+    "arrows": 4,
+    "changed_pixels": 3543,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图3-13.png",
+    "arrows": 7,
+    "changed_pixels": 6686,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图3-14.png",
+    "arrows": 7,
+    "changed_pixels": 4671,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图1-1 传统游戏AI与生成式AI作用关系示意.png",
+    "arrows": 7,
+    "changed_pixels": 1183,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图1-4 Unity游戏项目开发流程.png",
+    "arrows": 11,
+    "changed_pixels": 1838,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图1-5 Unity与AI协同开发闭环.png",
+    "arrows": 8,
+    "changed_pixels": 1334,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图5-1　2D游戏场景的功能分层.png",
+    "arrows": 4,
+    "changed_pixels": 1188,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图5-2　《星跃邮差》场景层级与Tilemap组织.png",
+    "arrows": 4,
+    "changed_pixels": 2548,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图5-3　关卡动线与角色能力范围.png",
+    "arrows": 3,
+    "changed_pixels": 8653,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图5-4　《星跃邮差》单关任务流程.png",
+    "arrows": 5,
+    "changed_pixels": 1568,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图5-5　关卡难度与节奏曲线.png",
+    "arrows": 2,
+    "changed_pixels": 7283,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图5-6　场景引导与操作反馈链.png",
+    "arrows": 3,
+    "changed_pixels": 8653,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图5-7　AI辅助关卡创意到灰盒验证流程.png",
+    "arrows": 5,
+    "changed_pixels": 1568,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图5-8　基于试玩证据的关卡迭代闭环.png",
+    "arrows": 5,
+    "changed_pixels": 5442,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图5-9　场景性能诊断与验证流程.png",
+    "arrows": 5,
+    "changed_pixels": 1568,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图5-10　项目实训成果包结构.png",
+    "arrows": 8,
+    "changed_pixels": 3432,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图10-1　《星跃邮差》全流程测试路径.png",
+    "arrows": 5,
+    "changed_pixels": 1568,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图10-2　Unity性能分析与优化闭环.png",
+    "arrows": 6,
+    "changed_pixels": 2957,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图10-3　AI辅助测试与缺陷分析流程.png",
+    "arrows": 5,
+    "changed_pixels": 1568,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图10-4　Unity PC构建与验证流程.png",
+    "arrows": 5,
+    "changed_pixels": 1568,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图10-5　线上平台发布工作流.png",
+    "arrows": 5,
+    "changed_pixels": 1568,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图10-6　版本更新与维护闭环.png",
+    "arrows": 6,
+    "changed_pixels": 2957,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图10-7　《星跃邮差》开发全流程复盘.png",
+    "arrows": 1,
+    "changed_pixels": 5249,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图10-10　项目实训成果包结构.png",
+    "arrows": 8,
+    "changed_pixels": 3432,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图11-2　综合项目模块依赖与责任分工.png",
+    "arrows": 8,
+    "changed_pixels": 3432,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图11-3　综合项目进度与关键路径.png",
+    "arrows": 1,
+    "changed_pixels": 5249,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图11-4　综合项目垂直切片结构.png",
+    "arrows": 5,
+    "changed_pixels": 1568,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图11-5　道具事件与胜负判定中心.png",
+    "arrows": 6,
+    "changed_pixels": 2382,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图11-6　美术音效资源整合流程.png",
+    "arrows": 5,
+    "changed_pixels": 1568,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图11-7　AI辅助优化的变更控制流程.png",
+    "arrows": 5,
+    "changed_pixels": 1568,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图11-8　综合项目交付文档关系.png",
+    "arrows": 8,
+    "changed_pixels": 3432,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图11-9　综合项目最终展示与答辩结构.png",
+    "arrows": 1,
+    "changed_pixels": 5249,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图11-10　项目实训成果包结构.png",
+    "arrows": 8,
+    "changed_pixels": 3432,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图6-3 收集与按键互动的两条流程.png",
+    "arrows": 6,
+    "changed_pixels": 1128,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图7-6 第七章实训成果结构.png",
+    "arrows": 6,
+    "changed_pixels": 2292,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图8-4 项目实训成果包结构.png",
+    "arrows": 8,
+    "changed_pixels": 6321,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图9-3 E键提示对象层级与屏幕跟随.png",
+    "arrows": 3,
+    "changed_pixels": 570,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图9-8 主菜单与暂停菜单完整导航流程.png",
+    "arrows": 8,
+    "changed_pixels": 6242,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图9-9 项目实训成果包结构.png",
+    "arrows": 4,
+    "changed_pixels": 1528,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图4-1 体验关键词与美术风格要素映射.png",
+    "arrows": 8,
+    "changed_pixels": 3736,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图4-2 游戏美术风格规范的约束层级.png",
+    "arrows": 3,
+    "changed_pixels": 708,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图4-4 平台跳跃场景的构图与视线引导.png",
+    "arrows": 5,
+    "changed_pixels": 8283,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图4-5 AI辅助角色原画生成与审核流程.png",
+    "arrows": 6,
+    "changed_pixels": 1914,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图4-8 道具功能族与状态变体设计.png",
+    "arrows": 6,
+    "changed_pixels": 1638,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图4-10 UI图标的状态变化.png",
+    "arrows": 4,
+    "changed_pixels": 1348,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图4-11 AI生成美术资源的来源与审核证据链.png",
+    "arrows": 6,
+    "changed_pixels": 1914,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图4-12 AI美术素材审核与风格修正闭环.png",
+    "arrows": 6,
+    "changed_pixels": 1914,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图4-13 2D美术资源导入Unity的工作流程.png",
+    "arrows": 7,
+    "changed_pixels": 2231,
+    "outside_arrow_regions": 0
+  },
+  {
+    "name": "图4-14 项目四实训成果包结构.png",
+    "arrows": 8,
+    "changed_pixels": 3000,
+    "outside_arrow_regions": 0
+  }
+]

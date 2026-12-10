@@ -1,0 +1,152 @@
+{
+  "Chapter": 9,
+  "Pages": 23,
+  "Pdf": "E:\\unitywork\\XingYueYouChai\\.codex_doc_work\\sync_titles_1013\\render\\ch09\\document.pdf",
+  "Headings": [
+    {
+      "Kind": "task",
+      "Text": "任务一 交互反馈与UI系统基础",
+      "Page": 2
+    },
+    {
+      "Kind": "new_section",
+      "Text": "一、Canvas类型与界面层级",
+      "Page": 2
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 梳理Canvas类型与当前界面层级",
+      "Page": 2
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 创建GameCanvas并配置缩放",
+      "Page": 3
+    },
+    {
+      "Kind": "new_section",
+      "Text": "二、核心UI组件与游戏状态反馈",
+      "Page": 3
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 制作五颗爱心生命UI",
+      "Page": 3
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 制作滑翔能量条",
+      "Page": 5
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "3. 制作EnergyShard收集数量",
+      "Page": 6
+    },
+    {
+      "Kind": "section",
+      "Text": "三、UI布局与状态显示验证",
+      "Page": 7
+    },
+    {
+      "Kind": "task",
+      "Text": "任务二 交互提示与核心功能界面实现",
+      "Page": 7
+    },
+    {
+      "Kind": "new_section",
+      "Text": "一、通用交互信息与按键提示",
+      "Page": 7
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 扩展通用交互信息",
+      "Page": 7
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 制作E键交互提示",
+      "Page": 8
+    },
+    {
+      "Kind": "new_section",
+      "Text": "二、NPC交互信息界面",
+      "Page": 9
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 为Guide创建头顶对话框",
+      "Page": 9
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 为机械鸟创建警觉提示",
+      "Page": 10
+    },
+    {
+      "Kind": "section",
+      "Text": "三、世界空间UI与显示适配",
+      "Page": 12
+    },
+    {
+      "Kind": "task",
+      "Text": "任务三 系统界面实现与AI辅助适配优化",
+      "Page": 12
+    },
+    {
+      "Kind": "new_section",
+      "Text": "一、主菜单、暂停菜单与系统设置",
+      "Page": 12
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 创建StartMenu场景与主界面",
+      "Page": 12
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 绑定主菜单按钮并配置Build Settings",
+      "Page": 14
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "3. 在SampleScene中创建暂停菜单",
+      "Page": 14
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "4. 制作分辨率设置",
+      "Page": 16
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "5. 制作音量设置",
+      "Page": 17
+    },
+    {
+      "Kind": "new_section",
+      "Text": "二、UI输入与界面适配测试",
+      "Page": 18
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "1. 配置EventSystem与UI输入",
+      "Page": 18
+    },
+    {
+      "Kind": "subordinate_operation",
+      "Text": "2. 完成菜单流程与适配测试",
+      "Page": 19
+    },
+    {
+      "Kind": "section",
+      "Text": "三、AI辅助交互问题分析与优化",
+      "Page": 20
+    },
+    {
+      "Kind": "training",
+      "Text": "游戏UI系统设计与界面适配实践",
+      "Page": 20
+    }
+  ]
+}
